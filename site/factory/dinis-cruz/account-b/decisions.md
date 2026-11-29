@@ -49,3 +49,6 @@ Opinions on decision blocks are in /decisions/opinions/, signed with sgit (sha25
 - 01:48 UTC: media-check round 2 (3858a53): PASS; remaining SVG gap: numeric character references, <style> url()/@import, <a>, xml:base to be refused.
 - 01:51 UTC: media-check round 3 (0f51687): PASS; last gap: namespace-prefixed elements (<x:script>) to be refused.
 - 01:54 UTC: media-check round 4 (073ea43): prefixed elements and stray xmlns refused. PASS, closed.
+
+## 12:42 UTC 29 Nov
+- b.abp large-file scan: two gated sites' vault bundles checked by structure and entropy only (content not read): ciphertext only, includes_key false, no key published. No finding. Size rule (500 KB) and abp/pre-push.sh sound; pre-push is a guardrail (local, --no-verify), the check needs CI; gate-template bundles exceed 500 KB by design: exempt as ciphertext or move to the vault service (Dinis).
