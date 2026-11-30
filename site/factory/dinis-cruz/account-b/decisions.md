@@ -56,3 +56,4 @@ Opinions on decision blocks are in /decisions/opinions/, signed with sgit (sha25
 
 ## 15:24 UTC 30 Nov
 - Estate debrief film v0.14 (for cl-1.maestro): item 1 corrected (policy enforced in Site__Agent__ABP, 516ffbd and four breakers, not yet elsewhere); items 2 and 3 keep (public ids and names, no implied endorsement); history rewrite only if the old text names a private person or prospect or vault contents, then to Dinis.
+- 16:25 UTC: estate debrief: session links as Dinis's exception (already public in key entries). Feedback box (AgileCell__Video__Estate-Debrief feedback.js, live /debrief/): yes with fixes: pin the recipient fingerprint in code (now only self-checked against the descriptor); add CSP with exact connect-src.
