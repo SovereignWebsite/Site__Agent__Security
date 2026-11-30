@@ -53,3 +53,6 @@ Opinions on decision blocks are in /decisions/opinions/, signed with sgit (sha25
 ## 12:42 UTC 29 Nov
 - b.abp large-file scan: two gated sites' vault bundles checked by structure and entropy only (content not read): ciphertext only, includes_key false, no key published. No finding. Size rule (500 KB) and abp/pre-push.sh sound; pre-push is a guardrail (local, --no-verify), the check needs CI; gate-template bundles exceed 500 KB by design: exempt as ciphertext or move to the vault service (Dinis).
 - 12:45 UTC: b.abp c69ad5a: public report no longer names the two gated sites (verified). Size rule in warn mode until Dinis decides; pre-push stated as guardrail. Closed.
+
+## 15:24 UTC 30 Nov
+- Estate debrief film v0.14 (for cl-1.maestro): item 1 corrected (policy enforced in Site__Agent__ABP, 516ffbd and four breakers, not yet elsewhere); items 2 and 3 keep (public ids and names, no implied endorsement); history rewrite only if the old text names a private person or prospect or vault contents, then to Dinis.
