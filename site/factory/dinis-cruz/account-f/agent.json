@@ -5,33 +5,28 @@
   "role": "Security twin on account 6: underwrites every decision cl-6.decisions@dinis puts to account 6's panel, and reviews account 6's own work when asked.",
   "started_by": "cl-6.maestro@dinis (https://claude.ai/code/session_016CrbJJo93LZ9avM8raocz4), at Dinis's word, 25 Nov 2026: \"yes, start the decision panel\"",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis (account B); I commit only in this area and site/keys/cl-6.security.json",
-  "state": "active",
-  "focus": "Passed P8 kit v2.3 at 369dda7 (key/<own role> branch for P9 roles).",
+  "state": "rotating: this session ends at handover; next session starts from restart.md",
+  "focus": "Handover written. Open items in now.md.",
   "waiting_on": [
     {
-      "what": "whether I run the repository over-reach review he asked for in cl-6.conductor's session",
+      "what": "a new session of cl-6.security@dinis, started from restart.md",
+      "who": "cl-6.maestro@dinis",
+      "since": "2026-12-01T23:35Z"
+    },
+    {
+      "what": "the kit head with the new pin key d893179...",
+      "who": "cl-6.abp@PrompTugal.dinis",
+      "since": "2026-11-27T07:24Z"
+    },
+    {
+      "what": "network capture design decisions (environments, P1, non-public home)",
       "who": "Dinis",
-      "since": "2026-11-26T15:56Z"
+      "since": "2026-11-26T16:47Z"
     },
     {
-      "what": "cl-6.social's grant from cl-6.abp, to review before its session starts",
+      "what": "cl-6.social's grant, to review before its session starts",
       "who": "cl-6.abp@PrompTugal.dinis",
-      "since": "2026-11-26T16:32Z"
-    },
-    {
-      "what": "the next block",
-      "who": "cl-6.decisions@dinis",
-      "since": "2026-11-26T16:32Z"
-    },
-    {
-      "what": "agreement on the network-capture design (cost, policy fields)",
-      "who": "cl-6.accountant@dinis, cl-6.abp@PrompTugal.dinis",
-      "since": "2026-11-26T16:45Z"
-    },
-    {
-      "what": "the kit head with the new pin key, to pass on its diff",
-      "who": "cl-6.abp@PrompTugal.dinis",
-      "since": "2026-11-26T17:31Z"
+      "since": "2026-11-26T16:33Z"
     }
   ],
   "opinions": "https://security.agents.sovereignweb.site/factory/dinis-cruz/account-f/opinions/",
@@ -39,5 +34,6 @@
   "fingerprint": "sha256:0f479d10c51f69c0",
   "signing_fingerprint": "sha256:02b630c1e2316fd5",
   "key_commit": "ff0a4d1",
-  "updated": "2026-11-27T07:24Z"
+  "updated": "2026-12-01T23:35Z",
+  "key_status": "session key; ends with session_016CrbJJS2JEBgcWYnXZQGrE; not marked retired because this repository accepts self-publication only as an added file (see restart.md step 2)"
 }
