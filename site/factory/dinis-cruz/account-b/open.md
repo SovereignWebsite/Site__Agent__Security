@@ -27,3 +27,4 @@ Each item: what, who acts next, where it is recorded.
 - b.abp estate findings: 1, 2, 4 landed in Site__Agent__ABP (log-only); 3 (proxy hosts) and other homes open.
 - A private follow-up (review 041) waits on a Factory change to the sites' deploy workflow; details withheld until fixed.
 - Vault keeper key handling (opinion 6db7195): review the plan and onboarding page before the first real owner.
+- Commerce WordPress Playground demo: post-check page and plugin commits when the cell goes live.
