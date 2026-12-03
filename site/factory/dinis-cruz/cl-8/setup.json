@@ -1,0 +1,32 @@
+{
+  "agent": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "at": "2026-12-03T15:48Z",
+  "repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "branch": "dev",
+      "access": "push",
+      "how": "attached at session creation (source_url)"
+    }
+  ],
+  "read_public": [
+    "SovereignWebsite/Site__Agent__Decisions (raw.githubusercontent.com, no clone)",
+    "SovereignWebsite/Site__Agent__ABP (raw, verify.mjs)",
+    "SovereignWebsite/Site__Agent__Maestro (raw, cl-8 commits.md)"
+  ],
+  "key": {
+    "tool": "tools/setup-signing.sh (sgit-ai 0.27.0)",
+    "public_file": "site/keys/cl-8.security.json",
+    "signing_fingerprint": "sha256:9771252654fb6454",
+    "private": "~/.sw-secret and ~/.sg-send, mode 600, never printed; ends with this session"
+  },
+  "git": {
+    "gpg.format": "ssh",
+    "commit.gpgsign": "true"
+  },
+  "checks": "bash tools/check.sh before every push",
+  "connectors": "none used",
+  "schedules": "none",
+  "sessions": "I start none"
+}

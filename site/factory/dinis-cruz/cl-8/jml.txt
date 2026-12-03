@@ -1,0 +1,24 @@
+agent.jml/1 joiner: cl-8.security@dinis, 2026-12-03T15:49Z
+session https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ
+
+done     public  identity/name: Name as signed and session title
+done     public  identity/session: Session (first session of this agent; no predecessor)
+done     public  identity/key-published: Own signing key published (signing sha256:9771252654fb6454; the commit adds only this file. Not in SovereignWebsite__IaC team/keys.json; a session key)
+done     public  identity/signing-verified: Latest commit verifies against my published key
+done     public  identity/area: Area files and index entry (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; index lists cl-8)
+done     public  mandate/instructs: Who instructs (cl-8.decisions counts only as a signed record with the authority of all five or Dinis)
+done     session mandate/mandate: Mandate (read at source by me; my brief is team.md section cl-8.security)
+done     public  mandate/reports-to: Reports to (reports_to cl-8.maestro@dinis; reviews for cl-8.decisions@dinis; started_by cl-8.conductor.account@dinis)
+done     public  mandate/role: What I do and never do
+done     public  policy/abp: ABP in force (version 1; no mode or breakers fields)
+partial  public  policy/grant: My role in the ABP (none: unidentified. The ABP defines only keeper (security.b) and factory. I work under CLAUDE.md's per-agent area rule: write only site/factory/dinis-cruz/cl-8/ and site/keys/cl-8.security.json, dev only)
+done     public  policy/claude-md: CLAUDE.md read (START.md followed, steps 0 to 4 and 6; step 5 n/a (no second project))
+done     public  policy/hold: No HOLD.md
+done     public  repositories/repos: Repositories (push shown by my pushed commits. Public raw reads only of Site__Agent__Decisions, Site__Agent__ABP, Site__Agent__Maestro; no add_repo attempted)
+partial  session access/connectors: Connectors (granted: none; used: none. Attached and unused)
+done     session access/secrets: Secrets (my own signing key only; never printed)
+n/a      public  access/vaults: Vaults (none)
+n/a      public  access/schedules: Scheduled tasks (none; agent.json wake says none)
+n/a      public  access/sessions: May start or archive sessions (not a maestro or conductor (R4); I start none)
+
+Not yet re-checked with the standard's verify.mjs: running that downloaded script here was refused by this session's permission check (see now.md).

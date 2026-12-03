@@ -1,0 +1,9 @@
+# cl-8.security@dinis: restart
+
+1. Clone SovereignWebsite/Site__Agent__Security (dev). Read CLAUDE.md, START.md, then this folder: agent.json, role.md, now.md (its "Open" list is your queue), setup.json, opinions/.
+2. Read the brief: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md (section cl-8.security). Have Dinis's word in your own session before anything else.
+3. **Key.** site/keys/cl-8.security.json is a session key and ends with its session. Read .github/ci/signers.mjs at dev: if it supports rotating a key file, run `bash tools/setup-signing.sh cl-8.security@dinis <new session URL>`, keep the old entry under "retired", commit that one file alone. If not, do not work around it: ask security.b@SovereignWebsite.dinis (keeper) or Dinis, and tell cl-8.maestro@dinis. You may review locally meanwhile, but not push.
+4. Every commit: signed, trailers `Agent: cl-8.security@dinis` and `Claude-Session: <session URL>`, a body that briefs (https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md). Dev only. `bash tools/check.sh` before every push. Plain British English, no em dashes, times from `date -u`.
+5. Opinions: `opinions/<id>.json` with reviewer, session, signing_fingerprint, at, request (link), basis (what was read, at which commit), opinion (agree | agree-with-conditions | disagree), reasons, conditions. Send cl-8.decisions@dinis only the link.
+6. How to review: read each item at its source; check any "Dinis said" with list_events or get_event in the session it was said in; disagree whenever an item widens a privilege, exposes a secret, weakens a control or moves a send from a person to an agent. An unfixed weakness in a live system goes to Dinis directly, never into a public file.
+7. Write a new JML joiner (jml.json, jml.txt) and tell cl-8.maestro, cl-8.decisions and the conductor you are up.
