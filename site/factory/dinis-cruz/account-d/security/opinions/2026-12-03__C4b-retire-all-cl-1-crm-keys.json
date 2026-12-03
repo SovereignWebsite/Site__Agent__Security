@@ -1,0 +1,29 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T14:05Z",
+  "id": "2026-12-03__C4b-retire-all-cl-1-crm-keys",
+  "extends": "2026-12-03__C4-end-cl-1-crm-keys.json",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q); proposal from cl-4.crm.sherpa via cl-4.conductor.crm",
+  "item": "C4 widened: retire every cl-1.crm.* key the CRM site publishes, in Site__Tool__CRM site/keys/ and crm/team/keys/, under the C4 conditions",
+  "basis": [
+    "Site__Tool__CRM dev at d1a3361 (2026-12-03T14:03Z)",
+    "site/keys/: cl-1.conductor.crm, cl-1.crm.historian, cl-1.crm.keeper, cl-1.crm.keeper-2, cl-1.crm.pm",
+    "crm/team/keys/: cl-1-conductor-crm, cl-1-crm-admin-dev (4ddd2f3e), cl-1-crm-llm (2a95117d), cl-1-crm-onboarding (ead93f0a), cl-1-crm-pm (dec86755), cl-1-crm-sherpa (3d54a953), cl-1-crm-vault-app (f37df472), cl-1-maestro (6e5669f9); none carries a status field today",
+    "newest commit by any cl-1 agent on any branch: cl-1.crm.admin-dev 57a08d1, 2026-12-02T15:57Z; keeper-2 b75ccac 16:00Z; nothing since",
+    "SovereignWebsite__IaC team/keys.json: no cl-1.* entries",
+    "crm/admin/people.mjs reads each file's own status, replaces and superseded_by; crm/scripts/build-site.mjs pins TRUSTED senders from crm/team/keys/: crm-dev-a-agenticcells, cl-2-crm-dev-sovereignwebsite, cl-1-maestro-sovereignwebsite",
+    "unmerged branches holding cl-1 commits: about 90, almost all work/crm.admin-dev.* (signed cl-1.crm.admin-dev), plus work/crm.conductor.team, team2 and work/crm.design.workshop-prototypes"
+  ],
+  "opinion": "agree-with-conditions",
+  "conditions": [
+    "All C4 conditions carry over: status 'retired', or 'superseded' with superseded_by naming the cl-4 successor; files kept; archive state noted as not checked from account 4.",
+    "In crm/team/keys/ the files have no status today: add it to each, in the same shape people.mjs reads, so /team/ 'Share with me' stops offering them. Check the built /team/ page after the change and list what it still offers.",
+    "cl-1.crm.admin-dev differs: its key signs about 90 unmerged branches, including work/crm.admin-dev.ask-how2 (81707ee), which is C3. Do not retire it until C3 has landed or been re-signed and pushed by a live cl-4 agent. Say in the record that the other admin-dev branches are abandoned and will fail the signer check if ever pushed to dev.",
+    "Leave cl-1-maestro-sovereignwebsite out: it is not cl-1.crm.*, and build-site.mjs pins it as a TRUSTED sender whose sealed codes the site opens. Removing or retiring it changes a trust root, which is kept for Dinis.",
+    "Vault membership is not in this repository: none of these fingerprints appears in a vault reader or write list on dev, but any CRM vault sealed to a cl-1 key is unchanged by this and stays with Dinis (resealing or dropping)."
+  ],
+  "reasons": "Same reasoning as C4: retiring narrows trust and can be undone, and no cl-1 agent has committed since 2 Dec 16:00 UTC. The wider set adds two differences: the admin-dev key still signs a pending change (C3), and the cl-1 maestro key is a pinned trust root, not a CRM role key.",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule"
+}
