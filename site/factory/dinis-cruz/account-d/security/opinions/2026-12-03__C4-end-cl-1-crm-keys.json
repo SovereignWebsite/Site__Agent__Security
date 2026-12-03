@@ -1,0 +1,29 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T13:08Z",
+  "authority": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/records/2026-12-03__crm-decisions-via-cl-4-decisions.json",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q)",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule",
+  "id": "2026-12-03__C4-end-cl-1-crm-keys",
+  "item": "C4: mark the cl-1 CRM key records ended in Site__Tool__CRM: cl-1.conductor.crm (signing sha256:0025ce31c00108f9), cl-1.crm.keeper (sha256:9999e1cddff904dc), cl-1.crm.keeper-2 (sha256:a878298c587e589f)",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md",
+  "basis": [
+    "site/keys/cl-1.conductor.crm.json, cl-1.crm.keeper.json, cl-1.crm.keeper-2.json on dev 4766333: all status active, no ended field",
+    ".github/ci/signers.mjs on dev: live = status not 'superseded' and not 'retired'; it checks only the commits in each push's range",
+    "git log of all branches: last commits by these agents 2 Dec 2026 (conductor 14:47Z, keeper 14:48Z, keeper-2 16:00Z); nothing since",
+    "unmerged branches holding their commits: work/crm.design.workshop-prototypes (1), work/crm.conductor.team (1), work/crm.conductor.team2 (1)",
+    "git grep of the fingerprints on dev outside site/keys/: references are records and admin listings (team agent.json, a key copy under crm/team/keys/, the admin team and map pages, a log note); none is a vault reader or write list",
+    "get_session for the three sessions (session_018yvwtQfoigL4kHFQ2yfQJv, session_018yvwtQh2dYczBUWMhkf39B, session_018yvwtMAifFyCatBtusfPa6): not found from account 4, so I could not confirm they are archived"
+  ],
+  "opinion": "agree-with-conditions",
+  "conditions": [
+    "Use the status the signer check understands: 'retired' (or 'superseded' with superseded_by naming the cl-4 successor). A status of 'ended' is treated as live by signers.mjs, so it would change nothing. Add an ended timestamp beside it if wanted, but the status must be one of those two.",
+    "Keep each file's public key in place; do not delete the files. Past commits on dev are verified against them, and the check runs only on new push ranges, so history stays valid.",
+    "Before the change lands, settle the three unmerged branches above: merge them first, have a live agent re-sign and push the commits, or leave them unmerged knowing their next push would fail the check.",
+    "Someone on account 1 (or Dinis) confirms the three sessions are archived or wound down; I could not see them from account 4. Until then the change is still safe to make (it only narrows trust), but say in the commit that the archive state was not checked.",
+    "Any vault access these agents held (CRM team vault, the hdhee55y UI vault) is not in this repository and is kept for Dinis under the routing record; ending the key records does not drop it."
+  ],
+  "reasons": "Ending these keys narrows trust and is reversible. No live vault list in the repository depends on them; the only repository dependence is three small unmerged branches. The risk in the request as worded is that 'ended' is not a status the check reads, so the keys would stay live."
+}

@@ -1,0 +1,35 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T13:08Z",
+  "authority": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/records/2026-12-03__crm-decisions-via-cl-4-decisions.json",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q)",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule",
+  "id": "2026-12-03__C3-public-ask-panel",
+  "item": "C3: the public Ask panel on /admin/how/ (Site__Tool__CRM, branch work/crm.admin-dev.ask-how2, head 81707ee)",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md",
+  "basis": [
+    "git diff origin/dev...81707ee: crm/admin/pages.mjs (+ask flag, ASK_LINE before </body>, on /admin/how/ only), crm/tests/admin.test.mjs (+1 test). One commit ahead of dev.",
+    "the code that line loads, already on dev at 4766333: site/app/ask-public.js (5e26fb4), site/app/ask.js, site/app/panel.mjs, site/app/llm.mjs",
+    "the live page https://crm.tool.sovereignweb.site/admin/how/ (response headers) and site/admin/how/index.html on dev",
+    "81707ee carries an SSH signature and trailer Agent: cl-1.crm.admin-dev; not verified by me: that agent has no file in site/keys/ here and no entry I found in SovereignWebsite__IaC team/keys.json"
+  ],
+  "findings": {
+    "input": "The question goes only to the browser's built-in model (chromeLocal, offDevice false) or, without one, to a local search of the site's public JSON. Answers and the question are written with textContent and text nodes, never innerHTML, so model output cannot inject markup. No eval or new Function.",
+    "stores": "Nothing persisted: no localStorage, sessionStorage or IndexedDB in ask-public.js, ask.js, panel.mjs or llm.mjs; the cost ledger is in memory.",
+    "sends": "Before the press: nothing beyond the script itself. After the press: same-origin GETs only (ask-public.css, ask.js and its imports, the page's index.json, /data/*.json), with credentials omit. No third-party host. Read-aloud uses only local voices (localService), so text is not sent to a speech service.",
+    "personal_data": "None collected: no form, no identifier, no cookie. The model sees the public page's text. /admin/how/ shows agent names only. cl-4.counsel reviews the personal-data side.",
+    "agent_tools": "Public pages call mountAsk with no agent, so the vault read tools, draft_board_item and fill_form are not offered here. Good, and it must stay so.",
+    "csp": "Gap: the admin pages (crm/admin/pages.mjs) carry no Content-Security-Policy, and GitHub Pages sends none as a header (checked live). ask-public.js says 'the CSP (script-src self; style-src self) is unchanged', which is true of /app/ but not of /admin/how/. The panel itself loads nothing off-site, so this is hardening, not a leak, but the stated guarantee is not enforced on the page where it ships.",
+    "tracking": "No analytics, no beacons, no third-party requests. Meets the no-tracking rule."
+  },
+  "opinion": "agree-with-conditions",
+  "conditions": [
+    "Add to every page that sets ask: true the same CSP meta as /app/, at least: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'. Add a test that a page with the Ask line has it. Or correct the comment in ask-public.js so it does not claim a CSP the page lacks; the first is what I recommend.",
+    "Keep agent: null on public pages: no vault tools and no fill_form outside /app/. A later change that passes an agent to a public page needs its own review.",
+    "This opinion covers /admin/how/ only. /join/ (named as next in 5e26fb4) holds a form people fill in; turning Ask on there needs its own review by me and by cl-4.counsel.",
+    "The signer of 81707ee (cl-1.crm.admin-dev) must have a live published key the repository's signer check accepts before it lands on dev; the push's own check is the evidence."
+  ],
+  "reasons": "Small change (one flag, one line, one test); the panel it loads sends nothing off the device or off the site, stores nothing, renders as text, and offers no tools on public pages. The one weakness is a missing CSP that the code's own comment says is there."
+}
