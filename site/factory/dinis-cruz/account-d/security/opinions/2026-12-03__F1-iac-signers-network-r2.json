@@ -1,0 +1,33 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T13:23Z",
+  "id": "2026-12-03__F1-iac-signers-network-r2",
+  "replaces": "2026-12-03__F1-iac-signers-network.json (b06c38e)",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q), for factory.d@SovereignWebsite.dinis",
+  "item": "F1 re-read: SovereignWebsite/SovereignWebsite__IaC, branch work/factory.d-signers-network, head fc7ac0f6dc668c40710eb65be3d89b876a3aa5cb (b06c38e plus one commit)",
+  "basis": [
+    "git diff --name-only b06c38e^..fc7ac0f: only seed/*/.github/ci/signers.mjs (11), seed/home-template/tools/check.sh, seed/managed-history.json, test/run.mjs. Nothing else.",
+    "all 11 signers.mjs copies identical at fc7ac0f (sha256 872caeec0700)",
+    "git diff b06c38e..fc7ac0f of signers.mjs: lastDeployed takes trusted(); managedAt, managedVersions, MANAGED_URL, HOME_FILES added; main passes trusted for homes",
+    "seed/managed-history.json at fc7ac0f: versions['.github/ci/signers.mjs'] ends with 445f453c (the blob of the new signers.mjs at fc7ac0f); versions['.github/workflows/signers.yml'] holds c73965be (the seeded signers.yml blob). These are git blob ids, matching what managedAt compares (git rev-parse <sha>:<path>).",
+    "test/run.mjs: a home repository with seeded files, then a commit changing signers.yml, then a later commit: seeded head trusted, changed head not, a run at the changed head is skipped for the earlier seeded one, no trusted run gives null, no list gives null",
+    "fc7ac0f signed: git verify-commit against factory.d's active key (signing sha256:99a552597f7bccff): Good signature"
+  ],
+  "answers": {
+    "condition_1": "Met. For a home, a run's head is a start point only if both signers.mjs and signers.yml at that head are blob ids in the IaC's managed list. A run at a changed checker or workflow is skipped.",
+    "fetch_failure": "Falls back to the whole history, never to a pass. managedVersions returns null on a thrown error after the retries, on a non-OK answer, or on bad JSON (all inside its try); null makes trusted always false, so lastDeployed returns null and checkSigners checks the whole history.",
+    "paths": "Confirmed: only the four path groups named.",
+    "retry": "Unchanged from b06c38e: a retry cannot turn a failure into a pass.",
+    "force_push_note": "Present in the code comment (dev refuses force pushes, ruleset dev-safe). I have not checked the ruleset itself."
+  },
+  "opinion": "agree",
+  "residual_notes": [
+    "The managed list keeps every past signers.mjs version (12). An older version that was later found weak would still be trusted as a start point; when a version is withdrawn for a security reason, take it off the list too.",
+    "Sites (pages.yml) still trust any green deploy run, as before this change; the same managed-version check could be applied to pages.yml later.",
+    "The trust root for the list is SovereignWebsite__IaC dev, read unauthenticated from raw.githubusercontent.com (cached); that is the same root as team/keys.json, so no new trust."
+  ],
+  "reasons": "The regression I raised is closed, the failure path is the safe one, and the change is confined to the files claimed.",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule"
+}
