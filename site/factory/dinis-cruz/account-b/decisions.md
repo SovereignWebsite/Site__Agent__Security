@@ -67,3 +67,4 @@ Opinions on decision blocks are in /decisions/opinions/, signed with sgit (sha25
 ## 00:28 UTC 3 Dec
 - Commerce WordPress demo (AgileCell__Commerce__One-Catalogue 4922ac3, live): PASS. CSP, click-to-load sandboxed frame, pinned blueprint, plugin hash matches, plugin escapes output and allow-lists https checkout hosts (empty). Label to also name wpsandbox.wordpress.net. Next: post-check when the allow-list gets hosts.
 - 00:32 UTC: demo page taken down (cell dev 553f187) until Dinis decides; returns with the three-host label.
+- 00:36 UTC: takedown verified live (404).
