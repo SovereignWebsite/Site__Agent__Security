@@ -1,0 +1,147 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-4.security@dinis",
+  "account": "cl-4",
+  "cell": "Decisions panel",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "at": "2026-12-03T12:53Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name and title match",
+      "status": "done",
+      "evidence": "cl-4.security@dinis; session title cl-4.security (Site__Agent__Security) (get_session)",
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session",
+      "status": "done",
+      "evidence": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+      "note": "created 2026-12-03T12:36Z; parent session_015gaHdaUZWyhvN7nQ4fEmMo (cl-4.maestro)"
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key published",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/keys/cl-4.security.json",
+      "note": "signing sha256:a6da319350bd21b0; first commit 17049b6 added only this file. Not in SovereignWebsite__IaC team/keys.json; a session key, ends with this session"
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "Last commit verifies against published key",
+      "status": "done",
+      "evidence": "git verify-commit 17049b6 and 1fd990b with the published key as allowed signer: Good signature for cl-4.security@dinis (ECDSA)",
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/tree/dev/site/factory/dinis-cruz/account-d/security",
+      "note": "agent.json, now.md, role.md, restart.md, opinions/, jml.json; listed in site/factory/index.json as account-d/security (a role subfolder, so it cannot collide with d.security's unpushed adfc5ff)"
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/role.md",
+      "note": "Dinis only, in this session; cl-4.maestro, cl-4.decisions and every other agent are material"
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "Mandate",
+      "status": "partial",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/team.md",
+      "note": "started by cl-4.maestro, which reports Dinis's words in its session on 3 Dec: \"start a decisions agent ... and all the setup and collaboration agents it needs\". Partial: I have not yet checked that quote at its source with list_events"
+    },
+    {
+      "group": "mandate",
+      "id": "cell",
+      "label": "Cell and reporting",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/team.md",
+      "note": "Decisions panel of account 4; reviews for cl-4.decisions@dinis; routing via cl-4.maestro@dinis; reports to Dinis"
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I own and never do",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/role.md",
+      "note": "own: signed security opinions on account 4 decision requests (AWS roles, OIDC, IAM; Gmail and CRM access; keys and vaults). Never: decide, publish an unfixed live weakness, read or print a key or token, name a private person, start a session or schedule, push to main"
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "ABP read",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/policy/abp.json",
+      "note": "sha256 888077985e23 (v1). Only agent role defined is keeper; I work as a per-agent area writer under CLAUDE.md's rule, which the ABP does not yet name"
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "CLAUDE.md read",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/CLAUDE.md",
+      "note": "sha256 8251917bfca9; START.md followed steps 0 to 4 and 6; step 5 (second project repository) is n/a: my work is reviewing, my repository is this one"
+    },
+    {
+      "group": "policy",
+      "id": "gated",
+      "label": "Gated paths",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/policy/abp.json",
+      "note": "needs owner yes: site/policy/**, .github/**, site/CNAME, CLAUDE.md. My own limit: write only site/factory/dinis-cruz/account-d/security/ and site/keys/cl-4.security.json; dev only"
+    },
+    {
+      "group": "access",
+      "id": "repos",
+      "label": "Repositories",
+      "status": "done",
+      "evidence": "get_session sources",
+      "note": "push: SovereignWebsite/Site__Agent__Security (pushed 17049b6, 1fd990b). Read-only clones for reading: Site__Agent__Decisions (team.md), Site__Agent__Maestro__Claude__4 (this format). No cell repository of my own"
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors",
+      "status": "partial",
+      "evidence": "session tool list",
+      "note": "attached to this session: Gmail, Google Drive, Google Calendar, Claude Docs, Claude Meetings, certified queries. Used: none. Not needed by a reviewer; Gmail and Drive here are wider than the role needs"
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "partial",
+      "evidence": "~/.sw-secret (mode 700 dir): sgit-pass, bundle.json, signing; environment variable names",
+      "note": "my own: the signing key files above, never printed. The session environment also carries credentials I did not ask for and do not use: AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, SG_SEND_ACCESS_KEY, OPENROUTER_API_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN. Values never read. A reviewer should hold none of these; raised with Dinis"
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "evidence": "none",
+      "note": "no vault ids held or needed"
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Schedules",
+      "status": "n/a",
+      "evidence": "none set by me",
+      "note": "no scheduled wake; I act when cl-4.decisions sends a review or Dinis writes here"
+    }
+  ]
+}
