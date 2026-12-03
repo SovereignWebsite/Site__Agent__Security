@@ -70,9 +70,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/cl-8/",
-        "path": "site/factory/index.json"
+        "path": "site/factory/dinis-cruz/cl-8"
       },
-      "note": "agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; index lists cl-8"
+      "note": "agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; index lists cl-8 (site/factory/index.json)"
     },
     {
       "group": "mandate",

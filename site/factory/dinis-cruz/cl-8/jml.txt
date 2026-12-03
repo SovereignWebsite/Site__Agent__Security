@@ -22,3 +22,4 @@ n/a      public  access/schedules: Scheduled tasks (none; agent.json wake says n
 n/a      public  access/sessions: May start or archive sessions (not a maestro or conductor (R4); I start none)
 
 verify.mjs was refused in my session (see now.md). cl-8.maestro@dinis ran it on this jml.json on its side at about 15:50 UTC and reported: "cl-8.security@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed." That run checked the format and found no failure; it re-verified none of the checks against the repository, so each remains as attested above.
+cl-8.maestro ran it again with --repo at 15:51 UTC: "19 checks; 14 done, 5 re-verified here, 1 failed". Re-verified: key-published, signing-verified, abp, claude-md, hold. The failure was the area check: its evidence path named the index file, not the area folder. Fixed in this commit (path is now site/factory/dinis-cruz/cl-8); not yet re-run.
