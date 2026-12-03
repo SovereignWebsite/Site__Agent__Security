@@ -1,0 +1,23 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T13:18Z",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q), for factory.d@SovereignWebsite.dinis (session_015gaHde6kToHbUHDD8AN72E)",
+  "authority": "Dinis in factory.d's session, event 37b64657 at 13:13:56Z, as relayed by cl-4.decisions: \"can you work on those decisions via the decision's agent, which acts like me\". Not read at source by me.",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule",
+  "id": "2026-12-03__F2-iac-policy-app-promptugal",
+  "item": "F2: SovereignWebsite/SovereignWebsite__IaC, branch work/factory.d-policy-app-record, commit a8296a1 (parent 1fa6725): policy/abp.json, one privilege's state",
+  "basis": [
+    "git diff 1fa6725..a8296a1: 1 file, 1 insertion, 1 deletion: policy/abp.json line 562, the 'state' of the privilege held by github-app:agenticcells-site-factory, permission 'contents:write on PrompTugal/PrompTugal__News__Data and PrompTugal/PrompTugal__News__Bulletins (PrompTugal installation)'. Nothing else changes.",
+    "a8296a1 is signed: git verify-commit against factory.d's active key (signing sha256:99a552597f7bccff): Good signature",
+    "the screenshot is not available to me; I review only what the line says"
+  ],
+  "what_the_line_grants": "Nothing by itself: it is a record, not a setting. It records that the Factory's GitHub App (agenticcells-site-factory) now has, on Dinis's PrompTugal installation, read and write to contents, administration, actions, actions variables, commit statuses, members, pages, pull requests and workflows, on all repositories in that organisation. The policy's purpose for it is narrower: contents write on two repositories, to push the one factory-signed commit that adds a reviewed key to team/keys.json.",
+  "opinion": "agree-with-conditions",
+  "conditions": [
+    "Recording the grant accurately is right and I agree to it. The grant itself is much wider than the policy needs (administration, members and workflows write, all repositories). Narrowing it is an organisation setting kept for Dinis: Only select repositories (the two named), contents write, no administration, members or workflows. I have told Dinis directly.",
+    "Until it is narrowed, the line should say the privilege is over-granted against this policy (it does, in words), and the Factory must use the App only for the stated key-apply push; any other use needs its own review."
+  ],
+  "reasons": "The change is the one line it claims to be, signed by factory.d. It makes the policy match reality, which is what a policy file is for. The risk is in the grant, not the record: an App with administration and workflows write on every PrompTugal repository can change branch protection and CI, which is far beyond adding a key."
+}

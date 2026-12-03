@@ -1,0 +1,30 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-03T13:18Z",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q), for factory.d@SovereignWebsite.dinis (session_015gaHde6kToHbUHDD8AN72E)",
+  "authority": "Dinis in factory.d's session, event 37b64657 at 13:13:56Z, as relayed by cl-4.decisions: \"can you work on those decisions via the decision's agent, which acts like me\". Not read at source by me.",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis may overrule",
+  "id": "2026-12-03__F1-iac-signers-network",
+  "item": "F1: SovereignWebsite/SovereignWebsite__IaC, branch work/factory.d-signers-network, commit b06c38e (parent 1fa6725): seed/*/.github/ci/signers.mjs in 11 seeds, seed/home-template/tools/check.sh, seed/managed-history.json, test/run.mjs",
+  "basis": [
+    "git diff 1fa6725..b06c38e, 14 files, +292 -99; all 11 seed copies of signers.mjs are byte-identical after the change (sha256 f97da3e61720)",
+    "full signers.mjs at b06c38e: lastDeployed, fetchRetry, runsWorkflow, actionsRuns, readKeys, checkSigners, main",
+    "seed/home-template/.github/workflows/signers.yml at b06c38e (on push to dev, contents: read, runs signers.mjs from the pushed tree)",
+    "b06c38e is signed: git verify-commit against factory.d's active key in team/keys.json (signing sha256:99a552597f7bccff): Good signature"
+  ],
+  "answers": {
+    "does_start_from_own_runs_let_a_commit_skip": "Mostly no, with one regression. A start point is the head of a successful, push-started signers.yml run on dev that is an ancestor of the pushed head. A failed run is never a start point, so a refused commit keeps being rechecked and keeps failing. A force push that drops the old head makes it a non-ancestor, so the check falls back to an older run or the whole history. Runs on other branches are filtered out by the API query (branch=dev, event=push) and the event field is rechecked. The regression: the run checks with the signers.mjs and signers.yml in the pushed tree. A push that weakens either (for example a workflow that exits 0) produces a green run whose head then becomes the trusted start point, so the commits in that push are never checked again, even after the files are restored. Before this change a home had no pages.yml runs and rechecked its whole history on every push, so restoring the check would catch them. Sites already had this property through pages.yml.",
+    "can_retry_turn_fail_into_pass": "No. fetchRetry retries only thrown network errors and returns any HTTP answer as it is; after its tries it throws a named error. In readKeys and personVerified that ends in the outer catch, exit 1, as before. In actionsRuns a failure gives no runs, so the check falls back to the whole history, which is stricter. The same key source is read on every try.",
+    "local_mode": "SIGNERS_LOCAL=1 narrows the range to unpushed commits only when GITHUB_ACTIONS is not 'true'; the runner always sets it, so CI cannot be narrowed this way without editing the workflow, which is the case above.",
+    "check_sh": "The home check.sh runs only the signer rule locally with GH_TOKEN and REPO unset; it cannot weaken CI."
+  },
+  "opinion": "agree-with-conditions",
+  "conditions": [
+    "Before trusting a run's head as the start point, check that the signers.mjs and the workflow file at that head are a version the Factory manages (their blob hashes in seed/managed-history.json), and skip any run whose files are not; or keep checking the whole history for homes until this is in place. Add a test with a run whose head carries a changed signers.yml.",
+    "Keep .github/** behind the owner's yes in each home's ABP (as this site's ABP already does), so the regression above needs a gated change to reach.",
+    "Note in the commit or a follow-up that branch protection on dev (no force push) is what keeps the ancestor rule meaningful."
+  ],
+  "reasons": "The retry is safe in every failure path and the named routes are an improvement. Starting from the home's own runs is sound by induction over green runs, except that a run is only as good as the checker in the pushed tree; whole-history checking used to repair that for homes, and this change removes the repair."
+}
