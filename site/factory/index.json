@@ -9,6 +9,11 @@
           "account": "account-f",
           "agent": "cl-6.security@dinis",
           "agent_json": "dinis-cruz/account-f/agent.json"
+        },
+        {
+          "account": "account-d/security",
+          "agent": "cl-4.security@dinis",
+          "agent_json": "dinis-cruz/account-d/security/agent.json"
         }
       ]
     }
