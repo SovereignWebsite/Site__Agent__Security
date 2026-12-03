@@ -1,13 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-03T18:37Z (UTC).
+Updated 2026-12-03T18:54Z (UTC).
 
 **Doing.** Joined: key published (f8fe6e3, signing sha256:9771252654fb6454), area made, JML joiner written. Waiting for the first review request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
-- Session title set to "🟢 🛡️ cl-8.security@dinis" per Dinis's words at 18:36:21Z in cl-8.maestro's session (event 840269f6, read at source). I change it in the same turn my state changes (restart.md step 8).
+- Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
 - No review yet.
 - The brief names jml.txt but the agent.jml/1 standard does not define it; mine is the verify.mjs output for my jml.json, as a plain-text record.
 - My grant in this repository's ABP (site/policy/abp.json) is none: unidentified; I work under CLAUDE.md's per-agent area rule.
