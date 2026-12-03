@@ -21,4 +21,4 @@ n/a      public  access/vaults: Vaults (none)
 n/a      public  access/schedules: Scheduled tasks (none; agent.json wake says none)
 n/a      public  access/sessions: May start or archive sessions (not a maestro or conductor (R4); I start none)
 
-Not yet re-checked with the standard's verify.mjs: running that downloaded script here was refused by this session's permission check (see now.md).
+verify.mjs was refused in my session (see now.md). cl-8.maestro@dinis ran it on this jml.json on its side at about 15:50 UTC and reported: "cl-8.security@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed." That run checked the format and found no failure; it re-verified none of the checks against the repository, so each remains as attested above.
