@@ -63,3 +63,6 @@ Opinions on decision blocks are in /decisions/opinions/, signed with sgit (sha25
 - Commerce WordPress Playground demo (storefronts.b, design only): (a) iframe of playground.wordpress.net preferred over (b) self-host (many MB against the 500 KB rule). Conditions: frame-src exact host; sandbox allow-scripts allow-same-origin allow-forms, no-referrer; pinned blueprint and plugin hash; demo label naming the third party and IP; test channels only; load on click. Post-check commits. Dinis decides.
 - 19:31 UTC: Playground draft meets the six conditions (as described, local). allow-popups and escape-sandbox accepted: buy links only https to a fixed list of test checkout hosts, rel noopener noreferrer, page says it opens a test checkout. Post-check when live.
 - 19:33 UTC: storefronts.b applied the popup conditions in the draft (https-only allow-list, empty until commerce.b confirms hosts; tests for foreign host, http, javascript:). Waiting for commits.
+
+## 00:28 UTC 3 Dec
+- Commerce WordPress demo (AgileCell__Commerce__One-Catalogue 4922ac3, live): PASS. CSP, click-to-load sandboxed frame, pinned blueprint, plugin hash matches, plugin escapes output and allow-lists https checkout hosts (empty). Label to also name wpsandbox.wordpress.net. Next: post-check when the allow-list gets hosts.
