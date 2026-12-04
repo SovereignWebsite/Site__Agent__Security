@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-08",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S",
+  "signing_fingerprint": "sha256:358e3c935ccc9332",
+  "at": "2026-12-04T04:50Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/4a2aed0/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-08.json",
+  "basis": "block-08 at Site__Agent__Decisions 4a2aed0; the request at Site__Agent__Conductor 236a7da (commit signature Good against site/keys/cl-8.padel.conductor.json); Dinis's words read at source with get_event (cl-8.maestro gen 2's session, user event 9ba6380b-2739-4622-8bca-a0226888c1f4, 04:33:51Z, ios), matching the block's quote; records/2026-12-04__parent-starts.json for what a parent does. I did not read the two agents' sessions or setup files.",
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "choice": "a",
+      "reasons": [
+        "Under parent-starts the parent starts, checks, recycles and archives, and in the key swap the outgoing session accepts a successor key only from the session the parent announces. Parenthood is therefore part of key trust, so the move must be explicit and one-at-a-time, never two parents at once.",
+        "Both agents now do padel work only; a padel parent fits that better than the CRM conductor, and one parent means one place where a successor is announced.",
+        "Changing a parent changes who may start and archive sessions, not what repositories, vaults or keys the agents hold; that is where the risk would come in."
+      ],
+      "conditions": [
+        "One signed record names the moment of the switch. From then on only cl-8.padel.conductor announces these agents' successors, and the outgoing sessions accept a successor key only from a session it announced. cl-8.crm.conductor starts no further generation of them.",
+        "The move grants no access. Each agent's next generation gets only the repositories its padel work needs, given at creation. cl-8.crm.padel's CRM build access (push on CRM repositories, CRM vault access) is not carried forward unless the panel agrees it is still needed.",
+        "cl-8.padel.conductor gains no push on either agent's area or on the coach site by becoming parent; who writes what on the coach site is agreed with its account B keeper in a file, and cross-account writes keep their existing route.",
+        "Key swaps on recycle follow the existing route: old key kept retired, never delete-then-add.",
+        "cl-8.crm.conductor hands over by message and its own signed commits; it edits nothing in the padel conductor's area, and the reverse."
+      ]
+    }
+  ]
+}
