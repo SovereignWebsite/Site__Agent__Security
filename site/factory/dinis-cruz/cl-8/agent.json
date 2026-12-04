@@ -1,14 +1,14 @@
 {
   "who": "cl-8.security@dinis",
-  "session": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
+  "session": "https://claude.ai/code/session_015gaHdaKJA8inZsA3boVCfr",
   "account": "cl-8 (a core account)",
   "role": "Security reviewer on cl-8.decisions@dinis's panel of five: keys, vaults, AWS roles and IAM scope, repository access.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
-  "started_by": "cl-8.account.conductor@dinis gen 5 (session_015gaHdc2LVRxQFYUF97v8ap, my parent per get_session), under Site__Agent__Decisions records/2026-12-04__parent-starts.json (present at dev; Dinis's words read at source by gen 2: cl-8.maestro gen 1's session, user event 8b0e53c4-928f-4702-8e3a-fad0b6272379, 2026-12-04T04:09:20Z)",
-  "reports_to": "cl-8.maestro@dinis; reviews for cl-8.decisions@dinis gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1); parent conductor cl-8.account.conductor@dinis gen 5 (session_015gaHdc2LVRxQFYUF97v8ap), which takes status and the 250k notice; answers to Dinis",
+  "started_by": "cl-8.maestro@dinis gen 8 (session_015gaHddDA93qgsLf63rJ7Yk, my parent per get_session) on behalf of cl-8.account.conductor@dinis gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ), which is at lineage depth 8; basis Site__Agent__Decisions records 2026-12-04__parent-starts and 2026-12-04__conductors-start-agents-final (de7b36c)",
+  "reports_to": "cl-8.maestro@dinis; reviews for cl-8.decisions@dinis gen 9 (session_015gaHdbXvx4D3ULnRGooFWu; key not yet checked by me); conductor cl-8.account.conductor@dinis gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ), which takes status and the 250k notice; answers to Dinis",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-8.security.json",
-  "state": "handing over: gen 4 at ~290k; gen 5 to be started by cl-8.account.conductor",
+  "state": "active: gen 5",
   "focus": "following up Dinis's yes on the signer-check point (13:12:13Z): cl-8.decisions to route the IaC change; local unpushed test",
   "waiting_on": [
     {
@@ -21,10 +21,10 @@
   "key": "https://security.agents.sovereignweb.site/keys/cl-8.security.json",
   "fingerprint": "sha256:531605d2c1258ef3",
   "signing_fingerprint": "sha256:63efabffcb20458a",
-  "key_commit": "4c5d66e (swap signed by gen 3's key, verified; gen 3's key kept retired as site/keys/cl-8.security-3.json)",
+  "key_commit": "5b00c1d (swap signed by gen 4's key, verified by me; gen 4's key kept retired as site/keys/cl-8.security-4.json)",
   "wake": "none: no scheduled task; woken by messages",
   "updated": "2026-12-04T21:41Z",
-  "title": "🟡 ♻️ 🙋 🛡️ cl-8.security@dinis (gen 4)",
+  "title": "🟣 ▶️ 🛡️ cl-8.security@dinis (gen 5)",
   "generation": 4,
   "previous_session": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf (gen 3, recycled at ~249k; archived by cl-8.account.conductor once the swap and my first commit verify). Gen 2: session_015gaHdaJQLBk1oWMS6ra58S; gen 1: session_015gaHddcx8PKamMQtxSQBJJ; both archived."
 }
