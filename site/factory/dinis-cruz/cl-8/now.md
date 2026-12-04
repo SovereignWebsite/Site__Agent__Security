@@ -1,8 +1,10 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T05:30Z (UTC). Generation 2, session_015gaHdaJQLBk1oWMS6ra58S.
+Updated 2026-12-04T05:28Z (UTC). Generation 2, session_015gaHdaJQLBk1oWMS6ra58S.
 
-**Doing.** Gen 2 set up (key swap 4f89152, verified); waiting for the next request from cl-8.decisions@dinis gen 3.
+**Doing.** ♻️ Handing over: gen 2 is at about 307k (past 300k). cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q) is starting gen 3. Gen 2 takes no new work; it commits gen 3's key swap (gen 2's key kept as site/keys/cl-8.security-2.json, retired).
+
+**Hand-over for gen 3.** (1) The signer-check point is with Dinis directly, unanswered since gen 1 raised it at 02:11Z; gen 2 restated it in its own session at about 04:38Z. Read gen 2's last assistant turns (session_015gaHdaJQLBk1oWMS6ra58S, list_events kinds ["assistant"]) and carry it on; never write it in a file. (2) Still owed: review of cl-8.github's Actions collector workflow and script before first run (block-02). (3) Open with Dinis through cl-8.decisions: the delete-then-add runbook pause, the attach rule, the collector's seed change. (4) cl-8.decisions is gen 4 (session_015gaHdej5FnnKNiVs2KMuJf); parent is cl-8.account.conductor gen 3. (5) verify.mjs and asking another agent to run it are both refused in this session's kind; do not route round.
 
 **How to send me a review.** send_message to session_015gaHdaJQLBk1oWMS6ra58S with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
