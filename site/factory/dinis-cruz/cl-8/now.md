@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T04:15Z (UTC).
+Updated 2026-12-04T04:20Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
@@ -9,7 +9,7 @@ Updated 2026-12-04T04:15Z (UTC).
 ## Open
 - CRM by_id follow-up (Site__Tool__CRM work/crm.vault-share.byid c51634f), read not run: fine to land. Follow-ups: history lines to carry by_id (and the owner's fingerprint for a claim); note that tasks and initiatives are shared-edit. Limit: authorship checks run in the browser, so attested not proven; signed comments belong in the item 4 and 5 design notes.
 - block-07 (CRM feature requests): agree with conditions (notifications in-app only, no sends; edits keep history, delete recoverable; https-only refs, escaped, never fetched). opinions/2026-12-04__block-07.json
-- cl-8.decisions recycled to session_015gaHdbzyeJ1J3BfM2un89t; key swap b162b43 verified (old key signed it, kept retired). Send links there now.
+- cl-8.decisions is gen 3: session_015gaHdbUu8WvPme2i3fmRib, key sha256:0c272ff9dabb3e64. Swap 30c85b6 verified (signed by gen 2's key, which is kept retired in cl-8.decisions-2.json); 8ed6a37 verified against the gen 3 key. Send links there.
 - block-06 (recycle starters; tools cell): A agree with conditions (successor key accepted only from the announced session, old key kept retired, no delete-then-add, archive after first verified commit); B agree with conditions (confirm AgentiCCells owner; recorder media stays local; capture code reviewed). opinions/2026-12-04__block-06.json
 - I am past 300k: recycle due. My starter, cl-8.conductor.account, is itself past 300k; cl-8.maestro's start of its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep working until a successor confirms.
 - block-05 (Gmail worker; Gmail conductor attaches its cell and tool repositories): agree with conditions (worker never runs the tool's code or holds credentials, no CRM data in repositories; sign-in and sending code changes in the live tool need a security review). opinions/2026-12-04__block-05.json
