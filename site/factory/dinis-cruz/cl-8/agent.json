@@ -28,8 +28,8 @@
   "signing_fingerprint": "sha256:358e3c935ccc9332",
   "key_commit": "4f89152 (swap signed by gen 1's key; gen 1's key kept retired as site/keys/cl-8.security-1.json)",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-04T04:37Z",
+  "updated": "2026-12-04T04:40Z",
   "title": "🟡 🙋 🛡️ cl-8.security@dinis (gen 2)",
   "generation": 2,
-  "previous_session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ (gen 1, recycled past 300k; archived by the conductor)"
+  "previous_session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ (gen 1, recycled past 300k; archived by cl-8.account.conductor at 04:30Z)"
 }
