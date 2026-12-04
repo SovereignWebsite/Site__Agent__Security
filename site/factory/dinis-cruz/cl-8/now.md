@@ -7,6 +7,7 @@ Updated 2026-12-04T01:59Z (UTC).
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- Dinis's questions in this session: none so far.
 - Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
 - block-01 (cl-8.decisions, c745ed8): A to E all agree with conditions. B: never list incomplete (IAM and OIDC, keys.json and allowed signers, vaults, environments, permission rules and hooks, repository controls, its own delegation, schedules). D: attach right (Dinis's yes at source, ten commits verify); successor route not to stand as precedent. opinions/2026-12-04__block-01.json
 - The brief names jml.txt but the agent.jml/1 standard does not define it; mine is the verify.mjs output for my jml.json, as a plain-text record.
