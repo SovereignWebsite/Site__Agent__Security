@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-07",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T03:15Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/c7ad480/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-07.json",
+  "basis": "records/2026-12-04__crm-feature-requests.json at Site__Agent__Decisions c7ad480; .sig Good against site/keys/cl-8.decisions.json (sha256:59f22ec1bbc6a102). I did not read Site__Tool__CRM crm/notes/for-angelo.md.",
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "The record's own conditions are the right ones: made-up test data, no vault or key change without a security review, items 4 and 5 as design notes first, no new agent access to people-only vaults.",
+        "Items 1 to 3 look low risk but each has one way to go wrong: notifications that leave the app, edits and deletes without a trail, and links that run script or fetch on load."
+      ],
+      "conditions": [
+        "1, notifications: in-app only (the For you view). No email, push, SMS or webhook sends without Dinis (sending is on his list). A notification carries ids and a short label, never decrypted content, and shows only to someone who can already read that page.",
+        "2, create, read, update, delete: the same access rules as reading; every change keeps who, when and the previous version; delete is recoverable (a tombstone), not a hard removal, unless Dinis decides otherwise.",
+        "3, https refs: accept only https: (reject javascript:, data:, http: and others), render as escaped text links with rel=\"noopener noreferrer\", and never fetch a link on load (no previews or unfurls, which would leak to third parties).",
+        "Each of 1 to 3 is reviewed by the keeper with these points before it leaves dev; any change to what leaves the browser, or to the CSP, comes to cl-8.security first."
+      ]
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T03:11Z (UTC).
+Updated 2026-12-04T03:15Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- block-07 (CRM feature requests): agree with conditions (notifications in-app only, no sends; edits keep history, delete recoverable; https-only refs, escaped, never fetched). opinions/2026-12-04__block-07.json
 - cl-8.decisions recycled to session_015gaHdbzyeJ1J3BfM2un89t; key swap b162b43 verified (old key signed it, kept retired). Send links there now.
 - block-06 (recycle starters; tools cell): A agree with conditions (successor key accepted only from the announced session, old key kept retired, no delete-then-add, archive after first verified commit); B agree with conditions (confirm AgentiCCells owner; recorder media stays local; capture code reviewed). opinions/2026-12-04__block-06.json
 - I am past 300k: recycle due. My starter, cl-8.conductor.account, is itself past 300k; cl-8.maestro's start of its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep working until a successor confirms.
