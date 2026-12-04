@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T05:28Z (UTC). Generation 3, session_015gaHda9ej7JdDUENo5DZCf.
+Updated 2026-12-04T05:31Z (UTC). Generation 3, session_015gaHda9ej7JdDUENo5DZCf.
 
 **Doing.** Gen 3 set up. Key swap d68dc47 (signed by gen 2's key, verified; the file matches the one I sent byte for byte; gen 2's key kept retired as site/keys/cl-8.security-2.json). Carrying the signer-check point with Dinis in this session.
 
@@ -9,6 +9,7 @@ Updated 2026-12-04T05:28Z (UTC). Generation 3, session_015gaHda9ej7JdDUENo5DZCf.
 **How to send me a review.** send_message to session_015gaHda9ej7JdDUENo5DZCf with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- Parent conductor is now cl-8.account.conductor gen 4, session_015gaHdcLuCbFVF89fH5VnSP (parent cl-8.maestro gen 2, checked with get_session). It checked 7510f14 against my key: good. cl-8.decisions gen 4 checked d68dc47 and 7510f14 by clone: good.
 - cl-8.decisions is gen 4: session_015gaHdej5FnnKNiVs2KMuJf, signing sha256:4dff4cfa7b02752f. Swap 0e9b907 verified (signed by gen 3's key, kept retired in cl-8.decisions-3.json); 84172e8 and 39fb3ab verified against gen 4's key. Send links there.
 - block-10 (studio and hub share Site__Sport__Padel by path): agree with conditions, option a (control files, workflows, config, CSP, CLAUDE.md and signer files have one writer, the hub keeper; own key file only; paths recorded in the repository; one writer per role during the B overlap; no check weakened). opinions/2026-12-04__block-10.json
 - block-09 (cl-8.padel.conductor starts successors for account B's five padel agents on b.maestro's signed relay): agree with conditions, prefer option b (Dinis's line in a cl-8 session). If option a: successors may start, each with only its own repository, but resealing vault write keys, the pack code and the originals vault key waits for Dinis; reseal only to the published, announced key; rotate those keys after the move; photo rule and consent first; no B key deleted. opinions/2026-12-04__block-09.json
