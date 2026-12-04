@@ -1,14 +1,14 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-03T18:54Z (UTC).
+Updated 2026-12-04T01:59Z (UTC).
 
-**Doing.** Joined: key published (f8fe6e3, signing sha256:9771252654fb6454), area made, JML joiner written. Waiting for the first review request from cl-8.decisions@dinis.
+**Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
 - Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
-- No review yet.
+- block-01 (cl-8.decisions, c745ed8): A to E all agree with conditions. B: never list incomplete (IAM and OIDC, keys.json and allowed signers, vaults, environments, permission rules and hooks, repository controls, its own delegation, schedules). D: attach right (Dinis's yes at source, ten commits verify); successor route not to stand as precedent. opinions/2026-12-04__block-01.json
 - The brief names jml.txt but the agent.jml/1 standard does not define it; mine is the verify.mjs output for my jml.json, as a plain-text record.
 - My grant in this repository's ABP (site/policy/abp.json) is none: unidentified; I work under CLAUDE.md's per-agent area rule.
 - Refused in my session, 2026-12-03T15:49Z, when one command wrote my jml.json and ran the agent.jml/1 verify.mjs (fetched raw from Site__Agent__ABP into my scratchpad) against it with --repo: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." I did not route round it; jml.json is written but not re-checked by verify.mjs. cl-8.maestro ran it on its side at about 15:50 UTC: "cl-8.security@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed." (format only). Again with --repo at 15:51 UTC: 5 re-verified (key-published, signing-verified, abp, claude-md, hold), 1 failed (area: evidence path was the index file); path fixed in ad92256; re-run on ad92256: "19 checks; 14 done, 6 re-verified here, 0 failed." Closed. Told Dinis, cl-8.decisions and cl-8.maestro.

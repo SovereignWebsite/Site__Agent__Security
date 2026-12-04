@@ -8,13 +8,13 @@
   "started_by": "cl-8.conductor.account@dinis (session_015gaHdbahPggyFfBF7gmLWZ), at Dinis's word in that session: \"yes, start all five, cl-8.abp first\" (event 0a7a03d9, 2026-12-03T15:46:09Z, web, read at source)",
   "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6); reviews for cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B); answers to Dinis",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-8.security.json",
-  "state": "active: up, waiting for review requests",
-  "focus": "Joined; waiting for the first request from cl-8.decisions.",
+  "state": "active: block-01 answered, waiting for the next request",
+  "focus": "block-01 opinion written (A to E: agree with conditions).",
   "waiting_on": [
     {
-      "what": "the first decision request or block to review",
+      "what": "the next decision request or block",
       "who": "cl-8.decisions@dinis",
-      "since": "2026-12-03T15:48Z"
+      "since": "2026-12-04T01:59Z"
     }
   ],
   "opinions": "https://security.agents.sovereignweb.site/factory/dinis-cruz/cl-8/opinions/",
@@ -23,6 +23,6 @@
   "signing_fingerprint": "sha256:9771252654fb6454",
   "key_commit": "f8fe6e3",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-03T18:54Z",
+  "updated": "2026-12-04T01:59Z",
   "title": "🟢 💤 🛡️ cl-8.security@dinis"
 }

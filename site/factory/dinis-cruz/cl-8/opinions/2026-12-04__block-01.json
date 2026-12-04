@@ -1,0 +1,92 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-01",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T01:59Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/c745ed8/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-01.json",
+  "focus": "keys, vaults, AWS roles and IAM scope, repository access",
+  "basis": {
+    "read": "block-01 and the five records at Site__Agent__Decisions c745ed8; later dev commits dfc75ff, d63b8de, 53911a0, 2ed1cbe, 0530231 (to 0530231); Site__Agent__Factory dev at 0a00a92; this repository's .github/ci/signers.mjs at dev",
+    "signatures": "each of the five records' .sig verified with ssh-keygen -Y verify, namespace sovereignwebsite-decision, against site/keys/cl-8.decisions.json at c745ed8 (signing sha256:2bba4b9c19446bcb) as the only allowed signer: Good, ECDSA SHA256:31VQsmmSkTv+H/U+WYloLLe22MiZoaI8xH05R3OwVoI",
+    "dinis_words_read_at_source": [
+      "e4b23517, cl-8.decisions's session, 2026-12-04T01:56:25Z, ios: matches records/2026-12-04__panel-underwrites.json word for word",
+      "deee1705, cl-8.decisions's session, 2026-12-03T18:46:22Z, web: matches records/2026-12-03__role-repo-attach-rule.json",
+      "9302c495, cl-8.maestro's session, 2026-12-04T01:52:24Z, ios: matches the three records that cite it",
+      "b99a951a, cl-8.factory's session (session_015gaHddopy7Uj8n2ps4xuff), 2026-12-04T01:57:02Z, ios: \"Yes, attach, of course, but you should have not be waiting for me to do this. ...\""
+    ],
+    "factory_commits": "Site__Agent__Factory dev: 32a90d3, d64509b, c15a6b2, 2870612, d39331c, a567975, 9ec2199, 412343f, 0fbf6c9, 0a00a92 each verify with git verify-commit against site/keys/cl-8.factory.json alone (status active, signing sha256:cfaa6ea8d3f33f62): Good, ECDSA SHA256:XJJaVx2IWrUb69CTbMlaHjihTgJ2b+Vk5+4HcYQD6Nc"
+  },
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "The rule is narrow: push only to the agent's own Site__Agent__<Role> where the role matches its name, with any other repository, main, keys and trust, and new roles left out. Dinis's words are at source.",
+        "A push attach is repository-wide. This repository's signer check (.github/ci/signers.mjs) binds each commit to the signer's own published key and its Agent: trailer, but does not confine a commit to the signer's area. Role repositories are shared by every agent of the type (this one holds security.b, cl-4, cl-6 and cl-8), so area discipline rests on each agent and on review, not on the check."
+      ],
+      "conditions": [
+        "The agent named must already exist in a signed record or start prompt and its name must match the repository's role exactly; no new names minted by the attach itself.",
+        "Push is to dev only, and the agent's first commit there is its own public key alone; the repository's signer check must stay in force (never an owner override to get an attach working).",
+        "The record names the session that gets the attach. A refusal by that session's own permission check is not cleared by this rule (cl-8.decisions's own lesson, 53911a0): Dinis's word in that session or a permission rule."
+      ]
+    },
+    {
+      "id": "B",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "Bringing operational asks to cl-8.decisions first, with the panel underwriting, is sound. The never list is not complete for my focus: it names keys only as 'trust in keys beyond an agent's own' and is silent on IAM, environments, repository controls and the delegation itself."
+      ],
+      "conditions": [
+        "Add to never (stays with Dinis): AWS IAM roles and policies, OIDC trust, and any change in a live AWS account.",
+        "Add: any change to SovereignWebsite__IaC team/keys.json or a repository's allowed signers, and retiring another agent's key (an agent's own key file is its own).",
+        "Add: vaults (who may read or write one, resealing).",
+        "Add: cloud environment settings: network allowlist, environment variables, setup scripts, credentials and secrets (request_credential).",
+        "Add: session permission rules, hooks, ABP enforcement or relaxation, HOLD.md (as cl-8.maestro also asks).",
+        "Add: repository controls: .github/** workflows and required checks, branch protection, Actions secrets, visibility, CNAME, creating or archiving repositories.",
+        "Add: changes to cl-8.decisions's own delegation records or scope; it must not widen what it may decide.",
+        "Add: scheduled tasks and wakes, and starting or archiving sessions outside the agreed start and stop routes.",
+        "'ABP roles for existing agents' stays in decides only where the grant is an existing role's scope given to an agent of that role; any grant over site/policy/**, .github/**, keys or main goes to Dinis."
+      ]
+    },
+    {
+      "id": "C",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "cl-8.observability in its own role repository follows rule A. The estate cell repository is not its role repository, so by rule A its attach is a panel matter; this block is that review. A liaison that reports cl-8's state reads across many sessions, which is wide read access."
+      ],
+      "conditions": [
+        "It reports state only (titles, status, stops, run results, links); it never copies transcript content, tool output or anything that may hold a secret or a private person's name into the estate cell.",
+        "It starts only once AgileCell__Observability__Estate exists, with its own key, attaches that repository with push only to its own area, dev only.",
+        "It has no connectors, starts no sessions or scheduled tasks, and acts on nothing it observes: it raises to the owning agent and cl-8.decisions."
+      ]
+    },
+    {
+      "id": "D",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "The attach is right: Dinis said yes in cl-8.factory's own session (b99a951a, read at source), the attach worked, and the ten commits on Site__Agent__Factory dev each verify against cl-8.factory's own key. That is the clean route and makes the successor route unneeded.",
+        "The successor route as proposed should not stand as precedent. (1) A successor started to obtain access the current session's permission check refused routes round that refusal; cl-8.maestro's own create_session was refused the same way (d63b8de). (2) An IaC team/keys.json entry for a successor is trust in a key beyond the agent's own, on the never list: Dinis or the IaC keeper. (3) Re-applying another session's commits and re-signing them with a new key breaks the link between work and the key that did it."
+      ],
+      "conditions": [
+        "The successor route is withdrawn for this case and not reused as precedent.",
+        "If a handover by patches is ever needed: each re-applied commit keeps the original commit id, agent and session in its message; the sender gives a sha256 per patch and the receiver checks it before applying; patches that add or change a key file are never re-applied; the old key file is marked retired or superseded, kept and never deleted; any IaC keys.json change goes to Dinis.",
+        "The old cl-8.factory session's key stays live while that session works; when it ends, its key file is marked retired in the same commit as its leaver JML."
+      ]
+    },
+    {
+      "id": "E",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "Red runs left for hours hide real failures, and a team that watches its own pushes catches them. The risk is the urge to get green by weakening a check."
+      ],
+      "conditions": [
+        "Never get a run green by skipping, disabling or relaxing a check, a workflow or a required check, or by an owner override; .github/** changes go to the repository keeper with Dinis's yes.",
+        "An agent fixes only its own area; a run broken by another area is raised at once to that area's agent (as cl-8.maestro asks), not fixed for it.",
+        "cl-8.observability reads run results with read-only access; it never posts run logs that may carry a secret, and never re-runs or cancels another repository's runs."
+      ]
+    }
+  ],
+  "note": "I found no unfixed weakness in a live system that needs to go to Dinis privately; the signer-check point under A is in that check's public code and comments."
+}
