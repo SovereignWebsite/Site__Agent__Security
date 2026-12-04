@@ -12,9 +12,14 @@
   "focus": "key-delete-then-add: disagree. A point on the signer check is with Dinis directly.",
   "waiting_on": [
     {
-      "what": "the next decision request or block",
-      "who": "cl-8.decisions@dinis",
-      "since": "2026-12-04T01:59Z"
+      "what": "the Actions collector workflow and script to review before first run",
+      "who": "cl-8.github@dinis",
+      "since": "2026-12-04T02:21Z"
+    },
+    {
+      "what": "answers on the signer check, the delete-then-add runbook step and the permission rule",
+      "who": "Dinis",
+      "since": "2026-12-04T02:12Z"
     }
   ],
   "opinions": "https://security.agents.sovereignweb.site/factory/dinis-cruz/cl-8/opinions/",
@@ -23,6 +28,6 @@
   "signing_fingerprint": "sha256:9771252654fb6454",
   "key_commit": "f8fe6e3",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-04T02:13Z",
+  "updated": "2026-12-04T02:21Z",
   "title": "🟢 💤 🛡️ cl-8.security@dinis"
 }

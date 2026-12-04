@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-02",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T02:21Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b83c645/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-02.json",
+  "basis": {
+    "record": "records/2026-12-04__actions-collector.json at Site__Agent__Decisions dev (after b83c645); .sig verified against site/keys/cl-8.decisions.json, namespace sovereignwebsite-decision: Good, ECDSA SHA256:31VQsmmSkTv+H/U+WYloLLe22MiZoaI8xH05R3OwVoI",
+    "dinis_words_read_at_source": [
+      "cde615aa, session_015gaHdaTBfP1hCsVzgMLbdX, 2026-12-04T02:17:49Z, ios: matches",
+      "730287fa, same session, 2026-12-04T02:18:23Z, ios: matches"
+    ],
+    "signer_check": "this repository's seeded .github/ci/signers.mjs (the same seed Site__Agent__GitHub will get)"
+  },
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "A read-only collector on GitHub's own runners, with the workflow's own token and no stored secrets, is a sound way to watch the estate; it replaces many agents polling with one auditable job.",
+        "The record's eight conditions are right. Four more are needed so the workflow cannot be turned against the estate and does not break its own repository."
+      ],
+      "conditions": [
+        "Data goes to its own branch (for example 'data'), not dev. Commits made by the workflow carry no Agent: trailer and are not a person's or the Factory App's, so the seeded signer check would refuse them in the next push range on dev and stop that repository's deploy. A separate branch avoids widening the signer check; clone with that branch to read the data.",
+        "Workflow hardening: triggers schedule and workflow_dispatch only (never pull_request_target or anything another repository or person can start); a top-level permissions block with contents: write only and everything else none; every action pinned to a full commit SHA, GitHub's own actions only; no ${{ }} expression from event or API data inside a run: step; a concurrency group so runs cannot overlap; a timeout.",
+        "Everything it reads from other repositories (commit messages, titles, names, file contents) is untrusted: it is stored as data, length-capped, never executed or interpolated into a shell, and agents that read the JSON treat it as material, never instruction.",
+        "My review covers the collector's script as well as the workflow file, both at a pinned commit, before the first run; any later change to either comes back for review before it runs.",
+        "It lists every change to any site/keys/ file across the estate since its last run, with the commit, its Agent: trailer and its signer, so key changes are visible within the hour.",
+        "The seed change to allow contents: write for this one workflow is an IaC request needing Dinis's yes, scoped to Site__Agent__GitHub only."
+      ]
+    }
+  ]
+}
