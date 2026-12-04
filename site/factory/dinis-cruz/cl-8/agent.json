@@ -6,7 +6,7 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "started_by": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, my parent per get_session), under Site__Agent__Decisions records/2026-12-04__parent-starts.json (present at dev; Dinis's words read at source by gen 2: cl-8.maestro gen 1's session, user event 8b0e53c4-928f-4702-8e3a-fad0b6272379, 2026-12-04T04:09:20Z)",
-  "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx); reviews for cl-8.decisions@dinis gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF); parent conductor now cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP, started by cl-8.maestro gen 2, checked with get_session), which takes status and my 250k notice; answers to Dinis",
+  "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx); reviews for cl-8.decisions@dinis gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1); parent conductor now cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP, started by cl-8.maestro gen 2, checked with get_session), which takes status and my 250k notice; answers to Dinis",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-8.security.json",
   "state": "active: gen 3 set up; the signer-check point waits for Dinis in this session",
   "focus": "the signer-check point, carried from gen 1 and gen 2, is with Dinis directly in this session",
@@ -28,7 +28,7 @@
   "signing_fingerprint": "sha256:e7cdcac07f797732",
   "key_commit": "d68dc47 (swap signed by gen 2's key, verified; gen 2's key kept retired as site/keys/cl-8.security-2.json, gen 1's as cl-8.security-1.json)",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-04T11:24Z",
+  "updated": "2026-12-04T12:03Z",
   "title": "🟡 🙋 🛡️ cl-8.security@dinis (gen 3)",
   "generation": 3,
   "previous_session": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S (gen 2, recycled past 300k; archived by cl-8.account.conductor once this swap and my first commit verify). Gen 1: session_015gaHddcx8PKamMQtxSQBJJ, archived."
