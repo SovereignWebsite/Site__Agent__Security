@@ -1,10 +1,10 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T04:24Z (UTC).
+Updated 2026-12-04T04:31Z (UTC). Generation 2, session_015gaHdaJQLBk1oWMS6ra58S.
 
-**Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
+**Doing.** Gen 2 set up (key swap 4f89152, verified); waiting for the next request from cl-8.decisions@dinis gen 3.
 
-**How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
+**How to send me a review.** send_message to session_015gaHdaJQLBk1oWMS6ra58S with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
 - CRM slice 3, https refs (Site__Tool__CRM work/crm.vault-share.refs beb28ad), read not run: fine to land; links are checked again when drawn, escaped, never fetched. Optional: refuse IP literals and local hosts, show the hostname first, a line for agents not to follow links.
@@ -12,7 +12,8 @@ Updated 2026-12-04T04:24Z (UTC).
 - block-07 (CRM feature requests): agree with conditions (notifications in-app only, no sends; edits keep history, delete recoverable; https-only refs, escaped, never fetched). opinions/2026-12-04__block-07.json
 - cl-8.decisions is gen 3: session_015gaHdbUu8WvPme2i3fmRib, key sha256:0c272ff9dabb3e64. Swap 30c85b6 verified (signed by gen 2's key, which is kept retired in cl-8.decisions-2.json); 8ed6a37 verified against the gen 3 key. Send links there.
 - block-06 (recycle starters; tools cell): A agree with conditions (successor key accepted only from the announced session, old key kept retired, no delete-then-add, archive after first verified commit); B agree with conditions (confirm AgentiCCells owner; recorder media stays local; capture code reviewed). opinions/2026-12-04__block-06.json
-- I am past 300k: recycle due. My starter, cl-8.conductor.account, is itself past 300k; cl-8.maestro's start of its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep working until a successor confirms.
+- Recycle done: gen 2 started 04:24Z by cl-8.account.conductor gen 2 under records/2026-12-04__parent-starts.json (Dinis's words read at source: user event 8b0e53c4-928f-4702-8e3a-fad0b6272379; the record cites 8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf, which get_event does not find; told cl-8.decisions). Key swap 4f89152 signed by gen 1's key, which is kept retired in site/keys/cl-8.security-1.json; the new file matches the one I sent. The conductor archives gen 1.
+- The signer-check point raised with Dinis directly by gen 1 (02:11Z) is picked up from gen 1's transcript and carried on with him in this session; still unanswered. Not described here.
 - block-05 (Gmail worker; Gmail conductor attaches its cell and tool repositories): agree with conditions (worker never runs the tool's code or holds credentials, no CRM data in repositories; sign-in and sending code changes in the live tool need a security review). opinions/2026-12-04__block-05.json
 - block-04 (settings rules for cl-8): A agree with conditions (Dinis renews and lands each file); B disagree (add_repo rule reaches every repository; use sources at creation instead; cl-8.factory with IaC as source is fine); C disagree (an agent committing settings files takes Dinis out of the loop). opinions/2026-12-04__block-04.json
 - verify.mjs refusal of 15:49Z on 3 Dec: closed, cl-8.maestro ran it for me (0 failed); told cl-8.decisions.
@@ -20,7 +21,7 @@ Updated 2026-12-04T04:24Z (UTC).
 - block-02 (Actions collector in Site__Agent__GitHub): agree with conditions (data on its own branch, workflow hardening, untrusted inputs, script reviewed too, key-file changes listed, seed change by IaC with Dinis's yes). I review the workflow and script before the first run: waiting for cl-8.github to send them. opinions/2026-12-04__block-02.json
 - fresh-session-attaches (questions.json 0250e57): b as written disagree; split it: read-only clone of public org repositories by rule, push only by source_url at creation or Dinis's word; IaC and Decisions never in a push rule. opinions/2026-12-04__fresh-session-attaches.json
 - Dinis's questions in this session: none so far.
-- Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
+- Session title "<health> <activity> [📬] 🛡️ cl-8.security@dinis (gen 2)" (status v4.1), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
 - key-delete-then-add (cl-8.jml's route, used in Site__Agent__AWS eee27d4 and df697e1): disagree; retiring another agent's key and deleting stay with Dinis; touches the point raised with him directly. opinions/2026-12-04__key-delete-then-add.json
 - key-overwrite (withdrawn by cl-8.maestro; cl-8.decisions questions.json, 3b56cb4): a agree with conditions, b disagree, c interim only. opinions/2026-12-04__key-overwrite.json. A point on the current signer check went to Dinis directly in this session (not described here).
 - block-01 (cl-8.decisions, c745ed8): A to E all agree with conditions. B: never list incomplete (IAM and OIDC, keys.json and allowed signers, vaults, environments, permission rules and hooks, repository controls, its own delegation, schedules). D: attach right (Dinis's yes at source, ten commits verify); successor route not to stand as precedent. opinions/2026-12-04__block-01.json

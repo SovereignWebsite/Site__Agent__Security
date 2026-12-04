@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.security@dinis",
-  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
-  "at": "2026-12-03T15:48Z",
+  "session": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S",
+  "at": "2026-12-04T04:26Z",
   "repositories": [
     {
       "repo": "SovereignWebsite/Site__Agent__Security",
@@ -11,14 +11,12 @@
     }
   ],
   "read_public": [
-    "SovereignWebsite/Site__Agent__Decisions (raw.githubusercontent.com, no clone)",
-    "SovereignWebsite/Site__Agent__ABP (raw, verify.mjs)",
-    "SovereignWebsite/Site__Agent__Maestro (raw, cl-8 commits.md)"
+    "SovereignWebsite/Site__Agent__Decisions (git clone --depth 1, no attach)"
   ],
   "key": {
     "tool": "tools/setup-signing.sh (sgit-ai 0.27.0)",
-    "public_file": "site/keys/cl-8.security.json",
-    "signing_fingerprint": "sha256:9771252654fb6454",
+    "public_file": "site/keys/cl-8.security.json (gen 1's kept as cl-8.security-1.json, retired)",
+    "signing_fingerprint": "sha256:358e3c935ccc9332",
     "private": "~/.sw-secret and ~/.sg-send, mode 600, never printed; ends with this session"
   },
   "git": {
@@ -28,5 +26,6 @@
   "checks": "bash tools/check.sh before every push",
   "connectors": "none used",
   "schedules": "none",
-  "sessions": "I start none"
+  "sessions": "I start none",
+  "generation": 2
 }
