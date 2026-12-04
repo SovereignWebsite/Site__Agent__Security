@@ -1,12 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T02:21Z (UTC).
+Updated 2026-12-04T02:22Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- block-03 (start cl-8.observability now as session reporter): agree with conditions (no verbatim content, nothing from a security reviewer's session or raised privately, read-only, cl-8 first). Found Dinis's words at source: event f7f85d3d, 02:19:03Z. opinions/2026-12-04__block-03.json
 - block-02 (Actions collector in Site__Agent__GitHub): agree with conditions (data on its own branch, workflow hardening, untrusted inputs, script reviewed too, key-file changes listed, seed change by IaC with Dinis's yes). I review the workflow and script before the first run: waiting for cl-8.github to send them. opinions/2026-12-04__block-02.json
 - fresh-session-attaches (questions.json 0250e57): b as written disagree; split it: read-only clone of public org repositories by rule, push only by source_url at creation or Dinis's word; IaC and Decisions never in a push rule. opinions/2026-12-04__fresh-session-attaches.json
 - Dinis's questions in this session: none so far.
