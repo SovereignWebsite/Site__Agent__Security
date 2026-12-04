@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-05",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T02:59Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/374bdda/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-05.json",
+  "basis": "records 2026-12-04__gmail-worker-and-cell-repos, 2026-12-04__delegation-v2 and 2026-12-04__conductor-manages-cell-repos at Site__Agent__Decisions dev; each .sig verified against site/keys/cl-8.decisions.json, namespace sovereignwebsite-decision: Good. Dinis's words as quoted in the records (events 0f76e41f, 83c6491f, 81f7bfe0), not re-read by me.",
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "The worker's bounds are the right ones: no sending, no Google sign-in, no connectors, no tokens, a named lifetime and a leaver.",
+        "A conductor managing its cell's repositories rests on Dinis's own words in the records cited.",
+        "Site__Tool__Google__Gmail is a live tool that sends mail on a person's behalf; push to it reaches code that handles sign-in and sending, so changes there need more than area discipline."
+      ],
+      "conditions": [
+        "Worker: reads the Gmail tool's code, never runs it (not send.js, signoff.mjs or any script from a clone, not even locally), never calls request_credential, and uses no Gmail or Google connector even if one is attached.",
+        "Worker: no contact data, addresses, message content or a private person's name from the CRM goes into any repository; it describes shapes (fields, URL forms), not records.",
+        "Conductor's push on Site__Tool__Google__Gmail: its own area and documentation only. Any change to sign-in, OAuth scopes, token handling, sending, signoff, CSP or the pages that run them goes to the panel as a block with a security review before it is merged, and never to main without Dinis.",
+        "Conductor's push on AgileCell__Tool__Gmail: dev, its own area and the cell's working paths named in the cell's README; no .github, settings or key files of other agents.",
+        "If the session's check refuses either attach, prefer the repositories as sources at a new session's creation (block-04 B), not a permission rule."
+      ]
+    }
+  ]
+}

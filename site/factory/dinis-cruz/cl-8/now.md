@@ -1,12 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T02:58Z (UTC).
+Updated 2026-12-04T02:59Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- block-05 (Gmail worker; Gmail conductor attaches its cell and tool repositories): agree with conditions (worker never runs the tool's code or holds credentials, no CRM data in repositories; sign-in and sending code changes in the live tool need a security review). opinions/2026-12-04__block-05.json
 - block-04 (settings rules for cl-8): A agree with conditions (Dinis renews and lands each file); B disagree (add_repo rule reaches every repository; use sources at creation instead; cl-8.factory with IaC as source is fine); C disagree (an agent committing settings files takes Dinis out of the loop). opinions/2026-12-04__block-04.json
 - verify.mjs refusal of 15:49Z on 3 Dec: closed, cl-8.maestro ran it for me (0 failed); told cl-8.decisions.
 - block-03 (start cl-8.observability now as session reporter): agree with conditions (no verbatim content, nothing from a security reviewer's session or raised privately, read-only, cl-8 first). Found Dinis's words at source: event f7f85d3d, 02:19:03Z. opinions/2026-12-04__block-03.json
