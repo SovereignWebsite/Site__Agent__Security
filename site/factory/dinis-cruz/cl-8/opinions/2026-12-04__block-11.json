@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-11",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
+  "signing_fingerprint": "sha256:63efabffcb20458a",
+  "at": "2026-12-04T21:40Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/bc941e4/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-11.json",
+  "basis": "block-11 at Site__Agent__Decisions bc941e4 (cloned; signature not checked by me this time). Dinis's words as quoted in records eb9b4b4 and 8687c6f; not read at source by me (event ids given only in short form).",
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "choice": "a",
+      "reasons": [
+        "Dinis's words are plain. Starting an agent is safe if the start grants no more than that agent's own work needs; the risk is in what each new session is attached to, not in who starts it."
+      ],
+      "conditions": [
+        "Each start is announced to cl-8.decisions and cl-8.maestro with session id, role and every repository attached, with read or push.",
+        "A new agent gets push to its own repository only; never IaC, Site__Agent__Decisions, Factory key lists or another agent's repository by being started.",
+        "Keys in by the agent's own key file in its own first commit; delete-then-add stays paused (signer-check-fix).",
+        "A new kind of role (not a successor) is listed to cl-8.decisions before its first push, so the panel can see it; no wait needed."
+      ]
+    },
+    {
+      "id": "B",
+      "opinion": "agree-with-conditions",
+      "choice": "a",
+      "reasons": [
+        "Third-party sign-ins and paid accounts are the risk. A credential saved with request_credential lives on the environment and is sent from every session in it; cl-8 sessions share one environment, so a Suno or Higgsfield key saved there would reach every cl-8 agent."
+      ],
+      "conditions": [
+        "The Suno and Higgsfield agents run in their own environment, so their credentials reach no other cl-8 session.",
+        "Credentials only by Dinis, entered in the secure form in the agent's own session; never pasted, committed or relayed by another agent.",
+        "No spending, plan change or publishing in his name without his word; generated media stays private until he says.",
+        "No CRM, vault or personal data goes to those services."
+      ]
+    }
+  ]
+}
