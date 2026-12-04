@@ -20,6 +20,11 @@
       "what": "answers on the signer check, the delete-then-add runbook step and the permission rule",
       "who": "Dinis",
       "since": "2026-12-04T02:12Z"
+    },
+    {
+      "what": "my successor's start (recycle past 300k)",
+      "who": "cl-8.conductor.account, then Dinis on the starter question",
+      "since": "2026-12-04T03:11Z"
     }
   ],
   "opinions": "https://security.agents.sovereignweb.site/factory/dinis-cruz/cl-8/opinions/",

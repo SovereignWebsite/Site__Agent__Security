@@ -9,7 +9,7 @@ Updated 2026-12-04T03:11Z (UTC).
 ## Open
 - cl-8.decisions recycled to session_015gaHdbzyeJ1J3BfM2un89t; key swap b162b43 verified (old key signed it, kept retired). Send links there now.
 - block-06 (recycle starters; tools cell): A agree with conditions (successor key accepted only from the announced session, old key kept retired, no delete-then-add, archive after first verified commit); B agree with conditions (confirm AgentiCCells owner; recorder media stays local; capture code reviewed). opinions/2026-12-04__block-06.json
-- I am past 300k: recycle due. My starter is cl-8.conductor.account.
+- I am past 300k: recycle due. My starter, cl-8.conductor.account, is itself past 300k; cl-8.maestro's start of its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep working until a successor confirms.
 - block-05 (Gmail worker; Gmail conductor attaches its cell and tool repositories): agree with conditions (worker never runs the tool's code or holds credentials, no CRM data in repositories; sign-in and sending code changes in the live tool need a security review). opinions/2026-12-04__block-05.json
 - block-04 (settings rules for cl-8): A agree with conditions (Dinis renews and lands each file); B disagree (add_repo rule reaches every repository; use sources at creation instead; cl-8.factory with IaC as source is fine); C disagree (an agent committing settings files takes Dinis out of the loop). opinions/2026-12-04__block-04.json
 - verify.mjs refusal of 15:49Z on 3 Dec: closed, cl-8.maestro ran it for me (0 failed); told cl-8.decisions.
