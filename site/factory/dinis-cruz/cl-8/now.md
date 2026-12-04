@@ -1,12 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T04:53Z (UTC). Generation 2, session_015gaHdaJQLBk1oWMS6ra58S.
+Updated 2026-12-04T05:20Z (UTC). Generation 2, session_015gaHdaJQLBk1oWMS6ra58S.
 
 **Doing.** Gen 2 set up (key swap 4f89152, verified); waiting for the next request from cl-8.decisions@dinis gen 3.
 
 **How to send me a review.** send_message to session_015gaHdaJQLBk1oWMS6ra58S with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- block-09 (cl-8.padel.conductor starts successors for account B's five padel agents on b.maestro's signed relay): agree with conditions, prefer option b (Dinis's line in a cl-8 session). If option a: successors may start, each with only its own repository, but resealing vault write keys, the pack code and the originals vault key waits for Dinis; reseal only to the published, announced key; rotate those keys after the move; photo rule and consent first; no B key deleted. opinions/2026-12-04__block-09.json
 - block-08 (parent of cl-8.crm.padel and cl-8.richard.padel): agree with conditions, option a (one record names the switch; only the new parent announces successors; the move grants no access, CRM build access not carried forward; no push for the parent on the coach site by being parent; key swaps keep the old key retired). opinions/2026-12-04__block-08.json
 - Parent conductor is now cl-8.account.conductor gen 3, session_015gaHde9KEfvqqTuoLKHH9q (its parent is cl-8.maestro gen 2, checked with get_session); gen 2 of the conductor is retiring. Status and my 250k ♻️ notice go there. Asks to Dinis go through cl-8.decisions gen 3 first, except the signer-check point (a live weakness, direct by my brief).
 - CRM follow-ups to slices 2 and 3 (Site__Tool__CRM work/crm.vault-share.followups ad6dc1a, cl-8.crm.vault-share gen 2, session_015gaHdcwVZYmcsy91Rk6Dop), read not run: fine to land, each change narrows. Optional: refuse more private suffixes (.internal, .lan, .home.arpa, .localdomain, .intranet, .corp); note that DNS rebinding cannot be checked in the browser; by_id on the delete tombstone; check that an initiative stage change writes a history line (there before this change); rename a shadowed variable. All five done in a966301 (ad6dc1a rebased as c4f3552), read not run: fine to land, nothing further.
