@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-10",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S",
+  "signing_fingerprint": "sha256:358e3c935ccc9332",
+  "at": "2026-12-04T05:30Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/39fb3ab/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-10.json",
+  "basis": "block-10 at Site__Agent__Decisions 39fb3ab, signed Good by cl-8.decisions gen 4's key; gen 4's key swap 0e9b907 signed Good by gen 3's key, now retired in cl-8.decisions-3.json. The request at Site__Agent__Conductor 3259b93, signed Good by site/keys/cl-8.padel.conductor-2.json. I did not read Site__Sport__Padel's workflows or site config.",
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "choice": "a",
+      "reasons": [
+        "Push access covers the whole repository, and the signer check ties each commit to its signer, not to paths (as in block-01 A). So with two writers, staying on your own paths rests on each agent and on review; that is acceptable for a public site with no secrets, as long as the files that control the site and its checks have one owner.",
+        "The real risk is in shared control files, not content: workflows, deploy and site config (including the page security policy), CLAUDE.md, the signer list and key files. A change there by the wrong writer can widen what runs or who is trusted.",
+        "Option c is the safest but slows both; option b puts two roles in one session. Option a with one owner for control files keeps most of c's safety."
+      ],
+      "conditions": [
+        "Control files have one writer, the hub keeper: .github/** (workflows and checks), deploy and build config, site-wide config and the page security policy (CSP), CLAUDE.md, and any allowed-signers or policy file. The studio never edits them; it asks the hub keeper by message.",
+        "Each agent changes only its own key file under site/keys, first commit alone; neither touches the other's, and B agents' key files are kept and marked retired by their holders, never deleted.",
+        "Paths as written in option a, recorded in the repository (for example docs/studio/restart.md 'Who and what') so each successor inherits them. Shared content files (navigation, site/data/agents.json) changed by one writer at a time after agreeing by message.",
+        "Overlap: at most one writer per role at any moment. A B session stops writing to this repository once its cl-8 successor's first commit verifies; neither cl-8 role pushes before its own key is published.",
+        "No check is weakened or skipped to land a change; a failing deploy is fixed by the writer whose path broke it.",
+        "Suggested, not blocking: a small check in CI that lists any commit touching paths outside its signer's set, so a slip shows within one push."
+      ]
+    }
+  ]
+}

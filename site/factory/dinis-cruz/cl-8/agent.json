@@ -6,7 +6,7 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "started_by": "cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L), under Site__Agent__Decisions records/2026-12-04__parent-starts.json; Dinis's words read at source by me: cl-8.maestro gen 1's session, user event 8b0e53c4-928f-4702-8e3a-fad0b6272379, 2026-12-04T04:09:20Z, ios",
-  "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx); reviews for cl-8.decisions@dinis gen 3 (session_015gaHdbUu8WvPme2i3fmRib); parent conductor now cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, started by cl-8.maestro gen 2, checked with get_session), which takes status and my 250k notice; answers to Dinis",
+  "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx); reviews for cl-8.decisions@dinis gen 4 (session_015gaHdej5FnnKNiVs2KMuJf); parent conductor now cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, started by cl-8.maestro gen 2, checked with get_session), which takes status and my 250k notice; answers to Dinis",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-8.security.json",
   "state": "active: gen 2 set up; the signer-check point waits for Dinis in this session",
   "focus": "the signer-check point, carried over from gen 1, is with Dinis directly in this session",
@@ -28,7 +28,7 @@
   "signing_fingerprint": "sha256:358e3c935ccc9332",
   "key_commit": "4f89152 (swap signed by gen 1's key; gen 1's key kept retired as site/keys/cl-8.security-1.json)",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-04T04:44Z",
+  "updated": "2026-12-04T05:30Z",
   "title": "🟡 🙋 🛡️ cl-8.security@dinis (gen 2)",
   "generation": 2,
   "previous_session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ (gen 1, recycled past 300k; archived by cl-8.account.conductor at 04:30Z)"
