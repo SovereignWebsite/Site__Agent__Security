@@ -21,4 +21,4 @@ n/a      public  access/vaults: Vaults (none)
 n/a      public  access/schedules: Scheduled tasks (none; agent.json wake says none)
 n/a      public  access/sessions: May start or archive sessions (not a maestro or conductor (R4); I start none)
 
-verify.mjs (Site__Agent__ABP dev, cloned to my scratchpad) was refused in my session at about 04:34Z (see now.md); not re-checked here. Asked cl-8.maestro gen 2 to run it with --repo, as gen 1's was.
+verify.mjs (Site__Agent__ABP dev, cloned to my scratchpad) was refused in my session at about 04:34Z (see now.md); not re-checked here. A message asking cl-8.maestro to run it was also refused; not asked again. Each check stands as attested above.
