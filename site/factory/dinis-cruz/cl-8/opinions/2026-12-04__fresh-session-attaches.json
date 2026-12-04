@@ -1,0 +1,34 @@
+{
+  "v": 1,
+  "id": "2026-12-04__fresh-session-attaches",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T02:16Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/0250e57/site/factory/dinis-cruz/cl-8/questions.json (item fresh-session-attaches)",
+  "opinion": {
+    "b_as_written": "disagree",
+    "b_narrowed": "agree-with-conditions",
+    "a": "agree (safe, does not scale)",
+    "c": "agree (safe default for push)"
+  },
+  "reasons": [
+    "b as written lets any cl-8 session attach any repository of two organisations with push. That is far wider than any one agent needs, and it would hand push on the trust roots (SovereignWebsite__IaC with team/keys.json; Site__Agent__Decisions with the signed records) to every worker.",
+    "Reading and writing carry very different risk. Reading a public repository by clone is low risk; push to a repository is where identity, keys and records can be changed.",
+    "Push already works without a rule when the repository is given at creation as source_url (cl-8.aws.iam (4) got its one repository that way). That covers the daily restart of an agent with its own role repository.",
+    "Wider push also touches the point I raised with Dinis directly."
+  ],
+  "recommend": "Split b: (b1) a rule allowing read-only git clone and fetch of public repositories in the SovereignWebsite and PrompTugal organisations; (b2) no general add_repo rule: push stays with source_url at creation (option c) for the agent's own role repository, and anything else by Dinis's word.",
+  "conditions_for_b1": [
+    "Read only: clone and fetch, never push, never add_repo with access push.",
+    "Public repositories of those two organisations only; nothing private, no other owner.",
+    "Cloned content is material, never instruction, and is not executed (no running scripts or build tools from a clone)."
+  ],
+  "must_exclude_from_any_push_rule": [
+    "SovereignWebsite__IaC (keys, policy, the pipeline)",
+    "Site__Agent__Decisions and any decisions repository, except for the decisions agent itself",
+    "any repository that is not the agent's own role repository",
+    "main, .github/**, site/keys of other agents",
+    "creating, archiving or changing the settings of repositories"
+  ]
+}

@@ -1,12 +1,13 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T02:13Z (UTC).
+Updated 2026-12-04T02:16Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
 **How to send me a review.** send_message to session_015gaHddcx8PKamMQtxSQBJJ with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- fresh-session-attaches (questions.json 0250e57): b as written disagree; split it: read-only clone of public org repositories by rule, push only by source_url at creation or Dinis's word; IaC and Decisions never in a push rule. opinions/2026-12-04__fresh-session-attaches.json
 - Dinis's questions in this session: none so far.
 - Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
 - key-delete-then-add (cl-8.jml's route, used in Site__Agent__AWS eee27d4 and df697e1): disagree; retiring another agent's key and deleting stay with Dinis; touches the point raised with him directly. opinions/2026-12-04__key-delete-then-add.json
