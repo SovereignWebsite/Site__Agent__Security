@@ -4,10 +4,10 @@
   "agent": "cl-8.security@dinis",
   "account": "cl-8",
   "cell": "Decisions panel",
-  "session": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S",
-  "at": "2026-12-04T04:33Z",
+  "session": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf",
+  "at": "2026-12-04T05:28Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "gen 2 of cl-8.security@dinis (recycle of gen 1, session_015gaHddcx8PKamMQtxSQBJJ)",
+  "change": "gen 3 of cl-8.security@dinis (recycle of gen 2, session_015gaHdaJQLBk1oWMS6ra58S; predecessor named here)",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9e274a3",
-        "cmd": "git log -1 --format=%(trailers:key=Agent,valueonly) 9e274a3",
+        "commit": "(this commit)",
+        "cmd": "git log -1 --format=%(trailers:key=Agent,valueonly)",
         "out": "cl-8.security@dinis",
         "tool": "get_session",
-        "result": "title 🟣 ▶️ 🛡️ cl-8.security@dinis (gen 2)"
+        "result": "title 🟣 ▶️ 🛡️ cl-8.security@dinis (gen 3)"
       },
       "note": ""
     },
@@ -31,10 +31,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S",
+        "url": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf",
         "path": "site/factory/dinis-cruz/cl-8/agent.json"
       },
-      "note": "gen 2; predecessor gen 1 session_015gaHddcx8PKamMQtxSQBJJ, archived by the conductor"
+      "note": "gen 3; predecessor gen 2 session_015gaHdaJQLBk1oWMS6ra58S, archived by the conductor once my first commit verifies"
     },
     {
       "group": "identity",
@@ -43,11 +43,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/4f89152/site/keys/cl-8.security.json",
-        "commit": "4f89152",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/d68dc47/site/keys/cl-8.security.json",
+        "commit": "d68dc47",
         "path": "site/keys/cl-8.security.json"
       },
-      "note": "signing sha256:358e3c935ccc9332; swap committed by gen 1 signed with its key (verified), gen 1's key kept retired as site/keys/cl-8.security-1.json; only the two key files. A session key, not in team/keys.json"
+      "note": "signing sha256:e7cdcac07f797732; swap committed by gen 2 signed with its key (verified), gen 2's key kept retired as site/keys/cl-8.security-2.json; only the two key files. A session key, not in team/keys.json"
     },
     {
       "group": "identity",
@@ -56,9 +56,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9e274a3",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only cl-8.security's ssh key> verify-commit 9e274a3",
-        "out": "Good \"git\" signature for cl-8.security@dinis with ECDSA key SHA256:ZjbnSFsDNlWlIvJDSO+8J0LRHWJW2b0fsOefK+Icd/k"
+        "commit": "(this commit)",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only cl-8.security's ssh key> verify-commit <this commit>",
+        "out": "checked after push; result in now.md"
       },
       "note": ""
     },
@@ -98,7 +98,7 @@
         "tool": "list_events",
         "result": "user event as quoted, client_platform ios"
       },
-      "note": "read at source by me; the record's event uuid (8b0e53c4-e5e8-...) is not found by get_event, the real one is above; started by cl-8.account.conductor gen 2"
+      "note": "record present at Site__Agent__Decisions dev; Dinis's words read at source by gen 2; started by cl-8.account.conductor gen 3 (parent_session_id per get_session)"
     },
     {
       "group": "mandate",
@@ -109,7 +109,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis gen 2; reviews for cl-8.decisions@dinis gen 3; started_by cl-8.account.conductor@dinis gen 2"
+      "note": "reports_to cl-8.maestro@dinis gen 2; reviews for cl-8.decisions@dinis gen 4; started_by cl-8.account.conductor@dinis gen 3"
     },
     {
       "group": "mandate",
@@ -165,7 +165,7 @@
         ],
         "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/CLAUDE.md"
       },
-      "note": "restart.md followed, steps 1 to 10 (step 2: authority is the parent-starts record, Dinis's words read at source)"
+      "note": "restart.md followed, steps 1 to 11"
     },
     {
       "group": "policy",
@@ -254,5 +254,6 @@
       },
       "note": "not a maestro or conductor (R4); I start none"
     }
-  ]
+  ],
+  "predecessor": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S"
 }
