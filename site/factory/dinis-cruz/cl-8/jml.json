@@ -4,10 +4,10 @@
   "agent": "cl-8.security@dinis",
   "account": "cl-8",
   "cell": "Decisions panel",
-  "session": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf",
-  "at": "2026-12-04T05:28Z",
+  "session": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
+  "at": "2026-12-04T13:12Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "gen 3 of cl-8.security@dinis (recycle of gen 2, session_015gaHdaJQLBk1oWMS6ra58S; predecessor named here)",
+  "change": "gen 4 of cl-8.security@dinis (recycle of gen 3, session_015gaHda9ej7JdDUENo5DZCf; predecessor named here)",
   "checks": [
     {
       "group": "identity",
@@ -20,7 +20,7 @@
         "cmd": "git log -1 --format=%(trailers:key=Agent,valueonly)",
         "out": "cl-8.security@dinis",
         "tool": "get_session",
-        "result": "title 🟣 ▶️ 🛡️ cl-8.security@dinis (gen 3)"
+        "result": "title 🟣 ▶️ 🛡️ cl-8.security@dinis (gen 4)"
       },
       "note": ""
     },
@@ -31,10 +31,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf",
+        "url": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
         "path": "site/factory/dinis-cruz/cl-8/agent.json"
       },
-      "note": "gen 3; predecessor gen 2 session_015gaHdaJQLBk1oWMS6ra58S, archived by the conductor once my first commit verifies"
+      "note": "gen 4; predecessor gen 3 session_015gaHda9ej7JdDUENo5DZCf, archived by the conductor once my first commit verifies"
     },
     {
       "group": "identity",
@@ -43,11 +43,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/d68dc47/site/keys/cl-8.security.json",
-        "commit": "d68dc47",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/4c5d66e/site/keys/cl-8.security.json",
+        "commit": "4c5d66e",
         "path": "site/keys/cl-8.security.json"
       },
-      "note": "signing sha256:e7cdcac07f797732; swap committed by gen 2 signed with its key (verified), gen 2's key kept retired as site/keys/cl-8.security-2.json; only the two key files. A session key, not in team/keys.json"
+      "note": "signing sha256:63efabffcb20458a; swap committed by gen 3 signed with its key, gen 3's key kept retired as site/keys/cl-8.security-3.json; only the two key files. A session key, not in team/keys.json"
     },
     {
       "group": "identity",
@@ -98,7 +98,7 @@
         "tool": "list_events",
         "result": "user event as quoted, client_platform ios"
       },
-      "note": "record present at Site__Agent__Decisions dev; Dinis's words read at source by gen 2; started by cl-8.account.conductor gen 3 (parent_session_id per get_session)"
+      "note": "record present at Site__Agent__Decisions dev (f0ede77); Dinis's words read at source by gen 2; started by cl-8.account.conductor gen 5 (parent_session_id session_015gaHdc2LVRxQFYUF97v8ap per get_session)"
     },
     {
       "group": "mandate",
@@ -109,7 +109,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis gen 2; reviews for cl-8.decisions@dinis gen 4; started_by cl-8.account.conductor@dinis gen 3"
+      "note": "reports_to cl-8.maestro@dinis; reviews for cl-8.decisions@dinis gen 6; started_by cl-8.account.conductor@dinis gen 5"
     },
     {
       "group": "mandate",
@@ -165,7 +165,7 @@
         ],
         "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/CLAUDE.md"
       },
-      "note": "restart.md followed, steps 1 to 11"
+      "note": "restart.md followed, steps 1 to 13"
     },
     {
       "group": "policy",
@@ -255,5 +255,5 @@
       "note": "not a maestro or conductor (R4); I start none"
     }
   ],
-  "predecessor": "https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S"
+  "predecessor": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf"
 }
