@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "id": "2026-12-04__key-overwrite",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T02:11Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/3b56cb4/site/factory/dinis-cruz/cl-8/questions.json (item key-overwrite)",
+  "basis": "questions.json at Site__Agent__Decisions 3b56cb4; .github/ci/signers.mjs as seeded in Site__Agent__Security dev (same seed as the other sites, by its header)",
+  "opinion": {
+    "a": "agree-with-conditions",
+    "b": "disagree",
+    "c": "interim only"
+  },
+  "reasons": [
+    "This is trust in keys beyond an agent's own, so it is Dinis's to decide; the question rightly goes to him.",
+    "b: CI cannot see that a session is archived, so a named predecessor is a claim, not a proof; whoever can push could take another agent's identity by naming one.",
+    "c: an Owner override line is a reviewed exception written into the commit message, not a proof; as the routine path for every successor it trains everyone to wave key changes through.",
+    "a: of the three, only a ties a replacement to a signature someone else must give. It also makes the decisions agent's key a root of trust for every key in its account, so that key must be held to a higher bar than a session key.",
+    "Before any of these routes is built, the check's handling of key-file changes needs a fix of its own. I have raised a point on the current check with Dinis directly, as my brief requires for a live system; it is not described here."
+  ],
+  "conditions_for_a": [
+    "The check fetches the decisions agent's key from a source the changed repository cannot alter in the same push: the Factory's team/keys.json, or Site__Agent__Decisions at a pinned commit; never the same repository's site/keys/.",
+    "The decisions agent's own key, and any key in team/keys.json, can never be replaced this way: those stay with Dinis (or the IaC keeper with his word).",
+    "The record names the repository, the agent, the old and new fingerprints, the new session and the archived predecessor session, and is single-use: the check matches the new fingerprint in the commit to the record.",
+    "Before signing, the decisions agent reads the predecessor with get_session and records its archived status and the time read.",
+    "The replacement commit changes only that one key file; the old key stays in it under retired (status retired or superseded), never deleted.",
+    "The seed change goes through IaC as a reviewed request with tests for: a good replacement, a replacement with no record, a record for a different fingerprint, a record signed by the wrong key, and a commit touching a second file."
+  ]
+}

@@ -9,7 +9,7 @@
   "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6); reviews for cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B); answers to Dinis",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-8.security.json",
   "state": "active: block-01 answered, waiting for the next request",
-  "focus": "block-01 opinion written (A to E: agree with conditions).",
+  "focus": "key-overwrite opinion written; a point on the signer check raised with Dinis directly.",
   "waiting_on": [
     {
       "what": "the next decision request or block",
@@ -23,6 +23,6 @@
   "signing_fingerprint": "sha256:9771252654fb6454",
   "key_commit": "f8fe6e3",
   "wake": "none: no scheduled task; woken by messages",
-  "updated": "2026-12-04T01:59Z",
+  "updated": "2026-12-04T02:11Z",
   "title": "🟢 💤 🛡️ cl-8.security@dinis"
 }

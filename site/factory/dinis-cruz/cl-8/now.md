@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T01:59Z (UTC).
+Updated 2026-12-04T02:11Z (UTC).
 
 **Doing.** block-01 answered; waiting for the next request from cl-8.decisions@dinis.
 
@@ -9,6 +9,7 @@ Updated 2026-12-04T01:59Z (UTC).
 ## Open
 - Dinis's questions in this session: none so far.
 - Session title "🟢 💤 🛡️ cl-8.security@dinis" (v2: health, activity, role), on Dinis's words in cl-8.maestro's session at 18:36:21Z and 18:49:51Z, read at source. Changed in the same turn my state changes (restart.md step 8).
+- key-overwrite (cl-8.decisions questions.json, 3b56cb4): a agree with conditions, b disagree, c interim only. opinions/2026-12-04__key-overwrite.json. A point on the current signer check went to Dinis directly in this session (not described here).
 - block-01 (cl-8.decisions, c745ed8): A to E all agree with conditions. B: never list incomplete (IAM and OIDC, keys.json and allowed signers, vaults, environments, permission rules and hooks, repository controls, its own delegation, schedules). D: attach right (Dinis's yes at source, ten commits verify); successor route not to stand as precedent. opinions/2026-12-04__block-01.json
 - The brief names jml.txt but the agent.jml/1 standard does not define it; mine is the verify.mjs output for my jml.json, as a plain-text record.
 - My grant in this repository's ABP (site/policy/abp.json) is none: unidentified; I work under CLAUDE.md's per-agent area rule.
