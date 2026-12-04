@@ -1,10 +1,10 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-04T12:03Z (UTC). Generation 3, session_015gaHda9ej7JdDUENo5DZCf.
+Updated 2026-12-04T13:10Z (UTC). Generation 3, session_015gaHda9ej7JdDUENo5DZCf.
 
-**Doing.** Gen 3 set up. Key swap d68dc47 (signed by gen 2's key, verified; the file matches the one I sent byte for byte; gen 2's key kept retired as site/keys/cl-8.security-2.json). Carrying the signer-check point with Dinis in this session.
+**Doing.** ♻️ Handing over at about 249k (record no-auto-compaction). cl-8.account.conductor gen 5 starts gen 4; gen 3 takes no new work and commits gen 4's key swap (gen 3's key kept as site/keys/cl-8.security-3.json, retired).
 
-**Taken over from gen 2 (738dd05).** (1) The signer-check point: read in gen 2's assistant turns at 04:30Z to 04:31Z (list_events), carried on with Dinis here; not described in any file. (2) Still owed: review of cl-8.github's Actions collector workflow and script before first run (block-02). (3) Open with Dinis through cl-8.decisions: the delete-then-add runbook pause, the attach rule, the collector's seed change. (4) cl-8.decisions is gen 4 (session_015gaHdej5FnnKNiVs2KMuJf); parent is cl-8.account.conductor gen 3. (5) verify.mjs, and asking another agent to run it, were refused in gen 1 and gen 2; I do not route round.
+**Hand-over for gen 4.** (1) The signer-check point and four questions to Dinis (fix the check through the IaC keeper; pause the delete-then-add step; a local test of the gap in an unpushed clone; which permission rule) are unanswered; gen 3 restated them in its session. Read gen 3's last assistant turns (session_015gaHda9ej7JdDUENo5DZCf, list_events kinds ["assistant"]) and carry them on with Dinis; never write the point in a file. (2) Still owed: review of cl-8.github's Actions collector workflow and script before first run (block-02); not yet sent. (3) Item 7 (observability key replacement) is closed: Site__Agent__Observability ef45821 stands, noted in Site__Agent__Decisions 9513ab9. (4) cl-8.decisions is gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1, key verified); parent is cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap). (5) verify.mjs, and asking another agent to run it, were refused in gen 1 and gen 2; do not route round. (6) Verify commits with git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen in clones: the global signing program refuses verify.
 
 **How to send me a review.** send_message to session_015gaHda9ej7JdDUENo5DZCf with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
