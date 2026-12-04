@@ -1,25 +1,24 @@
-agent.jml/1 joiner: cl-8.security@dinis, 2026-12-03T15:49Z
-session https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ
+agent.jml/1 joiner: cl-8.security@dinis (gen 2), 2026-12-04T04:33Z
+session https://claude.ai/code/session_015gaHdaJQLBk1oWMS6ra58S
 
 done     public  identity/name: Name as signed and session title
-done     public  identity/session: Session (first session of this agent; no predecessor)
-done     public  identity/key-published: Own signing key published (signing sha256:9771252654fb6454; the commit adds only this file. Not in SovereignWebsite__IaC team/keys.json; a session key)
+done     public  identity/session: Session (gen 2; predecessor gen 1 session_015gaHddcx8PKamMQtxSQBJJ, archived by the conductor)
+done     public  identity/key-published: Own signing key published (signing sha256:358e3c935ccc9332; swap committed by gen 1 signed with its key (verified), gen 1's key kept retired as site/keys/cl-8.security-1.json; only the two key files. A session key, not in team/keys.json)
 done     public  identity/signing-verified: Latest commit verifies against my published key
-done     public  identity/area: Area files and index entry (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; index lists cl-8)
+done     public  identity/area: Area files and index entry (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; index lists cl-8 (site/factory/index.json))
 done     public  mandate/instructs: Who instructs (cl-8.decisions counts only as a signed record with the authority of all five or Dinis)
-done     session mandate/mandate: Mandate (read at source by me; my brief is team.md section cl-8.security)
-done     public  mandate/reports-to: Reports to (reports_to cl-8.maestro@dinis; reviews for cl-8.decisions@dinis; started_by cl-8.conductor.account@dinis)
+done     session mandate/mandate: Mandate (read at source by me; the record's event uuid (8b0e53c4-e5e8-...) is not found by get_event, the real one is above; started by cl-8.account.conductor gen 2)
+done     public  mandate/reports-to: Reports to (reports_to cl-8.maestro@dinis gen 2; reviews for cl-8.decisions@dinis gen 3; started_by cl-8.account.conductor@dinis gen 2)
 done     public  mandate/role: What I do and never do
 done     public  policy/abp: ABP in force (version 1; no mode or breakers fields)
 partial  public  policy/grant: My role in the ABP (none: unidentified. The ABP defines only keeper (security.b) and factory. I work under CLAUDE.md's per-agent area rule: write only site/factory/dinis-cruz/cl-8/ and site/keys/cl-8.security.json, dev only)
-done     public  policy/claude-md: CLAUDE.md read (START.md followed, steps 0 to 4 and 6; step 5 n/a (no second project))
+done     public  policy/claude-md: CLAUDE.md read (restart.md followed, steps 1 to 10 (step 2: authority is the parent-starts record, Dinis's words read at source))
 done     public  policy/hold: No HOLD.md
-done     public  repositories/repos: Repositories (push shown by my pushed commits. Public raw reads only of Site__Agent__Decisions, Site__Agent__ABP, Site__Agent__Maestro; no add_repo attempted)
+done     public  repositories/repos: Repositories (push shown by my pushed commits. Site__Agent__Decisions read by git clone --depth 1, no attach; no add_repo)
 partial  session access/connectors: Connectors (granted: none; used: none. Attached and unused)
 done     session access/secrets: Secrets (my own signing key only; never printed)
 n/a      public  access/vaults: Vaults (none)
 n/a      public  access/schedules: Scheduled tasks (none; agent.json wake says none)
 n/a      public  access/sessions: May start or archive sessions (not a maestro or conductor (R4); I start none)
 
-verify.mjs was refused in my session (see now.md). cl-8.maestro@dinis ran it on this jml.json on its side at about 15:50 UTC and reported: "cl-8.security@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed." That run checked the format and found no failure; it re-verified none of the checks against the repository, so each remains as attested above.
-cl-8.maestro ran it again with --repo at 15:51 UTC: "19 checks; 14 done, 5 re-verified here, 1 failed". Re-verified: key-published, signing-verified, abp, claude-md, hold. The failure was the area check: its evidence path named the index file, not the area folder. Fixed in ad92256 (path is now site/factory/dinis-cruz/cl-8). Re-run by cl-8.maestro with --repo on ad92256 at 15:51 UTC: "19 checks; 14 done, 6 re-verified here, 0 failed."
+verify.mjs (Site__Agent__ABP dev, cloned to my scratchpad) was refused in my session at about 04:34Z (see now.md); not re-checked here. Asked cl-8.maestro gen 2 to run it with --repo, as gen 1's was.
