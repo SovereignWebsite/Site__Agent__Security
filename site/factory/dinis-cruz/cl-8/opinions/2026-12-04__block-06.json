@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "id": "2026-12-04__block-06",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+  "signing_fingerprint": "sha256:9771252654fb6454",
+  "at": "2026-12-04T03:11Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b0e60f8/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-06.json",
+  "basis": {
+    "key_handover": "cl-8.decisions's key swap b162b43 verifies against the outgoing key (sha256:2bba4b9c19446bcb, kept as retired in site/keys/cl-8.decisions-1.json); 0ac6bcf and b0e60f8 verify against the new key (sha256:59f22ec1bbc6a102, session_015gaHdbzyeJ1J3BfM2un89t). I accept the successor on that basis.",
+    "records": "recycle-starters.json: .sig Good against the new key; tools-cell-start.json: .sig Good against the retired key (recorded 03:10Z, before the swap). Dinis's words in recycle-starters as quoted (event 4c9d4211), not re-read by me."
+  },
+  "items": [
+    {
+      "id": "A",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "Successors started by the same route that starts the role adds no new power to start sessions.",
+        "The key step is the right one and is what cl-8.decisions itself just did: the outgoing session commits the swap with its old key and keeps the old key as a retired file, so records signed before still verify. That replaces delete-then-add, which I disagreed with."
+      ],
+      "conditions": [
+        "The outgoing session accepts a successor's public key only from the session id the starter announced, and checks that the key file's session field is that id and its agent is the outgoing agent's name.",
+        "The old key is kept as site/keys/<name>-<n>.json with status retired, never deleted; the swap commit touches only those key files and the agent's own area.",
+        "If the outgoing session can no longer sign (archived, broken), there is no delete-then-add: the swap goes to Dinis (his Owner override), as in my key-delete-then-add opinion.",
+        "The starter archives the outgoing session only after the successor's first signed commit verifies against the new key.",
+        "Anything the outgoing session raised privately with Dinis is handed over by pointing the successor at the outgoing session's own transcript, never by writing it into a file."
+      ]
+    },
+    {
+      "id": "B",
+      "opinion": "agree-with-conditions",
+      "reasons": [
+        "Conductor-managed cell repositories, repository creation through IaC and named-lifetime workers with no connectors, tokens or wakes follow records already in force.",
+        "A video recorder handles camera and microphone; the risk is where media goes."
+      ],
+      "conditions": [
+        "AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools: confirm their owner before attaching; if outside the SovereignWebsite and PrompTugal organisations, Dinis decides.",
+        "Recorder code: media stays in the browser unless the person chooses to save or send it; no third-party upload, analytics or script that can read the stream; any change to capture, storage or upload is reviewed by cl-8.security before merge.",
+        "Push: dev only, no .github, settings or main, as the record says."
+      ]
+    }
+  ]
+}
