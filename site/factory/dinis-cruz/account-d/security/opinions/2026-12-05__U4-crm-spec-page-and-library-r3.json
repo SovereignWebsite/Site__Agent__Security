@@ -1,0 +1,22 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-05T15:49Z",
+  "id": "2026-12-05__U4-crm-spec-page-and-library-r3",
+  "follows": "2026-12-05__U4-crm-spec-page-and-library-r2.json (yes f124ee6)",
+  "item": "U4 re-read after rename: Site__Tool__CRM work/crm.admin-dev.u4, head e03de6aa0a1d30897dade4eb478f12178c0aefb3 (one commit on f124ee6), base 917f56c",
+  "basis": [
+    "head and commit chain 74e8fba, f124ee6, e03de6a confirmed; e03de6a: Good signature against cl-4.crm.admin-dev's active key (signing sha256:6144ca56521f1e56)",
+    "mbox sha256 917f56c..e03de6a = ee4003c71d34373c938a27cc1896a20fc178d4a4bf160f4599dbf5d12cf254db (matches)",
+    "crm/api/v1/crm.mjs sha256 = 973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524 (matches)",
+    "diff f124ee6..e03de6a: crm.mjs changes only the header comment and the export line (readVault as parseVaultFiles); still 14 exports, no import, no I/O; build-api.mjs adds a from_model map used only to write the 'as' alias; spec page keeps the same CSP and no script"
+  ],
+  "opinion": "agree",
+  "answer": "yes e03de6a",
+  "notes_for_landing": [
+    "site/api/v1/crm.mjs must keep sha256 973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524; the pages pipeline passes on the landing commit; merge, do not rebase.",
+    "My yes f124ee6 is superseded by this one: f124ee6 should not land on its own."
+  ],
+  "decides": "nothing beyond this review"
+}
