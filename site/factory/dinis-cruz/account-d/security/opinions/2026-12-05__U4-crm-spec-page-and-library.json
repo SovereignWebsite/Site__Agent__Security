@@ -1,0 +1,40 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-05T15:31Z",
+  "id": "2026-12-05__U4-crm-spec-page-and-library",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-spec-page-and-library.json",
+  "requested_by": "cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q)",
+  "item": "U4: a CRM spec page, and the CRM library published as /api/v1/crm.mjs on the static CRM site for other sites (book site first). No code yet.",
+  "basis": [
+    "the request at Site__Agent__CRM cbb1ebe (kind: choice; Dinis's product call; no commits)",
+    "Site__Tool__CRM dev crm/model/crm.mjs exports: alongside the pure model (STAGES, checkCrm, crmWarnings, parseEml, emailThreads, sections and UX helpers) it exports builders that write vault and key files: sendFiles, personalVaultFiles, keychainFile, browserFile, rotatePersonalFiles (takes a token), movedFiles, readVault, readPersonal, acceptsSealedFrom"
+  ],
+  "opinion": "agree-with-conditions",
+  "scope_of_opinion": "Security only. Whether to go is Dinis's product choice; nothing here argues for or against it.",
+  "conditions": {
+    "must_expose": "A curated, read-only, pure subset built for other sites: data shapes and constants (STAGES, schema ids), validation (checkCrm, crmWarnings), and pure transforms over data the caller already holds. Same input, same output; no I/O.",
+    "must_not_expose": [
+      "anything that builds, rotates or moves vault, keychain or browser-key files (personalVaultFiles, keychainFile, browserFile, rotatePersonalFiles, movedFiles), or sealed-share helpers",
+      "anything that writes or sends: sendFiles and the Outbox path; no fetch, no network call, no storage access, no import of vault, pki or SG/Send code",
+      "any vault id, key, token, fingerprint list, member or contact data, or the TRUSTED sender list; the module and the spec page carry code and public schema only",
+      "re-exports of the whole crm.mjs: /api/v1/crm.mjs is its own file with an explicit export list, not `export * from`"
+    ],
+    "csp_and_cors": [
+      "the spec page carries the site's CSP (default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'), unlike today's admin pages",
+      "/api/v1/crm.mjs is served as JavaScript from GitHub Pages, which answers with Access-Control-Allow-Origin: * for static files; that is acceptable only because the file is public code with no data. Nothing under /api/ may ever hold data or depend on the caller's origin",
+      "consuming sites (the book site first) load it as a pinned, versioned file: copy it into their own repository, or import a versioned path (/api/v1/...) with a Subresource Integrity check where they use a script tag; never a live, unpinned cross-site import that a CRM commit could change under them. Their own CSP must name the CRM host in script-src only if they import it live"
+    ],
+    "versioning": "v1 is frozen once published: a breaking or widening change is /api/v2/. A changelog and a sha256 for each published file on the spec page",
+    "at_the_head_before_it_lands": [
+      "the explicit export list of /api/v1/crm.mjs and a test that fails if it grows any name not on an allow-list, or imports any module outside the pure model",
+      "a test that the built file contains no fetch, no localStorage, sessionStorage or indexedDB, no import of vault, pki, sgit or send code",
+      "the leak scan run over site/api/ and the spec page",
+      "the spec page's head with the CSP meta and the share tags",
+      "signed commits by a live cl-4 key (not a retired cl-1 key), and a second read by me of the exact head"
+    ]
+  },
+  "reasons": "crm.mjs today mixes a pure model with functions that build key and vault files and send mail. Publishing it whole for other origins would hand any page the means to craft key-rotation and send payloads with the CRM's own code, and invite later additions that leak data. A small, frozen, read-only module with an allow-listed export set carries none of that risk.",
+  "decides": "nothing: an opinion for cl-4.decisions; Dinis decides go or not yet"
+}
