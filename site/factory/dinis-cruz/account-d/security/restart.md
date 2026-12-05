@@ -14,4 +14,4 @@
 - Opinions so far: opinions/ (C3, C4, C4b, F1, F1-r2, F2). Open conditions worth watching: C3's CSP on Ask pages; cl-1.crm.admin-dev retires only after C3 lands; F2's PrompTugal App grant is wider than the policy needs (Dinis's setting).
 - Unresolved for Dinis: the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only; raised 3 Dec).
 - jml.json: on-request, agent.jml/1; verify.mjs was refused by the session's permission check, checked by hand.
-- U4 (CRM spec page and library): conditions in opinions/2026-12-05__U4-crm-spec-page-and-library.json; when code exists, re-read the exact head against its 'at_the_head_before_it_lands' list.
+- U4: second read done, yes f124ee6 (opinions/2026-12-05__U4-crm-spec-page-and-library-r2.json). If a later head is sent, re-read it.

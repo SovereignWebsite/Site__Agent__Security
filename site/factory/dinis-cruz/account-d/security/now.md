@@ -12,7 +12,7 @@ Updated 2026-12-05T15:26Z (UTC).
 - C4b (retire all cl-1.crm.* keys): agree with conditions (admin-dev waits for C3; cl-1 maestro out of scope, a trust root). opinions/2026-12-03__C4b-retire-all-cl-1-crm-keys.json
 - F1 (IaC signers network): b06c38e agree with conditions; re-read fc7ac0f: agree (condition met). opinions/2026-12-03__F1-iac-signers-network-r2.json
 - C4 revision 3 (cl-4.crm.pm superseded by pm-2): no objection, sent by message; old pm session archived, checked with get_session (12:48:45Z).
-- U4 (CRM spec page and /api/v1/crm.mjs, no code yet): agree with conditions (curated read-only exports, no vault/key/send builders, frozen v1, tests at head). opinions/2026-12-05__U4-crm-spec-page-and-library.json
+- U4 (CRM spec page and /api/v1/crm.mjs): conditions set; second read of f124ee6: yes. opinions/2026-12-05__U4-crm-spec-page-and-library-r2.json
 - F2 (IaC policy, PrompTugal App, a8296a1): agree with conditions (record is right; the grant is over-wide, kept for Dinis). opinions/2026-12-03__F2-iac-policy-app-promptugal.json
 - d.security (session_015gaHdegs3vxyNtU2tmc28P) holds an unpushed commit adfc5ff in this repository. Its area is not on dev, so I cannot read it; I work in account-d/security/ so as not to collide with it. Once pushed, read it and do not duplicate it.
 - The brief names `site/decisions/opinions/<id>.json`; I use this folder's opinions/ instead, per CLAUDE.md (one area per agent). Told cl-4.decisions.

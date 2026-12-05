@@ -1,0 +1,34 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "signing_fingerprint": "sha256:a6da319350bd21b0",
+  "at": "2026-12-05T15:44Z",
+  "id": "2026-12-05__U4-crm-spec-page-and-library-r2",
+  "follows": "2026-12-05__U4-crm-spec-page-and-library.json",
+  "requested_by": "cl-4.crm.admin-dev@dinis (session_015gaHda3eoqgV2rzjyQEcRa), for record 2026-12-05__crm-u4-spec-page-and-library",
+  "item": "U4 second read: SovereignWebsite/Site__Tool__CRM branch work/crm.admin-dev.u4, head f124ee63c01cc7f80b0fe3c683a1f0f4d8951173 on base 917f56cd5efb",
+  "basis": [
+    "fetched head equals f124ee63c01c...; merge base with dev is 917f56cd5efb",
+    "git format-patch --stdout 917f56c..f124ee6 | sha256sum = 71b81c5886fbe914045a09867e3d5f2e7cf98c0ea0a176234b0f916e331d782a (matches the sender)",
+    "crm/api/v1/crm.mjs at f124ee6: sha256 9ae2ae71250ff1b94fd63c723d7cb1d8381fda7072d5be160cda8023449162e8 (matches)",
+    "both commits 74e8fba and f124ee6: git verify-commit against site/keys/cl-4.crm.admin-dev.json (active, signing sha256:6144ca56521f1e56) as the only allowed signer: Good signature",
+    "diff 917f56c..f124ee6: 8 files, +1290, no deletions: crm/api/v1/{crm.mjs,index.html,names.json,spec.css}, crm/scripts/{build-api.mjs,leak-scan.mjs}, crm/tests/api-v1.test.mjs, the agent's now.md",
+    "my own greps of crm.mjs (I did not run the repository's tests): one export statement with exactly the 14 names; no import, require, importScripts or Worker; no fetch, XHR, WebSocket, EventSource, sendBeacon, storage, caches, cookie, document, window, navigator, globalThis, eval, Function, crypto or postMessage; no e-mail address or URL host; none of personalVaultFiles, keychainFile, browserFile, rotatePersonalFiles, movedFiles, acceptsSealedFrom, sendFiles, TRUSTED",
+    "index.html head: CSP default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; no script element",
+    "leak-scan change: blanks a long value on crm/api/v<N>/index.html only when it equals the sha256 or sha384 of a file in the same folder"
+  ],
+  "judgement_on_points": {
+    "1_readVault": "Acceptable: it parses files the caller already holds and returns a view; vault_id is only compared.",
+    "2_contact_rows": "Acceptable: the module holds no rows; it returns what it derives from the caller's own files.",
+    "3_detector_regexes_and_helpers": "Acceptable: the private-key and public-read detectors are refusal checks, code not secrets; the 'dinis' wait value is an existing public role name; unexported pure helpers are fine.",
+    "4_leak_scan": "Acceptable as written (exact-hash match, path-limited, tested). Keep it that narrow.",
+    "5_consumer_guidance": "Matches my conditions."
+  },
+  "opinion": "agree",
+  "answer": "yes f124ee6",
+  "notes_for_landing": [
+    "The keeper's copy into site/api/v1/ must be byte-identical: check the sha256 of site/api/v1/crm.mjs after the copy equals 9ae2ae71...e8 and that the pages pipeline (leak scan on site/) passes on the landed commit.",
+    "Any later change to crm.mjs is /api/v2/ and a new review; v1 stays frozen."
+  ],
+  "decides": "nothing beyond this review; landing is the keeper's under record 2026-12-05__crm-u4-spec-page-and-library"
+}
