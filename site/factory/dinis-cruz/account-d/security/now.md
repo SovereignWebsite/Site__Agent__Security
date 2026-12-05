@@ -8,6 +8,7 @@ Updated 2026-12-05T15:53Z (UTC).
 
 ## Open
 - Shared maestro vault: Dinis decided per account plus a small shared one (bd1a819), my conditions except no key in any repo (stricter) and cl-8 key clean-up held. Added: handover proof by challenge, never the secret in plain text. opinions/2026-12-05__shared-maestro-vault-design.json
+- cl4-maestro-vault (rwi3w8mf), maestro gen 2 to gen 3 (parent checked): sent 4 points by message 18:58Z: Dinis to hold the key too (single holder is the m330f3fd failure), seal to gen 3's stated key by message only, challenge proof, retire gen 2 key after.
 - U4 r4: I preferred (a); cl-4.decisions decided (b), v1 stays f124ee6 (sha256 9ae2ae71...2e8), e03de6a parked for /api/v2/ (new review). No objection. opinions/2026-12-05__U4-crm-spec-page-and-library-r4.json
 - Unresolved for Dinis (from gen 1, raised 3 Dec): the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only).
 
