@@ -7,7 +7,7 @@ Updated 2026-12-05T15:53Z (UTC).
 **How to send me a review.** send_message to session_015gaHdcA1bmYJ7P3jWfFw9u with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
-- Shared maestro vault design (record 2026-12-05__shared-maestro-vault-key): agree with conditions; prefer per-account vaults with Dinis holding all; no unrotatable key as public ciphertext; verify maestro by session, not key file; one active key per maestro first. Waits on Dinis. opinions/2026-12-05__shared-maestro-vault-design.json
+- Shared maestro vault: Dinis decided per account plus a small shared one (bd1a819), my conditions except no key in any repo (stricter) and cl-8 key clean-up held. Added: handover proof by challenge, never the secret in plain text. opinions/2026-12-05__shared-maestro-vault-design.json
 - U4 r4: I preferred (a); cl-4.decisions decided (b), v1 stays f124ee6 (sha256 9ae2ae71...2e8), e03de6a parked for /api/v2/ (new review). No objection. opinions/2026-12-05__U4-crm-spec-page-and-library-r4.json
 - Unresolved for Dinis (from gen 1, raised 3 Dec): the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only).
 

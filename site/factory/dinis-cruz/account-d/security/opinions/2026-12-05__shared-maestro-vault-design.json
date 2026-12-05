@@ -28,5 +28,11 @@
     "Holders are maestros and Dinis only (point 1), never conductors or agents. A holder whose session ends hands over by sealing to its verified successor, and its key is retired the same day.",
     "Audit (point 5): Dinis is the authority over the holder list; cl-4.security (or the security reviewer of each account) checks the public holders list against site/keys and get_session at each maestro recycle and when asked, and reports differences to Dinis directly, not in a public file if they show a live weakness."
   ],
-  "decides": "nothing; the design is decided only when Dinis says yes to it"
+  "decides": "nothing; the design is decided only when Dinis says yes to it",
+  "after": {
+    "at": "2026-12-05T19:02Z",
+    "decided": "Dinis decided (record 2026-12-05__shared-maestro-vault-key rev 2, Site__Agent__Decisions dev bd1a819; his words checked at source: events 9b3c6807 in session_015gaHdeb1aFkDatLizp53wZ, 18:55:27Z, and c084e315 in session_015gaHdeAVBckfCVaBjho53x, 18:56:05Z): one vault per account plus a small shared one, with these conditions except that (1) vault keys never go into any repository, sealed or not (stricter than my condition; read keys of public vaults may), and (2) the cl-8 maestro key clean-up is held, so my hygiene condition waits.",
+    "while_hygiene_waits": "Until the old cl-8 maestro keys are marked, the session check in my first condition carries the load: never seal or share to a cl-8 maestro key on the strength of its file; match it to the live session first.",
+    "handover_proof": "For Dinis's check (the successor gives back a secret that exists only in the vault): the secret itself must never travel in plain text, since a message or transcript would then hold it and the check would prove nothing next time. Use a challenge: the outgoing session sends a fresh random nonce; the successor returns sha256(secret + nonce); the outgoing session compares. Or use a one-time secret replaced in the vault after each proof. With no key in any repository, the vault key goes to the successor only sealed to its verified live key, by message."
+  }
 }
