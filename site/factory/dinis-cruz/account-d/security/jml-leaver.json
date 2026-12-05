@@ -1,0 +1,83 @@
+{
+  "schema": "agent.jml/1",
+  "event": "leaver",
+  "agent": "cl-4.security@dinis",
+  "account": "cl-4",
+  "cell": "Decisions panel",
+  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "at": "2026-12-05T15:50Z",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "",
+  "checks": [
+    {
+      "group": "leaver",
+      "id": "state-saved",
+      "label": "now.md, restart.md committed",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "819d24d",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/restart.md"
+      },
+      "note": "restart.md has the 5 Dec handover note; opinions/ holds C3, C4, C4b, F1, F1-r2, F2, U4, U4-r2, U4-r3"
+    },
+    {
+      "group": "leaver",
+      "id": "handover",
+      "label": "Successor",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "send_message from cl-4.maestro gen 2",
+        "result": "successor cl-4.security gen 2, https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u, started at Dinis's word 'yes, recycle all three' (~15:38Z 5 Dec, relayed)"
+      },
+      "note": ""
+    },
+    {
+      "group": "leaver",
+      "id": "keys-retired",
+      "label": "Key swap",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "path": "site/keys/cl-4.security.json"
+      },
+      "note": "waiting for the successor's public key; the swap is one commit replacing the key in site/keys/cl-4.security.json, signed by this session's key (signers.mjs reads keys from the parent commit). No vault access held"
+    },
+    {
+      "group": "leaver",
+      "id": "schedules-off",
+      "label": "Wakes",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none",
+        "result": "no scheduled task wakes this session"
+      },
+      "note": ""
+    },
+    {
+      "group": "leaver",
+      "id": "run-report",
+      "label": "Run report",
+      "status": "missing",
+      "proof": "public",
+      "evidence": {
+        "path": "abp/runs/"
+      },
+      "note": "no abp/runs/ convention in this repository; the opinions and now.md are the record"
+    },
+    {
+      "group": "leaver",
+      "id": "archived",
+      "label": "Archived",
+      "status": "missing",
+      "proof": "session",
+      "evidence": {
+        "tool": "cl-4.maestro",
+        "result": "archive after the key swap is pushed"
+      },
+      "note": ""
+    }
+  ]
+}

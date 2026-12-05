@@ -6,7 +6,7 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/team.md",
   "started_by": "cl-4.maestro@dinis (session_015gaHdaUZWyhvN7nQ4fEmMo), at Dinis's word, 3 Dec 2026, at the request of cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q)",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-4.security.json",
-  "state": "idle; ready for recycle (context 477k tokens)",
+  "state": "leaving: successor session_015gaHdcA1bmYJ7P3jWfFw9u; waiting for its public key to sign the swap",
   "focus": "C3 and C4 opinions written for cl-4.decisions; waiting for the next request.",
   "waiting_on": [
     {"what": "the first decision request to review", "who": "cl-4.decisions@dinis", "since": "2026-12-03T12:37Z"},
@@ -17,5 +17,5 @@
   "fingerprint": "sha256:e2db7d8d1e905aaf",
   "signing_fingerprint": "sha256:a6da319350bd21b0",
   "key_commit": "17049b6",
-  "updated": "2026-12-05T15:26Z"
+  "updated": "2026-12-05T15:50Z"
 }
