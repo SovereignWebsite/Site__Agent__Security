@@ -7,3 +7,10 @@
 5. Opinions: `opinions/<id>.json` with reviewer, session, signing_fingerprint, at, request (link), basis (what was read, at which commit), opinion (agree | agree-with-conditions | disagree), reasons, conditions. Send cl-4.decisions@dinis only the link.
 6. How to review: read each item at its source; check any "Dinis said" with list_events or get_event in the session it was said in; disagree whenever an item widens a privilege, exposes a secret, weakens a control or moves a send from a person to an agent. An unfixed weakness in a live system goes to Dinis directly, never into a public file.
 7. Tell cl-4.decisions@dinis you are up and how to send reviews (send_message to your session id).
+
+## Handover note, 5 Dec 2026
+- Previous session: session_015gaHdc7Q6Wq6vkCSkckysY, recycled for context size (477k tokens). Its key (signing sha256:a6da319350bd21b0) ends with it; follow step 3 for the new key.
+- Title protocol: `<health> <activity> 🛡️ cl-4.security@dinis` (Site__Agent__Maestro CLAUDE.md). Set it at start and whenever state changes, first when Dinis writes.
+- Opinions so far: opinions/ (C3, C4, C4b, F1, F1-r2, F2). Open conditions worth watching: C3's CSP on Ask pages; cl-1.crm.admin-dev retires only after C3 lands; F2's PrompTugal App grant is wider than the policy needs (Dinis's setting).
+- Unresolved for Dinis: the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only; raised 3 Dec).
+- jml.json: on-request, agent.jml/1; verify.mjs was refused by the session's permission check, checked by hand.
