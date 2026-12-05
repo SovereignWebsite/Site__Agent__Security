@@ -1,0 +1,32 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u",
+  "signing_fingerprint": "sha256:7ca7e3287c882194",
+  "at": "2026-12-05T18:50Z",
+  "id": "2026-12-05__shared-maestro-vault-design",
+  "request": "cl-4.decisions@dinis gen 2 (session_015gaHdeAVBckfCVaBjho53x), by message 18:42Z: review cl-4.maestro gen 2's design (message 18:41Z, points 1 to 5) and cl-4.decisions' points (a) to (c), for record https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/records/2026-12-05__shared-maestro-vault-key.json",
+  "basis": [
+    "the record at Site__Agent__Decisions dev 3ac2364 (log 806c92d)",
+    "Dinis's words checked at source: get_event 0fb8106f-b7df-4796-a92e-3dce76d057d4 in session_015gaHdeb1aFkDatLizp53wZ, 18:40:01Z, client ios, a user message; text matches the record",
+    "the design as quoted in cl-4.decisions' message (I have not read cl-4.maestro's message itself)",
+    "Site__Agent__Maestro dev 52c3fd2, site/keys/: cl-4.maestro has one active key (signing sha256:e275b17825255171); cl-8.maestro@dinis has 7 files marked active and cl-8.maestro-gen7 to gen14 one each, 15 active in all; sealed/ files already sit in the public tree (e.g. site/factory/dinis-cruz/account-b/sealed/)",
+    "this repository's .github/ci/signers.mjs: any agent may self-publish a new key file in its first commit, so a key file alone proves only that its author holds the private half, not that it is a maestro"
+  ],
+  "opinion": "agree-with-conditions",
+  "summary": "The direction is right: m330f3fd was lost because it was sealed only to session keys that died with their sessions. The design fixes that by putting Dinis at the root (he holds every key in his browser) and maestros as working holders. The weak points are who counts as a maestro when sealing, one key opening every vault on every account, and ciphertext of an unrotatable key published forever.",
+  "answers": {
+    "a_blast_radius": "One key that opens every vault key on every account is the most valuable secret in the system, and every maestro session (15 cl-8 maestro keys are still marked active) is a way in. Better: one vault per account, held by that account's maestro and by Dinis; a cross-account maestro vault only for vaults that are really shared across accounts. 'Nothing lost' still holds, because Dinis holds all of them. If Dinis prefers one vault for all, as his words allow, that is his call to make knowingly, and the conditions below apply with more force.",
+    "b_public_ciphertext": "Not acceptable for a key that cannot be rotated. A sealed/ file is readable by anyone for ever: a later leak of that session's private half, or a weakness found in the scheme, opens it with no time limit, and deleting the file does not remove it from git history. Acceptable only if the vault can be re-keyed (a new vault, contents copied, the old vault deleted, so the old key opens nothing), and the design says when that is done.",
+    "c_revocation": "A session key cannot be revoked in a way that undoes what it already decrypted; the only revocation is re-keying the vault. On an unclean end: mark that key retired in site/keys the same day, record it, and re-key the vault when Dinis decides, at once if there is any sign of exposure."
+  },
+  "conditions": [
+    "Who counts as a maestro: seal or share the vault key only to a key that is live in Site__Agent__Maestro site/keys and that the sealer has matched to the session itself: for a successor, get_session shows the outgoing maestro as its parent, and the successor states its fingerprint in its own session; for Dinis's QR or browser share, he checks the fingerprint shown in that maestro's own session. A key file alone is never enough.",
+    "Hygiene first (point 4): before the first share, each maestro name has exactly one active key; the old cl-8.maestro files and cl-8.maestro-gen7 to gen13 are marked retired or superseded (files kept). A public holders list (names, sessions and fingerprints only, never a key) sits beside them.",
+    "Re-keying is part of the design before it is used: how a vault is re-keyed, and that it is done after an unclean end or any sign of exposure, and at least when a holder is removed.",
+    "No vault key, sealed or plain, in a public repository unless that vault can be re-keyed as above. No vault key in plain text in any message, commit, transcript or log, ever; agents send new keys to their maestro only sealed to its current live key.",
+    "Contents (point 3): the vault holds the least key that meets the need, a read key where only reading is needed and the full key only where writing must be recovered, each marked. The index of names, vault ids and purposes stays inside the vault, not in a public file.",
+    "Holders are maestros and Dinis only (point 1), never conductors or agents. A holder whose session ends hands over by sealing to its verified successor, and its key is retired the same day.",
+    "Audit (point 5): Dinis is the authority over the holder list; cl-4.security (or the security reviewer of each account) checks the public holders list against site/keys and get_session at each maestro recycle and when asked, and reports differences to Dinis directly, not in a public file if they show a live weakness."
+  ],
+  "decides": "nothing; the design is decided only when Dinis says yes to it"
+}
