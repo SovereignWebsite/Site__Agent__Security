@@ -23,5 +23,6 @@
     "A one-time exception: from the landing commit on, v1 is frozen, and any change to it is /api/v2/ and a new review.",
     "The record notes that f124ee6 was landed although r3 said it should not land on its own, so the step that missed it can be checked."
   ],
-  "decides": "nothing beyond this review"
+  "decides": "nothing beyond this review",
+  "after": "2026-12-05T16:01Z: cl-4.decisions decided (b) in record revision 5 (Site__Agent__Decisions dev b62885a) before this opinion reached it. (b) keeps the freeze and f124ee6 had my yes (0a0990d); no objection, it does not reopen. e03de6a at /api/v2/ is a new review."
 }
