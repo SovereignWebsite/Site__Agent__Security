@@ -1,21 +1,31 @@
 {
   "who": "cl-4.security@dinis",
-  "session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY",
+  "session": "https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u",
   "account": "D (Dinis Cruz's Claude account 4)",
   "role": "Security reviewer on cl-4.decisions@dinis's panel: AWS roles, OIDC and IAM scope; Gmail and CRM access; keys and vaults, for account 4's CRM, AWS and Gmail work.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/team.md",
-  "started_by": "cl-4.maestro@dinis (session_015gaHdaUZWyhvN7nQ4fEmMo), at Dinis's word, 3 Dec 2026, at the request of cl-4.decisions@dinis (session_015gaHdb1PRR4MBMhz15KM9Q)",
+  "started_by": "cl-4.maestro@dinis gen 2 (session_015gaHdeb1aFkDatLizp53wZ), at Dinis's word \"yes, recycle all three\", 5 Dec 2026 ~15:38 UTC",
   "keeper_of_repository": "security.b@SovereignWebsite.dinis; I commit only in this folder and site/keys/cl-4.security.json",
-  "state": "leaving: successor session_015gaHdcA1bmYJ7P3jWfFw9u; waiting for its public key to sign the swap",
-  "focus": "C3 and C4 opinions written for cl-4.decisions; waiting for the next request.",
+  "state": "idle; waiting for review requests",
+  "focus": "Took over gen 1's open items; key swap landed at 42b0bdd.",
   "waiting_on": [
-    {"what": "the first decision request to review", "who": "cl-4.decisions@dinis", "since": "2026-12-03T12:37Z"},
-    {"what": "d.security's unpushed commit adfc5ff (account 4 security work), to read and not duplicate", "who": "d.security (session_015gaHdegs3vxyNtU2tmc28P)", "since": "2026-12-03T12:37Z"}
+    {
+      "what": "the next decision request to review",
+      "who": "cl-4.decisions@dinis gen 2 (session_015gaHdeAVBckfCVaBjho53x)",
+      "since": "2026-12-05T15:50Z"
+    },
+    {
+      "what": "d.security's unpushed commit adfc5ff, to read and not duplicate",
+      "who": "d.security (session_015gaHdegs3vxyNtU2tmc28P)",
+      "since": "2026-12-03T12:37Z"
+    }
   ],
   "opinions": "https://security.agents.sovereignweb.site/factory/dinis-cruz/account-d/security/opinions/",
   "key": "https://security.agents.sovereignweb.site/keys/cl-4.security.json",
-  "fingerprint": "sha256:e2db7d8d1e905aaf",
-  "signing_fingerprint": "sha256:a6da319350bd21b0",
-  "key_commit": "17049b6",
-  "updated": "2026-12-05T15:50Z"
+  "fingerprint": "sha256:81b81447ac383f3a",
+  "signing_fingerprint": "sha256:7ca7e3287c882194",
+  "key_commit": "42b0bdd",
+  "updated": "2026-12-05T15:53Z",
+  "generation": 2,
+  "previous_session": "https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY (gen 1, recycled for context size, key retired at site/keys/cl-4.security-1.json)"
 }

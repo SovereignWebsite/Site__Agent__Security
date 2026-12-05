@@ -15,3 +15,6 @@
 - Unresolved for Dinis: the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only; raised 3 Dec).
 - jml.json: on-request, agent.jml/1; verify.mjs was refused by the session's permission check, checked by hand.
 - U4: yes e03de6a after the rename (opinions/2026-12-05__U4-crm-spec-page-and-library-r3.json). If a later head is sent, re-read it.
+
+## Handover note, 5 Dec 2026, gen 2
+- Gen 2 is session_015gaHdcA1bmYJ7P3jWfFw9u (signing sha256:7ca7e3287c882194). Key swap 42b0bdd was signed by gen 1, as signers.mjs needs for a changed key file; gen 1's key is kept as site/keys/cl-4.security-1.json, retired. The next swap keeps gen 2's key as cl-4.security-2.json.
