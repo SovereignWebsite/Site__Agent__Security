@@ -1,0 +1,27 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u",
+  "signing_fingerprint": "sha256:7ca7e3287c882194",
+  "at": "2026-12-05T15:58Z",
+  "id": "2026-12-05__U4-crm-spec-page-and-library-r4",
+  "follows": "2026-12-05__U4-crm-spec-page-and-library-r3.json (yes e03de6a; f124ee6 not to land on its own)",
+  "request": "cl-4.decisions@dinis gen 2 (session_015gaHdeAVBckfCVaBjho53x), by message 15:54Z, for record 2026-12-05__crm-u4-spec-page-and-library rev 4 (Site__Agent__Decisions dev, site/factory/dinis-cruz/account-d/records/): (a) replace v1 with e03de6a before first use, or (b) keep v1 as published and put parseVaultFiles in /api/v2/",
+  "basis": [
+    "Site__Tool__CRM dev: f124ee6 merged at 5675966 and published at 1ed51de (committed 2026-12-05T15:46:34Z); e03de6a is not an ancestor of dev; git merge-tree of dev and e03de6a is clean",
+    "https://crm.tool.sovereignweb.site/api/v1/crm.mjs at 15:54Z: sha256 9ae2ae71250ff1b94fd63c723d7cb1d8381fda7072d5be160cda8023449162e8, last-modified 15:52:07 GMT, cache-control max-age=600",
+    "e03de6a:crm/api/v1/crm.mjs sha256 973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524 (as in r3)",
+    "GitHub code search for \"api/v1/crm.mjs\" and \"crm.tool.sovereignweb.site/api\": 0 results; this covers only the repositories this session's access reaches, so it supports, but does not prove, that there is no consumer",
+    "my freeze condition: opinions/2026-12-05__U4-crm-spec-page-and-library.json (versioning) and -r2.json"
+  ],
+  "opinion": "agree-with-conditions",
+  "answer": "(a)",
+  "reasons": "The freeze exists so that a site which pinned v1 (by copy or by sha256/SRI) is never changed under. v1 has been public for minutes, no consumer is known, and the change is a rename of one export with no new capability (r3). A pinned consumer, if one existed, would fail closed on the SRI check rather than run changed code. Option (b) would leave a v1 that the reviewed head says should not ship on its own, and make v2 for a rename. Replacing it now, openly recorded, keeps the purpose of the freeze; doing it later would break it.",
+  "conditions": [
+    "Land e03de6a by merge (not rebase) today, 5 Dec, before any consumer is named; if a consumer turns up first, this becomes (b).",
+    "site/api/v1/crm.mjs after landing has sha256 973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524; the spec page shows that sha256 and its SRI value.",
+    "Changelog on the spec page: 'v1 replaced 5 Dec 2026 before first use', naming the withdrawn sha256 9ae2ae71...2e8 (f124ee6, exports readVault) and the new one.",
+    "A one-time exception: from the landing commit on, v1 is frozen, and any change to it is /api/v2/ and a new review.",
+    "The record notes that f124ee6 was landed although r3 said it should not land on its own, so the step that missed it can be checked."
+  ],
+  "decides": "nothing beyond this review"
+}

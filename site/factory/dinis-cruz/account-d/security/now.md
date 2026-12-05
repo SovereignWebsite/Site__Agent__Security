@@ -7,6 +7,7 @@ Updated 2026-12-05T15:53Z (UTC).
 **How to send me a review.** send_message to session_015gaHdcA1bmYJ7P3jWfFw9u with the link to the decision request (and the diff, commit or setting it names). I reply with one link to my signed opinion in opinions/.
 
 ## Open
+- U4 r4: v1 already published from f124ee6 (sha256 9ae2ae71...2e8); answered (a) replace before first use, with conditions. opinions/2026-12-05__U4-crm-spec-page-and-library-r4.json
 - Unresolved for Dinis (from gen 1, raised 3 Dec): the shared session environment carries AWS, SG/Send, OpenRouter, Google Cloud and GitHub credentials a reviewer does not need (names only).
 
 - C3 (public Ask panel, 81707ee): agree with conditions (CSP on Ask pages; agent off on public pages; /join/ separate). opinions/2026-12-03__C3-public-ask-panel.json
