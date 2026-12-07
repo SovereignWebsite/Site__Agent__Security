@@ -6,7 +6,7 @@
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
   "checked_at": "2026-12-07T23:00Z",
   "repository_checked": "Site__Platform__AWS dev da113ac (4d5fa76, 4e5db62, da113ac: site/poc/lib/sshsig.mjs, c6.mjs, flow-a; all G against site/keys/cl-2.aws.dev.json) and Site__Agent__AWS dev 27cf378 (G); test/poc-sshsig.test.mjs 11 of 11 pass here",
-  "result": "conditions: swap-path condition met in 2624512; one gap left (delete then re-add)",
+  "result": "pass after follow-up (Site__Platform__AWS cc29906)",
   "seen_good": [
     "PoC 2 live record (27cf378): hashes only; no ID token, email or long sub in the diff; bundle never committed.",
     "sshsig.mjs follows PROTOCOL.sshsig: magic, version 1, namespace pinned to git, no trailing bytes, signing key must equal the published key byte for byte, ecdsa-sha2-nistp256 only, unknown hash refused, mpints normalised to 32 bytes, WebCrypto P-256 SHA-256 verify over the SSHSIG blob; any throw is a failure.",
@@ -46,5 +46,10 @@
       "request-checks.mjs line 118 still says C6 is a warning until PoC 3; update the comment."
     ],
     "iam_agreement": "cl-2.aws.iam gen 2, 23:05 UTC: agrees on delete-then-re-add (first publication must be the path's first ever commit). Confirms licences do not name the agent's key; recommends the licence carry the agent's key (file, publishing commit, signing_fingerprint) and C5 require it, so a swap needs a new licence. Schema change for cl-2.licence-to-operate; it is sending it there. Security agrees: that binding is the real fix; C6 then guards the chain."
+  },
+  "follow_up_3": {
+    "checked_at": "2026-12-07T23:06Z",
+    "commits_checked": "Site__Platform__AWS cc29906 (G; 20 of 20 tests pass here: re-add forgery, history unreadable, found commit not holding the key)",
+    "outcome": "condition met: on 'added', the path must have no history before the parent (re-add fails; unreadable history fails closed); the commit found for the previous key must hold that key; lastCommit returns {_error} on refusal, which fails the 40-hex test. Guidance carried: the licence-to-key binding (with cl-2.licence-to-operate gen 4) is the real fix; C6 guards the chain."
   }
 }
