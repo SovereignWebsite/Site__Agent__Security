@@ -28,5 +28,19 @@
   ],
   "cost": {
     "reviewer_tokens": "about 10k (own estimate)"
+  },
+  "recheck": {
+    "checked_at": "2026-12-07T15:10Z",
+    "commit_checked": "Site__Agent__AWS 85e1a71 (signed by the agent's key, verified); 38 of 38 tests pass",
+    "added_by_iam_review": [
+      "Licence and key fetched only from raw.githubusercontent.com in allowed repositories at a full 40-hex commit, path pattern without % and no '..' segment; ledger only from a fixed URL. Good: closes the fetch-from-anywhere gap.",
+      "role_session_name must equal the agent name before the @: closes my email guidance."
+    ],
+    "conditions_still_open": [
+      "F: escaped digits still pass (re-run of the probe at 85e1a71).",
+      "C7: allowlist lookup still reads inherited keys (constructor, __proto__, toString throw).",
+      "C5: key.session still not compared with req.session."
+    ],
+    "result": "conditions (unchanged); same word: go ahead with the next PoC that does not touch AWS"
   }
 }
