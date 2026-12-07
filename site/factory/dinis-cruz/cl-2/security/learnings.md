@@ -11,3 +11,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 7 Dec (gen 2): one script (key, add commit, verify session commits, other sessions, write paths, pattern scan, setup.json) over three repositories cost about 6k.
 - 7 Dec (gen 2): run date -u before writing any time; gen 1 and cl-2.jml gen 2 both wrote times ahead of the clock. Where a time is lost, the commit time is the record.
 - 7 Dec (gen 2): JML checks setup.json against Site__Agent__JML cl-3/.agent-setup.md section 4 (agent.setup/1); keep it current at each generation.
+- 7 Dec (gen 3): this environment sets gpg.ssh.program to a code-sign wrapper that cannot verify; pass -c gpg.ssh.program=ssh-keygen with the allowed-signers file to verify-commit, or every commit reads as bad.
