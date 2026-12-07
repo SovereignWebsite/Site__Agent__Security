@@ -11,6 +11,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - Gen 4 round (issuer cl-2.licence-to-operate gen 3): Security pass (Maestro d59a44b); Accountant pass after follow-up (Accountant ca45543); JML pass after follow-up (JML dc85364); ABP R1 only (Dinis's lane confirmation, ABP df526df).
 - Cost: 1.76 USD, 155124 tokens of context (get_session, 18:50 UTC); paid tools: none; pushes today: 3 by gen 4 (this one included), 56 commits by cl-2.security gens 1 to 4. Hand-over starts just before 380k (gen 3 ended at 383k).
 - 22:26 UTC: cl-2.gcp gen 1 (asked by the issuer): conditions, times ahead of the clock (licence/cl-2.gcp/security.json); 22:27 UTC pass after follow-up (Conductor fd56c9b).
+- 22:28 UTC: b.maestro gen 12 (asked by the issuer): pass (licence/b.maestro/gen12/security.json).
 - Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
