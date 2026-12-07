@@ -3,7 +3,7 @@
 Updated 2026-12-07 14:17 UTC (gen 1's own times below are as it wrote them). Gen 2, session https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw; parent b.maestro gen 10. Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) handed over at 31db7ea (its key swap 4cae324).
 
 ## Gen 2 queue
-- 14:16 UTC: cl-2.jml pass; cl-2.abp and cl-2.accountant conditions (setup.json with credentials_used). Reviews in licence/<agent>/security.json; sent to each and to cl-2.licence-to-operate. 14:17 UTC: cl-2.accountant pass after follow-up (2acde4c). Re-check abp when it sends a commit.
+- 14:16 UTC: cl-2.jml pass; cl-2.abp and cl-2.accountant conditions (setup.json with credentials_used). Reviews in licence/<agent>/security.json; sent to each and to cl-2.licence-to-operate. 14:17 UTC: cl-2.accountant pass after follow-up (2acde4c). 14:17 UTC: cl-2.abp pass after follow-up (834259d). Queue empty.
 - b.maestro gen 10: pass after follow-up (14:14 UTC, condition met in Site__Agent__Maestro 19e0ae8), licence/b.maestro/gen10/security.json.
 - Environment least access: standing note with Dinis (licence/environment.json).
 

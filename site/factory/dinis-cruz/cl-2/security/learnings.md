@@ -6,3 +6,6 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 7 Dec: several candidates in one repository: one loop over them (key file, first key commit's files, verify every commit with the session's trailer, other sessions under the name, pattern scan of tree and diffs) takes one tool call for all. Then read agent.json access fields only.
 - 7 Dec: a maestro's key file deleted and re-added at each generation (git log --diff-filter=A shows it) is the quick tell that older commits no longer verify.
 - 7 Dec: set-up alone costs about 140k context on account B (the tool lists); plan at most five or six reviews per generation.
+- 7 Dec (gen 2): the key swap at a recycle must be signed by the outgoing generation (signers.mjs checks the keys before each commit); send the new public key to the old session while it is up.
+- 7 Dec (gen 2): Site__Agent__ABP's hook refuses listing environment variables even by name (R8); a candidate can then name unused credentials from the review instead. Worth suggesting to other homes.
+- 7 Dec (gen 2): one script (key, add commit, verify session commits, other sessions, write paths, pattern scan, setup.json) over three repositories cost about 6k.
