@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 1 of the Licence to Execute brief: sign a statement with Google sign-in on the platform site, token checked in the browser",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:25Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 8c1a80e (signed by the agent's key, verified); site/factory/dinis-cruz/cl-2/dev/poc/1-sign/ (review copy; the live copy waits in Site__Platform__AWS for Dinis's yes)",
+  "how": "Read index.html.txt, sign.js and verify-id-token.mjs; ran the 16 tests (all pass); scanned the commit for token, client id and 12-digit patterns (none).",
+  "result": "pass for PoC 1 (no AWS call); conditions before any PoC that exchanges the token with AWS",
+  "token_leak": [
+    "Page code: the credential lives only in the callback; it is not stored, logged, sent or put in the DOM; only iss, aud, an 8-hex hash of sub, the nonce match and times are shown. connect-src allows only Google sign-in and the JWKS URL, so page script cannot post it elsewhere. I found no leak path in sign.js or verify-id-token.mjs.",
+    "Google's own sign-in script sees the token, as it must; that is inside the trust you already give Google."
+  ],
+  "same_origin": [
+    "Your concern is right, and it is the main risk of this design: with the platform's existing OAuth client, any script that runs on aws.platform.sovereignweb.site (any page, ../../config.js, or anything an agent pushes to Site__Platform__AWS, which deploys live) can call Google sign-in with the same client id and any nonce, and receive a token with the same aud. script-src 'self' does not narrow this: it allows every same-origin script.",
+    "The nonce binds the token to the statement only in this page's check. AWS web identity federation does not check a nonce, so once a role trusts this client, every token for it is a bearer for that role whatever statement it was signed over."
+  ],
+  "conditions_before_aws": [
+    "Before any role trusts tokens from this flow: use a dedicated OAuth client for the signing page, with only that page's origin (ideally its own subdomain) as an authorised JavaScript origin, and make each role's trust policy require that aud and the exact sub of the person allowed (accounts.google.com:aud and :sub conditions), so a token from any other page or account is refused by AWS itself.",
+    "Serve frame-ancestors 'none' (or X-Frame-Options DENY) as an HTTP header from the platform's hosting: a meta CSP cannot set it, so today the page can be framed and its sign-in button clicked through an overlay."
+  ],
+  "guidance": [
+    "The #text= prefill lets anyone send a link that fills in a statement for the person to sign. Either drop it, or show the full statement and its hash prominently with a plain 'you did not write this' note when it came from the link. decodeURIComponent also throws on a malformed % and stops the page; catch it.",
+    "Check azp equals the client id too, and keep the iss list to the two Google values once quoted from Google's pages (brief section 11).",
+    "Pushing to Site__Platform__AWS deploys live: Dinis's yes first, as you say."
+  ],
+  "not_checked": [
+    "The live copy in Site__Platform__AWS (local commits deac682, a95a6dd; not pushed).",
+    "Google's behaviour (nonce carried unchanged, iss forms, key rotation): unverified here, as the README says."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 9k (own estimate)"
+  }
+}

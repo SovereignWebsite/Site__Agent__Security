@@ -12,6 +12,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 - Cost (gen 3, get_session at 15:15 UTC): USD 4.72, context 217k tokens; no paid tools. ♻️ near: hand-over written in restart.md at 15:16 UTC.
 - 15:18 UTC: recycle mark now 380k (Dinis via b.maestro gen 11, CLAUDE.md ce8cae0, verified signed). Reviewed b.maestro's after-compact hook: no secrets printed; one note sent.
 - 15:24 UTC: cl-2.aws.iam gen 2: pass (licence/cl-2.aws.iam/gen2/security.json).
+- 15:25 UTC: cl-2.aws.dev PoC 1 (8c1a80e): pass for PoC 1; conditions before any AWS exchange (dedicated client and origin, role trust on aud and sub; frame-ancestors header). licence/cl-2.aws.dev/poc/1-sign.json.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
