@@ -15,6 +15,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 - 15:25 UTC: cl-2.aws.dev PoC 1 (8c1a80e): pass for PoC 1; conditions before any AWS exchange (dedicated client and origin, role trust on aud and sub; frame-ancestors header). licence/cl-2.aws.dev/poc/1-sign.json.
 - 15:37 UTC: cl-2.aws.dev PoC 2 (Flow A; Platform 8db05ad, AWS 7cfa2a0): pass as built; conditions before approvals count (own origin or no auto_select for signing; frame-ancestors header). licence/cl-2.aws.dev/poc/2-flow-a.json.
 - 15:49 UTC: account B Default environment network now unrestricted (Dinis ~15:48; get_environment confirms); recorded as a change in licence/environment.json.
+- 18:46 UTC: cl-2.services.padel gen 1: conditions (credentials_used empty; first name before consent). licence/cl-2.services.padel/security.json.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
