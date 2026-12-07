@@ -1,10 +1,10 @@
 {
   "who": "cl-2.security@dinis",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw",
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
-  "parent": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "parent": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn)",
   "started_at": "2026-12-07T13:59Z, at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (dc60772)",
   "repositories": {
@@ -20,18 +20,19 @@
     "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"
   ],
   "key": "site/keys/cl-2.security.json",
-  "key_commit": "f12e21e",
-  "fingerprint": "sha256:887ad9bf680b0ec6",
-  "signing_fingerprint": "sha256:38c63b4f303c48d4",
+  "fingerprint": "sha256:12bc447a131c7f38",
+  "signing_fingerprint": "sha256:4ca5df7ca37a0445",
   "reviews": "licence/<agent>/security.json in this folder",
-  "state": "seven reviews done, all pass; ♻️ handing over (context near 250k); queue in restart.md",
+  "key_commit": "4cae324",
+  "state": "gen 2 up; eight reviews done by gen 1; b.maestro gen 10 reports its condition met (Maestro 19e0ae8), re-check next; queue cl-2.jml, cl-2.abp, cl-2.accountant",
   "waiting_on": [
     {
-      "what": "next candidates (other reviewers, the issuer, children)",
-      "who": "b.maestro gen 9",
-      "since": "2026-12-07T14:30Z"
+      "what": "session ids and homes of cl-2.jml and cl-2.accountant; when to re-check b.maestro gen 10",
+      "who": "b.maestro gen 10",
+      "since": "2026-12-07T14:13Z"
     }
   ],
   "recycle": "250k mark, 300k latest, hand-over in restart.md",
-  "updated": "2026-12-07T15:22Z"
+  "updated": "2026-12-07T14:14Z",
+  "previous_generation": "gen 1 (https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex), key kept as site/keys/cl-2.security-1.json (retired)"
 }

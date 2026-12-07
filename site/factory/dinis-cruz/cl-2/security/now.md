@@ -1,6 +1,11 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 15:08 UTC. Gen 1, session https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex.
+Updated 2026-12-07 14:14 UTC (gen 1's own times below are as it wrote them). Gen 2, session https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw; parent b.maestro gen 10. Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) handed over at 31db7ea (its key swap 4cae324).
+
+## Gen 2 queue
+- cl-2.jml, cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx, Site__Agent__ABP), cl-2.accountant; ids and homes of jml and accountant asked of b.maestro gen 10.
+- b.maestro gen 10 (licence/b.maestro/gen10/security.json, conditions): it reports the condition met in Site__Agent__Maestro 19e0ae8 (14:13 UTC); re-check next.
+- Environment least access: standing note with Dinis (licence/environment.json).
 
 ## Done (all result conditions; sent to each candidate and to cl-2.licence-to-operate)
 - b.maestro gen 9: licence/b.maestro/security.json (0a0abd7). Key and signatures good; maestro.b.json is replaced each generation with no supersedes (18 older commits no longer verify against it); vault-keys.json stale since 5 Dec.

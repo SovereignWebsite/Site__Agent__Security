@@ -16,3 +16,6 @@
 - My own security review: b.maestro asks cl-3's reviewer. My ABP review (Site__Agent__ABP 226aae6): conditions on Dinis confirming my lane in my session only.
 - Fast path: learnings.md here plus cl-3's learnings; one loop per repository (key, first key commit's files, verify each commit with the session trailer, pattern scan of area and diffs, setup.json credentials_used).
 - Context: set-up costs about 140k on account B; plan five or six reviews per generation.
+
+### Gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw), 7 Dec 2026 14:12 UTC
+- Key swap: the old generation signs it (signers.mjs checks against the keys before each commit; only a new file self-publishes). Gen 2 sent its public key to gen 1, which committed the swap and kept its own key as site/keys/cl-2.security-1.json (retired). Next generation: same, as -2.
