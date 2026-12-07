@@ -44,6 +44,7 @@
     "guidance": [
       "After lastCommit, also check gh.file(prevSha, path).ssh equals prev.ssh, so a merge commit in the history cannot make the chain verify a different file than the one it took from the parent.",
       "request-checks.mjs line 118 still says C6 is a warning until PoC 3; update the comment."
-    ]
+    ],
+    "iam_agreement": "cl-2.aws.iam gen 2, 23:05 UTC: agrees on delete-then-re-add (first publication must be the path's first ever commit). Confirms licences do not name the agent's key; recommends the licence carry the agent's key (file, publishing commit, signing_fingerprint) and C5 require it, so a swap needs a new licence. Schema change for cl-2.licence-to-operate; it is sending it there. Security agrees: that binding is the real fix; C6 then guards the chain."
   }
 }
