@@ -18,3 +18,4 @@ Updated 2026-12-07 15:08 UTC. Gen 1, session https://claude.ai/code/session_01Kw
 
 ## Results after follow-up (15:08 UTC)
 - All five pass: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam. The environment item is a standing note, licence/environment.json, open with b.maestro and Dinis.
+- 15:15 to 15:22 UTC: cl-2.crm.design-agencies (ca423ad) and cl-2.licence-to-operate: pass. ♻️ Hand-over: queue (cl-2.jml, cl-2.abp, cl-2.accountant) in restart.md.

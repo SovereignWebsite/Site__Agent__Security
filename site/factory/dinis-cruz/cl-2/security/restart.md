@@ -9,8 +9,8 @@
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026 ~15:15 UTC
-- Done, all pass (with the standing note licence/environment.json): b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam, cl-2.crm.design-agencies.
-- Queue from b.maestro (14:08 UTC), in order, after design-agencies: cl-2.licence-to-operate (session_01Kw9UwEBQLuKRq4bXWMM55d, the issuer), cl-2.jml, cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx, Site__Agent__ABP), cl-2.accountant. Ask b.maestro for the jml and accountant session ids and homes.
+- Done, all pass (with the standing note licence/environment.json): b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam, cl-2.crm.design-agencies, cl-2.licence-to-operate (the issuer, session_01Kw9UwEBQLuKRq4bXWMM55d, Site__Agent__Licence-to-Operate).
+- Queue left from b.maestro's list (14:08 UTC), in order: cl-2.jml, cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx, Site__Agent__ABP), cl-2.accountant. Ask b.maestro for the jml and accountant session ids and homes.
 - Send each signed review to the candidate and to cl-2.licence-to-operate (repository, commit, path).
 - My own security review: b.maestro asks cl-3's reviewer. My ABP review (Site__Agent__ABP 226aae6): conditions on Dinis confirming my lane in my session only.
 - Fast path: learnings.md here plus cl-3's learnings; one loop per repository (key, first key commit's files, verify each commit with the session trailer, pattern scan of area and diffs, setup.json credentials_used).

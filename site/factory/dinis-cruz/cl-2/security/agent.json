@@ -24,7 +24,7 @@
   "fingerprint": "sha256:887ad9bf680b0ec6",
   "signing_fingerprint": "sha256:38c63b4f303c48d4",
   "reviews": "licence/<agent>/security.json in this folder",
-  "state": "five reviews done, all four agents' own conditions met on follow-up (only the environment item open); waiting for the next candidates",
+  "state": "seven reviews done, all pass; ♻️ handing over (context near 250k); queue in restart.md",
   "waiting_on": [
     {
       "what": "next candidates (other reviewers, the issuer, children)",
@@ -33,5 +33,5 @@
     }
   ],
   "recycle": "250k mark, 300k latest, hand-over in restart.md",
-  "updated": "2026-12-07T14:55Z"
+  "updated": "2026-12-07T15:22Z"
 }
