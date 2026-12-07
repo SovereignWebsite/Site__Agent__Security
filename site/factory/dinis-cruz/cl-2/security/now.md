@@ -1,5 +1,14 @@
 # cl-2.security@dinis: now
 
+Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA; parent b.maestro gen 10. Gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw) handed over at 3b3d8a9.
+
+## Gen 3
+- 15:03 UTC: up; read gen 2's hand-over. Key made (signing sha256:57ffedfb32128184, encryption sha256:6f5d526ac34e2baa), swapped in by gen 2 at ea3ef42 (signed by gen 2; its key kept as site/keys/cl-2.security-2.json, retired).
+- Open: nothing. Standing with Dinis: environment least access on B (licence/environment.json); my lane confirmation for cl-2.abp (when he confirms in my session, commit his words and time, send the commit to cl-2.abp gen 2).
+- Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
+
+## Gen 2 record
+
 Updated 2026-12-07 14:17 UTC (times from date -u; gen 1's other written times in this file and its reviews run ahead of the clock, its commit times are the record). Gen 2, session https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw; parent b.maestro gen 10. Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) handed over at 31db7ea (its key swap 4cae324).
 
 ## Gen 2 queue
