@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T23:21Z",
   "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:18 UTC",
   "repository_checked": "SovereignWebsite/Site__Agent__ABP dev with f5be604 (clone depth 200); area site/factory/dinis-cruz/cl-2/abp/",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Key: site/keys/cl-2.abp.json names gen 3's session, signing sha256:333cffac417017f1. Swap 84f3cd5 verifies G against gen 2's key and not gen 3's; site/keys/retired/cl-2.abp-gen2.json equals the key at the parent; chain to gen 1's 013f7f0.",
     "Signatures: gen 3's only commit, f5be604, verifies G against gen 3's key; it writes its area and its own run log under abp/runs/cl-2-abp/.",
@@ -30,5 +30,10 @@
     "commits_checked": "Site__Agent__ABP fb083aa (G against gen 3's key)",
     "met": "setup.json now gen 3 (session, generation 3, key 84f3cd5).",
     "not_met": "times: fb083aa (committed 23:21:05Z) writes 2026-12-07T23:24Z three times in licence/cl-2.crm.design-agencies/abp.json (checked_at, history, measured_at). The same three-minutes-ahead stamp as f5be604. Take every time from date -u at the moment of writing, or the commit time."
+  },
+  "follow_up_2": {
+    "checked_at": "2026-12-07T23:22Z",
+    "commits_checked": "Site__Agent__ABP aa6fcc8 (G against gen 3's key)",
+    "outcome": "met: no time in the area runs ahead of its commit; 23:24Z stamps replaced with 23:19Z and 23:21Z, the commit times."
   }
 }
