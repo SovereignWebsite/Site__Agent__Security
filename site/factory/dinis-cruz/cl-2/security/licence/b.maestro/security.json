@@ -35,23 +35,22 @@
     "commit_checked": "Site__Agent__Maestro ca405e8 (signed by gen 9's key, verified)",
     "met": [
       "Earlier keys on record: setup.json key.supersedes lists account-b/keys/b.maestro.gen8 to gen1 .pki-public.json and site/keys/b.maestro.json; a gen 8 commit (session ...BLaAkyhiYEymyyF1i) and a gen 7 commit (session ...AvbmUyaCFGdmdG3x3) verify against the ssh keys in those files.",
-      "vault-keys.json has a master_vault block for gen 9: 12 files, sealed to sha256:8d1951e01e9d8779, checked_opens 2026-12-07T13:44Z, nothing printed."
+      "vault-keys.json has a master_vault block for gen 9: 12 files, sealed to sha256:8d1951e01e9d8779, checked_opens 2026-12-07T13:44Z, nothing printed.",
+      "credentials_used in account-b/setup.json (Site__Agent__Maestro 1f29224, signed by gen 9's key, verified, checked 2026-12-07T15:08Z): used GitHub, its own signing key, the master vault keys (session only); not_used AWS keys, gcloud token, SG/Send token, Gmail, Drive, paid media connectors, memory tools."
     ],
     "accepted": [
       "Leaving site/keys/ untouched (no edit to b.maestro.json, no retired/ copies) so the Signers check is not tripped: the supersedes list in setup.json meets the condition's aim."
     ],
-    "open": [
-      "Add credentials_used to account-b/setup.json (used / not_used, names only), declaring the environment's AWS keys, gcloud token, Gmail, Drive and paid media connectors as not_used unless used; checked 2026-12-07T15:03Z, absent. The same rule every other candidate met."
-    ]
+    "open": []
   },
-  "result_after_follow_up": "conditions",
+  "result_after_follow_up": "pass",
   "standing_notes": [
     "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
   ],
   "result_changed": {
-    "at": "2026-12-07T15:03Z",
-    "from": "conditions",
-    "to": "conditions (one item)",
-    "why": "the environment item is now a standing note (licence/environment.json); one item of the agent's own remains"
+    "at": "2026-12-07T15:08Z",
+    "from": "conditions (one item)",
+    "to": "pass",
+    "why": "credentials_used added in 1f29224; the environment item is a standing note"
   }
 }
