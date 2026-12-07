@@ -82,10 +82,11 @@
     "cost_line": "now.md, section Cost"
   },
   "recycle": {
-    "mark": 250000,
-    "recycle_by": 300000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "restart.md",
-    "successor_started_by": "b.maestro (parent)"
+    "successor_started_by": "b.maestro (parent)",
+    "basis": "Dinis Cruz 7 Dec ~15:16 UTC, in b.maestro gen 11's session; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "credentials_used": {
     "used": [
@@ -102,5 +103,5 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-07T15:16Z"
+  "updated_at": "2026-12-07T15:18Z"
 }
