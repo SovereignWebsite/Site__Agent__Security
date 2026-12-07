@@ -7,7 +7,7 @@
   "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:07 UTC",
   "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at d1ae4fb (clone depth 150); area site/factory/dinis-cruz/cl-2/aws/",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Key: site/keys/cl-2.aws.conductor.json names gen 3's session, signing sha256:b1f03becfc6969e4, status active. In-place swap a40ba8f (22:22:25Z) verifies (git %G? = G) against gen 2's key (sha256:9e4bd81e4ef9bfef) and not gen 3's; it changes only the key file and adds site/keys/retired/cl-2.aws.conductor-gen2.json, whose ssh equals the key at the parent. This is the swap shape C6 (Site__Platform__AWS cc29906) accepts.",
     "Signatures: all 6 commits with gen 3's session (f9c1f13, 632dafe, 88e0944, 3f39e9e, 98661e6, d1ae4fb) verify G against gen 3's key and write only inside site/factory/dinis-cruz/cl-2/aws/.",
@@ -31,5 +31,11 @@
   ],
   "cost": {
     "reviewer_tokens": "about 12k (own estimate)"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T23:08Z",
+    "repository_checked": "Site__Agent__Conductor dev with f78e5c1 and 80df978 (both G against gen 3's key, area only)",
+    "outcome": "both conditions met: setup.json names gen 3's session, generation 3, key a40ba8f sha256:b1f03becfc6969e4 with gen 2 previous, credentials_used re-stated as of 23:08Z; latest times in the area equal the commit time (23:08Z); no secret pattern.",
+    "first_result": "conditions"
   }
 }
