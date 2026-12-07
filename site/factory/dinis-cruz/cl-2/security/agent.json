@@ -1,0 +1,24 @@
+{
+  "who": "cl-2.security@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex",
+  "account": "B (cl-2)",
+  "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
+  "parent": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "started_at": "2026-12-07T13:59Z, at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (dc60772)",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
+    "read": ["SovereignWebsite/Site__Agent__Maestro", "SovereignWebsite/Site__Agent__Licence-to-Operate", "each candidate's repositories, by shallow clone"]
+  },
+  "twins": ["cl-1.security", "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"],
+  "key": "site/keys/cl-2.security.json",
+  "key_commit": "f12e21e",
+  "fingerprint": "sha256:887ad9bf680b0ec6",
+  "signing_fingerprint": "sha256:38c63b4f303c48d4",
+  "reviews": "licence/<agent>/security.json in this folder",
+  "state": "set up; waiting for b.maestro's list of candidates",
+  "waiting_on": [{"what": "the candidate list", "who": "b.maestro gen 9", "since": "2026-12-07T14:05Z"}],
+  "recycle": "250k mark, 300k latest, hand-over in restart.md",
+  "updated": "2026-12-07T14:05Z"
+}
