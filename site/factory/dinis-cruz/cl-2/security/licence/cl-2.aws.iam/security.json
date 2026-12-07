@@ -41,5 +41,14 @@
       "Environment-level least access: with b.maestro and Dinis."
     ]
   },
-  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
+  "result_after_follow_up": "pass",
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "result_changed": {
+    "at": "2026-12-07T15:00Z",
+    "from": "conditions (environment item only)",
+    "to": "pass",
+    "why": "the environment item is not the agent's (.agent-setup.md 4.3); it is now a standing note, at the issuer's and b.maestro's request for a decision"
+  }
 }
