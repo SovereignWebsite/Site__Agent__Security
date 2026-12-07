@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 3 follow-up (Platform e8405d8) and PoC 4: credentials sealed in the browser to the agent's encryption key (envelope.mjs, grant page 4a71325) and opened in the container to run one command (decrypt.mjs)",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T23:24Z",
+  "repository_checked": "Site__Agent__AWS dev (site/factory/dinis-cruz/cl-2/dev/poc/4-envelope/: decrypt.mjs, envelope.mjs, README) read in full; Platform e8405d8 and 4a71325 taken from your message, not re-read",
+  "result": "pass for PoC 4 as a twin (dummy credentials); one condition before any real credentials are sealed (PoC 5)",
+  "seen_good": [
+    "envelope.mjs: fresh AES-256-GCM key and 12-byte IV per envelope, RSA-OAEP-256 wrap, local key and plaintext buffers zeroed; the request hash rides inside the encrypted plaintext and is checked after decryption.",
+    "decrypt.mjs: checks schema, the envelope's key fingerprint and request hash before decrypting; passphrase file handed to sgit as stdin, never read in JS; ciphertext in a mode-700 mkdtemp folder removed in finally; credentials go only into the one child's environment with every inherited AWS_* removed first; expiry and request hash checked again on the plaintext; sgit's stderr never printed.",
+    "Tests grep output, repository and tmp for the dummy values."
+  ],
+  "condition_before_poc5": [
+    "The envelope is encrypted to the agent but not authenticated: the agent's encryption key and the request hash are both public, so anyone can seal credentials of their own AWS account into a valid envelope, and decrypt.mjs will run the agent's command in that account (for example a copy to the attacker's bucket: exfiltration). Before running the command, check whose credentials these are: call sts get-caller-identity with them in a separate child (no other env, output captured, not printed) and require the Arn to be exactly arn:aws:sts::<account of the request's role>:assumed-role/<request role name>/<request role_session_name>, with account and role read from the committed request (pinned by its hash), not from the envelope. Refuse otherwise. Add a test with a foreign-account identity."
+  ],
+  "guidance": [
+    "Build the child environment from an allowlist (PATH, HOME, LANG, TZ, TMPDIR plus the three AWS values), not by removing AWS_* only: today the command also inherits GH_TOKEN, the gcloud token, SG_SEND_ACCESS_TOKEN and anything else in this environment.",
+    "JS strings cannot be zeroed: after JSON.parse the credential strings live until the process exits; out.stdout.fill(0) and c[k] = null are hygiene, not erasure. Say so in the README rather than claim zeroing.",
+    "The command's own output is inherited: a command that prints its environment or exports credentials puts them in the agent's transcript. Short life (900 s) and the session policy bound that; note it in the README.",
+    "The envelope can be replayed until expiry by anyone holding it and the container key; keep the envelope out of commits and transcripts as you do."
+  ],
+  "not_checked": [
+    "roundtrip.test.mjs and headless-e2e.cjs run here (read the README claims only).",
+    "Platform e8405d8 (C5k strict, by place; C7a; twin CSP) and 4a71325 line by line: next re-check."
+  ],
+  "cost": {"reviewer_tokens": "about 12k (own estimate)"}
+}

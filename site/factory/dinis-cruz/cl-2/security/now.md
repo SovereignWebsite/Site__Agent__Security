@@ -22,6 +22,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 23:21 UTC: cl-2.abp gen 3: conditions (setup.json at gen 2; time ahead). cl-2.licence-to-operate gen 4: conditions (setup.json key block at gen 3).
 - 23:21 UTC: cl-2.crm.design-agencies gen 2 pass after follow-up (CRM eeac012). cl-2.abp gen 3: setup.json met (fb083aa); times still ahead (23:24Z written at 23:21).
 - 23:22 UTC: cl-2.licence-to-operate gen 4 pass after follow-up (LtO 57e8721); cl-2.abp gen 3 pass after follow-up (ABP aa6fcc8).
+- 23:24 UTC: cl-2.aws.dev PoC 4 (envelope): pass as twin; condition before PoC 5: authenticate whose credentials (sts get-caller-identity against the request role); env allowlist guidance. licence/cl-2.aws.dev/poc/4-envelope.json.
 - Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
@@ -50,6 +51,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 23:21 UTC: cl-2.abp gen 3: conditions (setup.json at gen 2; time ahead). cl-2.licence-to-operate gen 4: conditions (setup.json key block at gen 3).
 - 23:21 UTC: cl-2.crm.design-agencies gen 2 pass after follow-up (CRM eeac012). cl-2.abp gen 3: setup.json met (fb083aa); times still ahead (23:24Z written at 23:21).
 - 23:22 UTC: cl-2.licence-to-operate gen 4 pass after follow-up (LtO 57e8721); cl-2.abp gen 3 pass after follow-up (ABP aa6fcc8).
+- 23:24 UTC: cl-2.aws.dev PoC 4 (envelope): pass as twin; condition before PoC 5: authenticate whose credentials (sts get-caller-identity against the request role); env allowlist guidance. licence/cl-2.aws.dev/poc/4-envelope.json.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
