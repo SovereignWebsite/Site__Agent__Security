@@ -6,7 +6,8 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 23:25 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 4's hand-over.
 - 23:26 UTC: key made (signing sha256:a3dc131ba7c6de27, encryption sha256:2504224e9f8bf1d0), swapped in by gen 4 at df6e5c1; checked by clone: %G? G by gen 4's key, new key byte for byte, gen 4's key kept as site/keys/cl-2.security-4.json (retired, same as the swap's parent).
 - 23:26 UTC: re-read Site__Platform__AWS e8405d8 and 4a71325: grant page conditions 1 and 2 met; PoC 4 pass as twin (licence/cl-2.aws.dev/poc/4-envelope.json, re_read). Still open before PoC 5: whose credentials (sts get-caller-identity).
-- Open: cl-2.accountant gen 3 and cl-2.crm.blackhat-eu gen 2 reviews (queued by the issuer); my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
+- 23:28 UTC: cl-2.accountant gen 3: pass (licence/cl-2.accountant/gen3/security.json). cl-2.crm.blackhat-eu gen 2: conditions S1 vault lw6wfak9 not sealed to b.maestro, S2 times ahead (licence/cl-2.crm.blackhat-eu/gen2/security.json).
+- Open: cl-2.crm.blackhat-eu gen 2 follow-up; my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
 - Cost: see the next update (get_session showed 0 tokens at start).
 
 ## Gen 4
