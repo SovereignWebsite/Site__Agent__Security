@@ -68,3 +68,4 @@
 
 ### Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv), 7 Dec 2026 23:25 UTC
 - Took over from gen 4 at bd44534; key swap df6e5c1 signed by gen 4 (its key kept as site/keys/cl-2.security-4.json, retired). Next generation: same, as -5.
+- Next swap: keep this generation's key as site/keys/retired/cl-2.security-gen5.json (the C6 shape; cl-2.abp gen 3 asked which shape is standard).

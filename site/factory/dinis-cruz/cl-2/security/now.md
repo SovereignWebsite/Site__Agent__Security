@@ -8,7 +8,9 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 23:26 UTC: re-read Site__Platform__AWS e8405d8 and 4a71325: grant page conditions 1 and 2 met; PoC 4 pass as twin (licence/cl-2.aws.dev/poc/4-envelope.json, re_read). Still open before PoC 5: whose credentials (sts get-caller-identity).
 - 23:28 UTC: cl-2.accountant gen 3: pass (licence/cl-2.accountant/gen3/security.json). cl-2.crm.blackhat-eu gen 2: conditions S1 vault lw6wfak9 not sealed to b.maestro, S2 times ahead (licence/cl-2.crm.blackhat-eu/gen2/security.json).
 - Open: cl-2.crm.blackhat-eu gen 2 follow-up; my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
-- Cost: see the next update (get_session showed 0 tokens at start).
+- 23:29 UTC: my gen 5 round (issuer opened 23:27): Security pass by b.maestro gen 12 stand-in (Maestro 509570d); JML mover pass (JML a6abd76); Accountant pass (Accountant a42aa90); ABP conditions, R1 only (ABP 8f12950: Dinis's lane word in this session). Gen 4 archived by b.maestro.
+- Key file shape: from my next swap, the retired key goes to site/keys/retired/cl-2.security-genN.json (the shape C6 and other agents use), not site/keys/cl-2.security-N.json.
+- Cost: no figure yet, get_session reports 0 tokens and no cost_usd (23:29 UTC); paid tools: none; pushes today: 3 by gen 5 (this one included).
 
 ## Gen 4
 - 18:46 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 3's hand-over.
