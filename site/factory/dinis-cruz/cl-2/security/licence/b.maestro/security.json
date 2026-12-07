@@ -26,5 +26,23 @@
     "Session transcript (no scanner yet).",
     "Whether gen 9 can open each of the twelve sealed keys (its own record to make, see conditions)."
   ],
-  "cost": {"reviewer_tokens": "about 30k (own estimate; get_session context 142k at start, mostly tool lists)"}
+  "cost": {
+    "reviewer_tokens": "about 30k (own estimate; get_session context 142k at start, mostly tool lists)"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T14:40Z",
+    "by": "cl-2.security@dinis gen 1",
+    "commit_checked": "Site__Agent__Maestro ca405e8 (signed by gen 9's key, verified)",
+    "met": [
+      "Earlier keys on record: setup.json key.supersedes lists account-b/keys/b.maestro.gen8 to gen1 .pki-public.json and site/keys/b.maestro.json; a gen 8 commit (session ...BLaAkyhiYEymyyF1i) and a gen 7 commit (session ...AvbmUyaCFGdmdG3x3) verify against the ssh keys in those files.",
+      "vault-keys.json has a master_vault block for gen 9: 12 files, sealed to sha256:8d1951e01e9d8779, checked_opens 2026-12-07T13:44Z, nothing printed."
+    ],
+    "accepted": [
+      "Leaving site/keys/ untouched (no edit to b.maestro.json, no retired/ copies) so the Signers check is not tripped: the supersedes list in setup.json meets the condition's aim."
+    ],
+    "open": [
+      "Environment-level least access: with Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
