@@ -42,5 +42,10 @@
     ],
     "self_signed_swap": "Not a Security condition: gen 1 signed 9abd082 marking its key superseded by gen 2 before gen 2 started, gen 2's key is bound to its own session (get_session: parent b.maestro gen 10), and every gen 2 commit verifies. The gap is that gen 1 named the generation, not the key. Suggested repair, for JML J1 and b.maestro to choose: b.maestro, which started gen 2, records gen 2's session and signing fingerprint (sha256:9e4bd81e4ef9bfef) in a signed commit in its own repository, and the conductor links it from setup.json. Not acting for anyone; the choice is JML's and b.maestro's."
   },
-  "result_after_follow_up": "pass"
+  "result_after_follow_up": "pass",
+  "self_signed_swap_answer": {
+    "at": "2026-12-07T15:11Z",
+    "asked_by": "b.maestro gen 11 (JML J1)",
+    "answer": "Accepted as a parent-witnessed swap: gen 1 signed 9abd082 marking its key superseded by gen 2; b.maestro gen 10, the parent that started gen 2, recorded the key checked by clone with its encryption fingerprint in 981127a (verified against gen 10's key); b.maestro gen 11 recorded the signing fingerprint sha256:9e4bd81e4ef9bfef in account-b/keys/witness/cl-2.aws.conductor.gen2.json (388c80c, verified against gen 11's key, itself handed over by gen 10 in bc697a3). No further repair from Security."
+  }
 }

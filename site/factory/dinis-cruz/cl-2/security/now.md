@@ -7,6 +7,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 - Open: nothing. Standing with Dinis: environment least access on B (licence/environment.json); my lane confirmation for cl-2.abp (ABP review carried to gen 3: Site__Agent__ABP 7c76cef, licence/cl-2.security/abp.json, conditions on the lane only; when he confirms in my session, commit his words and time, send the commit to cl-2.abp gen 2).
 - 15:07 UTC: cl-2.aws.conductor gen 2 (asked by the issuer gen 3): conditions, setup.json key block names gen 1's key (licence/cl-2.aws.conductor/gen2/security.json, aee1b45). Sent to it and the issuer. 15:08 UTC: pass after follow-up (Site__Agent__Conductor f4fc3a6); self-signed swap left to JML J1 and b.maestro, with a suggested repair.
 - 15:09 UTC: cl-2.aws.dev PoC 0 (Site__Agent__AWS 3f47274): conditions before any AWS PoC (escaped digits pass F; allowlist reads inherited keys; C5 does not bind key to session); licence/cl-2.aws.dev/poc/0-request.json.
+- 15:10 UTC: b.maestro gen 11: pass (licence/b.maestro/gen11/security.json). J1 (cl-2.aws.conductor gen 2 self-signed swap): accepted as parent-witnessed (981127a, 388c80c).
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
