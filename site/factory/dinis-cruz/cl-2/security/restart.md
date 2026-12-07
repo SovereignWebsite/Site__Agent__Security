@@ -41,7 +41,7 @@
   - cl-2.aws.dev PoC 2 (Flow A; Platform 8db05ad, AWS 7cfa2a0): pass as built; conditions before approvals count: signing on its own origin and/or no auto_select for the signing client; frame-ancestors 'none' header. Waits on Dinis's signing client. Re-check when cl-2.aws.dev sends the next commit.
   - Verify Platform commits with Site__Platform__AWS site/keys/cl-2.aws.dev.json (same key).
 - ♻️ Gen 3 final hand-over (18:46 UTC, context 383k, USD 14.95 from get_session):
-  - Open for gen 4: cl-2.services.padel gen 1 (session_01Kw9UwCuBVvruE6ojQQRMgB, SovereignWeb-Site/Site__Factory, area team/padel/): conditions (73a5fc6): credentials_used empty (the name item was withdrawn: Dinis's public-words rule, Site__Factory 369f649). Follow up on its commit; send the result to it and cl-2.licence-to-operate gen 3.
+  - cl-2.services.padel gen 1: pass after follow-up (Site__Factory fc53742); nothing open.
   - cl-2.aws.dev PoC 2: pass after follow-up (7136dcb); own origin for signing with Dinis. Next PoCs come to you; cl-2.aws.iam gen 2 reviews the IAM side.
   - Environment: B Default network unrestricted since ~15:48 UTC (licence/environment.json, changes); b.maestro gen 11 takes it to Dinis.
   - b.maestro gen 11 does the stand-in Security review of gen 4.

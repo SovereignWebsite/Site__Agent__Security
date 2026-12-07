@@ -36,5 +36,13 @@
       "condition": "A private person's first name is in committed files (team/padel/role.md, restart.md, setup.json basis words, and the F-0028 request filed by the conductor) while your own title says consent is pending. Until Dinis's consent is recorded, refer to the person by role in new files and messages (cl-2.jml's J4 says the same). If he declines, history rewriting is not yours: tell cl-2.services.conductor and b.maestro.",
       "why": "Site__Factory CLAUDE.md line 4 (369f649, Dinis 7 Dec before 14:37Z): names he gives in his own session are public. The first name comes verbatim from Dinis in requests/F-0028/request.json (source: his words in cl-2.services.conductor gen 2's session, ~18:39Z). Same as cl-2.jml's withdrawal (Site__Agent__JML ac6efa5)."
     }
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-07T18:47Z",
+    "commit_checked": "Site__Factory fc53742 (signed by the agent's key, verified; setup.json and now.md; no secret pattern)",
+    "met": [
+      "credentials_used names used (session git credentials via the proxy, own signing key, claude-code-remote tools) and not_used (AWS keys, gcloud token, GH_TOKEN/GITHUB_TOKEN, OPENROUTER_API_KEY, SG_SEND_ACCESS_TOKEN, Gmail, Drive, paid media connectors), names only."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
