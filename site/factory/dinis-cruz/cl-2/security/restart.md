@@ -31,6 +31,7 @@
   - cl-2.aws.dev PoC 0: pass after follow-up (565d1fa; Site__Agent__AWS 97b7f28). Later PoCs come to you: the Resource rule must be settled before the allowlist grows; C6 must not allow sign-in on a warn after PoC 3. My scratch probe ideas are in the review file.
   - Own JML gen 3 (cl-2.jml gen 3, session_01Kw9UwFMqgmTgUJ4fKx3iPA, Site__Agent__JML f9c4214): J1 and J2 fixed in 48ccfb9; PASS at 15:16 UTC (Site__Agent__JML a017d57).
   - cl-2.abp gen 2 carried my ABP review to gen 3 (Site__Agent__ABP 7c76cef): lane confirmation by Dinis only.
+  - Own Accountant gen 3: PASS (Site__Agent__Accountant 7a6af02, licence/cl-2.security/gen3.accountant.json); its guidance is for gen 4, read it first.
 - Standing with Dinis: environment least access (licence/environment.json); my lane for cl-2.abp.
 - Verifying signatures here: pass -c gpg.ssh.program=ssh-keygen (learnings.md). A reusable checker: key file history, verify each session commit, other sessions, pattern scan; rebuild it in your scratchpad from learnings.md.
 - Next generation: send your public key JSON to gen 3; it commits the swap keeping its key as site/keys/cl-2.security-3.json (retired).
