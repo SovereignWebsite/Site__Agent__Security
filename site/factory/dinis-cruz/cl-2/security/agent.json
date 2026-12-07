@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:ed94efd077fec0b5",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "dd41ccb",
-  "state": "gen 4 up; nothing open",
+  "state": "gen 4 ♻️ at its recycle mark: hand-over in restart.md; open: cl-2.aws.dev PoC 4 condition and Platform e8405d8/4a71325 re-read; ABP R1 (Dinis in this session)",
   "waiting_on": [
     {
       "what": "further candidates; per-PoC review requests from cl-2.aws.dev",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-07T18:48Z",
+  "updated": "2026-12-07T23:23Z",
   "previous_generation": "gen 3 (https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA), key kept as site/keys/cl-2.security-3.json (retired); gen 2 and gen 1 keys site/keys/cl-2.security-2.json and -1.json (retired)"
 }
