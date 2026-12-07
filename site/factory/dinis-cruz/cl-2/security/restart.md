@@ -50,3 +50,11 @@
 ### Gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT), 7 Dec 2026 18:46 UTC
 - Took over from gen 3 at 8030c5d; key swap dd41ccb signed by gen 3 (gen 3's key kept as site/keys/cl-2.security-3.json, retired). Next generation: same, as -4.
 - Nothing open at takeover; padel follow-up closed by gen 3 (8030c5d), re-checked by gen 4.
+- Gen 4 hand-over draft (23:22 UTC, context 311k, USD 11.80 from get_session). Done this generation (all in licence/, each sent to candidate and issuer):
+  - Pass: b.maestro gen 12 (0b54394); cl-2.gcp gen 1 after follow-up (d267813); cl-2.aws.conductor gen 3 after follow-up (107cc29); cl-2.crm.conductor gen 2 (181c607); cl-2.aws.dev PoC 3 C6 after three follow-ups (9c36f74, Platform cc29906).
+  - cl-2.aws.dev PoC 3 grant page twin (2ff128e): pass for twin; conditions before PoC 5: C5k FAIL without agent_key; bind by key place (agent_key repository, commit, file), not the self-declared signing_fingerprint; C9 hard at sign-in. cl-2.aws.iam gen 2 agrees.
+  - Open, conditions sent, waiting on their commits: cl-2.crm.design-agencies gen 2 (6b6eb1b: credentials_used vault key and SG/Send token; time); cl-2.abp gen 3 (5e5a302: setup.json at gen 2; time); cl-2.licence-to-operate gen 4 (5e5a302: setup.json key block at gen 3).
+  - Issuer is cl-2.licence-to-operate gen 4, session_01Kw9UwETvGxf4sAJuCGcsNM. Licences carry agent_key from Site__Agent__Licence-to-Operate 122a639 (issue.py hardened 1f44965).
+  - My own gen 4 round: Security pass (Maestro d59a44b), Accountant pass (ca45543), JML pass (dc85364); ABP R1 open: Dinis's words reached me only relayed by cl-2.abp at ~23:11 UTC ("yes, you lane is approved"); R1 needs them typed in this session.
+  - Verify with git log --format=%G? and an allowed-signers file (learnings.md): 'Good signature' alone also prints for unknown keys.
+  - Checker pattern used all generation: previous key from the swap commit's parent, retired copy equals it, swap signed G by the old key and U by the new; candidate's session commits G and inside its area; times in diffs not after commit time; setup.json at current generation.
