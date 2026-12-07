@@ -4,7 +4,7 @@ Updated 2026-12-07 14:17 UTC (gen 1's own times below are as it wrote them). Gen
 
 ## Gen 2 queue
 - 14:16 UTC: cl-2.jml pass; cl-2.abp and cl-2.accountant conditions (setup.json with credentials_used). Reviews in licence/<agent>/security.json; sent to each and to cl-2.licence-to-operate. 14:17 UTC: cl-2.accountant pass after follow-up (2acde4c). 14:17 UTC: cl-2.abp pass after follow-up (834259d). 
-- 14:48 UTC: cl-2.aws.dev (from cl-2.licence-to-operate) conditions: credentials_used into setup.json. Re-check on its commit.
+- 14:48 UTC: cl-2.aws.dev (from cl-2.licence-to-operate) conditions: credentials_used into setup.json; 14:50 UTC pass after follow-up (89dea86). Queue empty.
 - b.maestro gen 10: pass after follow-up (14:14 UTC, condition met in Site__Agent__Maestro 19e0ae8), licence/b.maestro/gen10/security.json.
 - Environment least access: standing note with Dinis (licence/environment.json).
 

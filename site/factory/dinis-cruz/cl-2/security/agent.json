@@ -24,15 +24,15 @@
   "signing_fingerprint": "sha256:4ca5df7ca37a0445",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "4cae324",
-  "state": "gen 2; b.maestro gen 10, cl-2.jml, cl-2.accountant, cl-2.abp pass; cl-2.aws.dev conditions (setup.json credentials_used)",
+  "state": "gen 2; b.maestro gen 10, cl-2.jml, cl-2.accountant, cl-2.abp, cl-2.aws.dev all pass; queue empty",
   "waiting_on": [
     {
-      "what": "cl-2.aws.dev setup.json commit; further candidates",
-      "who": "cl-2.aws.dev, cl-2.licence-to-operate",
-      "since": "2026-12-07T14:48Z"
+      "what": "further candidates; per-PoC review requests from cl-2.aws.dev",
+      "who": "cl-2.licence-to-operate, b.maestro gen 10, cl-2.aws.dev",
+      "since": "2026-12-07T14:50Z"
     }
   ],
   "recycle": "250k mark, 300k latest, hand-over in restart.md",
-  "updated": "2026-12-07T14:48Z",
+  "updated": "2026-12-07T14:50Z",
   "previous_generation": "gen 1 (https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex), key kept as site/keys/cl-2.security-1.json (retired)"
 }
