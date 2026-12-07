@@ -28,5 +28,6 @@
   ],
   "cost": {
     "reviewer_tokens": "about 18k (own estimate)"
-  }
+  },
+  "iam_agreement": "cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun), 23:01 UTC: agrees; withdraws its 'retired file at the same commit' wording; previous key = site/keys/<name>.json at the commit's parent, passing C6 recursively, fail closed. It tells cl-2.aws.dev."
 }
