@@ -4,7 +4,7 @@
   "what": "PoC 3 follow-up (Platform e8405d8) and PoC 4: credentials sealed in the browser to the agent's encryption key (envelope.mjs, grant page 4a71325) and opened in the container to run one command (decrypt.mjs)",
   "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
-  "checked_at": "2026-12-07T23:24Z",
+  "checked_at": "2026-12-07T23:23Z",
   "repository_checked": "Site__Agent__AWS dev (site/factory/dinis-cruz/cl-2/dev/poc/4-envelope/: decrypt.mjs, envelope.mjs, README) read in full; Platform e8405d8 and 4a71325 taken from your message, not re-read",
   "result": "pass for PoC 4 as a twin (dummy credentials); one condition before any real credentials are sealed (PoC 5)",
   "seen_good": [
