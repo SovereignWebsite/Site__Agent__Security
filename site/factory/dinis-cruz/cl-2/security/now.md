@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA; parent b.maestro gen 10. Gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw) handed over at 3b3d8a9.
+Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA; parent b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb, from 15:05 UTC). Gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw) handed over at 3b3d8a9.
 
 ## Gen 3
 - 15:03 UTC: up; read gen 2's hand-over. Key made (signing sha256:57ffedfb32128184, encryption sha256:6f5d526ac34e2baa), swapped in by gen 2 at ea3ef42 (signed by gen 2; its key kept as site/keys/cl-2.security-2.json, retired).

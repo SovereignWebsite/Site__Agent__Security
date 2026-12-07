@@ -4,7 +4,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA",
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
-  "parent": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn)",
+  "parent": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb), from gen 10 at 15:05 UTC",
   "started_at": "2026-12-07T13:59Z, at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 3 with b.maestro gen 10)",
   "repositories": {
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "250k mark, 300k latest, hand-over in restart.md",
-  "updated": "2026-12-07T15:06Z",
+  "updated": "2026-12-07T15:12Z",
   "previous_generation": "gen 2 (https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw), key kept as site/keys/cl-2.security-2.json (retired); gen 1 key site/keys/cl-2.security-1.json (retired)"
 }
