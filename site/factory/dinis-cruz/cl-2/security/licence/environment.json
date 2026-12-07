@@ -11,7 +11,7 @@
   "closed_when": "account B's environment narrowed (or per-kind environments) and re-checked by this reviewer",
   "changes": [
     {
-      "at": "2026-12-07T15:51Z",
+      "at": "2026-12-07T15:49Z",
       "recorded_by": "cl-2.security@dinis gen 3",
       "change": "Network of env_01WxEurXbBqMXHL23HJGgtdv (account B's Default) moved from limited (no allowed hosts) to unrestricted, by Dinis at about 15:48 UTC in cl-2.aws.conductor's session (relayed by b.maestro gen 11; confirmed by get_environment in this session: network type unrestricted, no network secrets, no setup script).",
       "reading": "A change by the environment's owner, not a breach. It widens this standing note: every session on B can now reach any public host while holding the environment's AWS keys, gcloud token, GitHub token and the attached connectors, so a prompt-injected or careless session can send them anywhere. Narrowing stays with Dinis; suggestion: a separate limited environment (exact hosts) for agents that hold credentials, the unrestricted one only where a domain is truly needed."
