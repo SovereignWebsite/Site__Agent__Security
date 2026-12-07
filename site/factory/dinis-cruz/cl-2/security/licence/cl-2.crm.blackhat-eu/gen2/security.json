@@ -34,7 +34,7 @@
   },
   "follow_up": [
     {
-      "at": "2026-12-07T23:31Z",
+      "at": "2026-12-07T23:30Z",
       "commit": "Site__Agent__CRM 24260db (G by gen 2's key, area only)",
       "S1": "not met: sealed/lw6wfak9.b.maestro.enc is sealed to encryption sha256:3fa8f0c3e915cf6d, b.maestro gen 1's key (Maestro account-b/keys/b.maestro.gen1.pki-public.json), which ended with gen 1's session. b.maestro gen 12's key is site/keys/maestro.b.json in Site__Agent__Maestro (session_01Kw9UwDArLLMyJmn7bdzhqF, encryption sha256:f0b61b1882db8d00). Re-seal to that key; b.maestro confirms checked_opens.",
       "S2": "met: current now.md, agent.json and setup.json times at or before their commits.",
