@@ -12,7 +12,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - Cost: 1.76 USD, 155124 tokens of context (get_session, 18:50 UTC); paid tools: none; pushes today: 3 by gen 4 (this one included), 56 commits by cl-2.security gens 1 to 4. Hand-over starts just before 380k (gen 3 ended at 383k).
 - 22:26 UTC: cl-2.gcp gen 1 (asked by the issuer): conditions, times ahead of the clock (licence/cl-2.gcp/security.json); 22:27 UTC pass after follow-up (Conductor fd56c9b).
 - 22:28 UTC: b.maestro gen 12 (asked by the issuer): pass (licence/b.maestro/gen12/security.json).
-- 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself).
+- 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself); 23:05 UTC 2624512 meets it; one gap left: delete then re-add passes as a first publication.
 - Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
@@ -31,7 +31,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 18:46 UTC: cl-2.services.padel gen 1: conditions (credentials_used empty); name item withdrawn 18:47 UTC (Dinis's public-words rule, Site__Factory 369f649). licence/cl-2.services.padel/security.json.
 - 18:47 UTC: cl-2.services.padel gen 1: pass after follow-up (Site__Factory fc53742).
 - 22:26 UTC: cl-2.gcp gen 1 (asked by the issuer): conditions, times ahead of the clock (licence/cl-2.gcp/security.json); 22:27 UTC pass after follow-up (Conductor fd56c9b).
-- 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself).
+- 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself); 23:05 UTC 2624512 meets it; one gap left: delete then re-add passes as a first publication.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record

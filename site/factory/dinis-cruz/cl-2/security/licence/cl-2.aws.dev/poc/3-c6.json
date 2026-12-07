@@ -6,7 +6,7 @@
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
   "checked_at": "2026-12-07T23:00Z",
   "repository_checked": "Site__Platform__AWS dev da113ac (4d5fa76, 4e5db62, da113ac: site/poc/lib/sshsig.mjs, c6.mjs, flow-a; all G against site/keys/cl-2.aws.dev.json) and Site__Agent__AWS dev 27cf378 (G); test/poc-sshsig.test.mjs 11 of 11 pass here",
-  "result": "conditions: ddf5a37 builds the swap path the condition forbids",
+  "result": "conditions: swap-path condition met in 2624512; one gap left (delete then re-add)",
   "seen_good": [
     "PoC 2 live record (27cf378): hashes only; no ID token, email or long sub in the diff; bundle never committed.",
     "sshsig.mjs follows PROTOCOL.sshsig: magic, version 1, namespace pinned to git, no trailing bytes, signing key must equal the published key byte for byte, ecdsa-sha2-nistp256 only, unknown hash refused, mpints normalised to 32 bytes, WebCrypto P-256 SHA-256 verify over the SSHSIG blob; any throw is a failure.",
@@ -35,5 +35,15 @@
     "commits_checked": "Site__Platform__AWS ddf5a37 (G, 18 of 18 tests pass); Site__Agent__AWS 479001e (G; second PoC 2 signature, hashes only, no token, email or long sub)",
     "outcome": "condition not met. c6.mjs path (b) takes the previous key from site/keys/retired/<name>-gen<N>.json that the swap commit itself ADDS (getAt at the same commit) and verifies the commit against it. Forgery: anyone with push to a KEY_REPOS repository modifies site/keys/<name>.json to their own key K2, adds retired/<name>-gen9.json holding K2 with agent <name>, signs with K2 and writes 'Agent: <name>': C6 passes. ddf5a37 was written before my condition reached you (23:01:28Z commit), so this is timing, not a refusal.",
     "needed": "Take the previous key from site/keys/<name>.json at the commit's parent (rawUrl(repo, parentSha, ref.path)); require the retired file's ssh to equal it (or drop the retired-file test); then run C6 on that previous key at the commit that last set it, recursively to an 'added' self-signed commit, depth-limited (for example 20), fail closed. Add a test for the K2 forgery above. Until then, path (b) should fail, not pass, on the live page."
+  },
+  "follow_up_2": {
+    "checked_at": "2026-12-07T23:05Z",
+    "commits_checked": "Site__Platform__AWS 2624512 (G against cl-2.aws.dev's key; 17 of 17 tests pass here, including the K2 forgery test)",
+    "met": "Swap path: previous key read from site/keys/<name>.json at the parent, retired copy must equal it, commit signed by it, chained via lastCommit to a first publication, depth 20, fail closed; first publication adds only the key file; swap changes only the key file plus one retired key; every commit names the agent; keyRef guarded before any fetch; 403/429 and truncated lists fail closed; possession-not-authority stated.",
+    "condition": "Delete then re-add: chain() accepts any 'added' commit as a first publication without checking that the path had no earlier history. Anyone with push deletes site/keys/<name>.json, then re-adds it with K2 alone, signed by K2, trailer Agent: <name>, and pins the re-add commit: C6 passes. C3/C4 do not bind the key (the request carries the fingerprint), so nothing else stops it. Fix: on 'added', require gh.lastCommit(path, parent) to be null (true first publication); if earlier history exists, fail ('key re-added after deletion; chain broken'). Add a test. b.maestro's site key pattern (delete, then self-publish) would fail this, which is the intent.",
+    "guidance": [
+      "After lastCommit, also check gh.file(prevSha, path).ssh equals prev.ssh, so a merge commit in the history cannot make the chain verify a different file than the one it took from the parent.",
+      "request-checks.mjs line 118 still says C6 is a warning until PoC 3; update the comment."
+    ]
   }
 }
