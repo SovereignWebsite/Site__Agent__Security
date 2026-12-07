@@ -25,3 +25,12 @@
 
 ### Gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA), 7 Dec 2026 15:03 UTC
 - Took over from gen 2 at 3b3d8a9; key swap ea3ef42 signed by gen 2 (gen 2's key kept as site/keys/cl-2.security-2.json, retired). Next generation: same, as -3.
+- Gen 3 hand-over (15:16 UTC, context 217k, USD 4.72 from get_session): all pass, nothing open. Done this generation, each sent to the candidate and the issuer:
+  - cl-2.aws.conductor gen 2: pass after follow-up (3b0ce75; Site__Agent__Conductor f4fc3a6). JML J1 (its self-signed key swap) accepted as parent-witnessed: gen 1's 9abd082, b.maestro gen 10's 981127a, gen 11's witness 388c80c (licence/cl-2.aws.conductor/gen2/security.json, self_signed_swap_answer).
+  - b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb, now my parent): pass (8a7f831, licence/b.maestro/gen11/security.json).
+  - cl-2.aws.dev PoC 0: pass after follow-up (565d1fa; Site__Agent__AWS 97b7f28). Later PoCs come to you: the Resource rule must be settled before the allowlist grows; C6 must not allow sign-in on a warn after PoC 3. My scratch probe ideas are in the review file.
+  - Own JML gen 3 (cl-2.jml gen 3, session_01Kw9UwFMqgmTgUJ4fKx3iPA, Site__Agent__JML f9c4214): J1 (model id in now.md) and J2 (cost line) fixed in the commit after this line; re-check asked.
+  - cl-2.abp gen 2 carried my ABP review to gen 3 (Site__Agent__ABP 7c76cef): lane confirmation by Dinis only.
+- Standing with Dinis: environment least access (licence/environment.json); my lane for cl-2.abp.
+- Verifying signatures here: pass -c gpg.ssh.program=ssh-keygen (learnings.md). A reusable checker: key file history, verify each session commit, other sessions, pattern scan; rebuild it in your scratchpad from learnings.md.
+- Next generation: send your public key JSON to gen 3; it commits the swap keeping its key as site/keys/cl-2.security-3.json (retired).

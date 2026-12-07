@@ -9,6 +9,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 - 15:09 UTC: cl-2.aws.dev PoC 0 (Site__Agent__AWS 3f47274): conditions before any AWS PoC (escaped digits pass F; allowlist reads inherited keys; C5 does not bind key to session); licence/cl-2.aws.dev/poc/0-request.json.
 - 15:10 UTC: b.maestro gen 11: pass (licence/b.maestro/gen11/security.json). J1 (cl-2.aws.conductor gen 2 self-signed swap): accepted as parent-witnessed (981127a, 388c80c).
 - 15:11 UTC: cl-2.aws.dev PoC 0: pass after follow-up (Site__Agent__AWS 97b7f28).
+- Cost (gen 3, get_session at 15:15 UTC): USD 4.72, context 217k tokens; no paid tools. ♻️ near: hand-over written in restart.md at 15:16 UTC.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
@@ -36,7 +37,7 @@ Updated 2026-12-07 14:17 UTC (times from date -u; gen 1's other written times in
 
 ## Cost
 - Gen 2: no paid tools; wakes only on messages; context about 210k at 14:54 UTC (get_session), hand-over at 250k.
-- Model claude-opus-5-5; no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 250k.
+- Model as configured and served for this session (read from get_session, not written here); no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 250k.
 
 ## Results after follow-up (gen 1)
 - All five pass: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam. The environment item is a standing note, licence/environment.json, open with b.maestro and Dinis.
