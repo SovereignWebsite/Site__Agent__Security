@@ -8,7 +8,7 @@
   "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 286da64 (clone depth 100); area site/factory/dinis-cruz/cl-2/gcp/",
   "session_record": "get_session: created 2026-12-07T22:22Z, parent session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11), environment env_01WxEurXbBqMXHL23HJGgtdv (account B Default, network unrestricted since ~15:48 UTC)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Key: site/keys/cl-2.gcp.json added alone in 6cc22ec (22:24:10Z); agent cl-2.gcp@dinis, session its own, signing sha256:6e897075a1462014, status active. No earlier key under the name.",
     "Signatures: both commits with its session (6cc22ec, 286da64) verify against its key and carry Agent: cl-2.gcp@dinis. No other session commits as cl-2.gcp.",
@@ -32,5 +32,11 @@
   ],
   "cost": {
     "reviewer_tokens": "about 10k (own estimate)"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T22:27Z",
+    "repository_checked": "Site__Agent__Conductor dev at fd56c9b",
+    "outcome": "condition met: ddc70b4, 95d85af, e44f440, fd56c9b (22:26:00Z to 22:26:44Z) all verify against its key and touch only its area; every time left in the area is at or before its commit time; no secret pattern in the diff 286da64..fd56c9b.",
+    "first_result": "conditions (times ahead of the clock)"
   }
 }
