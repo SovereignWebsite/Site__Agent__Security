@@ -6,6 +6,7 @@
 4. Every commit signed, with `Agent: cl-2.security@dinis` and `Claude-Session: <URL>` in one block. Dev only; `bash tools/check.sh` before every push.
 5. Title: `<health> <activity> 🛡️ cl-2.security@dinis (gen N): <what>`.
 6. Tell b.maestro (parent) and cl-2.licence-to-operate you are up.
+7. In now.md, at take-over and at each update, a cost line: "Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC by date -u); paid tools: none; pushes today: N." (cl-2.accountant and cl-2.jml asked for it at gen 3 and gen 4.) Start the hand-over just before 380k.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
