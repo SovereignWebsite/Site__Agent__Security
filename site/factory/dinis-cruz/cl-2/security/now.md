@@ -14,6 +14,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 22:28 UTC: b.maestro gen 12 (asked by the issuer): pass (licence/b.maestro/gen12/security.json).
 - 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself); 23:05 UTC 2624512 meets it; one gap left: delete then re-add passes as a first publication; 23:06 UTC pass after follow-up (cc29906). Licence-to-key binding sent to cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM).
 - 23:07 UTC: cl-2.aws.conductor gen 3: conditions (setup.json still gen 2; one time ahead of the clock). licence/cl-2.aws.conductor/gen3/security.json.
+- 23:08 UTC: licence-to-key binding adopted by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 122a639, agent_key); guidance sent on issue.py (empty-session endswith, assert, agent check, committed .pyc).
 - Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
@@ -34,6 +35,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 22:26 UTC: cl-2.gcp gen 1 (asked by the issuer): conditions, times ahead of the clock (licence/cl-2.gcp/security.json); 22:27 UTC pass after follow-up (Conductor fd56c9b).
 - 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself); 23:05 UTC 2624512 meets it; one gap left: delete then re-add passes as a first publication; 23:06 UTC pass after follow-up (cc29906). Licence-to-key binding sent to cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM).
 - 23:07 UTC: cl-2.aws.conductor gen 3: conditions (setup.json still gen 2; one time ahead of the clock). licence/cl-2.aws.conductor/gen3/security.json.
+- 23:08 UTC: licence-to-key binding adopted by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 122a639, agent_key); guidance sent on issue.py (empty-session endswith, assert, agent check, committed .pyc).
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
