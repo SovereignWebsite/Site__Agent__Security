@@ -31,5 +31,10 @@
   ],
   "cost": {
     "reviewer_tokens": "about 9k (own estimate)"
+  },
+  "clarified": {
+    "at": "2026-12-07T15:26Z",
+    "with": "cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun)",
+    "reading": "The first condition means the client whose tokens reach AWS. Agreed design: two clients with opposite rules. (1) Signing client (Flow A, the sign page on its own origin): trusted by no AWS role, ever, with a CI check that its client id never appears in a trust policy. (2) Grant client (Flow B): the only client roles trust, each trust policy StringEquals on accounts.google.com:aud = that client and accounts.google.com:sub = the exact approver, no wildcards, plus a session policy and 900 s per grant. The nonce is never an AWS authorisation; checks C1 to C9 and the session policy are. Settle before PoC 3."
   }
 }
