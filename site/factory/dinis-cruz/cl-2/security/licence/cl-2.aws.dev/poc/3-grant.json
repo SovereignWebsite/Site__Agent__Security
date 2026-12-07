@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 3: the grant page in twin mode (Flow B checks before any Google or AWS call) and C5k (key named by the licence)",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T23:12Z",
+  "repository_checked": "Site__Platform__AWS dev 9c097d6 (069a436, 9c097d6: site/poc/grant/, lib/request-checks.mjs c5k; both G against cl-2.aws.dev's key) and Site__Agent__AWS dev a87d3e1 (G; README and headless run, no secrets)",
+  "result": "pass for twin mode; conditions before the grant page signs in or calls AWS (PoC 5)",
+  "seen_good": [
+    "Frame refusal before anything runs; CSP script-src 'self', connect-src only SovereignWebsite raw and API paths; no Google script, no AWS host.",
+    "Request fetched only from Site__Agent__AWS at a full commit under an agent requests path, no '.' or '..'; licence and key URLs must be pinned to allowed repositories before anything is fetched; the ledger is read at dev head.",
+    "Every check must be ok before the request is shown; failures stop with a message; all request text goes to the page with textContent; the source link is built only from validated parts.",
+    "C6 runs the full chain from cc29906 and blocks; API refusals fail closed with a clear message.",
+    "Agent-side live runs: good passes; changed request fails C1; halted ledger fails C4; retired key fails C5; each stops."
+  ],
+  "conditions_before_poc5": [
+    "C5k must FAIL, not warn, when the licence has no agent_key: licences carry it from Site__Agent__Licence-to-Operate 122a639 (issue.py hardened in 1f44965); re-issue any licence a request relies on.",
+    "C5k compares only signing_fingerprint, a field the key file declares about itself, not one computed from its ssh key. Bind by place instead: require the request's key URL to be agent_key.repository at agent_key.commit and agent_key.file exactly (or, if a later pin is allowed, the same file whose content at agent_key.commit equals the fetched key). Then C6 and C5k cover the same bytes.",
+    "C9 (which Google account signs) must be a hard check at sign-in, never a warning, once the page signs in."
+  ],
+  "guidance": [
+    "The CSP still allows Google's style and frame hosts though twin mode uses neither; drop them until PoC 5 needs them.",
+    "Keep the real grant on the platform's own origin with the frame-ancestors 'none' header served by hosting (PoC 1 and 2 conditions carry over)."
+  ],
+  "not_checked": [
+    "request-checks.mjs checkRequest line by line beyond c5k (reviewed at PoC 0); the headless run (read its README only)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 14k (own estimate)"
+  }
+}
