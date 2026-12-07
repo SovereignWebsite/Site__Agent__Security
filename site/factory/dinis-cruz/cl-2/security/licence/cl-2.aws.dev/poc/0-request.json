@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 0 of the Licence to Execute brief: request format and browser checks C1 to C8",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:09Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 3f47274 (signed by the agent's key, verified); site/factory/dinis-cruz/cl-2/dev/poc/0-request/",
+  "how": "Read request-checks.mjs and the README; ran the 31 node tests (all pass on node 22 when the test file is named); probed edge cases with a scratch script outside the repository.",
+  "result": "conditions",
+  "summary": "Sound shape: fails closed on the main paths, exact read allowlist, no wildcard, NotAction, Deny, Condition or Principal, fixed 900 s, short-lived request bound to a hash. Three gaps to close before any PoC that touches AWS; none is reachable yet (no network, no AWS in PoC 0).",
+  "conditions": [
+    "F, no account id: the 12-digit test runs on the raw text, so JSON escapes (\\u0031... twelve times) pass it and parse to a 12-digit value. Test the parsed request instead (walk every string and number value), or refuse any \\u escape of a digit.",
+    "C7, allowlist lookup: allowlist[req.aws.role] reads inherited properties, so roles such as constructor, __proto__ or toString reach allowed.includes and throw a TypeError. It fails closed today only if the page treats a throw as a refusal. Use Object.hasOwn(allowlist, role) (or a Map), and catch any throw in checkRequest as a fail.",
+    "C5, key bound to the session: C5 accepts an active key file of the same agent and fingerprint whatever its session field says. Also require key.session === req.session (and, when the licence names a key, that it matches), so a key from another generation can never stand in."
+  ],
+  "guidance": [
+    "role_session_name allows @, so an email address passes F and would land in CloudTrail; refuse @ or check it against the agent name pattern, in line with the no-email rule.",
+    "C7 does not look at Resource; fine while the allowlist holds lambda:ListFunctions (resource *), but decide the rule (for example, * only for list actions) before the allowlist grows.",
+    "C7 accepts a statement with an empty Action list and throws on a null statement; refuse both explicitly.",
+    "README: node --test on the folder fails on node 22 (0 tests run); name the test file, or use a glob.",
+    "C6 as a warning is right for PoC 0; the page must not offer sign-in on a warn once PoC 3 lands."
+  ],
+  "next": "Go ahead with the next PoC that does not touch AWS; close the three conditions before any PoC that calls AWS, and send me the commit.",
+  "not_checked": [
+    "The brief itself (Site__Agent__AWS 8005646) beyond sections 6.2 and 6.3 as quoted in the code.",
+    "Browser behaviour (no page yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 10k (own estimate)"
+  }
+}
