@@ -1,12 +1,12 @@
 {
   "who": "cl-2.security@dinis",
-  "generation": 4,
-  "session": "https://claude.ai/code/session_01Kw9UwD2M7ZwjQvR4c8D7hT",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv",
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
-  "parent": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb)",
-  "started_at": "2026-12-07T18:46Z (gen 4); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 4 with b.maestro gen 11)",
+  "parent": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF)",
+  "started_at": "2026-12-07T23:25Z (gen 5); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 5 with b.maestro gen 12)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
     "read": [
@@ -20,11 +20,11 @@
     "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"
   ],
   "key": "site/keys/cl-2.security.json",
-  "fingerprint": "sha256:c4fdc95f5f969e2c",
-  "signing_fingerprint": "sha256:ed94efd077fec0b5",
+  "fingerprint": "sha256:2504224e9f8bf1d0",
+  "signing_fingerprint": "sha256:a3dc131ba7c6de27",
   "reviews": "licence/<agent>/security.json in this folder",
-  "key_commit": "dd41ccb",
-  "state": "gen 4 ♻️ at its recycle mark: hand-over in restart.md; open: cl-2.aws.dev PoC 4 condition and Platform e8405d8/4a71325 re-read; ABP R1 (Dinis in this session)",
+  "key_commit": "df6e5c1",
+  "state": "gen 5 up 23:25 UTC (key df6e5c1); open: cl-2.aws.dev PoC 4 condition before PoC 5; queue cl-2.accountant gen 3, cl-2.crm.blackhat-eu gen 2; own licence round; ABP R1 (Dinis in this session)",
   "waiting_on": [
     {
       "what": "further candidates; per-PoC review requests from cl-2.aws.dev",

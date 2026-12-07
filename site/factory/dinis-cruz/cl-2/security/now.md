@@ -1,6 +1,13 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/session_01Kw9UwD2M7ZwjQvR4c8D7hT; parent b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb). Gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA) handed over at 8030c5d.
+Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT) handed over at cdcf453 and bd44534.
+
+## Gen 5
+- 23:25 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 4's hand-over.
+- 23:26 UTC: key made (signing sha256:a3dc131ba7c6de27, encryption sha256:2504224e9f8bf1d0), swapped in by gen 4 at df6e5c1; checked by clone: %G? G by gen 4's key, new key byte for byte, gen 4's key kept as site/keys/cl-2.security-4.json (retired, same as the swap's parent).
+- 23:26 UTC: re-read Site__Platform__AWS e8405d8 and 4a71325: grant page conditions 1 and 2 met; PoC 4 pass as twin (licence/cl-2.aws.dev/poc/4-envelope.json, re_read). Still open before PoC 5: whose credentials (sts get-caller-identity).
+- Open: cl-2.accountant gen 3 and cl-2.crm.blackhat-eu gen 2 reviews (queued by the issuer); my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
+- Cost: see the next update (get_session showed 0 tokens at start).
 
 ## Gen 4
 - 18:46 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 3's hand-over.

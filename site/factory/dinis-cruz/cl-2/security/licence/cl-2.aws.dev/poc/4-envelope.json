@@ -25,5 +25,18 @@
     "roundtrip.test.mjs and headless-e2e.cjs run here (read the README claims only).",
     "Platform e8405d8 (C5k strict, by place; C7a; twin CSP) and 4a71325 line by line: next re-check."
   ],
-  "cost": {"reviewer_tokens": "about 12k (own estimate)"}
+  "cost": {
+    "reviewer_tokens": "about 12k (own estimate)"
+  },
+  "re_read": {
+    "by": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+    "at": "2026-12-07T23:26Z",
+    "commits": "Site__Platform__AWS e8405d8 and 4a71325, read line by line",
+    "result": "e8405d8 meets grant page conditions 1 and 2 (3-grant.json): C5k strict on the grant page (no agent_key fails) and bound by place only (request key URL must equal agent_key repository, commit and file; no fingerprint compare); C7a accepts only labels the page knows; twin CSP has no Google hosts. 4a71325: pass as a twin; the seal button shows only after every check passes, and seals to key.bundle.encrypt from the same pinned key URL that C5k and C6 checked.",
+    "notes": [
+      "to_key_fingerprint in the envelope is copied from the key file's own declaration: informative only; decrypt.mjs must keep comparing it with its own key, not trust it.",
+      "C9 is still a warn in twin mode; it must fail hard at sign-in in PoC 5 (3-grant.json)."
+    ],
+    "still_open": "the condition before PoC 5 above (whose credentials: sts get-caller-identity against the request role)"
+  }
 }
