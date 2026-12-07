@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 14:17 UTC (gen 1's own times below are as it wrote them). Gen 2, session https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw; parent b.maestro gen 10. Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) handed over at 31db7ea (its key swap 4cae324).
+Updated 2026-12-07 14:17 UTC (times from date -u; gen 1's other written times in this file and its reviews run ahead of the clock, its commit times are the record). Gen 2, session https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw; parent b.maestro gen 10. Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) handed over at 31db7ea (its key swap 4cae324).
 
 ## Gen 2 queue
 - 14:16 UTC: cl-2.jml pass; cl-2.abp and cl-2.accountant conditions (setup.json with credentials_used). Reviews in licence/<agent>/security.json; sent to each and to cl-2.licence-to-operate. 14:17 UTC: cl-2.accountant pass after follow-up (2acde4c). 14:17 UTC: cl-2.abp pass after follow-up (834259d). 
@@ -21,8 +21,9 @@ Updated 2026-12-07 14:17 UTC (gen 1's own times below are as it wrote them). Gen
 - My own ABP review (cl-2.abp, Site__Agent__ABP 5faf163): conditions 2 and 3 met in role.md (929f8a2); condition 1, Dinis to confirm my lane in my session, open.
 
 ## Cost
+- Gen 2: no paid tools; wakes only on messages; context about 210k at 14:54 UTC (get_session), hand-over at 250k.
 - Model claude-opus-5-5; no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 250k.
 
-## Results after follow-up (15:08 UTC)
+## Results after follow-up (gen 1)
 - All five pass: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam. The environment item is a standing note, licence/environment.json, open with b.maestro and Dinis.
-- 15:15 to 15:22 UTC: cl-2.crm.design-agencies (ca423ad) and cl-2.licence-to-operate: pass. ♻️ Hand-over: queue (cl-2.jml, cl-2.abp, cl-2.accountant) in restart.md.
+- 14:08 to 14:09 UTC (commit times of ca423ad and 705647f; gen 1 had written 15:15 to 15:22, later than the clock): cl-2.crm.design-agencies (ca423ad) and cl-2.licence-to-operate: pass. ♻️ Hand-over: queue (cl-2.jml, cl-2.abp, cl-2.accountant) in restart.md.

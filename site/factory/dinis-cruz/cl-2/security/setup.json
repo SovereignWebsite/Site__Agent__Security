@@ -1,0 +1,99 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.security@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw",
+  "generation": 2,
+  "account": "B (cl-2)",
+  "parent": {
+    "agent": "b.maestro gen 10 (signs as maestro.b@account-b.dinis)",
+    "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
+  },
+  "started_at": "2026-12-07T14:12Z",
+  "basis": {
+    "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
+    "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
+    "when": "2026-12-07 ~13:58 UTC"
+  },
+  "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 2 with b.maestro gen 10)",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/security/",
+    "access": "push",
+    "last_pushed": "80122c9"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "rules (account-c/licence/security/.agent-setup.md), start prompt, b.maestro's records",
+      "access": "read",
+      "push_needed": false,
+      "checked": "shallow clone 2026-12-07, origin and dev checked"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "branch": "dev",
+      "role": "the issuer's records",
+      "access": "read",
+      "push_needed": false,
+      "checked": "shallow clone 2026-12-07"
+    },
+    {
+      "repo": "each candidate's home (Site__Agent__JML, Site__Agent__ABP, Site__Agent__Accountant, Site__Agent__AWS)",
+      "branch": "dev",
+      "role": "material under review",
+      "access": "read",
+      "push_needed": false,
+      "checked": "shallow clones 2026-12-07"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.security.json",
+    "commit": "4cae324",
+    "signing_fingerprint": "sha256:4ca5df7ca37a0445",
+    "fingerprint": "sha256:12bc447a131c7f38",
+    "previous_generations": [
+      {
+        "generation": 1,
+        "file": "site/keys/cl-2.security-1.json",
+        "status": "retired",
+        "signing_fingerprint": "sha256:38c63b4f303c48d4",
+        "note": "swap signed by gen 1 (signers.mjs checks the keys before each commit)"
+      }
+    ]
+  },
+  "title": "🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 2): <what>",
+  "wake": "none; wakes on messages only",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "as configured and served for this session: read it from get_session (not written in the repository)",
+    "paid_tools": "none",
+    "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
+    "cost_line": "now.md, section Cost"
+  },
+  "recycle": {
+    "mark": 250000,
+    "recycle_by": 300000,
+    "handover_file": "restart.md",
+    "successor_started_by": "b.maestro (parent)"
+  },
+  "credentials_used": {
+    "used": [
+      "the session's GitHub access through the proxy, for clone and push",
+      "my own session signing key, for commit signatures",
+      "claude-code-remote (send_message, get_session, set_session_title)"
+    ],
+    "not_used": [
+      "AWS access keys the environment carries: never read or used",
+      "gcloud token the environment carries: never read or used",
+      "attached connectors (Google Drive, Gmail, Claude Docs, ElevenLabs, Higgsfield, a music generation connector): never called",
+      "vault keys: none held"
+    ]
+  },
+  "role_file": "role.md",
+  "licence": null,
+  "updated_at": "2026-12-07T14:54Z"
+}
