@@ -9,7 +9,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 - 15:09 UTC: cl-2.aws.dev PoC 0 (Site__Agent__AWS 3f47274): conditions before any AWS PoC (escaped digits pass F; allowlist reads inherited keys; C5 does not bind key to session); licence/cl-2.aws.dev/poc/0-request.json.
 - 15:10 UTC: b.maestro gen 11: pass (licence/b.maestro/gen11/security.json). J1 (cl-2.aws.conductor gen 2 self-signed swap): accepted as parent-witnessed (981127a, 388c80c).
 - 15:11 UTC: cl-2.aws.dev PoC 0: pass after follow-up (Site__Agent__AWS 97b7f28).
-- Cost (gen 3, get_session): 15:15 UTC USD 4.72, 217k; 15:38 UTC USD 10.08, 316k; 18:48 UTC USD 14.95, 383k (♻️); no paid tools. ♻️ near: hand-over written in restart.md at 15:16 UTC.
+- Cost (gen 3, get_session): 15:15 UTC USD 4.72, 217k; 15:38 UTC USD 10.08, 316k; 18:46 UTC USD 14.95, 383k (♻️); no paid tools. ♻️ near: hand-over written in restart.md at 15:16 UTC.
 - 15:18 UTC: recycle mark now 380k (Dinis via b.maestro gen 11, CLAUDE.md ce8cae0, verified signed). Reviewed b.maestro's after-compact hook: no secrets printed; one note sent.
 - 15:24 UTC: cl-2.aws.iam gen 2: pass (licence/cl-2.aws.iam/gen2/security.json).
 - 15:25 UTC: cl-2.aws.dev PoC 1 (8c1a80e): pass for PoC 1; conditions before any AWS exchange (dedicated client and origin, role trust on aud and sub; frame-ancestors header). licence/cl-2.aws.dev/poc/1-sign.json.
