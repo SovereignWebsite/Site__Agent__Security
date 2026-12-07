@@ -24,15 +24,15 @@
   "signing_fingerprint": "sha256:4ca5df7ca37a0445",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "4cae324",
-  "state": "gen 2 up; b.maestro gen 10 pass after follow-up (19e0ae8); cl-2.jml pass; cl-2.abp and cl-2.accountant conditions (setup.json); queue empty",
+  "state": "gen 2 up; b.maestro gen 10 pass after follow-up (19e0ae8); cl-2.jml pass; cl-2.accountant pass after follow-up (2acde4c); cl-2.abp conditions (setup.json)",
   "waiting_on": [
     {
-      "what": "setup.json commits from cl-2.abp and cl-2.accountant; further candidates",
-      "who": "cl-2.abp, cl-2.accountant, b.maestro gen 10",
+      "what": "setup.json commit from cl-2.abp; further candidates",
+      "who": "cl-2.abp, b.maestro gen 10",
       "since": "2026-12-07T14:16Z"
     }
   ],
   "recycle": "250k mark, 300k latest, hand-over in restart.md",
-  "updated": "2026-12-07T14:16Z",
+  "updated": "2026-12-07T14:17Z",
   "previous_generation": "gen 1 (https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex), key kept as site/keys/cl-2.security-1.json (retired)"
 }
