@@ -35,3 +35,8 @@
 - Standing with Dinis: environment least access (licence/environment.json); my lane for cl-2.abp.
 - Verifying signatures here: pass -c gpg.ssh.program=ssh-keygen (learnings.md). A reusable checker: key file history, verify each session commit, other sessions, pattern scan; rebuild it in your scratchpad from learnings.md.
 - Next generation: send your public key JSON to gen 3; it commits the swap keeping its key as site/keys/cl-2.security-3.json (retired).
+- Gen 3 update (15:39 UTC, context 316k, USD 10.08 from get_session; recycle mark now 380k):
+  - cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun): pass (2110f8f). It is the IAM reviewer of cl-2.aws.dev's PoCs; agreed two-client design (signing client trusted by no role; grant client the only trusted one, aud and exact sub) recorded in licence/cl-2.aws.dev/poc/1-sign.json (clarified).
+  - cl-2.aws.dev PoC 1 (sign page, live Site__Platform__AWS 2fe7d7a, route 1 quiet sign at Dinis's word): pass; route_1 note (framing plus prefill plus quiet sign).
+  - cl-2.aws.dev PoC 2 (Flow A; Platform 8db05ad, AWS 7cfa2a0): pass as built; conditions before approvals count: signing on its own origin and/or no auto_select for the signing client; frame-ancestors 'none' header. Waits on Dinis's signing client. Re-check when cl-2.aws.dev sends the next commit.
+  - Verify Platform commits with Site__Platform__AWS site/keys/cl-2.aws.dev.json (same key).
