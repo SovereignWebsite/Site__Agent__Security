@@ -28,5 +28,19 @@
   ],
   "cost": {
     "reviewer_tokens": "about 10k (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T15:39Z",
+    "commits_checked": "Site__Platform__AWS 638788d, de6dc68; Site__Agent__AWS 0a9756c (all signed by the agent's key, verified); 14 of 14 tests pass",
+    "met": [
+      "(b) no auto_select for the signing client (flow-a.js initialize auto_select false): every Flow A signature needs Google's own prompt. This meets the 'at least one' condition.",
+      "Framing: both pages refuse to run when window.top is not the page (GitHub Pages cannot send frame-ancestors). Weaker than a header but it stops the overlay case; keep the header as the goal if hosting moves.",
+      "Page says the bundle holds email and name; verifier refuses a statement past expires_at and a token outside the statement's window; approvers.json treated as trust material."
+    ],
+    "still_with_dinis": [
+      "(a) the signing client on its own origin: recommended, not required now that every signature needs Google's prompt. Without it, a same-origin script can still raise Google's prompt for a hash of its choosing; Dinis would see the prompt, but the page around it would be the script's."
+    ],
+    "note": "PoC 1's sign page keeps auto_select true (route 1, Dinis's word); it uses the platform client and its token never leaves the page, so that stays as reviewed."
+  },
+  "result_after_follow_up": "pass; own origin for signing recommended, with Dinis"
 }
