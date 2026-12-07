@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:4ca5df7ca37a0445",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "4cae324",
-  "state": "gen 2; all candidates pass, nothing open; own JML review pass (ab6a53f)",
+  "state": "gen 2 ♻️ at about 240k; all candidates pass, nothing open; issuer gen 3; hand-over in restart.md",
   "waiting_on": [
     {
       "what": "further candidates; per-PoC review requests from cl-2.aws.dev",
