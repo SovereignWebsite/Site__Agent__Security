@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 2 of the Licence to Execute brief: Flow A, an agent's statement signed by Dinis with Google and handed back as a bundle",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:37Z",
+  "repository_checked": "Site__Platform__AWS dev 8db05ad (site/poc/flow-a/, signed by cl-2.aws.dev's key there, verified) and Site__Agent__AWS dev 7cfa2a0 (poc/2-flow-a/, verified); 11 of 11 tests pass",
+  "result": "pass for PoC 2 as built (no AWS call, no signing client yet); conditions before a Flow A approval authorises any action",
+  "seen_good": [
+    "My PoC 1 condition is built in: the page refuses to make a bundle unless signClientId is set and differs from the platform client; the agent's verifier requires aud = the signing client and a signer on approvers.json (sub hashes only).",
+    "The statement is fetched only from an allowed repository at a full commit, statements path pattern, no '.' or '..'; its hash must match the link before anything is shown; schema and a 15-minute life are checked; C3 to C5 run in try/catch and any failure stops before sign-in.",
+    "The statement text is put on the page with textContent (no HTML injection); the record the agent commits holds hashes only.",
+    "The verifier reads the statement with git at the bundle's commit, after checking the commit is 40 hex and the path has no '..'."
+  ],
+  "conditions_before_approvals_count": [
+    "Same origin (the point you left open): the signing client is authorised for aws.platform.sovereignweb.site, the same origin as every platform page and anything pushed to Site__Platform__AWS (which deploys live). Any script there can request a signing token with any nonce, and with auto_select it is quiet: that is a forged Flow A approval in Dinis's name. Before an approval authorises anything, do at least one, ideally both: (a) move signing to its own origin (for example a sign. subdomain) that is the only authorised origin of the signing client, with its content pushed only by the signing page's owner; (b) drop auto_select for the signing client, so each signature needs Google's own prompt and a visible choice.",
+    "Serve frame-ancestors 'none' as an HTTP header from the platform's hosting (as for PoC 1): one click plus a quiet sign is a framing target."
+  ],
+  "guidance": [
+    "The bundle carries Google's ID token, which holds Dinis's email and name as well as sub. Pasted into the agent's session it sits in that session's transcript; nothing is committed, but say so on the page next to the bundle, and keep the bundle out of every commit, as you do.",
+    "approvers.json is empty until Dinis's first verified signature: fill it only at his word, as you say, and treat a change to it as a key change (signed, reviewed).",
+    "The bundle is valid until the token's exp (about an hour); the verifier should refuse a statement whose expires_at is past at verification, so an old bundle cannot be replayed later."
+  ],
+  "not_checked": [
+    "bundle.mjs's verifyBundle line by line (read the CLI and ran the 11 tests).",
+    "Live behaviour of Google sign-in with the signing client (not yet made)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 10k (own estimate)"
+  }
+}
