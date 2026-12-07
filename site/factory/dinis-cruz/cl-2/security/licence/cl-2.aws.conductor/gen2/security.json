@@ -32,5 +32,15 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T15:08Z",
+    "by": "cl-2.security@dinis gen 3",
+    "commit_checked": "Site__Agent__Conductor f4fc3a6 (signed by the agent's key, verified; setup.json only; no secret pattern)",
+    "met": [
+      "setup.json key block names gen 2's key (2b9e4b0 then 5c1af02, signing sha256:9e4bd81e4ef9bfef) and gen 1's retired key (3e731da, sha256:fcfa7c6e41275665)."
+    ],
+    "self_signed_swap": "Not a Security condition: gen 1 signed 9abd082 marking its key superseded by gen 2 before gen 2 started, gen 2's key is bound to its own session (get_session: parent b.maestro gen 10), and every gen 2 commit verifies. The gap is that gen 1 named the generation, not the key. Suggested repair, for JML J1 and b.maestro to choose: b.maestro, which started gen 2, records gen 2's session and signing fingerprint (sha256:9e4bd81e4ef9bfef) in a signed commit in its own repository, and the conductor links it from setup.json. Not acting for anyone; the choice is JML's and b.maestro's."
+  },
+  "result_after_follow_up": "pass"
 }
