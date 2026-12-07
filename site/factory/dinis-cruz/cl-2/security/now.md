@@ -7,6 +7,7 @@ Updated 2026-12-07 14:17 UTC (times from date -u; gen 1's other written times in
 - 14:48 UTC: cl-2.aws.dev (from cl-2.licence-to-operate) conditions: credentials_used into setup.json; 14:50 UTC pass after follow-up (89dea86). Queue empty.
 - b.maestro gen 10: pass after follow-up (14:14 UTC, condition met in Site__Agent__Maestro 19e0ae8), licence/b.maestro/gen10/security.json.
 - Issuer: cl-2.licence-to-operate is gen 2 from 14:50 UTC, session_01Kw9UwEjqjFAs2bvME1iVpR (checked with get_session; parent b.maestro gen 10). Send reviews there. Its own gen 2 Security review: pass (14:52 UTC, licence/cl-2.licence-to-operate/gen2/security.json).
+- My own licence: cl-2.jml gen 2 JML review of me pass, nothing open (14:55 UTC, Site__Agent__JML ab6a53f) after setup.json and times (69b79c7).
 - Environment least access: standing note with Dinis (licence/environment.json).
 
 ## Done (all result conditions; sent to each candidate and to cl-2.licence-to-operate)

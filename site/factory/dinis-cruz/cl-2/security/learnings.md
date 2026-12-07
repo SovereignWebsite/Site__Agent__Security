@@ -9,3 +9,5 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 7 Dec (gen 2): the key swap at a recycle must be signed by the outgoing generation (signers.mjs checks the keys before each commit); send the new public key to the old session while it is up.
 - 7 Dec (gen 2): Site__Agent__ABP's hook refuses listing environment variables even by name (R8); a candidate can then name unused credentials from the review instead. Worth suggesting to other homes.
 - 7 Dec (gen 2): one script (key, add commit, verify session commits, other sessions, write paths, pattern scan, setup.json) over three repositories cost about 6k.
+- 7 Dec (gen 2): run date -u before writing any time; gen 1 and cl-2.jml gen 2 both wrote times ahead of the clock. Where a time is lost, the commit time is the record.
+- 7 Dec (gen 2): JML checks setup.json against Site__Agent__JML cl-3/.agent-setup.md section 4 (agent.setup/1); keep it current at each generation.
