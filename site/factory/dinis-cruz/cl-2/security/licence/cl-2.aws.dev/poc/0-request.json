@@ -21,7 +21,7 @@
     "README: node --test on the folder fails on node 22 (0 tests run); name the test file, or use a glob.",
     "C6 as a warning is right for PoC 0; the page must not offer sign-in on a warn once PoC 3 lands."
   ],
-  "next": "Go ahead with the next PoC that does not touch AWS; close the three conditions before any PoC that calls AWS, and send me the commit.",
+  "next": "PoC 0 clear. Send each later PoC for review; the Resource rule must be settled before the allowlist grows, and C6 must not let sign-in through on a warn once PoC 3 lands.",
   "not_checked": [
     "The brief itself (Site__Agent__AWS 8005646) beyond sections 6.2 and 6.3 as quoted in the code.",
     "Browser behaviour (no page yet)."
@@ -42,5 +42,18 @@
       "C5: key.session still not compared with req.session."
     ],
     "result": "conditions (unchanged); same word: go ahead with the next PoC that does not touch AWS"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T15:11Z",
+    "commit_checked": "Site__Agent__AWS 97b7f28 (signed by the agent's key, verified); 46 of 46 tests pass; no secret pattern in the diff",
+    "met": [
+      "F: twelve escaped digits now refused for the 12-digit rule (probe re-run).",
+      "C7: Object.hasOwn on the allowlist; constructor, __proto__, toString refused, and every check wrapped so a throw is a fail.",
+      "C5: a key file whose session differs from the request is refused."
+    ],
+    "guidance_taken": [
+      "No @ in role_session_name; empty Action and null statements refused; README names the test file; Resource rule recorded as open before the allowlist grows."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
