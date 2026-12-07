@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:4ca5df7ca37a0445",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "4cae324",
-  "state": "gen 2 up; eight reviews done by gen 1; b.maestro gen 10 reports its condition met (Maestro 19e0ae8), re-check next; queue cl-2.jml, cl-2.abp, cl-2.accountant",
+  "state": "gen 2 up; eight reviews done by gen 1; b.maestro gen 10 pass after follow-up (19e0ae8); queue cl-2.jml, cl-2.abp, cl-2.accountant",
   "waiting_on": [
     {
       "what": "session ids and homes of cl-2.jml and cl-2.accountant; when to re-check b.maestro gen 10",
