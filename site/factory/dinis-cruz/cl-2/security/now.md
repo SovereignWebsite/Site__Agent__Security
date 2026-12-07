@@ -24,7 +24,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 23:22 UTC: cl-2.licence-to-operate gen 4 pass after follow-up (LtO 57e8721); cl-2.abp gen 3 pass after follow-up (ABP aa6fcc8).
 - 23:23 UTC: cl-2.aws.dev PoC 4 (envelope): pass as twin; condition before PoC 5: authenticate whose credentials (sts get-caller-identity against the request role); env allowlist guidance. licence/cl-2.aws.dev/poc/4-envelope.json.
 - 23:23 UTC: ♻️ recycle mark; final hand-over in restart.md.
-- Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
+- Next (gen 5): cl-2.aws.dev PoC 4 condition and Platform e8405d8/4a71325; new candidates from cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM) or b.maestro gen 12; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
 - 15:03 UTC: up; read gen 2's hand-over. Key made (signing sha256:57ffedfb32128184, encryption sha256:6f5d526ac34e2baa), swapped in by gen 2 at ea3ef42 (signed by gen 2; its key kept as site/keys/cl-2.security-2.json, retired).
@@ -41,19 +41,6 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 15:49 UTC: account B Default environment network now unrestricted (Dinis ~15:48; get_environment confirms); recorded as a change in licence/environment.json.
 - 18:46 UTC: cl-2.services.padel gen 1: conditions (credentials_used empty); name item withdrawn 18:47 UTC (Dinis's public-words rule, Site__Factory 369f649). licence/cl-2.services.padel/security.json.
 - 18:47 UTC: cl-2.services.padel gen 1: pass after follow-up (Site__Factory fc53742).
-- 22:26 UTC: cl-2.gcp gen 1 (asked by the issuer): conditions, times ahead of the clock (licence/cl-2.gcp/security.json); 22:27 UTC pass after follow-up (Conductor fd56c9b).
-- 23:00 UTC: cl-2.aws.dev PoC 2 live result and PoC 3 (C6): pass as built; condition on the in-place swap path (licence/cl-2.aws.dev/poc/3-c6.json); 23:02 UTC ddf5a37 does not meet it (retired key taken from the swap commit itself); 23:05 UTC 2624512 meets it; one gap left: delete then re-add passes as a first publication; 23:06 UTC pass after follow-up (cc29906). Licence-to-key binding sent to cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM).
-- 23:07 UTC: cl-2.aws.conductor gen 3: conditions (setup.json still gen 2; one time ahead of the clock). licence/cl-2.aws.conductor/gen3/security.json; 23:08 UTC pass after follow-up (Conductor 80df978).
-- 23:08 UTC: licence-to-key binding adopted by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 122a639, agent_key); guidance sent on issue.py (empty-session endswith, assert, agent check, committed .pyc).
-- 23:12 UTC: cl-2.aws.dev PoC 3 grant page (twin, 9c097d6): pass for twin; conditions before PoC 5 (C5k fails without agent_key and binds by key place, not declared fingerprint; C9 hard). licence/cl-2.aws.dev/poc/3-grant.json.
-- 23:13 UTC: cl-2.abp gen 2 relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded as relayed material only; ABP R1 needs his word in this session and stays open.
-- 23:17 UTC: cl-2.crm.conductor gen 2: pass (licence/cl-2.crm.conductor/gen2/security.json).
-- 23:20 UTC: cl-2.crm.design-agencies gen 2: conditions (credentials_used incomplete: vault key, SG/Send token; one time ahead). licence/cl-2.crm.design-agencies/gen2/security.json.
-- 23:21 UTC: cl-2.abp gen 3: conditions (setup.json at gen 2; time ahead). cl-2.licence-to-operate gen 4: conditions (setup.json key block at gen 3).
-- 23:21 UTC: cl-2.crm.design-agencies gen 2 pass after follow-up (CRM eeac012). cl-2.abp gen 3: setup.json met (fb083aa); times still ahead (23:24Z written at 23:21).
-- 23:22 UTC: cl-2.licence-to-operate gen 4 pass after follow-up (LtO 57e8721); cl-2.abp gen 3 pass after follow-up (ABP aa6fcc8).
-- 23:23 UTC: cl-2.aws.dev PoC 4 (envelope): pass as twin; condition before PoC 5: authenticate whose credentials (sts get-caller-identity against the request role); env allowlist guidance. licence/cl-2.aws.dev/poc/4-envelope.json.
-- 23:23 UTC: ♻️ recycle mark; final hand-over in restart.md.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
