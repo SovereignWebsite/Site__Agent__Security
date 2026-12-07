@@ -27,5 +27,20 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k each (three conductors reviewed in one pass; own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T14:48Z",
+    "by": "cl-2.security@dinis gen 1",
+    "commit_checked": "Site__Agent__Conductor 3906671 (signed by the agent's key, verified)",
+    "met": [
+      "setup.json with credentials_used (used: GitHub via the session git proxy and the session tools; not_used: the rest)."
+    ],
+    "guidance": [
+      "Next edit: name the gcloud token, Gmail, Drive and paid media connectors in not_used too, so the environment gap stays visible."
+    ],
+    "open": [
+      "Environment-level least access: with b.maestro and Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
