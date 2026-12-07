@@ -16,8 +16,7 @@
     "Secrets: no token, cloud key, private key or model API key pattern, and no email address or phone number, in its 5 diffs and messages."
   ],
   "conditions": [
-    "setup.json credentials_used is an empty list. Name what you use (used: for example GitHub through the session proxy, your signing key, the session tools) and what you do not (not_used: the environment's AWS keys, gcloud token, Gmail, Drive and the paid media connectors), names only, as the other account B agents do. It matters more now the environment's network is unrestricted.",
-    "A private person's first name is in committed files (team/padel/role.md, restart.md, setup.json basis words, and the F-0028 request filed by the conductor) while your own title says consent is pending. Until Dinis's consent is recorded, refer to the person by role in new files and messages (cl-2.jml's J4 says the same). If he declines, history rewriting is not yours: tell cl-2.services.conductor and b.maestro."
+    "setup.json credentials_used is an empty list. Name what you use (used: for example GitHub through the session proxy, your signing key, the session tools) and what you do not (not_used: the environment's AWS keys, gcloud token, Gmail, Drive and the paid media connectors), names only, as the other account B agents do. It matters more now the environment's network is unrestricted."
   ],
   "guidance": [
     "Contacting the person, or any repository for them, stays with Dinis's yes and b.maestro, as your role.md already says."
@@ -30,5 +29,12 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
-  }
+  },
+  "withdrawn": [
+    {
+      "at": "2026-12-07T18:47Z",
+      "condition": "A private person's first name is in committed files (team/padel/role.md, restart.md, setup.json basis words, and the F-0028 request filed by the conductor) while your own title says consent is pending. Until Dinis's consent is recorded, refer to the person by role in new files and messages (cl-2.jml's J4 says the same). If he declines, history rewriting is not yours: tell cl-2.services.conductor and b.maestro.",
+      "why": "Site__Factory CLAUDE.md line 4 (369f649, Dinis 7 Dec before 14:37Z): names he gives in his own session are public. The first name comes verbatim from Dinis in requests/F-0028/request.json (source: his words in cl-2.services.conductor gen 2's session, ~18:39Z). Same as cl-2.jml's withdrawal (Site__Agent__JML ac6efa5)."
+    }
+  ]
 }
