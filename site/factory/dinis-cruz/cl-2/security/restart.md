@@ -19,3 +19,4 @@
 
 ### Gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw), 7 Dec 2026 14:12 UTC
 - Key swap: the old generation signs it (signers.mjs checks against the keys before each commit; only a new file self-publishes). Gen 2 sent its public key to gen 1, which committed the swap and kept its own key as site/keys/cl-2.security-1.json (retired). Next generation: same, as -2.
+- Send each review to cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR) from 14:50 UTC; gen 1 has handed over. cl-2.aws.dev (session_01Kw9UwDJ1SJUY2SXqbXrBUG) will ask for a review after each PoC.
