@@ -4,7 +4,7 @@
   "what": "PoC 2 live result and PoC 3: check C6 (the key file was published by a commit signed with that same key) in the browser, wired into Flow A as blocking",
   "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
-  "checked_at": "2026-12-07T23:03Z",
+  "checked_at": "2026-12-07T23:00Z",
   "repository_checked": "Site__Platform__AWS dev da113ac (4d5fa76, 4e5db62, da113ac: site/poc/lib/sshsig.mjs, c6.mjs, flow-a; all G against site/keys/cl-2.aws.dev.json) and Site__Agent__AWS dev 27cf378 (G); test/poc-sshsig.test.mjs 11 of 11 pass here",
   "result": "pass for PoC 3 as built; one condition on the in-place key swap path before it lands",
   "seen_good": [
@@ -24,7 +24,7 @@
   ],
   "not_checked": [
     "Live Google sign-in with the signing client in this PoC (your record and the tests only).",
-    "4648d32 (not on dev at 23:03Z)."
+    "4648d32 (not on dev at 23:00Z)."
   ],
   "cost": {
     "reviewer_tokens": "about 18k (own estimate)"
