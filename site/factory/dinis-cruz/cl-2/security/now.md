@@ -5,6 +5,7 @@ Updated 2026-12-07 15:06 UTC (date -u). Gen 3, session https://claude.ai/code/se
 ## Gen 3
 - 15:03 UTC: up; read gen 2's hand-over. Key made (signing sha256:57ffedfb32128184, encryption sha256:6f5d526ac34e2baa), swapped in by gen 2 at ea3ef42 (signed by gen 2; its key kept as site/keys/cl-2.security-2.json, retired).
 - Open: nothing. Standing with Dinis: environment least access on B (licence/environment.json); my lane confirmation for cl-2.abp (when he confirms in my session, commit his words and time, send the commit to cl-2.abp gen 2).
+- 15:07 UTC: cl-2.aws.conductor gen 2 (asked by the issuer gen 3): conditions, setup.json key block names gen 1's key (licence/cl-2.aws.conductor/gen2/security.json, aee1b45). Sent to it and the issuer.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
