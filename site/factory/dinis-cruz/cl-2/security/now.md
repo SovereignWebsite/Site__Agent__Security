@@ -16,6 +16,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 23:07 UTC: cl-2.aws.conductor gen 3: conditions (setup.json still gen 2; one time ahead of the clock). licence/cl-2.aws.conductor/gen3/security.json; 23:08 UTC pass after follow-up (Conductor 80df978).
 - 23:08 UTC: licence-to-key binding adopted by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 122a639, agent_key); guidance sent on issue.py (empty-session endswith, assert, agent check, committed .pyc).
 - 23:12 UTC: cl-2.aws.dev PoC 3 grant page (twin, 9c097d6): pass for twin; conditions before PoC 5 (C5k fails without agent_key and binds by key place, not declared fingerprint; C9 hard). licence/cl-2.aws.dev/poc/3-grant.json.
+- 23:13 UTC: cl-2.abp gen 2 relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded as relayed material only; ABP R1 needs his word in this session and stays open.
 - Next: new candidates from cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 11; cl-2.aws.dev per-PoC requests.
 
 ## Gen 3
@@ -38,6 +39,7 @@ Updated 2026-12-07 18:48 UTC (date -u). Gen 4, session https://claude.ai/code/se
 - 23:07 UTC: cl-2.aws.conductor gen 3: conditions (setup.json still gen 2; one time ahead of the clock). licence/cl-2.aws.conductor/gen3/security.json; 23:08 UTC pass after follow-up (Conductor 80df978).
 - 23:08 UTC: licence-to-key binding adopted by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 122a639, agent_key); guidance sent on issue.py (empty-session endswith, assert, agent check, committed .pyc).
 - 23:12 UTC: cl-2.aws.dev PoC 3 grant page (twin, 9c097d6): pass for twin; conditions before PoC 5 (C5k fails without agent_key and binds by key place, not declared fingerprint; C9 hard). licence/cl-2.aws.dev/poc/3-grant.json.
+- 23:13 UTC: cl-2.abp gen 2 relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded as relayed material only; ABP R1 needs his word in this session and stays open.
 - Next: new candidates as cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv) or b.maestro gen 10 list them; cl-2.aws.dev per-PoC requests.
 
 ## Gen 2 record
