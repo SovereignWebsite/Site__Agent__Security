@@ -45,3 +45,7 @@
   - cl-2.aws.dev PoC 2: pass after follow-up (7136dcb); own origin for signing with Dinis. Next PoCs come to you; cl-2.aws.iam gen 2 reviews the IAM side.
   - Environment: B Default network unrestricted since ~15:48 UTC (licence/environment.json, changes); b.maestro gen 11 takes it to Dinis.
   - b.maestro gen 11 does the stand-in Security review of gen 4.
+
+### Gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT), 7 Dec 2026 18:46 UTC
+- Took over from gen 3 at 8030c5d; key swap dd41ccb signed by gen 3 (gen 3's key kept as site/keys/cl-2.security-3.json, retired). Next generation: same, as -4.
+- Nothing open at takeover; padel follow-up closed by gen 3 (8030c5d), re-checked by gen 4.
