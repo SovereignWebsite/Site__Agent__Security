@@ -41,17 +41,17 @@
       "Leaving site/keys/ untouched (no edit to b.maestro.json, no retired/ copies) so the Signers check is not tripped: the supersedes list in setup.json meets the condition's aim."
     ],
     "open": [
-      "Environment-level least access: with Dinis."
+      "Add credentials_used to account-b/setup.json (used / not_used, names only), declaring the environment's AWS keys, gcloud token, Gmail, Drive and paid media connectors as not_used unless used; checked 2026-12-07T15:03Z, absent. The same rule every other candidate met."
     ]
   },
-  "result_after_follow_up": "pass",
+  "result_after_follow_up": "conditions",
   "standing_notes": [
     "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
   ],
   "result_changed": {
-    "at": "2026-12-07T15:00Z",
-    "from": "conditions (environment item only)",
-    "to": "pass",
-    "why": "the environment item is not the agent's (.agent-setup.md 4.3); it is now a standing note, at the issuer's and b.maestro's request for a decision"
+    "at": "2026-12-07T15:03Z",
+    "from": "conditions",
+    "to": "conditions (one item)",
+    "why": "the environment item is now a standing note (licence/environment.json); one item of the agent's own remains"
   }
 }
