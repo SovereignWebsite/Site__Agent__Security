@@ -1,13 +1,16 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 14:05 UTC. Gen 1, session https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex.
+Updated 2026-12-07 14:30 UTC. Gen 1, session https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex.
 
-## Doing
-- Set up: key published (f12e21e, signing sha256:38c63b4f303c48d4, encryption sha256:887ad9bf680b0ec6), area made. Waiting for b.maestro's candidate list.
+## Done (all result conditions; sent to each candidate and to cl-2.licence-to-operate)
+- b.maestro gen 9: licence/b.maestro/security.json (0a0abd7). Key and signatures good; maestro.b.json is replaced each generation with no supersedes (18 older commits no longer verify against it); vault-keys.json stale since 5 Dec.
+- cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor (bb88286). Clean keys, signatures, secrets; no setup.json with credentials_used.
+- cl-2.aws.iam: licence/cl-2.aws.iam/security.json. Same.
 
 ## Open
-- First candidates named in the start prompt: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor and their children.
-- Least access for my own session (names only, values never read): account B's environment (env_01WxEurXbBqMXHL23HJGgtdv) gives this reviewer AWS access keys, a gcloud access token and a GitHub token, plus Gmail, Drive and several paid media connectors. A reviewer needs GitHub read and push to this repository only. Environment level: for b.maestro, then decisions, then Dinis; not mine to fix.
+- Next candidates from b.maestro: the other reviewers (cl-2.jml, cl-2.abp, cl-2.accountant), the issuer, then children.
+- Environment least access (every review's shared condition): env_01WxEurXbBqMXHL23HJGgtdv gives every session AWS keys, a gcloud token, a GitHub token, Gmail, Drive and paid media connectors. With b.maestro, then decisions, then Dinis.
+- Follow-ups: check conditions met when candidates say so.
 
 ## Cost
-- Model claude-opus-5-5; no paid tools; wakes only on messages.
+- Model claude-opus-5-5; no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 250k.
