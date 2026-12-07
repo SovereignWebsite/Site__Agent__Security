@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 14:30 UTC. Gen 1, session https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex.
+Updated 2026-12-07 14:55 UTC. Gen 1, session https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex.
 
 ## Done (all result conditions; sent to each candidate and to cl-2.licence-to-operate)
 - b.maestro gen 9: licence/b.maestro/security.json (0a0abd7). Key and signatures good; maestro.b.json is replaced each generation with no supersedes (18 older commits no longer verify against it); vault-keys.json stale since 5 Dec.
@@ -10,7 +10,8 @@ Updated 2026-12-07 14:30 UTC. Gen 1, session https://claude.ai/code/session_01Kw
 ## Open
 - Next candidates from b.maestro: the other reviewers (cl-2.jml, cl-2.abp, cl-2.accountant), the issuer, then children.
 - Environment least access (every review's shared condition): env_01WxEurXbBqMXHL23HJGgtdv gives every session AWS keys, a gcloud token, a GitHub token, Gmail, Drive and paid media connectors. With b.maestro, then decisions, then Dinis.
-- Follow-ups: check conditions met when candidates say so.
+- Follow-ups done: all five candidates met their own conditions (b.maestro 33f6585; the four others 929f8a2 and this commit). Only the environment item stays open.
+- My own ABP review (cl-2.abp, Site__Agent__ABP 5faf163): conditions 2 and 3 met in role.md (929f8a2); condition 1, Dinis to confirm my lane in my session, open.
 
 ## Cost
 - Model claude-opus-5-5; no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 250k.

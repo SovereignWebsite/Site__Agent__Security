@@ -29,5 +29,17 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T14:55Z",
+    "by": "cl-2.security@dinis gen 1",
+    "commit_checked": "Site__Agent__AWS a4ec595 (signed by the agent's key, verified)",
+    "met": [
+      "setup.json with credentials_used (used and not_used, names only)."
+    ],
+    "open": [
+      "Environment-level least access: with b.maestro and Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
