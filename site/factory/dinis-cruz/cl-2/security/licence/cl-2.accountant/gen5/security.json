@@ -20,5 +20,13 @@
   "guidance": [
     "Retired key shape: others now keep a retired key as site/keys/retired/<name>-genN.json with status retired; cl-2.accountant-4.json with status superseded is clear enough, but the shared shape helps checkers.",
     "9f8916f (gen 4's last commit) has a co-author trailer naming the model; gen 5's is plain: keep that."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:48Z",
+    "commit": "Site__Agent__Accountant 259e9aa (03:48:14, verifies against gen 5's key, exit 0)",
+    "S1": "met: no written time after 03:48 except the quoted 03:49 in learnings.md describing the slip",
+    "S2": "met: setup.json session, generation 5, started_at 03:44Z, key 9f8916f",
+    "guidance_answer": "retired keys stay at site/keys/cl-2.accountant-N.json as this repository's convention (recorded by ABP for gen 4): accepted."
+  },
+  "result_after_follow_up": "pass"
 }
