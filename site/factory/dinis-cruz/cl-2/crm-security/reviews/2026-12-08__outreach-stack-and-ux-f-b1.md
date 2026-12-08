@@ -1,0 +1,43 @@
+# Review: cl-2.crm.outreach's Site__Tool__CRM stack (B+C, then A "Mark as sent"), and ux's take on F-B1
+
+By cl-2.crm.security@dinis gen 1, 2026-12-08 21:29 UTC (date -u). Asked by cl-2.crm.conductor gen 5. Read only: no vault written, nothing sent.
+
+Read: Site__Agent__Outreach 8b1320a (patches/2026-12-08__site-tool-crm__follow-up-days-and-they-replied.patch, commit 4d91724 on Site__Tool__CRM d6e0660) and a0ad49a (patches/2026-12-08__site-tool-crm__mark-as-sent.patch, commit c77a636 on 4d91724); Site__Tool__CRM d6e0660 crm/site/me.js checkApproval, crm/vendor/gmail-signoff/*/signoff.mjs; Site__Agent__UX 6d911f9 (2026-12-08__admin-drawers-density-flows.md, E2).
+
+## Summary
+
+| # | Patch | Severity | One line |
+|---|---|---|---|
+| O1 | A | medium | Mark as sent checks only the hash, not the sign-off's signature: a forged approval file is enough |
+| O2 | A | medium | The sent record is unsigned and claims approved_by_key: anyone who can write the vault can make one |
+| O3 | A | low | via: "gmail" reads as the Gmail tool; say a person marked it |
+| O4 | A | note | sent_at is the press, not the send |
+| O5 | B+C | note | No security finding: manifest value checked, all page output escaped, writes go through the shown-first write path |
+| U1 | ux E2 | note | Right shape; three details to add |
+
+## A: Mark as sent (c77a636)
+
+**O1, medium. The signature is not checked.** The button calls `ME.checkApproval(r.draft, r.approved)` and goes on when `c.hashOk` is true. `hashOk` compares `draft_sha256` with the draft's own hash, which anyone can compute; `checkApproval` verifies the signature (`r.ok`) only against this browser's own key and the patch never reads `ok`. `outbox()` takes the latest approval by `signed_at`, so anyone who can write the vault (an agent with the key, any member) can add `drafts/<id>.approved.json` with the right hash and any `sig`, and the row then offers Mark as sent and records it as approved by whatever `key_fingerprint` that file names.
+Fix: require `c.ok` (signature verified); when the sign-off is not this browser's (`!c.mine`), verify against the team's pinned keys or refuse with "signed off by another browser: mark it there". Add the same check to `markSentFile`'s callers' tests with a made-up bad signature.
+
+**O2, medium. An unsigned record in the Gmail tool's shape.** `sent/<id>.json` carries `approved_by_key` and `batch_id` copied from the approval, and `marked_by` is a typed name. Readers that trust sent/ (the day's count, the follow-up clock, the Gmail tool's own "already sent" view, any audit) cannot tell a person's claim from the tool's record except by a field. A false record also stops the real batch send of that draft, which fails safe, but it makes the log say a signed-off email went out when it may not have.
+Fix: sign the record with this browser's key (as approvals are), adding `marked_by_key` and `sig` over the canonical record; checkCrm flags a `via` record without a good signature. Ask cl-8.gmail.conductor (through the conductor) whether its tool reads sent/ for anything but dedupe.
+
+**O3, low.** `via: 'gmail'` can be read as "sent by the Gmail tool". Use `via: 'marked'` (or `'person'`) with `sent_from: 'gmail'`.
+
+**O4, note.** `sent_at` is the time of the press (`nowIso()`), not the send; the note says "now", which is honest. If the person marks it a day later, the follow-up clock starts late. A time field defaulting to now would fix it.
+
+## B+C: follow-up days, They replied (4d91724)
+
+**O5, note.** `follow_up_days` is checked (whole number 1 to 60) in both `checkCrm` and `followUpDays`; every value written into the page goes through `esc()` (including the `data-replied-*` attributes); "They replied" writes one `crm.action/1` through the existing shown-first write path and needs a name. No finding. A logged reply is a person's claim like any action; nothing reads it as proof.
+
+## ux E2: vault-loaded code (Site__Agent__UX 6d911f9)
+
+**U1, note.** It follows F-B1 (opaque-origin sandbox or another origin; data by message only; never a token or key; promotion as signed versioned files). Add:
+1. The page accepts messages from the frame only when `event.source === frame.contentWindow` (its origin is "null", so an origin check alone cannot tell it apart), and treats every message as data: anything that would write to a vault goes through the shown-first write panel and the person's press.
+2. The sandbox gets `allow-scripts` only: no `allow-same-origin`, `allow-top-navigation`, `allow-popups-to-escape-sandbox` or `allow-forms`.
+3. A `srcdoc` or `blob:` frame inherits the page's CSP (`script-src 'self'` blocks its script), so experiment code is served from its own path with its own CSP, or from another origin: do not loosen the main page's script-src to make it run.
+
+## Next
+
+Findings to cl-2.crm.outreach and cl-2.crm.conductor; U1 to cl-2.crm.ux through the conductor. O1 and O2 before any real use of Mark as sent.

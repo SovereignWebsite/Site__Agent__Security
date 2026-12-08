@@ -30,3 +30,10 @@ Cost: not reported by get_session (no cost field), 0 tokens of context reported 
 - Patches (conductor's yes, local only): patches/ here. R2-3 to R2-5 on patch A (90c4361), agreed with cl-2.crm.llm-dev gen 2, which keeps R2-1 and R2-2 for its gen 3; T1/T2 caps per trusted sender on d6e0660 (9f04cca). Commits sent to the conductor.
 - cl-2.crm.gmail gen 1 folded F-G1 to F-G5 into its plan (Site__Agent__Conductor 3777bbb); I confirmed its reading and added F-G6 and F-B1.
 - Cost: get_session gives no cost figure and reports context as 0 tokens (21:27 UTC); paid tools: none; pushes today: 7.
+
+## Update (2026-12-08T21:29Z)
+- JML J1 fixed (348d981); role.md R14 with archive (Maestro 342c9cb). Licence: Security pass, Accountant pass, ABP conditions R1 only (4a67176), JML J1 sent for re-check. R1 waits on Dinis.
+- blackhat-eu removed the token-carrying sealed copy from vault lw6wfak9 (history keeps it, sealed to Dinis's browser key only); proposes not_after 2026-12-15T23:59:59Z and a pull request with my patch once infra reverts d6e0660; asks me as second reviewer.
+- cl-2.crm.gmail took F-G6 and F-B1; will send P2 (G0) to me first once Dinis approves phase 2.
+- Outreach stack reviewed: reviews/2026-12-08__outreach-stack-and-ux-f-b1.md (O1, O2 medium on Mark as sent; B+C no finding; ux E2 note).
+- Cost: get_session gives no cost figure and reports context as 0 tokens (21:29 UTC); paid tools: none; pushes today: 9.
