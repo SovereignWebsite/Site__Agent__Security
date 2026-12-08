@@ -22,5 +22,16 @@
     "All three roles trust the same client and sub: an owner ID token for this site can assume any of them. Keep the ID token in the browser only (as PoC 5/6 do); the grant client split agreed at PoC 1 (licence/cl-2.aws.dev/poc/1-sign.json) would narrow this.",
     "Run the change set on the twin, or read AWS's change set before executing: CloudFormation may need further IAM read calls on create or delete (for example listing instance profiles); add any as read-only on the one ARN, not wider.",
     "MaxSessionDuration 3600 is the IAM minimum; the 900 s per grant stays in the AssumeRoleWithWebIdentity call."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T02:54Z",
+    "what": "Site__Platform__AWS 3a41021: two drafts, bootstrap-v2.3a-draft.yaml (change role: iam:CreateRole and iam:DeleteRole on the one ARN, CalledVia CloudFormation, nothing else) and bootstrap-v2.3b-draft.yaml (adds the role, lambda:ListFunctions only on *); fbfa64a's single draft renamed to v2.3b. Also read Site__Agent__AWS dev site/factory/dinis-cruz/cl-2/dev/poc/6-real/lambda-list.mjs and its test.",
+    "T1": "met: GetFunctionConfiguration dropped; the child lambda-list.mjs prints only name and runtime per function (line 27), and lambda-list.test.mjs asserts an Environment value and ARNs do not reach the output. The owner's confirmation that no function keeps secrets in environment variables, asked in the template, is a sound extra check.",
+    "guidance": [
+      "The granted credentials can still call ListFunctions directly for 15 minutes and see Environment; the child's projection limits what is printed and recorded, not what the credentials allow. Say this on the grant page beside the owner's confirmation.",
+      "Apply v2.3a, wait for it to finish, then v2.3b; read AWS's change set each time: v2.3a should show only the change role's inline policy modified, v2.3b only one new role.",
+      "Once v2.3b is applied, bootstrap.yaml should become v2.3b and the drafts go, so one template is the record."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
