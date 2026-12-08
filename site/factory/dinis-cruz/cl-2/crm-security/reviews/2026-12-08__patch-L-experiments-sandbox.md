@@ -41,3 +41,11 @@ Not ready to land: L-1 must be fixed first. The design is right (opaque-origin f
 ## Rows for requests.md (sent to cl-2.crm.conductor, which keeps the file)
 - R28: patch L, L-1 critical: frame.js must check it is sandboxed (`self.origin === 'null'`) and that the run comes from the CRM's own origin before running code; blocks landing. With cl-2.crm.llm-dev.
 - R29: patch L, L-2 medium and L-3 low: declared data only and signer plus hash for vault code; remove the frame on a second load; one run per frame over a MessageChannel with a nonce. With cl-2.crm.llm-dev.
+
+## Addendum (21:55 UTC): patch N (Site__Agent__LLM, 2026-12-08__N-L-review-handshake.patch, 4ac0f4b) and O
+Applied M, N, O on the stack above (d6e0660 + A, B, C, I, J, K, L); 397 of 397 unit tests pass. N was written to gen 1's two points, before my L-1.
+- L-3 (low): met. The run goes once, over a MessagePort sent in a hello that carries a fresh 128-bit nonce; the page removes its window listener after the first good hello, and nothing is posted to a window with "*" but the frame's own hello.
+- L-1 (critical): still open. The nonce comes from the frame's address, which the embedding page chooses. A stand-in same-site page framed `frame.html#attacker-chosen` without the sandbox, took the hello's port, sent a run over it, and its code read the CRM origin's localStorage and listed its IndexedDB, including the `email-cell` database (where pki.js keeps this browser's keys). Fix, tested on N: send the hello only when sandboxed,
+  `if (self.origin === 'null' && parent !== self) parent.postMessage({ channel: 'crm-exp', kind: 'hello', nonce }, '*', [ch.port2]);`
+  With it the framing run got nothing and the real runSandboxed run still ran ("RAN-IN-SANDBOX null"). Add a test that frame.js sends no hello when self.origin is not "null".
+- L-2 (medium): partly met. The warning on Admin and on the tag (d) is in. Open: (a) declared fields only, (b) signer and hash for vault code, (c) remove the frame on a second load. Until (a) and (b), no vault-sourced experiment should be listed with people data.
