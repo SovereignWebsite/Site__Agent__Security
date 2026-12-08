@@ -37,5 +37,10 @@
       "credentials_used.used: signing key added (taken)."
     ]
   },
-  "result_after_follow_up": "pass"
+  "result_after_follow_up": "pass",
+  "hook_guidance_taken": {
+    "checked_at": "2026-12-08T01:33Z",
+    "commit": "Site__Agent__AWS 4ccbcc1 (G by cl-2.aws.dev's key)",
+    "note": "active key whose own session is this one; paths only, no state-file text."
+  }
 }
