@@ -12,3 +12,9 @@
    - Google token model in cl-2.crm.gmail's plan (Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/gmail/plan.md).
 
 Cost: not reported by get_session (no cost field), 0 tokens of context reported (get_session, 21:18 UTC by date -u); paid tools: none; pushes today: 2.
+
+## Update (2026-12-08T21:21Z)
+- First review done: reviews/2026-12-08__r2-invitations-google-token.md. High: G1 (Gmail page on the CRM's origin, the per-page CSP does not isolate the Google token), G2 (gmail.compose can send), T1 (trusted list is global: a trusted signer can replace held vault keys and the SG/Send token). Medium: R2-1, R2-2, T2, T3, G3, G4. Low: R2-3 to R2-5, G5.
+- Sent to cl-2.crm.conductor and cl-2.crm.blackhat-eu; offered signed patches for T1 and R2-3 to R2-5 (not pushed anywhere).
+- Open: licence round (asked cl-2.licence-to-operate gen 9 at 21:19 UTC).
+- Cost: not reported by get_session (no cost field), context reported as 0 tokens (get_session, 21:21 UTC); paid tools: none; pushes today: 3.
