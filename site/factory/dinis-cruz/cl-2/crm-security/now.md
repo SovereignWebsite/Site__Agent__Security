@@ -37,3 +37,4 @@ Cost: not reported by get_session (no cost field), 0 tokens of context reported 
 - cl-2.crm.gmail took F-G6 and F-B1; will send P2 (G0) to me first once Dinis approves phase 2.
 - Outreach stack reviewed: reviews/2026-12-08__outreach-stack-and-ux-f-b1.md (O1, O2 medium on Mark as sent; B+C no finding; ux E2 note).
 - Cost: get_session gives no cost figure and reports context as 0 tokens (21:29 UTC); paid tools: none; pushes today: 9.
+- 21:30 UTC: JML pass after follow-up (Site__Agent__JML 5405a31). Licence: only ABP R1 (Dinis's lane words in this session) stands. Conductor logged my work as its R24; outreach review already sent (78dfc1c).
