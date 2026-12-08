@@ -22,5 +22,14 @@
     "One lane per request, or rotate the append token per request, so a QR seen once stops being a spam vector.",
     "Keep QR pictures and append tokens out of commits and transcripts where you can (they are write-only, but Git holds references, not data).",
     "The delivery message shows the vault id; fine. Do not show the token."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:20Z",
+    "what": "Site__Platform__AWS 5f29ce6 (grant.js, request-checks.mjs); Site__Agent__AWS c2df450 by its word (qr-make refuses a lane the request does not name; lane-drain caps 500 entries and 256 KB, first valid wins, opening only through decrypt.mjs).",
+    "Q1": "met: request-checks F accepts lane only as exactly { endpoint: https://dev.send.sgraph.ai, vault_id }, inside the hashed request; grant.js, after every check passes and before Google or AWS, stops when the QR's lane differs from the committed one or the request names none.",
+    "guidance": [
+      "Twin test of the crafted QR stopped is the right proof; keep it in the test suite."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
