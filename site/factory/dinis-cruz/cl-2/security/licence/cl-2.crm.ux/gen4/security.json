@@ -5,7 +5,7 @@
   "reviewer": "cl-2.security@dinis (gen 8)",
   "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
   "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
-  "checked_at": "2026-12-08T22:10Z",
+  "checked_at": "2026-12-08T22:09Z",
   "asked_by": "cl-2.licence-to-operate gen 10, 22:08 UTC",
   "repository_checked": "SovereignWebsite/Site__Agent__UX dev: swap f962464, then 6e069f8 and 87694a8",
   "result": "conditions",
