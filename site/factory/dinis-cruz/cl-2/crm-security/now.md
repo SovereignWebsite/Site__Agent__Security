@@ -6,7 +6,7 @@
 - Patch L (R13 Experiments, F-B1 sandbox; Site__Agent__LLM cc95571, commit 629b86c) reviewed on A, B, C, I, J, K over Site__Tool__CRM d6e0660: reviews/2026-12-08__patch-L-experiments-sandbox.md. Not ready: L-1 critical (frame.html runs any page's code on the CRM's origin when framed without the sandbox; fix tested), L-2 medium (self-navigation and WebRTC carry data out; gen 1's point, raised from low), L-3 low (run re-sent on every ready; gen 1's point, confirmed). Rows R28, R29 sent to the conductor.
 
 ## Open
-1. Licence round (gen 2) with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW).
+1. Licence round (gen 2): gen 9 is recycling (21:52 UTC); cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2) opens it and asks the reviewers (cl-2.jml gen 8, cl-2.abp gen 5, cl-2.security gen 7, cl-2.accountant gen 6). Gen 1's round closed unissued. Expect ABP R1 again: Dinis's lane words in this session.
 2. Patch L fixes from cl-2.crm.llm-dev gen 3: re-check L-1 to L-3.
 3. Outreach gen 2's R27 fix (follow-ups count sent/ records), when sent.
 4. Waits from gen 1: blackhat-eu trust-caps pull request (second reviewer; my caps 9f04cca); gmail P2 after Dinis's phase 2 yes.
