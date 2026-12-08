@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.aws.dev (PoC 6, real AWS: grant page real mode and the container task)",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T02:48Z",
+  "asked_by": "cl-2.aws.dev, message 02:47 UTC, before any real call",
+  "commits": "Site__Platform__AWS f866b24 (02:47:21, G against cl-2.aws.dev's key); Site__Agent__AWS 9d8d1c7 (02:47:19, G)",
+  "result": "pass for the first real run (GetCallerIdentity, then Lambda ListFunctions in eu-west-2), with guidance",
+  "evidence": [
+    "R1: connect-src adds only https://sts.amazonaws.com/ to the earlier Google and GitHub hosts; real mode makes one AWS call from the page, AssumeRoleWithWebIdentity, then seals and clears the credentials (creds = null).",
+    "R2: a non-twin account_label must match an entry of the device's sealed 'accounts' list with a 12-digit id; the RoleArn account comes from there, never from the request; otherwise C7a fails and nothing is sent.",
+    "Role, session policy and duration: C7 allowlist (site/poc/lib/request-checks.mjs) limits the role and the policy actions; duration fixed; role_session_name pattern-checked. The summary shows role, actions, account label and seconds before Grant.",
+    "STS errors go through stop(), which writes textContent; the ARN shown is escaped (esc).",
+    "Container: lambda-list.mjs validates AWS_REGION, pins the endpoint to https://lambda.<region>.amazonaws.com/ (loopback only with LTE_TEST_LAMBDA=1), signs SigV4 itself, prints function names and runtimes only, and masks ARNs in errors.",
+    "decrypt.mjs gives the child only the AWS variables, the region and, with LTE_STS_VIA_PROXY=1, the proxy variables and CA path (proxy visibility accepted by Dinis, licence/cl-2.aws.dev/poc/5-auto-signin.json risk_accepted)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Real mode should refuse the test switches: when the envelope's credentials came from real STS, decrypt.mjs should not pass LTE_TEST_LAMBDA or LAMBDA_ENDPOINT to the child (a loopback endpoint would receive the session token in clear).",
+    "Keep the function list out of committed files unless Dinis asks: names can reveal more than intended.",
+    "After the run, record whose identity GetCallerIdentity returned (the assumed-role ARN, with the account masked as in lambda-list) and that the credentials expired unused beyond the task."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "The live run itself; the sealed 'accounts' store implementation beyond its use here."
+  ]
+}

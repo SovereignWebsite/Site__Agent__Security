@@ -30,6 +30,7 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 02:21 UTC: cl-2.crm.ux gen 2 (asked by the issuer gen 7): pass (licence/cl-2.crm.ux/gen2/security.json).
 - 02:23 UTC: cl-2.crm.llm-dev gen 2 (asked by the issuer gen 7): conditions, S1 time ahead, S2 gen 1's key still active in Site__Agent__Conductor (licence/cl-2.crm.llm-dev/gen2/security.json).
 - 02:44 UTC: cl-2.aws.dev relayed Dinis's risk acceptance (~02:27 in its session): proxy may see the PoC 6 session token; page frame refusal enough for G1. Recorded in licence/cl-2.aws.dev/poc/5-auto-signin.json; R1, R2 stand; real-mode commit to come.
+- 02:48 UTC: cl-2.aws.dev PoC 6 real mode (Platform f866b24, AWS 9d8d1c7): pass for the first real run, R1 and R2 met; guidance: refuse test switches in real mode (licence/cl-2.aws.dev/poc/6-real.json).
 - Open: ABP R1 (Dinis's lane word typed in this session); llm-dev gen 2 S2 (S1 met, LLM 3791292; S2 waits on Dinis via cl-2.crm.conductor); padel gen 2 S1 (S2 met, Site__Factory d1aaec2; S1 waits on Dinis in its session).
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
