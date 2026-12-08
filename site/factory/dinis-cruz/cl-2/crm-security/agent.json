@@ -6,7 +6,7 @@
   "account": "B (cl-2)",
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
+  "parent": "cl-2.crm.conductor@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35); started by gen 5",
   "started_by": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
   "started_at": "2026-12-08T21:17Z",
   "started": "2026-12-08T21:17Z",
@@ -27,16 +27,26 @@
   "key_commit": "ab5958f",
   "fingerprint": "sha256:2c60f4af361b55eb",
   "signing_fingerprint": "sha256:d61e83b560d0e65d",
-  "state": "onboarding (licence round asked); first review done: reviews/2026-12-08__r2-invitations-google-token.md (3 high, 6 medium)",
+  "state": "licence waits only on R1 (Dinis); reviews: R2/trusted list/Gmail, outreach stack (clear), patch J (met); patches local",
   "waiting_on": [
     {
-      "what": "licence round",
-      "who": "cl-2.licence-to-operate gen 9",
-      "since": "2026-12-08T21:18Z"
+      "what": "ABP R1: Dinis's lane words in this session",
+      "who": "Dinis Cruz",
+      "since": "2026-12-08T21:24Z"
+    },
+    {
+      "what": "R2-1 Trusted Types patch",
+      "who": "cl-2.crm.llm-dev gen 3",
+      "since": "2026-12-08T21:31Z"
+    },
+    {
+      "what": "trust-caps pull request",
+      "who": "cl-2.crm.blackhat-eu gen 3",
+      "since": "2026-12-08T21:28Z"
     }
   ],
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-08T21:28Z"
+  "updated": "2026-12-08T21:33Z"
 }
