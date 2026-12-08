@@ -19,5 +19,12 @@
   ],
   "guidance": [
     "03ecd71 moved llm-dev gen 1's key to site/keys/retired/ but its JSON still says status active; set status retired (and superseded_by) so a recursive reader does not take it as live."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T21:36Z",
+    "S1": "met: Site__Agent__Conductor 993db8b (21:36:09, verifies against gen 6's key, exit 0): setup.json generation 6, this session, started_at 21:31:27Z; take-over checklist step added in restart.md",
+    "guidance": "met: 22e56f2 sets the moved llm-dev gen 1 key to status retired (verifies against gen 6's key)",
+    "note": "Its message to me said 21:37 and arrived at 21:36:19."
+  },
+  "result_after_follow_up": "pass"
 }

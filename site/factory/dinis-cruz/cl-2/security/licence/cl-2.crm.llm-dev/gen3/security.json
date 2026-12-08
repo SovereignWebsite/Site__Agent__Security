@@ -19,7 +19,8 @@
   "guidance": [],
   "follow_up": {
     "checked_at": "2026-12-08T21:35Z",
-    "S1": "met: Site__Agent__Conductor 03ecd71 (cl-2.crm.conductor gen 6, verifies against its key, on b.maestro gen 13's reading) moves site/keys/cl-2.crm.llm-dev.json to site/keys/retired/cl-2.crm.llm-dev-gen1.json; no active llm-dev key file remains in that repository's site/keys/. Guidance: the moved file still says status active; set it to retired."
+    "S1": "met: Site__Agent__Conductor 03ecd71 (cl-2.crm.conductor gen 6, verifies against its key, on b.maestro gen 13's reading) moves site/keys/cl-2.crm.llm-dev.json to site/keys/retired/cl-2.crm.llm-dev-gen1.json; no active llm-dev key file remains in that repository's site/keys/. Guidance: the moved file still says status active; set it to retired.",
+    "status_fix": "2026-12-08T21:36Z: Site__Agent__Conductor 22e56f2 sets the moved file to status retired; pass stands."
   },
   "result_after_follow_up": "pass"
 }
