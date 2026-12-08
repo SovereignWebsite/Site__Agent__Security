@@ -3,7 +3,7 @@
 # Dinis Cruz, ~00:56 UTC 8 Dec 2026, in cl-2.aws.dev's session (relayed by b.maestro gen 12): the compact hook is a check for
 # every new session's home. Pattern: Site__Agent__Maestro tools/after-compact.sh, Site__Agent__AWS 324d628,
 # Site__Agent__Licence-to-Operate tools/after-compact.sh.
-# Security rules for this hook (cl-2.security gen 3 and gen 5): it never opens ~/.sw-secret and never prints a key; it finds the
+# Security rules for this hook (cl-2.security gen 3 and gen 5): it never opens the session's secret folder and never prints a key; it finds the
 # agent from the PUBLIC key file in site/keys/ that names this session; it prints only paths and fingerprints, never the text
 # of restart.md, now.md or other files, because hook output is read as standing instruction and those files quote other sessions.
 cd "$(git rev-parse --show-toplevel 2>/dev/null || pwd)" || exit 0
