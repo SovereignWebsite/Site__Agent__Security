@@ -28,5 +28,11 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T00:53Z",
+    "commit": "Site__Agent__CRM 3f8a6a7 (G by gen 3's key, area only)",
+    "S1": "met: no written time after its commit (00:53:04 UTC)."
   }
 }
