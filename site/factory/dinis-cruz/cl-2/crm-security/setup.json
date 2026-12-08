@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
   "generation": 1,
   "account": "B (cl-2)",
-  "parent": {"agent": "cl-2.crm.conductor@dinis gen 5", "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN"},
+  "parent": {
+    "agent": "cl-2.crm.conductor@dinis gen 5",
+    "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN"
+  },
   "started_at": "2026-12-08T21:17Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
@@ -18,13 +21,44 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/crm-security/",
     "access": "push",
-    "last_pushed": "ab5958f (key)"
+    "last_pushed": "cd76e82 (patches); this commit brings setup.json up to date (JML J1)"
   },
   "working_repositories": [
-    {"repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026", "branch": "dev", "role": "the cell's use cases", "access": "read", "push_needed": false},
-    {"repo": "SovereignWebsite/Site__Tool__CRM", "branch": "dev", "role": "code under review; patches prepared locally", "access": "read", "push_needed": false},
-    {"repo": "SovereignWebsite/Site__Agent__LLM", "branch": "dev", "role": "patch A (R2) under review", "access": "read", "push_needed": false},
-    {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "role": "start prompt, cl-2.crm.gmail's plan", "access": "read", "push_needed": false}
+    {
+      "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+      "branch": "dev",
+      "role": "the cell's use cases",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "branch": "dev",
+      "role": "code under review; patches prepared locally",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__LLM",
+      "branch": "dev",
+      "role": "patch A (R2) under review",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "start prompt, cl-2.crm.gmail's plan",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Outreach",
+      "branch": "dev",
+      "role": "outreach patches under review",
+      "access": "read",
+      "push_needed": false
+    }
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
@@ -41,7 +75,12 @@
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md"
   },
-  "recycle": {"mark": 380000, "handover_file": "restart.md", "successor_started_by": "cl-2.crm.conductor (parent)", "exception": "no recycle while Dinis actively works with me"},
+  "recycle": {
+    "mark": 380000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-2.crm.conductor (parent)",
+    "exception": "no recycle while Dinis actively works with me"
+  },
   "credentials_used": {
     "used": [
       "the session's GitHub access through the proxy, for clone and push",
@@ -56,5 +95,5 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-08T21:18Z"
+  "updated_at": "2026-12-08T21:28Z"
 }
