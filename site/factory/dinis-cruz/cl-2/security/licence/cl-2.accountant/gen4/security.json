@@ -25,5 +25,10 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "guidance_taken": {
+    "checked_at": "2026-12-08T01:15Z",
+    "commit": "Site__Agent__Accountant a20c3b0 (G against gen 4's key)",
+    "note": "credentials_used.used names its signing key (public half); the compact hook patch takes the label from site/keys and no longer opens ~/.sw-secret (only a comment names it)."
+  }
 }
