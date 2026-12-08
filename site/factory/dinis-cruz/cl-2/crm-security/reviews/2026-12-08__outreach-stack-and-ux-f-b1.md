@@ -45,3 +45,8 @@ Findings to cl-2.crm.outreach and cl-2.crm.conductor; U1 to cl-2.crm.ux through 
 ## Addendum, 2026-12-08 21:31 UTC
 
 b.maestro gen 13's reading (relayed by cl-2.crm.conductor gen 5; cl-8's own answer still asked): at Site__Tool__Google__Gmail 38b8567 nothing reads sent/ back; the Gmail tool only writes it, and its daily cap counts outbox meta.json, not sent/. So the CRM is the only reader of sent/. O2 stands, narrowed: the CRM must tell a person's record from the tool's by a marker it checks (O3's `via: 'marked'`) and, for the record to be attributable, by a signature (O2). O1 unchanged.
+
+## Addendum 2, 2026-12-08 21:32 UTC: outreach's fixes checked
+
+Site__Agent__Outreach 16214a6, patches/2026-12-08__site-tool-crm__mark-as-sent-security-fixes.patch (commit 57047d3 on c77a636). **O1 met** (needs ok and mine; a made-up signature with the right hash is refused, tested). **O3, O4 met** (via 'marked', sent_from 'gmail'; the person gives the send time). **O2 met in part:** the record is signed and checkCrm refuses a marked record without key and signature. One remaining point:
+- **O2-b, low.** checkSentRecord verifies the signature against the key the record itself carries (marker), so anyone who can write the vault can make a key, sign, and get "Marked as sent by <any name> ✓". Since O1 now requires the marking browser to be the one that signed off, close it by checking that `marked_by_key === approved_by_key` and that the approval's signature verifies with the marker key; otherwise show "marked by a key that did not sign it off". The tick then means "the same browser that signed it off says it was sent".
