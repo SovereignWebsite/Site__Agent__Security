@@ -23,5 +23,19 @@
   ],
   "cost": {
     "reviewer_tokens": "about 6k (own estimate)"
+  },
+  "risk_accepted": {
+    "recorded_at": "2026-12-08T02:44Z",
+    "source": "relayed by cl-2.aws.dev (session_01Kw9UwDJ1SJUY2SXqbXrBUG), message 02:44 UTC: Dinis Cruz in its session, ~02:27 UTC 8 Dec, verbatim: \"accept the proxy for now, and the frame check is enough\"; threat model in the same message (reduced scope and duration, full audit, server-side detection in CloudTrail). Relayed material: recorded as the owner's decision for cl-2.aws.dev's lane, not checked against its transcript.",
+    "effect": [
+      "G1: the page's own frame refusal before prompt() is accepted in place of a frame-ancestors header.",
+      "PoC 6 whoami runs with LTE_STS_VIA_PROXY=1: the TLS-inspecting proxy may see the 15-minute session token; accepted risk, not a condition."
+    ],
+    "still_conditions": [
+      "R1 trust pins aud and Dinis's sub",
+      "R2 RoleArn account from his device, never the request; real mode adds only the STS host to connect-src",
+      "G2 (Site__Platform__AWS dedf4c0: Grant unfocused, 1 s delay, per cl-2.aws.dev; not yet re-read)"
+    ],
+    "next": "cl-2.aws.dev sends the real-mode commit before any real call; review it then."
   }
 }
