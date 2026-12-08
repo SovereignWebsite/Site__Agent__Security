@@ -28,5 +28,13 @@
     "Whether each sealed file opens for its named recipient (the recipient's to confirm).",
     "Session transcript (no scanner yet).",
     "Compaction hook at the repository root: JML's check (the issuer noted none)."
-  ]
+  ],
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "commits": "Site__Agent__Conductor d1ed6df (22:34:16 UTC) and 9f121b9 (22:35:08 UTC), both good against the gen 7 key, area only; no time after its commit",
+    "S1": "met: setup.json started_at 2026-12-08T22:30:33Z, updated_at 22:35:00Z; restart.md take-over step 7 now has a check that must print OK (setup.json, agent.json and the key agree).",
+    "S2": "met: credentials_used names dbacaa9 by gen 6, opened ~22:32 UTC, kept in a mode 600 folder, never printed or committed.",
+    "G1": "taken: sealed/iyrukqrv.b.maestro-gen13.enc (envelope v2, sender sha256:15f95a3f4a64eb31 = gen 7; no key in clear); README records it. Whether it opens is b.maestro's to confirm.",
+    "at": "2026-12-08T22:35Z"
+  }
 }
