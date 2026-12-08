@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:5879957bf9243e9b",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "388e8b9",
-  "state": "gen 7 up (02:50 UTC 8 Dec), key swapped by gen 6 at 388e8b9; open: padel gen 2 S1, llm-dev gen 2 S2 (both wait on Dinis), aws.dev after first real run, own ABP R1",
+  "state": "gen 7 ♻️ at 492k (21:55 UTC 8 Dec): hand-over in restart.md; open: own ABP R1, padel gen 2 S1 (Dinis), aws.dev pins removal and real lane",
   "waiting_on": [
     {
       "what": "ABP R1: Dinis's lane word typed in this session",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-08T21:22Z",
+  "updated": "2026-12-08T21:55Z",
   "previous_generation": "gen 6 (https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj), key kept as site/keys/retired/cl-2.security-gen6.json; gen 5 as site/keys/retired/cl-2.security-gen5.json; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }
