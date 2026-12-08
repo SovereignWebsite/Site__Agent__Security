@@ -20,7 +20,8 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:21 UTC: cl-2.crm.ux gen 1: pass after follow-up (UX 293e0b4).
 - 01:25 UTC: cl-2.aws.sign gen 1 (asked by the issuer): conditions, S1 time ahead at head, S2 the shared Site__Agent__AWS compact hook opens ~/.sw-secret (licence/cl-2.aws.sign/security.json).
 - 01:26 UTC: cl-2.aws.sign gen 1: pass after follow-up (AWS c7fb07a, 28f4d46; hook e2bf016 by cl-2.aws.dev); hook guidance to cl-2.aws.dev.
-- Open: ABP R1 (Dinis's lane word typed in this session).
+- 01:30 UTC: cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L, now the issuer): conditions, S1 time ahead (licence/cl-2.licence-to-operate/gen7/security.json).
+- Open: ABP R1 (Dinis's lane word typed in this session); issuer gen 7 S1.
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
