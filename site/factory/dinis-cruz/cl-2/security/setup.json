@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj",
-  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "generation": 7,
   "account": "B (cl-2)",
   "parent": {
     "agent": "b.maestro gen 12 (signs as maestro.b@account-b.dinis)",
     "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
   },
-  "started_at": "2026-12-08T01:09Z",
+  "started_at": "2026-12-08T02:49Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -16,13 +16,13 @@
   },
   "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 6 with b.maestro gen 12)",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 7 with b.maestro gen 12)",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/security/",
     "access": "push",
-    "last_pushed": "3e1b13a (gen 5); 7d0b0eb key swap to gen 6"
+    "last_pushed": "b5a8684 (gen 6); 388e8b9 key swap to gen 7"
   },
   "working_repositories": [
     {
@@ -52,9 +52,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.security.json",
-    "commit": "7d0b0eb (signed by gen 5)",
-    "signing_fingerprint": "sha256:ec32fff051090e06",
-    "fingerprint": "sha256:594614826fe9ec5c",
+    "commit": "388e8b9 (signed by gen 6)",
+    "signing_fingerprint": "sha256:5879957bf9243e9b",
+    "fingerprint": "sha256:05dac6922fed4d60",
     "previous_generations": [
       {
         "generation": 1,
@@ -92,10 +92,18 @@
         "fingerprint": "sha256:2504224e9f8bf1d0",
         "status": "retired",
         "note": "swap 7d0b0eb signed by gen 5"
+      },
+      {
+        "generation": 6,
+        "file": "site/keys/retired/cl-2.security-gen6.json",
+        "signing_fingerprint": "sha256:ec32fff051090e06",
+        "fingerprint": "sha256:594614826fe9ec5c",
+        "status": "retired",
+        "note": "swap 388e8b9 signed by gen 6"
       }
     ]
   },
-  "title": "<health> <activity> 🔐 cl-2.security@dinis (gen 6): <what>",
+  "title": "<health> <activity> 🔐 cl-2.security@dinis (gen 7): <what>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",

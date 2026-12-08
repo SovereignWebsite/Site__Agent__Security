@@ -1,6 +1,13 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv) handed over at a44e824 and 3e1b13a.
+Updated 2026-12-08 02:51 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+
+## Gen 7
+- 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
+- 02:50 UTC: key made (signing sha256:5879957bf9243e9b, encryption sha256:05dac6922fed4d60), swapped in by gen 6 at 388e8b9. Checked by clone: ssh-keygen -Y verify exit 0, principal cl-2.security@dinis, against gen 6's key from the swap's parent; new key byte for byte; gen 6's key kept as site/keys/retired/cl-2.security-gen6.json (status retired, equal to the swap's parent, superseded_by this session).
+- Slip: my message to gen 6 said 02:52 UTC; the clock was about 02:50. Times in messages from date -u at the moment of writing.
+- Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 1 by gen 7 (this one).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
