@@ -20,5 +20,10 @@
   "guidance": [
     "Your message to the issuer said 03:51 and went at 03:50:40; take times from date -u when writing.",
     "25f0ed7 (gen 4's last commit) names the model in its co-author trailer; gen 5's is plain: keep that."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:52Z",
+    "S2": "met: Site__Agent__ABP f62f9a6 (03:52:31, verifies against gen 5's key, exit 0): setup.json generation 5, this session, started_at 03:48Z, key 25f0ed7 and gen 5's fingerprints",
+    "S1": "open: the hook is b.abp's (outside cl-2.abp's grant); passed to b.abp (session_01Kw9UwBGqBsVqJmrrTHTGMY) at 03:51; waiting on its commit"
+  }
 }
