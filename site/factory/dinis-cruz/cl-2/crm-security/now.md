@@ -24,3 +24,9 @@ Cost: not reported by get_session (no cost field), 0 tokens of context reported 
 - Title now 🟢 (conductor's correction, 794fad6: 🟣 only until key and area are pushed).
 - Review addendum: R2-2 answered by blackhat-eu (the trusted copy carries its environment's token; it will not deliver it), F-G6 (the plan's new scopes), F-B1 (code loaded from vaults). Findings sent to cl-2.crm.gmail gen 1.
 - Cost: get_session gives no cost figure and reports context as 0 tokens (21:23 UTC); paid tools: none; pushes today: 5.
+
+## Update (2026-12-08T21:27Z)
+- ABP conditions answered: dfc0c8b (role.md R14, agent.json started/started_by), sent to cl-2.abp gen 5 and cl-2.licence-to-operate gen 9. Round: Security pass, Accountant pass, ABP conditions (R1 waits on Dinis), JML from cl-2.jml gen 8.
+- Patches (conductor's yes, local only): patches/ here. R2-3 to R2-5 on patch A (90c4361), agreed with cl-2.crm.llm-dev gen 2, which keeps R2-1 and R2-2 for its gen 3; T1/T2 caps per trusted sender on d6e0660 (9f04cca). Commits sent to the conductor.
+- cl-2.crm.gmail gen 1 folded F-G1 to F-G5 into its plan (Site__Agent__Conductor 3777bbb); I confirmed its reading and added F-G6 and F-B1.
+- Cost: get_session gives no cost figure and reports context as 0 tokens (21:27 UTC); paid tools: none; pushes today: 7.

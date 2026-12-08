@@ -1,0 +1,218 @@
+From 9f04cca69f70df90488efacdb9cb0e48aeb004e0 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 21:27:40 +0000
+Subject: [PATCH] crm/site: what each trusted sender may do, and until when
+ (T1, T2)
+
+cl-2.crm.security's review of d6e0660 (Site__Agent__Security 307de3c, reviews/2026-12-08__r2-invitations-google-token.md):
+T1, every entry of trusted.js could do everything; T2, a session key with no end. Now:
+- trusted-caps.mjs (new, pure): caps invite, replace, grant, decision, vouch; an entry without caps keeps all (the
+  keepers, as before); not_after ends an entry (an unreadable date ends it too).
+- build-site.mjs: TRUST lists each sender with its caps and optional not_after; cl-2.crm.blackhat-eu is invite only;
+  an entry past not_after is left out of trusted.js and named in the build log. Its not_after is for its owner to set.
+- me.js: receive opens only with senders in date; a held vault key is replaced only by a sender with replace; a token
+  is kept only from a sender with grant; decision requests only from senders with decision; a key record counts as a
+  trusted check only from a sender with vouch (sealedBy, new, reads the code's signer).
+- tests: crm/tests/trusted-caps.test.mjs (4, one builds the site and reads trusted.js); 354 pass after build-site;
+  tools/check.sh --fast passes; node --check crm/site/me.js.
+Base: Site__Tool__CRM dev d6e0660. Not pushed: for cl-2.crm.conductor, with the trust-root pull request.
+
+Agent: cl-2.crm.security@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ crm/scripts/build-site.mjs      | 15 ++++++++---
+ crm/site/me.js                  | 15 ++++++-----
+ crm/site/trusted-caps.mjs       | 31 +++++++++++++++++++++++
+ crm/tests/trusted-caps.test.mjs | 44 +++++++++++++++++++++++++++++++++
+ 4 files changed, 96 insertions(+), 9 deletions(-)
+ create mode 100644 crm/site/trusted-caps.mjs
+ create mode 100644 crm/tests/trusted-caps.test.mjs
+
+diff --git a/crm/scripts/build-site.mjs b/crm/scripts/build-site.mjs
+index 97bccbe..a4aeb03 100644
+--- a/crm/scripts/build-site.mjs
++++ b/crm/scripts/build-site.mjs
+@@ -28,9 +28,18 @@ export function buildSite(out = join(ROOT, 'crm/_build/site')) {
+   cpSync(join(ROOT, 'crm/vendor/pki'), join(out, 'vendor/pki'), { recursive: true });
+   cpSync(join(ROOT, 'crm/vendor/jsqr'), join(out, 'vendor/jsqr'), { recursive: true });
+   cpSync(join(ROOT, 'crm/vendor/qrcode-generator'), join(out, 'vendor/qrcode-generator'), { recursive: true });
+-  // The senders whose sealed codes this site opens: the CRM keepers' published keys (crm/team/keys/): crm.dev.a (codes it
+-  // already issued) and cl-2.crm.dev, its successor (30 Nov 2026).
+-  const TRUSTED = ['crm-dev-a-agenticcells', 'cl-2-crm-dev-sovereignwebsite', 'cl-1-maestro-sovereignwebsite', 'cl-2-crm-blackhat-eu-sovereignwebsite'].map((n) => { const b = JSON.parse(readFileSync(join(ROOT, `crm/team/keys/${n}.json`), 'utf8')); return { label: b.agent || b.label, bundle: { v: b.v, encrypt: b.encrypt, sign: b.sign, label: b.label, fingerprint: b.fingerprint, signing_fingerprint: b.signing_fingerprint } }; });
++  // The senders whose sealed codes this site opens: crm.dev.a (codes it already issued), cl-2.crm.dev, its successor
++  // (30 Nov 2026), cl-1.maestro, and cl-2.crm.blackhat-eu (invitations for the Black Hat cell, d6e0660). What each may do
++  // and until when: TRUST below, read by crm/site/trusted-caps.mjs (cl-2.crm.security's review T1, T2). An entry without caps
++  // may do everything; a cell agent's entry is invite only, and not_after (ISO) ends it. An entry past not_after is left out.
++  const TRUST = {
++    'crm-dev-a-agenticcells': {},
++    'cl-2-crm-dev-sovereignwebsite': {},
++    'cl-1-maestro-sovereignwebsite': {},
++    'cl-2-crm-blackhat-eu-sovereignwebsite': { caps: ['invite'] }, // not_after: for its owner to set (the cell's end date)
++  };
++  const TRUSTED = Object.entries(TRUST).map(([n, t]) => { const b = JSON.parse(readFileSync(join(ROOT, `crm/team/keys/${n}.json`), 'utf8')); return { label: b.agent || b.label, ...(t.caps ? { caps: t.caps } : {}), ...(t.not_after ? { not_after: t.not_after } : {}), bundle: { v: b.v, encrypt: b.encrypt, sign: b.sign, label: b.label, fingerprint: b.fingerprint, signing_fingerprint: b.signing_fingerprint } }; })
++    .filter((e) => { if (e.not_after && !(Date.parse(e.not_after) >= Date.now())) { console.warn(`trusted.js: ${e.label} left out, past not_after ${e.not_after}`); return false; } return true; });
+   writeFileSync(join(out, 'trusted.js'), `// Built by crm/scripts/build-site.mjs from crm/team/keys/: the senders whose sealed codes this site opens.\nexport const TRUSTED = ${JSON.stringify(TRUSTED, null, 2)};\n`);
+   // Feedback's recipients (org-task0089; Dinis, org-dec00060: Dinis and the team's agents): people checked from their
+   // pki.sgit.ai record against the pinned root, agents from crm/team/keys/. Public keys only. A missing or failing entry is
+diff --git a/crm/site/me.js b/crm/site/me.js
+index 146654f..d5978b2 100644
+--- a/crm/site/me.js
++++ b/crm/site/me.js
+@@ -10,6 +10,7 @@
+ // By crm.dev.a@AgentiCCells.dinis, 2026-11-24. Apache-2.0.
+ import { identity, existingIdentity, publicQrText, publicCode, openSealed, keep, recall, forget } from './pki.js';
+ import { TRUSTED } from './trusted.js';
++import * as TR from './trusted-caps.mjs'; // what each TRUSTED sender may do, and until when (cl-2.crm.security T1, T2)
+ import qrcode from './vendor/qrcode-generator/2.0.4/qrcode.mjs';
+ import { checkBundle, canonicalBytes, verifyStatement, b64 } from './vendor/pki/v0.2.28/keys.js';
+ import { parseKeyCode, parseQrText, parseCode, keyCode, compose, codeOf, qrSealed } from './vendor/pki/v0.2.28/message.js';
+@@ -154,11 +155,12 @@ export async function forgetVault(vid) { await forget('vault:' + vid); await sav
+ 
+ // Open a sealed code: only from a trusted sender. nameOf(key) reads the vault's manifest to name it.
+ // The key a sealed code was made for, or null if the text is not a sealed code.
++export function sealedBy(text) { try { const q = parseQrText(String(text).trim()); return q.kind === 'sealed' ? parseCode(q.code).signer || null : null; } catch { return null; } }
+ export function sealedTo(text) { try { const q = parseQrText(String(text).trim()); return q.kind === 'sealed' ? parseCode(q.code).to || null : null; } catch { return null; } }
+ export const otherBrowser = (to, mine) => `This code was made for another browser's key (${to}), not this browser's (${mine}). It opens only in the browser that sent that key: open it there, or send this browser's key and ask for a new code.`;
+ 
+ // Who may hand this browser vault keys (org-task0081, "Share it"; agreed with cl-1.crm.admin-dev (3), 1 Dec 17:40 UTC):
+-// - a TRUSTED keeper: vault keys and an access token;
++// - a TRUSTED sender: vault keys, and, by its caps in trusted-caps.mjs, replacing held keys and an access token (keepers: all);
+ // - a browser whose key this browser verified itself (a crm.key/1 record signed by this browser, or by a TRUSTED keeper,
+ //   passed in as knownKeys by the page from a vault it holds; a record signed by another member is not enough, as anyone
+ //   who can write to a vault could add one): vault keys only;
+@@ -204,7 +206,8 @@ export async function receive(text, nameOf, { confirm = null, knownKeys = [] } =
+   const to = sealedTo(text);
+   if (to && to !== id.bundle.signing_fingerprint) throw new Error(otherBrowser(to, id.bundle.signing_fingerprint));
+   const t = String(text).trim();
+-  let r = await openSealed(id, t, TRUSTED), trusted = true, sharedBy = null;
++  const ENTRY = TR.entryFor(TRUSTED, sealedBy(t)); // the TRUSTED sender that sealed it, if one in date
++  let r = await openSealed(id, t, TR.current(TRUSTED)), trusted = true, sharedBy = null;
+   if (r.needsConfirm) {
+     const signer = r.signer;
+     const from = shareFrom();
+@@ -223,14 +226,14 @@ export async function receive(text, nameOf, { confirm = null, knownKeys = [] } =
+   const list = await vaults(), added = [], kept = [];
+   for (const k of r.vaultKeys) {
+     const i = list.findIndex((v) => v.id === k.id);
+-    if (!trusted && i >= 0 && (await recall(id, 'vault:' + k.id).catch(() => null))) { kept.push(k.id); continue; }
++    if (!(trusted && TR.can(ENTRY, 'replace')) && i >= 0 && (await recall(id, 'vault:' + k.id).catch(() => null))) { kept.push(k.id); continue; } // only a sender with replace swaps a held key
+     let name = k.id; try { name = (await nameOf(k.key)) || k.id; } catch {}
+     await keep(id, 'vault:' + k.id, k.key);
+     const entry = { id: k.id, name, added: new Date().toISOString().slice(0, 10), ...(sharedBy ? { shared_by: sharedBy } : {}) };
+     if (i >= 0) list[i] = { ...entry, ...(list[i].created ? { created: true } : {}) }; else list.push(entry);
+     added.push(entry);
+   }
+-  const token = trusted && !!r.grant?.token;
++  const token = trusted && TR.can(ENTRY, 'grant') && !!r.grant?.token; // only a sender with grant hands over a token
+   if (token) await keep(id, 'token:sg-send', r.grant.token);
+   await saveVaults(list);
+   return { from: r.from, trusted, ...(sharedBy ? { sharedBy } : {}), note: r.msg?.text ? r.msg.text.replace(/(?:sgit_private_vault_)?[a-z0-9]{16,64}:[a-z0-9]{6,32}/g, '[vault key]').replace(/k1\.[A-Za-z0-9_.-]{100,}/g, '[browser key]').replace(/\bs1\.[A-Za-z0-9_-]{60,200}/g, '[browser key]') : '', added, kept, token };
+@@ -479,7 +482,7 @@ export async function checkKeyRecord(rec) {
+     const kb = await parseKeyCode(rec.code); if (!kb || kb.signing_fingerprint !== rec.fp || kb.fingerprint !== rec.enc_fp) return { ok: false, why: 'the key does not match its fingerprints' };
+     if (!(await verifyStatement(rec, vb.sign))) return { ok: false, why: 'the signature does not check' };
+     const id = await existingIdentity().catch(() => null);
+-    return { ok: true, mine: id?.bundle.signing_fingerprint === rec.verifier_fp, trusted: TRUSTED.some((t) => t.bundle?.signing_fingerprint === rec.verifier_fp) };
++    return { ok: true, mine: id?.bundle.signing_fingerprint === rec.verifier_fp, trusted: TR.withCap(TRUSTED, 'vouch').some((t) => t.bundle?.signing_fingerprint === rec.verifier_fp) };
+   } catch (e) { return { ok: false, why: e.message }; }
+ }
+ 
+@@ -574,7 +577,7 @@ export async function forYou() {
+   for (const it of list.items || []) {
+     if (it?.kind === 'handover') continue; // a sealed vault hand-over, picked up on You (handoverWaiting), not a decision
+     try {
+-      const r = await openSealed(id, it.sealed, TRUSTED);
++      const r = await openSealed(id, it.sealed, TR.withCap(TRUSTED, 'decision')); // only senders with decision
+       if (r.needsConfirm) { items.push({ id: it.id, error: `signed by a key this page does not know (${r.signer || 'unsigned'}): not shown` }); continue; }
+       const o = JSON.parse(r.msg?.text || '{}');
+       if (o.kind !== 'crm.decision/1' || !o.decision || o.decision.id !== it.id) throw new Error('not a decision request');
+diff --git a/crm/site/trusted-caps.mjs b/crm/site/trusted-caps.mjs
+new file mode 100644
+index 0000000..83ae419
+--- /dev/null
++++ b/crm/site/trusted-caps.mjs
+@@ -0,0 +1,31 @@
++// What each TRUSTED sender may do (cl-2.crm.security's review T1 and T2, Site__Agent__Security 307de3c,
++// reviews/2026-12-08__r2-invitations-google-token.md). Before this, every entry of trusted.js could do everything: open a
++// code with no confirmation, replace a vault key this browser already holds, hand over an SG/Send token, put decision
++// requests, and vouch for another browser's key. Now each entry carries caps (an entry with none keeps all of them, so
++// the keepers' codes work as before) and may carry not_after (an ISO date or time): past it the entry is not trusted.
++// - invite: a code from it opens with no confirmation and adds vault keys this browser does not hold yet;
++// - replace: it may replace a vault key this browser already holds;
++// - grant: an SG/Send access token in its code is kept;
++// - decision: its decision requests are shown;
++// - vouch: a crm.key/1 record it signed counts as a trusted check of another browser's key.
++// By cl-2.crm.security@dinis, 8 Dec 2026. Apache-2.0.
++
++export const CAPS = ['invite', 'replace', 'grant', 'decision', 'vouch'];
++
++export function capsOf(entry) {
++  if (!entry) return [];
++  if (!Array.isArray(entry.caps)) return CAPS.slice();
++  return entry.caps.filter((c) => CAPS.includes(c));
++}
++export const can = (entry, cap) => capsOf(entry).includes(cap);
++
++// The entries still in date: one whose not_after has passed, or cannot be read, is left out.
++export function current(list, now = Date.now()) {
++  return (list || []).filter((e) => {
++    if (!e?.not_after) return true;
++    const t = Date.parse(e.not_after);
++    return Number.isFinite(t) && now <= t;
++  });
++}
++export const withCap = (list, cap, now = Date.now()) => current(list, now).filter((e) => can(e, cap));
++export const entryFor = (list, fp, now = Date.now()) => (fp ? current(list, now).find((e) => e?.bundle?.signing_fingerprint === fp) || null : null);
+diff --git a/crm/tests/trusted-caps.test.mjs b/crm/tests/trusted-caps.test.mjs
+new file mode 100644
+index 0000000..eeac573
+--- /dev/null
++++ b/crm/tests/trusted-caps.test.mjs
+@@ -0,0 +1,44 @@
++// What each TRUSTED sender may do, and until when (crm/site/trusted-caps.mjs; cl-2.crm.security's review T1, T2). Made-up keys.
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { readFileSync, mkdtempSync } from 'node:fs';
++import { join } from 'node:path';
++import { tmpdir } from 'node:os';
++import * as TR from '../site/trusted-caps.mjs';
++import { buildSite } from '../scripts/build-site.mjs';
++
++const e = (fp, extra = {}) => ({ label: fp, ...extra, bundle: { signing_fingerprint: fp } });
++const NOW = Date.parse('2026-12-08T21:00:00Z');
++
++test('an entry without caps keeps every capability (the keepers, as before)', () => {
++  assert.deepEqual(TR.capsOf(e('a')), TR.CAPS);
++  for (const c of TR.CAPS) assert.equal(TR.can(e('a'), c), true);
++});
++
++test('an invite-only entry may only invite', () => {
++  const x = e('b', { caps: ['invite'] });
++  assert.equal(TR.can(x, 'invite'), true);
++  for (const c of ['replace', 'grant', 'decision', 'vouch']) assert.equal(TR.can(x, c), false);
++  assert.equal(TR.can(null, 'invite'), false);
++  assert.deepEqual(TR.capsOf(e('c', { caps: ['invite', 'root'] })), ['invite']); // unknown caps are dropped
++});
++
++test('not_after ends an entry; an unreadable date ends it too', () => {
++  const list = [e('a'), e('b', { not_after: '2026-12-08T20:00:00Z' }), e('c', { not_after: '2026-12-15' }), e('d', { not_after: 'soon' })];
++  assert.deepEqual(TR.current(list, NOW).map((x) => x.label), ['a', 'c']);
++  assert.equal(TR.entryFor(list, 'b', NOW), null);
++  assert.equal(TR.entryFor(list, 'c', NOW).label, 'c');
++  assert.equal(TR.entryFor(list, '', NOW), null);
++  assert.deepEqual(TR.withCap([e('a'), e('b', { caps: ['invite'] })], 'decision', NOW).map((x) => x.label), ['a']);
++});
++
++test('the built trusted.js: the Black Hat cell agent is invite only, the keepers keep everything', async () => {
++  const out = mkdtempSync(join(tmpdir(), 'crm-trust-'));
++  buildSite(out);
++  const { TRUSTED } = await import(join(out, 'trusted.js'));
++  const bh = TRUSTED.find((x) => x.label === 'cl-2.crm.blackhat-eu@dinis');
++  assert.ok(bh, 'the Black Hat entry is there');
++  assert.deepEqual(bh.caps, ['invite']);
++  for (const k of TRUSTED.filter((x) => x !== bh)) assert.equal(k.caps, undefined);
++  assert.match(readFileSync(join(out, 'trusted.js'), 'utf8'), /"caps": \[\s*"invite"\s*\]/);
++});
+-- 
+2.43.0
+

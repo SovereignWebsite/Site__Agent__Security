@@ -1,0 +1,126 @@
+From 90c43613b7a66d342c9123ee97aa2db563b4587f Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 21:25:20 +0000
+Subject: [PATCH] crm/site: the kept token, refused, replaced and named before
+ the write (R2-3 to R2-5, on Patch A)
+
+cl-2.crm.security's review of Patch A (Site__Agent__Security 307de3c, reviews/2026-12-08__r2-invitations-google-token.md):
+- R2-3: a held or saved token the vault service refuses (401 or 403) is forgotten and the field is shown again,
+  so a stale token can be replaced (token.mjs refused; app.js doPending).
+- R2-4: the write panel's field says before the write that the token is kept on this browser, sealed to its key
+  (token.mjs FIELD_LABEL, FIELD_HTML; was "for this write").
+- R2-5: if sealing the token fails, the note says "this tab only", not "sealed" (token.mjs keptAs).
+- tests: crm/tests/token.test.mjs (+3); node --test crm/tests/*.test.mjs: 357 pass after build-site; tools/check.sh --fast passes.
+Base: Patch A (Site__Agent__LLM patches/2026-12-08__A-token-kept.patch, applied with git am) over df1c97d.
+
+Agent: cl-2.crm.security@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ crm/site/app.js          | 20 +++++++++++++++-----
+ crm/site/token.mjs       | 13 +++++++++++++
+ crm/tests/token.test.mjs | 23 +++++++++++++++++++++++
+ 3 files changed, 51 insertions(+), 5 deletions(-)
+
+diff --git a/crm/site/app.js b/crm/site/app.js
+index a66768c..f705a2e 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -822,13 +822,13 @@ function pendingPanel() {
+   <p class="small muted">It will be written to ${where}.</p>
+   <details class="pending-files"><summary>Show the ${PENDING.files.length === 1 ? 'file' : `${PENDING.files.length} files`}</summary>${files}</details>
+   ${blocked ? `<p class="warn">Cannot write: ${esc(blocked)}.</p>` : ''}
+-  ${MODE === 'vault' && !blocked && !TOKEN ? `<p class="warn" id="w-readonly">${esc(CV_.READ_ONLY_LINE)} If you have an access token, enter it to write.</p><label>SG/Send access token, for this write <input id="w-token" type="password" spellcheck="false"></label>` : ''}
++  ${MODE === 'vault' && !blocked && !TOKEN ? `<p class="warn" id="w-readonly">${esc(CV_.READ_ONLY_LINE)} If you have an access token, enter it to write.</p>${TK.FIELD_HTML}` : ''}
+   <p><button type="button" id="w-go"${blocked ? ' disabled' : ''}>Write it</button> <button type="button" id="w-cancel" class="quiet">Cancel</button></p>
+   <p id="w-status" class="muted" role="status"></p></section>`;
+   return `<section class="pending" id="pending"><h2 tabindex="-1">${esc(PENDING.title)}</h2>
+   <p>${PENDING.files.length === 1 ? 'This file' : `These ${PENDING.files.length} files`} will be written to ${where}:</p>${files}
+   ${blocked ? `<p class="warn">Cannot write: ${esc(blocked)}.</p>` : ''}
+-  ${MODE === 'vault' && !blocked && !TOKEN ? `<p class="warn" id="w-readonly">${esc(CV_.READ_ONLY_LINE)} If you have an access token, enter it to write.</p><label>SG/Send access token, for this write <input id="w-token" type="password" spellcheck="false"></label>` : ''}
++  ${MODE === 'vault' && !blocked && !TOKEN ? `<p class="warn" id="w-readonly">${esc(CV_.READ_ONLY_LINE)} If you have an access token, enter it to write.</p>${TK.FIELD_HTML}` : ''}
+   <p><button type="button" id="w-go"${blocked ? ' disabled' : ''}>Write it</button> <button type="button" id="w-cancel" class="quiet">Cancel</button></p>
+   <p id="w-status" class="muted" role="status"></p></section>`;
+ }
+@@ -848,12 +848,22 @@ async function doPending() {
+     const { token, source } = TK.pickToken({ held: TOKEN, saved: TOKEN ? '' : await ME.savedToken().catch(() => ''), typed: $('#w-token')?.value });
+     if (!token) return st('Not written. ' + CV_.READ_ONLY_LINE, true);
+     $('#w-go').disabled = true; st('Writing to your vault…');
+-    try { await writeFiles(CRMV, token, p.files.map(({ path, text }) => ({ path, text }))); } catch (e) { $('#w-go').disabled = false; return st('Not written: ' + e.message, true); }
++    try { await writeFiles(CRMV, token, p.files.map(({ path, text }) => ({ path, text }))); } catch (e) {
++      $('#w-go').disabled = false;
++      // A held or saved token the vault service refuses is stale: forget it and ask again (cl-2.crm.security R2-3).
++      if (source !== 'typed' && TK.refused(e)) {
++        TOKEN = ''; await forget(TK.TOKEN_SLOT).catch(() => {});
++        if (!$('#w-token')) $('#w-status')?.insertAdjacentHTML('beforebegin', TK.FIELD_HTML);
++        return st('Not written. ' + TK.KEPT_NOTE.refused, true);
++      }
++      return st('Not written: ' + e.message, true);
++    }
+     // It went through: a typed token is kept, sealed to this browser's key (never in a file or a vault), and used from now on.
+     const id = source === 'typed' ? await existingIdentity().catch(() => null) : null;
+     const plan = TK.keepPlan({ source, ok: true, canSeal: !!id });
+-    if (plan === 'browser') { try { await keep(id, TK.TOKEN_SLOT, token); } catch { /* kept in this tab below either way */ } }
+-    TOKEN = token; TOKEN_NOTE = TK.KEPT_NOTE[plan] || '';
++    let sealed = false;
++    if (plan === 'browser') { try { await keep(id, TK.TOKEN_SLOT, token); sealed = true; } catch { /* kept in this tab below either way */ } }
++    TOKEN = token; TOKEN_NOTE = TK.KEPT_NOTE[TK.keptAs(plan, sealed)] || ''; // the note says where it really is (R2-5)
+   }
+   for (const f of p.files) { if (f.text == null) delete FILES[f.path]; else FILES[f.path] = f.text; }
+   // In the demo's member view Sam's leads stay Sam's after a write (the overlay is laid again; the files stay as written).
+diff --git a/crm/site/token.mjs b/crm/site/token.mjs
+index 0806b22..11d7a17 100644
+--- a/crm/site/token.mjs
++++ b/crm/site/token.mjs
+@@ -28,4 +28,17 @@ export const KEPT_NOTE = {
+   browser: 'Your access token is kept on this browser, sealed to its own key. You will not be asked for it again here.',
+   tab: 'Your access token is kept in this tab only. Log in on You to keep it on this browser, sealed to its key.',
+   none: '',
++  refused: 'Your saved access token was refused, so it is no longer kept on this browser. Enter a current one to write.',
+ };
++
++// The write panel's token field. It says, before the write, that the token is kept (cl-2.crm.security R2-4).
++export const FIELD_LABEL = 'SG/Send access token. Once a write with it goes through, it is kept on this browser, sealed to its key, so you are not asked again.';
++export const FIELD_HTML = `<label>${FIELD_LABEL} <input id="w-token" type="password" spellcheck="false" autocomplete="off"></label>`;
++
++// The vault service refused the token (sg-send.js throws "... failed (401): ..." or "(403)"): a held or saved token is
++// then stale, so it is forgotten and the person is asked again (cl-2.crm.security R2-3). Other failures keep it.
++export function refused(err) { return /\bfailed \((?:401|403)\)/.test(String(err?.message ?? err ?? '')); }
++
++// After keeping was tried: if sealing to the browser failed, the token is in this tab only, and the note says so
++// (cl-2.crm.security R2-5).
++export function keptAs(plan, sealed) { return plan === 'browser' && !sealed ? 'tab' : plan; }
+diff --git a/crm/tests/token.test.mjs b/crm/tests/token.test.mjs
+index 0d3e2bd..e6a62a5 100644
+--- a/crm/tests/token.test.mjs
++++ b/crm/tests/token.test.mjs
+@@ -30,3 +30,26 @@ test('the notes say where it is kept, and only that', () => {
+   assert.equal(TK.KEPT_NOTE.none, '');
+   assert.equal(TK.TOKEN_SLOT, 'token:sg-send');
+ });
++
++// cl-2.crm.security's review of patch A (Site__Agent__Security 307de3c): R2-3 to R2-5. Made-up strings only.
++test('R2-3: only a 401 or 403 from the vault service counts as the token being refused', () => {
++  assert.equal(TK.refused(new Error('PUT /api/vault/write/x failed (401): unauthorised')), true);
++  assert.equal(TK.refused(new Error('POST /api/vault/batch failed (403): forbidden')), true);
++  assert.equal(TK.refused(new Error('GET /api/vault/read/x/y failed (500): oops')), false);
++  assert.equal(TK.refused(new Error('nothing to remove at a/b.json')), false);
++  assert.equal(TK.refused(undefined), false);
++  assert.match(TK.KEPT_NOTE.refused, /no longer kept/);
++});
++
++test('R2-4: the field says, before the write, that the token is kept', () => {
++  assert.match(TK.FIELD_LABEL, /kept on this browser, sealed to its key/);
++  assert.doesNotMatch(TK.FIELD_LABEL, /for this write/);
++  assert.match(TK.FIELD_HTML, /id="w-token" type="password"/);
++});
++
++test('R2-5: a failed seal is reported as this tab only', () => {
++  assert.equal(TK.keptAs('browser', true), 'browser');
++  assert.equal(TK.keptAs('browser', false), 'tab');
++  assert.equal(TK.keptAs('tab', false), 'tab');
++  assert.equal(TK.keptAs('none', false), 'none');
++});
+-- 
+2.43.0
+
