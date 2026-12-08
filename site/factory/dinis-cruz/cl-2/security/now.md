@@ -25,7 +25,9 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:31 UTC: cl-2.licence-to-operate gen 7: pass after follow-up (LtO bba0eea).
 - 01:58 UTC: cl-2.services.padel gen 2 (padel-2, Site__Factory; asked by the issuer gen 7): conditions, S1 vault keys 3q0yhh8w and osi5vqw4 not sealed to b.maestro, S2 gen 1's key still active (licence/cl-2.services.padel/gen2/security.json).
 - 02:07 UTC: cl-2.services.conductor gen 3 (asked by the issuer gen 7): conditions, S1 times ahead, S2 setup.json still gen 2 (licence/cl-2.services.conductor/gen3/security.json).
-- Open: ABP R1 (Dinis's lane word typed in this session); padel gen 2 S1 (S2 met, Site__Factory d1aaec2); services.conductor gen 3 S1, S2.
+- 02:08 UTC: padel gen 2 S1 (seal vault keys to b.maestro) refused by its own session's permission check; it asks Dinis in its session.
+- 02:09 UTC: cl-2.services.conductor gen 3: pass after follow-up (Conductor 09a13a5, 5ade085).
+- Open: ABP R1 (Dinis's lane word typed in this session); padel gen 2 S1 (S2 met, Site__Factory d1aaec2; S1 waits on Dinis in its session).
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
