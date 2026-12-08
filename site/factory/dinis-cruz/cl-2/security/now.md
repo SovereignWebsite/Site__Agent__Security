@@ -23,7 +23,8 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:30 UTC: cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L, now the issuer): conditions, S1 time ahead (licence/cl-2.licence-to-operate/gen7/security.json).
 - 01:31 UTC: cl-2.jml gen 6 (asked by the issuer gen 7): pass (licence/cl-2.jml/gen6/security.json).
 - 01:31 UTC: cl-2.licence-to-operate gen 7: pass after follow-up (LtO bba0eea).
-- Open: ABP R1 (Dinis's lane word typed in this session).
+- 01:58 UTC: cl-2.services.padel gen 2 (padel-2, Site__Factory; asked by the issuer gen 7): conditions, S1 vault keys 3q0yhh8w and osi5vqw4 not sealed to b.maestro, S2 gen 1's key still active (licence/cl-2.services.padel/gen2/security.json).
+- Open: ABP R1 (Dinis's lane word typed in this session); padel gen 2 S1, S2.
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
