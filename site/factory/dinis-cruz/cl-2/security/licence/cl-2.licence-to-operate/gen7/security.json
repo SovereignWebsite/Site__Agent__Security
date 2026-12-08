@@ -24,5 +24,11 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T01:31Z",
+    "commit": "Site__Agent__Licence-to-Operate bba0eea (01:31:24 UTC, G against gen 7's key, trailers)",
+    "S1": "met: setup.json and agent.json updated_at 2026-12-08T01:31Z, not after the commit; no later time in the area."
+  },
+  "result_after_follow_up": "pass"
 }
