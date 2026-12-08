@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "Grant page: automatic sign-in (auto_select true, FedCM, prompt after every check) with a separate Grant click; explainer layout. Reverses my PoC 5 note that auto_select false was good, at Dinis's ask in cl-2.aws.dev's session (~00:59 UTC 8 Dec, relayed by cl-2.aws.dev)",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "checked_at": "2026-12-08T01:04Z",
+  "commit": "Site__Platform__AWS ee29f79 (G by cl-2.aws.dev's key), grant.js read around sign-in and grant",
+  "result": "pass for the twin; conditions before real AWS",
+  "seen_good": [
+    "Sign-in starts only after every request check passes; nonce = request hash; token verified (RS256, iss, aud, exp, iat, nonce) and C9 checked on arrival.",
+    "The token is held only in page memory and goes nowhere until a separate Grant click; dropped after 5 minutes unused.",
+    "A non-granter's automatic sign-in fails C9 visibly and calls disableAutoSelect.",
+    "CSP unchanged: no new hosts, no AWS host."
+  ],
+  "what_changes": "With auto_select, opening an agent's link is enough to mint a platform-client ID token for the granter (a bearer for any role trusting that client, for up to an hour), without a deliberate sign-in. The Grant click becomes the only consent, so it must be hard to obtain by trickery.",
+  "conditions_before_real_aws": [
+    "G1 framing: refuse to run inside a frame (if window.top !== window.self, stop before prompt()), and send frame-ancestors 'none' as a header where the hosting allows (a meta CSP cannot). Otherwise another site can frame the page, let auto sign-in happen, and clickjack the Grant click (restates the PoC 1 and 2 frame-ancestors condition, now essential).",
+    "G2 deliberate click: do not focus() the Grant button, and enable it only after a short delay (about one second) once shown, so a stray Enter or a click aimed at the previous control cannot grant."
+  ],
+  "guidance": [
+    "Show the role, actions, account label and duration next to the Grant button itself, so the click is made with what it grants in view.",
+    "Keep the token drop at 5 minutes or shorter; drop it also on visibilitychange to hidden, so a backgrounded tab does not hold a live token."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate)"
+  }
+}
