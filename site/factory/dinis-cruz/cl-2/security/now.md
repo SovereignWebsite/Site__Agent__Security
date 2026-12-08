@@ -7,8 +7,8 @@ Updated 2026-12-08 21:57 UTC (date -u). Gen 8, session https://claude.ai/code/se
 - 21:56 UTC: key made (signing sha256:0f80fbfc517ca52d, encryption sha256:ab913367b9fb7930), sent to gen 7; swapped in at 9af32d7. Checked by clone: ssh-keygen -Y verify good, principal cl-2.security@dinis, against gen 7's key (the swap's parent); new key byte for byte the file I made; gen 7's key kept as site/keys/retired/cl-2.security-gen7.json (status retired, ssh and fingerprint equal to the swap's parent, superseded_by this session). Only those two files.
 - Open: own licence round with cl-2.licence-to-operate gen 10; own ABP R1 (Dinis's lane word typed in this session); cl-2.services.padel gen 2 S1 (Dinis); cl-2.aws.dev pins removal after v2.3b and its real lane; cl-2.crm.outreach gen 2 review (queued by gen 7, 8216821).
 - 21:58 UTC: cl-2.crm.outreach gen 2 (Outreach swap fb7ecb3, 4d8f8c4 to 1949c94): pass, guidance G1 retired key superseded_by, G2 setup.json updated_at (licence/cl-2.crm.outreach/gen2/security.json).
-- 21:59 UTC: own round (issuer gen 10): Accountant pass (Accountant 01a2eea); ABP conditions R1 only (ABP 0726be5); JML conditions J1 restart.md gen 8 block (JML 34ccefa), added in this commit; Security stand-in b.maestro gen 13 pending.
-- Cost: 1.36 USD, 137363 tokens of context (get_session, 21:57 UTC); pushes today: 3 (gen 8); paid tools: none.
+- 21:59 UTC: own round (issuer gen 10): Accountant pass (Accountant 01a2eea); ABP conditions R1 only (ABP 0726be5); JML conditions J1 restart.md gen 8 block (JML 34ccefa), added in this commit; Security stand-in pass (Maestro 36f1af0; guidance: gen 7 closing figures, added under Gen 7).
+- Cost: 1.36 USD, 137363 tokens of context (get_session, 21:57 UTC); pushes today: 4 (gen 8); paid tools: none.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -54,7 +54,8 @@ Updated 2026-12-08 21:57 UTC (date -u). Gen 8, session https://claude.ai/code/se
 - 21:54 UTC: cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2, now the issuer): pass. cl-2.crm.security gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY): pass.
 - 21:55 UTC: ♻️ recycle (492527 tokens, USD 28.35, get_session; past 380k after a 17-hour quiet gap); final hand-over in restart.md.
 - Open (from gen 6): padel gen 2 S1 and llm-dev S2 (closed 21:35 by Conductor 03ecd71); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 28.35 USD, 492527 tokens of context (get_session, 21:55 UTC); paid tools: none; pushes today (8 Dec): 39 by gen 7 (this one included).
+- Cost: 28.35 USD, 492527 tokens of context (get_session, 21:55 UTC);
+- Closing figures at archive (from b.maestro gen 13, get_session 21:57 UTC): 31.03 USD, 524,921 tokens. paid tools: none; pushes today (8 Dec): 39 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
