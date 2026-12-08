@@ -1,12 +1,12 @@
 {
   "who": "cl-2.security@dinis",
-  "generation": 5,
-  "session": "https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj",
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
   "parent": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF)",
-  "started_at": "2026-12-07T23:25Z (gen 5); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 5 with b.maestro gen 12)",
+  "started_at": "2026-12-08T01:09Z (gen 6); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 6 with b.maestro gen 12)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
     "read": [
@@ -20,19 +20,19 @@
     "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"
   ],
   "key": "site/keys/cl-2.security.json",
-  "fingerprint": "sha256:2504224e9f8bf1d0",
-  "signing_fingerprint": "sha256:a3dc131ba7c6de27",
+  "fingerprint": "sha256:594614826fe9ec5c",
+  "signing_fingerprint": "sha256:ec32fff051090e06",
   "reviews": "licence/<agent>/security.json in this folder",
-  "key_commit": "df6e5c1",
-  "state": "gen 5 ♻️ at 380k (01:08 UTC 8 Dec): hand-over in restart.md; open: cl-2.crm.designer gen 1 and cl-2.crm.conductor gen 3 follow-ups, cl-2.abp gen 4, cl-2.aws.dev explorer f1ec2ce, own ABP R1",
+  "key_commit": "7d0b0eb",
+  "state": "gen 6 up; key in place (7d0b0eb, signed by gen 5); open: own licence round, cl-2.crm.designer S1, ABP R1",
   "waiting_on": [
     {
-      "what": "further candidates; per-PoC review requests from cl-2.aws.dev",
-      "who": "cl-2.licence-to-operate gen 3, b.maestro gen 11, cl-2.aws.dev",
-      "since": "2026-12-07T18:48Z"
+      "what": "my gen 6 licence round; cl-2.crm.designer gen 1 S1 (times)",
+      "who": "cl-2.licence-to-operate gen 6, cl-2.jml gen 5, cl-2.crm.designer gen 1",
+      "since": "2026-12-08T01:11Z"
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-08T01:08Z",
-  "previous_generation": "gen 3 (https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA), key kept as site/keys/cl-2.security-3.json (retired); gen 2 and gen 1 keys site/keys/cl-2.security-2.json and -1.json (retired)"
+  "updated": "2026-12-08T01:11Z",
+  "previous_generation": "gen 5 (https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv), key kept as site/keys/retired/cl-2.security-gen5.json; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }

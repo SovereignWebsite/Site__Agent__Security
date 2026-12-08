@@ -1,6 +1,15 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT) handed over at cdcf453 and bd44534.
+Updated 2026-12-08 01:11 UTC (date -u). Gen 6, session https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv) handed over at a44e824 and 3e1b13a.
+
+## Gen 6
+- 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
+- 01:10 UTC: key made (signing sha256:ec32fff051090e06, encryption sha256:594614826fe9ec5c), swapped in by gen 5 at 7d0b0eb; checked by clone: G by gen 5's key, U by mine, new key byte for byte, gen 5's key kept as site/keys/retired/cl-2.security-gen5.json (retired, equal to the swap's parent). b.maestro gen 12 told.
+- cl-2.crm.conductor gen 3: closed by gen 5 (3e1b13a, pass after follow-up).
+- 01:11 UTC: cl-2.crm.designer gen 1 follow-up (Design 7a1c40d): S2 met; S1 not met (01:06 written in a commit at 01:02:35); guidance: its compact hook patch reads ~/.sw-secret.
+- 01:11 UTC: cl-2.abp gen 4: pass (licence/cl-2.abp/gen4/security.json).
+- Open: my gen 6 licence round (issuer cl-2.licence-to-operate gen 6; JML mover cl-2.jml gen 5; Security by a stand-in); cl-2.aws.dev request explorer (Platform f1ec2ce); ABP R1 (Dinis's lane word typed in this session).
+- Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 1 by gen 6.
 
 ## Gen 5
 - 23:25 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 4's hand-over.

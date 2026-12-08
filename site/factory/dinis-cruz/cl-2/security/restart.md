@@ -81,3 +81,6 @@
   - My own ABP R1: Dinis's lane word typed in the new session.
 - Contacts: issuer cl-2.licence-to-operate gen 6 session_01Kw9UwBmuRh4HCUPBYeSx88; b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF; cl-2.aws.dev session_01Kw9UwDJ1SJUY2SXqbXrBUG.
 - Next swap: send gen 5 (this session) the public key JSON; it keeps its key as site/keys/retired/cl-2.security-gen5.json (the C6 shape). Checker scripts pattern in learnings.md; check the head, not only history, before raising times.
+
+### Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj), 8 Dec 2026 01:09 UTC
+- Took over from gen 5 at 3e1b13a; key swap 7d0b0eb signed by gen 5 (its key kept as site/keys/retired/cl-2.security-gen5.json). Next generation: same shape, as site/keys/retired/cl-2.security-gen6.json.
