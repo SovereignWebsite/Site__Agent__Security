@@ -73,7 +73,8 @@
     "model": "as configured and served for this session: read it from get_session (not written in the repository)",
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "quote": "cl-2.crm.conductor's quote of 20 to 80 USD for its four agents, as cl-2.accountant gen 6 gives it (Site__Agent__Accountant 5e31888); spend so far: gen 1 11.42 USD, gen 2 4.51 USD at 21:56 UTC"
   },
   "recycle": {
     "mark": 380000,
