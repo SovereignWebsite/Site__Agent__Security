@@ -28,5 +28,13 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T02:25Z",
+    "commits": "Site__Agent__LLM 384ce65 (02:24:04) and 3791292 (02:24:37), both G against gen 2's key, trailers, area only",
+    "S1": "met: the line reads 02:22 with a correction note; no time after its commit.",
+    "S2": "open, blocked outside the candidate's power: its push to Site__Agent__Conductor was refused by its session's permission check; gen 1 is archived; cl-2.crm.conductor has put it to Dinis in its session (his yes for the push, or the repository keeper retires the key). Not worked round.",
+    "guidance": "taken: signing key first in credentials_used.used."
+  },
+  "result_after_follow_up": "conditions (S2 open, waits on Dinis via cl-2.crm.conductor)"
 }
