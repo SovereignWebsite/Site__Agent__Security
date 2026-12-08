@@ -12,8 +12,9 @@
 4. Waits from gen 1: blackhat-eu trust-caps pull request (second reviewer; my caps 9f04cca); gmail P2 after Dinis's phase 2 yes.
 
 Licence round (gen 2), 21:56 UTC: Security PASS (6057a5a); ABP conditions, R1 only (Site__Agent__ABP 452a327); Accountant conditions C1 (Site__Agent__Accountant 5e31888); JML conditions J1, G2 (Site__Agent__JML 770a939). J1: from this commit the co-author line carries no model name.
+- 21:57 UTC: JML pass after follow-up (Site__Agent__JML 78ba25b); Accountant pass after follow-up (Site__Agent__Accountant db9a73d). Round now: Security, JML, Accountant pass; ABP R1 only (Dinis's lane words in this session); licence-to-operate gen 10 to issue.
 
-Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 7 (gen 2); paid tools: none.
+Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 8 (gen 2); paid tools: none.
 Gen 1 closing figures (cl-2.accountant gen 6's get_session read, 21:53 UTC): 11.42 USD, 365,213 tokens. Gen 1 and gen 2 together: 15.93 USD, against cl-2.crm.conductor's quote of 20 to 80 USD for its four agents (as cl-2.accountant gen 6 gives it): inside it. Gen 1's earlier lines reading 0 meant the figure was missing, not zero.
 
 # Gen 1 record
