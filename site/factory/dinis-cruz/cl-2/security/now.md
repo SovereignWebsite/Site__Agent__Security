@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 03:22 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+Updated 2026-12-08 03:36 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -19,8 +19,9 @@ Updated 2026-12-08 03:22 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 03:20 UTC: QR lane Q1 met (Platform 5f29ce6, AWS c2df450): pass after follow-up.
 - 03:22 UTC: cl-2.aws.dev reported a slip: AWS 9587e56 pushed with check.sh failing (an access-key-shaped dummy made of the word FAKE in a stand-in STS answer; checked, plainly fake); fixed in de4495c; it now pushes only after check.sh passes. Crafted-QR stop kept in headless-qr.cjs.
 - 03:23 UTC: my own slip: 1e23563 pushed with check.sh failing (the leak scan matched the dummy key I quoted in the line above). Reworded here; my push now runs only when check.sh exits 0 (no pipe to tail).
+- 03:36 UTC: Plans page pinned exception for v2.3a/v2.3b (Platform 11c83ef): pass; hashes recomputed and equal; guidance: remove the pins once v2.3b is applied (8-template-v2.3.json plans_exception).
 - Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 13 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 14 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).

@@ -49,5 +49,22 @@
       "checked_at": "2026-12-08T03:15Z",
       "note": "Stale Lambda role moved to TWIN_ALLOWLIST, real allowlist names only template roles with a test (Platform 695f304, AWS 7249176, read 695f304); bucket list kept out of commits; real mode refuses S3_ENDPOINT and LTE_TEST_S3 (decrypt.mjs, 7ea218d, by its word); plain co-author trailer since 760ed7d."
     }
+  },
+  "plans_exception": {
+    "checked_at": "2026-12-08T03:36Z",
+    "what": "Site__Platform__AWS 11c83ef: plan.js REVIEWED pins two template hashes as exceptions to security.aws.a's change-set refusal (2b.3); app.js hashes the fetched template and passes it. Dinis's word (~03:25 UTC, in cl-2.aws.dev's session) as quoted in the commit, not seen by me. Also read 1145a05 (v2.3a made live as bootstrap.yaml).",
+    "result": "pass",
+    "checked": [
+      "Hashes recomputed here with the page's normalisation (Default lines dropped, trimmed): bootstrap.yaml = b1c59a913d3f1e24..., bootstrap-v2.3b-draft.yaml = 049a3be045910a15..., equal to REVIEWED's keys.",
+      "bootstrap.yaml (1145a05) and the v2.3b draft are byte for byte the v2.3a and v2.3b drafts I passed at 4c18827 (866e1c4).",
+      "The hashed text is the same text sent as TemplateBody to CreateChangeSet (app.js 'after'); parameters use UsePreviousValue, so the trust inputs cannot change through this path.",
+      "Allowed: v2.3a only Modify PlatformChange with every detail Properties.Policies and no replacement; v2.3b that plus Add PlatformReadS3List of type AWS::IAM::Role. Since the template is pinned, the content of those changes is the reviewed text. Any other resource change, trust change, replacement, undetailed change, Transform or custom resource is still refused.",
+      "test/plan.test.mjs passes here (node --test)."
+    ],
+    "conditions": [],
+    "guidance": [
+      "Make the exception expire: once v2.3b is applied, remove both REVIEWED entries (a pinned hash that stays is a standing door), and record the removal.",
+      "Dinis reads AWS's change set on the page before Execute each time: v2.3a shows one Modify of PlatformChange (Policies), v2.3b one Add of the S3 role and nothing else."
+    ]
   }
 }
