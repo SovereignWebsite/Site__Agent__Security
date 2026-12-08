@@ -30,5 +30,15 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T00:41Z",
+    "commits": "Site__Agent__JML f84a284 and 06f0324 (G by gen 5's key, area only, times at or before commits)",
+    "S1": "met: setup.json generation 5, gen 5's session, started_at 2026-12-08T00:34Z, key 198a5e9 with both fingerprints.",
+    "S2": "met: used, present-not-used and an honest not_inspected note (it did not work round a refused listing: right).",
+    "guidance": [
+      "Add the AWS access keys this environment is known to carry to present_not_used, by name only, from licence/environment.json and the other account B records, so the list matches the environment."
+    ]
   }
 }
