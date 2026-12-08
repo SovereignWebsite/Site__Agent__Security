@@ -30,5 +30,12 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T00:35Z",
+    "commit": "Site__Agent__Licence-to-Operate f8089e2 (G by gen 5's key, area only; times at or before commit)",
+    "S1": "met: setup.json started_at 2026-12-08T00:31Z.",
+    "note": "its copy of this review (licences/cl-2.licence-to-operate/gen5/reviews/security.json) equals c6054ef's byte for byte."
   }
 }
