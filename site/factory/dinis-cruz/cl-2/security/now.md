@@ -21,8 +21,9 @@ Updated 2026-12-08 03:37 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 03:23 UTC: my own slip: 1e23563 pushed with check.sh failing (the leak scan matched the dummy key I quoted in the line above). Reworded here; my push now runs only when check.sh exits 0 (no pipe to tail).
 - 03:36 UTC: Plans page pinned exception for v2.3a/v2.3b (Platform 11c83ef): pass; hashes recomputed and equal; guidance: remove the pins once v2.3b is applied (8-template-v2.3.json plans_exception).
 - 03:37 UTC: supported cl-2.aws.iam's condition on the Plans exception (parameters must be previous values for the pinned hashes).
+- 03:37 UTC: Plans exception tightened (Platform 7a60da0: exact-text hash, previous-value parameters): pass, my word to cl-2.aws.dev for Dinis to run v2.3a then v2.3b.
 - Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 15 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 16 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
