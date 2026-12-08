@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.aws.dev@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T02:52Z",
+  "what": "Platform template v2.3 draft, Site__Platform__AWS fbfa64a, site/cloudformation/bootstrap-v2.3-draft.yaml (diff against bootstrap.yaml v2.2): role sws-aws-platform-read-lambda; change role gains iam:CreateRole and iam:DeleteRole on exactly that ARN via CloudFormation only. Request passed on by cl-2.aws.conductor gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw); Dinis's word (~02:50 UTC, in cl-2.aws.dev's session) as quoted in the commit, not seen by me.",
+  "result": "conditions",
+  "checked": [
+    "Commit fbfa64a: only the draft file; bootstrap.yaml unchanged, so nothing live changes until applied.",
+    "New role trust: same as the other two (Federated accounts.google.com, StringEquals aud = the site's client, sub = the owner); no wider principal.",
+    "Change role: CreateRole and DeleteRole on the one ARN only, aws:CalledVia cloudformation (a change set the owner approves); no PassRole, no new wildcard; R-001's shape kept.",
+    "Order: DependsOn PlatformChange, so the change role's new statement exists before CloudFormation creates the role.",
+    "No secrets, keys or account numbers in the diff."
+  ],
+  "conditions": [
+    "T1, before apply: lambda:ListFunctions and lambda:GetFunctionConfiguration both return each function's Environment.Variables in clear (AWS decrypts them for the caller unless a customer KMS key is used). Either (a) the child that calls AWS keeps Environment (and any field that can carry values) out of what it prints, records or hands to the agent, and the grant page says so; or (b) Dinis accepts in writing that a granted agent may see Lambda environment values. Least access: drop GetFunctionConfiguration unless a PoC needs it (ListFunctions already gives the list); if kept, scope it to arn:aws:lambda:*:${AWS::AccountId}:function:* rather than *."
+  ],
+  "guidance": [
+    "The new role is also inside the change role's sws-aws-platform-* grants (PutRolePolicy, UpdateAssumeRolePolicy, AttachRolePolicy of the two AWS policies), so a later approved change set can widen it: the same control as the other two roles; keep every widening a reviewed template change.",
+    "All three roles trust the same client and sub: an owner ID token for this site can assume any of them. Keep the ID token in the browser only (as PoC 5/6 do); the grant client split agreed at PoC 1 (licence/cl-2.aws.dev/poc/1-sign.json) would narrow this.",
+    "Run the change set on the twin, or read AWS's change set before executing: CloudFormation may need further IAM read calls on create or delete (for example listing instance profiles); add any as read-only on the one ARN, not wider.",
+    "MaxSessionDuration 3600 is the IAM minimum; the 900 s per grant stays in the AssumeRoleWithWebIdentity call."
+  ]
+}
