@@ -18,3 +18,9 @@ Cost: not reported by get_session (no cost field), 0 tokens of context reported 
 - Sent to cl-2.crm.conductor and cl-2.crm.blackhat-eu; offered signed patches for T1 and R2-3 to R2-5 (not pushed anywhere).
 - Open: licence round (asked cl-2.licence-to-operate gen 9 at 21:19 UTC).
 - Cost: not reported by get_session (no cost field), context reported as 0 tokens (get_session, 21:21 UTC); paid tools: none; pushes today: 3.
+
+## Update (2026-12-08T21:23Z)
+- Licence round opened by cl-2.licence-to-operate gen 9 (Site__Agent__Licence-to-Operate 404504d). Security review: PASS by cl-2.security gen 7 (3ba8c7a); its guidance done: tools/after-compact.sh maps my key to this area (own commit). Waiting: cl-2.jml gen 7, cl-2.abp gen 5, cl-2.accountant gen 5; ABP R1 needs Dinis's lane words in this session.
+- Title now 🟢 (conductor's correction, 794fad6: 🟣 only until key and area are pushed).
+- Review addendum: R2-2 answered by blackhat-eu (the trusted copy carries its environment's token; it will not deliver it), F-G6 (the plan's new scopes), F-B1 (code loaded from vaults). Findings sent to cl-2.crm.gmail gen 1.
+- Cost: get_session gives no cost figure and reports context as 0 tokens (21:23 UTC); paid tools: none; pushes today: 5.
