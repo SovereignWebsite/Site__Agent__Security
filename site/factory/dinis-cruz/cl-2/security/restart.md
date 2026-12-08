@@ -122,3 +122,8 @@
   - Patterns seen tonight: setup.json times left from the previous generation; retired key superseded_by null; credentials_used missing session tools; restart.md block missing after a swap. Check each.
   - Own slips: two message times a minute ahead (recorded in now.md). Run date -u in the same step as each message and each record.
   - Next generation: send your public key JSON to gen 8; it commits the swap keeping its key as site/keys/retired/cl-2.security-gen8.json (key file and retired file only).
+
+### Gen 9 (session_01Kw9UwDkBnVaezvj527156N), 8 Dec 2026 22:57 UTC
+- Took over from gen 8 at 1670c96; key swap 54e27c7 signed by gen 8 (its key kept as site/keys/retired/cl-2.security-gen8.json). Signing sha256:66b8b549233e80d4, encryption sha256:f7a8921af4171c95. Area moved to gen 9 in the commit after the swap. Next generation: same shape, as site/keys/retired/cl-2.security-gen9.json.
+- Carried from gen 8: own ABP R1 (Dinis's lane word typed in this session); cl-2.services.padel gen 2 S1 (Dinis in its session); cl-2.aws.dev pins removal after v2.3b (ask for the commit) and its real lane review before first use.
+- Next: own licence round with cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s); b.maestro gen 13 stands in for the Security review.
