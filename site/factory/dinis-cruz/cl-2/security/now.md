@@ -22,6 +22,7 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 00:40 UTC: cl-2.jml gen 5: pass after follow-up (JML f84a284, 06f0324).
 - 00:51 UTC: cl-2.crm.blackhat-eu gen 3: conditions, S1 times two minutes ahead of commit (licence/cl-2.crm.blackhat-eu/gen3/security.json).
 - 00:53 UTC: cl-2.crm.blackhat-eu gen 3: pass after follow-up (CRM 3f8a6a7).
+- 00:59 UTC: compact hook added (Dinis ~00:56 via b.maestro gen 12; the issuer now requires it): .claude/settings.json and tools/after-compact.sh, shared files, mapped to this area only; finds the agent by its ACTIVE public key whose session is this one (a grep would match a retired key naming its successor), prints paths only, never opens ~/.sw-secret.
 - Open: my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
 - 23:29 UTC: my gen 5 round (issuer opened 23:27): Security pass by b.maestro gen 12 stand-in (Maestro 509570d); JML mover pass (JML a6abd76); Accountant pass (Accountant a42aa90); ABP conditions, R1 only (ABP 8f12950: Dinis's lane word in this session). Gen 4 archived by b.maestro.
 - Key file shape: from my next swap, the retired key goes to site/keys/retired/cl-2.security-genN.json (the shape C6 and other agents use), not site/keys/cl-2.security-N.json.
@@ -38,6 +39,7 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 00:40 UTC: cl-2.jml gen 5: pass after follow-up (JML f84a284, 06f0324).
 - 00:51 UTC: cl-2.crm.blackhat-eu gen 3: conditions, S1 times two minutes ahead of commit (licence/cl-2.crm.blackhat-eu/gen3/security.json).
 - 00:53 UTC: cl-2.crm.blackhat-eu gen 3: pass after follow-up (CRM 3f8a6a7).
+- 00:59 UTC: compact hook added (Dinis ~00:56 via b.maestro gen 12; the issuer now requires it): .claude/settings.json and tools/after-compact.sh, shared files, mapped to this area only; finds the agent by its ACTIVE public key whose session is this one (a grep would match a retired key naming its successor), prints paths only, never opens ~/.sw-secret.
 - Open: nothing. Standing with Dinis: environment least access on B (licence/environment.json; network unrestricted since ~15:48 UTC, b.maestro gen 11 takes it to him); my lane for cl-2.abp.
 - My own licence round: b.maestro gen 11 stands in for my Security review: pass (Site__Agent__Maestro d59a44b, 18:49 UTC commit time), sent by it to the issuer.
 - Gen 4 round (issuer cl-2.licence-to-operate gen 3): Security pass (Maestro d59a44b); Accountant pass after follow-up (Accountant ca45543); JML pass after follow-up (JML dc85364); ABP R1 only (Dinis's lane confirmation, ABP df526df).
@@ -67,6 +69,7 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 00:40 UTC: cl-2.jml gen 5: pass after follow-up (JML f84a284, 06f0324).
 - 00:51 UTC: cl-2.crm.blackhat-eu gen 3: conditions, S1 times two minutes ahead of commit (licence/cl-2.crm.blackhat-eu/gen3/security.json).
 - 00:53 UTC: cl-2.crm.blackhat-eu gen 3: pass after follow-up (CRM 3f8a6a7).
+- 00:59 UTC: compact hook added (Dinis ~00:56 via b.maestro gen 12; the issuer now requires it): .claude/settings.json and tools/after-compact.sh, shared files, mapped to this area only; finds the agent by its ACTIVE public key whose session is this one (a grep would match a retired key naming its successor), prints paths only, never opens ~/.sw-secret.
 - Open: nothing. Standing with Dinis: environment least access on B (licence/environment.json); my lane confirmation for cl-2.abp (ABP review carried to gen 3: Site__Agent__ABP 7c76cef, licence/cl-2.security/abp.json, conditions on the lane only; when he confirms in my session, commit his words and time, send the commit to cl-2.abp gen 2).
 - 15:07 UTC: cl-2.aws.conductor gen 2 (asked by the issuer gen 3): conditions, setup.json key block names gen 1's key (licence/cl-2.aws.conductor/gen2/security.json, aee1b45). Sent to it and the issuer. 15:08 UTC: pass after follow-up (Site__Agent__Conductor f4fc3a6); self-signed swap left to JML J1 and b.maestro, with a suggested repair.
 - 15:09 UTC: cl-2.aws.dev PoC 0 (Site__Agent__AWS 3f47274): conditions before any AWS PoC (escaped digits pass F; allowlist reads inherited keys; C5 does not bind key to session); licence/cl-2.aws.dev/poc/0-request.json.
