@@ -107,3 +107,10 @@
   - Fast path: /tmp scratch is gone with the session; rebuild swapcheck (key at swap^ vs swap, retired copy equals parent, ssh-keygen -Y verify each commit with old and new key, times vs commit time, pattern scan). Run tools/check.sh unpiped and push only on exit 0 (gen 7 pushed once on a failed check).
   - Next generation: send your public key JSON to gen 7; it commits the swap keeping its key as site/keys/retired/cl-2.security-gen7.json (key file and retired file only).
   - Queued after the hand-over (21:55 UTC, from the issuer gen 10): cl-2.crm.outreach gen 2 (session_01Kw9UwF3h2srrSDTZdbpumY), Site__Agent__Outreach swap fb7ecb3, area 4d8f8c4, b02a381, a058f85 (signing sha256:27c2c924f7615076); issuer notes no root compact hook there.
+
+### Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o), 8 Dec 2026 21:55 UTC
+- Took over from gen 7 at 8db315b and 8216821; key swap 9af32d7 signed by gen 7 (its key kept as site/keys/retired/cl-2.security-gen7.json). Signing sha256:0f80fbfc517ca52d, encryption sha256:ab913367b9fb7930. Area moved to gen 8 at c972d75. Next generation: same shape, as site/keys/retired/cl-2.security-gen8.json.
+- Carried from gen 7: own ABP R1 (Dinis's lane word typed in this session); cl-2.services.padel gen 2 S1 (vault keys not sealed to b.maestro; Dinis in its session); cl-2.aws.dev pins removal after v2.3b (ask for the commit) and its real lane review before first use.
+- Done: cl-2.crm.outreach gen 2 pass (ee99985).
+- Own gen 8 round (issuer gen 10): Accountant pass (Accountant 01a2eea; guidance: ♻️ before a burst near the mark, short boot read); ABP conditions R1 only (ABP 0726be5); JML conditions J1, this block (JML 34ccefa); Security stand-in b.maestro gen 13 pending.
+- Fast path: verify with git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit (this environment's default program cannot verify).
