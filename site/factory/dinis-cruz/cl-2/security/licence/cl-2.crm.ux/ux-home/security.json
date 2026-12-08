@@ -25,5 +25,12 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T01:21Z",
+    "commit": "Site__Agent__UX 293e0b4 (01:20:55 UTC, G, trailers)",
+    "S1": "met: tools/after-compact.sh no longer names ~/.sw-secret or bundle.json",
+    "guidance": "taken: signing key in credentials_used.used; pointer in the old area (Conductor f42bf2e)."
+  },
+  "result_after_follow_up": "pass"
 }

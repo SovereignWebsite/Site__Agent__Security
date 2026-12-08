@@ -17,7 +17,8 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:16 UTC: cl-2.aws.dev explorer follow-up (Platform bc38c9b): X1 to X4 met, pass after follow-up.
 - 01:17 UTC: cl-2.crm.designer gen 1: pass after follow-up (Design 8c3db6c).
 - 01:19 UTC: cl-2.crm.ux gen 1 re-check after its move to Site__Agent__UX (asked by the issuer): conditions, S1 its compact hook opens ~/.sw-secret (licence/cl-2.crm.ux/ux-home/security.json).
-- Open: ABP R1 (Dinis's lane word typed in this session); cl-2.crm.ux S1.
+- 01:21 UTC: cl-2.crm.ux gen 1: pass after follow-up (UX 293e0b4).
+- Open: ABP R1 (Dinis's lane word typed in this session).
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
