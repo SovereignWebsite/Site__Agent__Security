@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 21:13 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+Updated 2026-12-08 21:17 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -32,8 +32,9 @@ Updated 2026-12-08 21:13 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 21:11 UTC: cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN; asked by the issuer gen 8): conditions, S1 setup.json at gen 4 (licence/cl-2.crm.conductor/gen5/security.json).
 - 21:12 UTC: cl-2.crm.conductor gen 5: pass after follow-up (Conductor 049fb3e).
 - 21:13 UTC: cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW, now the issuer): pass (licence/cl-2.licence-to-operate/gen9/security.json).
+- 21:17 UTC: cl-2.crm.ux gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce; asked by the issuer gen 9): pass (licence/cl-2.crm.ux/gen3/security.json).
 - Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 26 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 27 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
