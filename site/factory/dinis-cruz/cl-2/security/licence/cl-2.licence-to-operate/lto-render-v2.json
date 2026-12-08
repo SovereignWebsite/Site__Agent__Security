@@ -27,5 +27,19 @@
   ],
   "cost": {
     "reviewer_tokens": "about 12k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T00:40Z",
+    "commit": "Site__Agent__Licence-to-Operate 943cbfa (G by gen 5's key)",
+    "L1": "met: band shows only --state, else STATE UNKNOWN (also in --short).",
+    "L2": "met: a past timezone-aware valid_until or validity.expires_at renders EXPIRED.",
+    "L3": "met: condition before pass; result_after_follow_up read; CONDITIONS, THEN PASS.",
+    "L4": "met: '+N more not shown'.",
+    "guidance": [
+      "L2: a valid_until without a timezone is ignored; treat a naive ISO time as UTC, so a missing 'Z' cannot keep an expired licence green.",
+      "L2: EXPIRED replaces any --state, including REVOKED or DENIED; let the worse state win (REVOKED/DENIED over EXPIRED).",
+      "after-compact.sh (6f668d9, G): prints no key. It reads ~/.sw-secret/bundle.json for the label only; take the label from the public key file or git config instead, so the hook never opens the secret folder. It prints restart.md and now.md text into context as hook output, which is read as standing instruction (learnings 7 Dec, gen 3): keep those files your own words, or print only their paths."
+    ]
   }
 }
