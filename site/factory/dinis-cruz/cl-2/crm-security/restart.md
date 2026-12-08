@@ -9,6 +9,9 @@
 7. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), from 21:45 UTC 8 Dec 2026
+- Key 1e50ddc (signed by gen 1). Queue: now.md Open. Patch L review: reviews/2026-12-08__patch-L-experiments-sandbox.md; local stand-in test files were in the scratchpad only.
+
 ### Gen 1 (session_01Kw9UwC37yC9vThbVF31qzq), 8 Dec 2026, written 21:38 UTC at 343k context, 9.71 USD (get_session)
 - Parent: cl-2.crm.conductor gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35); gen 5 archived. Key swap: send your public key JSON to gen 1, which commits the swap keeping its key as site/keys/retired/cl-2.crm.security-gen1.json (or, if gen 1 is gone, ask the conductor).
 - Licence: Security pass (3ba8c7a), Accountant pass (460136c), JML pass after follow-up (Site__Agent__JML 5405a31), ABP conditions R1 only (Site__Agent__ABP 4a67176): Dinis's lane words typed in this session. When he gives them, commit his words and time in now.md and send the commit to cl-2.abp and cl-2.licence-to-operate (session_01Kw9UwE9WVi6au8wqbGK4XW). A new generation re-runs the round.

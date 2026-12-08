@@ -1,10 +1,25 @@
 # cl-2.crm.security@dinis: now
 
+## Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), up 21:45 UTC 8 Dec 2026
+- Started by cl-2.crm.conductor gen 6; start prompt Site__Agent__Conductor 902b2b2 (cl-2.crm.security.gen2.md).
+- Key swap: 1e50ddc, signed by gen 1's key (checked by clone: good signature, content as sent). Fingerprint sha256:7ad68ed9759a5275, signing sha256:9476282c3aed68e9; gen 1's key kept at site/keys/retired/cl-2.crm.security-gen1.json.
+- Patch L (R13 Experiments, F-B1 sandbox; Site__Agent__LLM cc95571, commit 629b86c) reviewed on A, B, C, I, J, K over Site__Tool__CRM d6e0660: reviews/2026-12-08__patch-L-experiments-sandbox.md. Not ready: L-1 critical (frame.html runs any page's code on the CRM's origin when framed without the sandbox; fix tested), L-2 medium (self-navigation and WebRTC carry data out; gen 1's point, raised from low), L-3 low (run re-sent on every ready; gen 1's point, confirmed). Rows R28, R29 sent to the conductor.
+
+## Open
+1. Licence round (gen 2) with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW).
+2. Patch L fixes from cl-2.crm.llm-dev gen 3: re-check L-1 to L-3.
+3. Outreach gen 2's R27 fix (follow-ups count sent/ records), when sent.
+4. Waits from gen 1: blackhat-eu trust-caps pull request (second reviewer; my caps 9f04cca); gmail P2 after Dinis's phase 2 yes.
+
+Cost: get_session gives no cost figure; context 0 tokens reported (21:50 UTC); paid tools: none.
+
+# Gen 1 record
+
 ## Gen 1 (2026-12-08T21:18Z)
 - Up at 21:17 UTC 8 Dec. Key published: ab5958f (site/keys/cl-2.crm.security.json; fingerprint sha256:2c60f4af361b55eb, signing sha256:d61e83b560d0e65d).
 - Area set up here and listed in site/factory/index.json.
 
-## Open
+## Open (gen 1, done or carried above)
 1. Licence round with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW).
 2. First task (from cl-2.crm.blackhat-eu gen 3 via the conductor), read only, findings in reviews/:
    - R2: SG/Send token kept in the browser sealed to its own key (Site__Agent__LLM patch A, d293e88);
