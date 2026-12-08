@@ -33,5 +33,17 @@
       "Once v2.3b is applied, bootstrap.yaml should become v2.3b and the drafts go, so one template is the record."
     ]
   },
-  "result_after_follow_up": "pass"
+  "result_after_follow_up": "pass",
+  "follow_up_2": {
+    "checked_at": "2026-12-08T03:04Z",
+    "what": "Site__Platform__AWS 4c18827 (drafts v2.3a/v2.3b now for role sws-aws-platform-read-s3-list, s3:ListAllMyBuckets only; change role CreateRole/DeleteRole on exactly that ARN via CloudFormation; allowlist entry) and Site__Agent__AWS 7ea218d (poc/6-real/s3-list.mjs). Task changed at Dinis's choice (~03:00 UTC, as quoted in the commit, not seen by me): \"List S3 bucket names\".",
+    "result": "pass",
+    "T1": "met more strongly: no Lambda permission in the new role; ListAllMyBuckets returns bucket names and creation dates only (no objects, settings or values). s3-list.mjs pins the endpoint to https://s3.amazonaws.com/ (loopback only with the test switch) and prints names and creation dates, not the owner id.",
+    "guidance": [
+      "Drop the stale 'sws-aws-platform-read-lambda' entry from DEFAULT_ALLOWLIST in site/poc/lib/request-checks.mjs: no template creates that role now, and an allowlist should name only roles that exist.",
+      "Bucket names can say more than intended: keep the listing out of committed files unless Dinis asks (as for the Lambda list).",
+      "Real mode refuses LTE_TEST_S3 and S3_ENDPOINT (gen 6's PoC 6 guidance, now for S3).",
+      "Co-author trailer: 4c18827 still names the model; use plain Claude."
+    ]
+  }
 }
