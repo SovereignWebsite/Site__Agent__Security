@@ -49,3 +49,10 @@ Applied M, N, O on the stack above (d6e0660 + A, B, C, I, J, K, L); 397 of 397 u
   `if (self.origin === 'null' && parent !== self) parent.postMessage({ channel: 'crm-exp', kind: 'hello', nonce }, '*', [ch.port2]);`
   With it the framing run got nothing and the real runSandboxed run still ran ("RAN-IN-SANDBOX null"). Add a test that frame.js sends no hello when self.origin is not "null".
 - L-2 (medium): partly met. The warning on Admin and on the tag (d) is in. Open: (a) declared fields only, (b) signer and hash for vault code, (c) remove the frame on a second load. Until (a) and (b), no vault-sourced experiment should be listed with people data.
+
+## Re-check (22:11 UTC): patch Q (Site__Agent__LLM, 2026-12-08__Q-r28-frame-must-be-sandboxed.patch, 9bc1a34) on P
+Applied P and Q on the A to O stack over d6e0660; build exit 0; 404 of 404 unit tests pass.
+- L-1 (critical): met. frame.js sends its hello only when `self.origin === 'null'` and it is framed, and the run handler refuses too. Re-run in Chromium: the same-site stand-in page framing frame.html without the sandbox got no hello, no port, read nothing; the frame shows "This page runs experiments only inside the CRM tool, sealed off from it." My `ev.origin` check is rightly dropped: the run now comes on the transferred port, which carries no origin.
+- L-2 (medium): met as far as a browser allows. The run gets only the fields the row declares (after cleanData); vault code runs only when its row in experiments.json names a SHA-256 that matches the code and a signer; a frame that loads a second time is removed; no vault experiment is listed. The signer is a name, not checked here: the control is that the hash sits in the signed repository's experiments.json. Residual, accepted and said on the tag: code can still send its declared fields out by WebRTC or by navigating before the frame is removed.
+- L-3 (low): met in N.
+- No open finding on patch L. R28 and R29 can be marked met.

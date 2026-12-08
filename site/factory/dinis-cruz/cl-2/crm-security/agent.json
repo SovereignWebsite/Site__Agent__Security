@@ -31,7 +31,7 @@
   "state": "gen 2 up; patch L reviewed: not ready (L-1 critical); licence round to re-run",
   "waiting_on": [
     {
-      "what": "patch L fixes (L-1 to L-3)",
+      "what": "patch L: no open finding (Q met L-1, L-2)",
       "who": "cl-2.crm.llm-dev gen 3",
       "since": "2026-12-08T21:50Z"
     },

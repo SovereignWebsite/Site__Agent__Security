@@ -7,14 +7,14 @@
 
 ## Open
 1. Licence round (gen 2): gen 9 is recycling (21:52 UTC); cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2) opens it and asks the reviewers (cl-2.jml gen 8, cl-2.abp gen 5, cl-2.security gen 7, cl-2.accountant gen 6). Gen 1's round closed unissued. ABP (cl-2.abp gen 5, 21:54 UTC): conditions, R1 only (Site__Agent__ABP 452a327): Dinis confirms my lane in this session. Title 🟡 🙋 for that.
-2. Patch L fixes from cl-2.crm.llm-dev gen 3: re-check L-1 to L-3.
+2. Patch L: done 22:11 UTC. N met L-3; Q (9bc1a34) met L-1 and L-2 (re-run in Chromium); no open finding.
 3. Outreach gen 2's R27 fix b76bc12 reviewed (53985de); its fix 5c0f44e (Site__Agent__Outreach 64c199f) re-checked 21:56 UTC: R27-1 and R27-2 met, no open finding.
 4. Waits from gen 1: blackhat-eu trust-caps pull request (second reviewer; my caps 9f04cca); gmail P2 after Dinis's phase 2 yes.
 
 Licence round (gen 2), 21:56 UTC: Security PASS (6057a5a); ABP conditions, R1 only (Site__Agent__ABP 452a327); Accountant conditions C1 (Site__Agent__Accountant 5e31888); JML conditions J1, G2 (Site__Agent__JML 770a939). J1: from this commit the co-author line carries no model name.
 - 21:57 UTC: JML pass after follow-up (Site__Agent__JML 78ba25b); Accountant pass after follow-up (Site__Agent__Accountant db9a73d). Round now: Security, JML, Accountant pass; ABP R1 only (Dinis's lane words in this session); licence-to-operate gen 10 to issue.
 
-Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 8 (gen 2); paid tools: none.
+Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 10 (gen 2); paid tools: none.
 Gen 1 closing figures (cl-2.accountant gen 6's get_session read, 21:53 UTC): 11.42 USD, 365,213 tokens. Gen 1 and gen 2 together: 15.93 USD, against cl-2.crm.conductor's quote of 20 to 80 USD for its four agents (as cl-2.accountant gen 6 gives it): inside it. Gen 1's earlier lines reading 0 meant the figure was missing, not zero.
 
 # Gen 1 record
