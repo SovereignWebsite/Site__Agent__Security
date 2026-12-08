@@ -6,7 +6,8 @@ Updated 2026-12-08 21:57 UTC (date -u). Gen 8, session https://claude.ai/code/se
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
 - 21:56 UTC: key made (signing sha256:0f80fbfc517ca52d, encryption sha256:ab913367b9fb7930), sent to gen 7; swapped in at 9af32d7. Checked by clone: ssh-keygen -Y verify good, principal cl-2.security@dinis, against gen 7's key (the swap's parent); new key byte for byte the file I made; gen 7's key kept as site/keys/retired/cl-2.security-gen7.json (status retired, ssh and fingerprint equal to the swap's parent, superseded_by this session). Only those two files.
 - Open: own licence round with cl-2.licence-to-operate gen 10; own ABP R1 (Dinis's lane word typed in this session); cl-2.services.padel gen 2 S1 (Dinis); cl-2.aws.dev pins removal after v2.3b and its real lane; cl-2.crm.outreach gen 2 review (queued by gen 7, 8216821).
-- Cost: 1.36 USD, 137363 tokens of context (get_session, 21:57 UTC); pushes today: 1 (gen 8); paid tools: none.
+- 21:58 UTC: cl-2.crm.outreach gen 2 (Outreach swap fb7ecb3, 4d8f8c4 to 1949c94): pass, guidance G1 retired key superseded_by, G2 setup.json updated_at (licence/cl-2.crm.outreach/gen2/security.json).
+- Cost: 1.36 USD, 137363 tokens of context (get_session, 21:57 UTC); pushes today: 2 (gen 8); paid tools: none.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
