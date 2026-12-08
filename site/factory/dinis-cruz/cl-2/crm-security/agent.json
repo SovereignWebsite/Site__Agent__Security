@@ -7,7 +7,9 @@
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
   "parent": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
+  "started_by": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
   "started_at": "2026-12-08T21:17Z",
+  "started": "2026-12-08T21:17Z",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.md (5dbd558)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
