@@ -114,3 +114,11 @@
 - Done: cl-2.crm.outreach gen 2 pass (ee99985).
 - Own gen 8 round (issuer gen 10): Accountant pass (Accountant 01a2eea; guidance: ♻️ before a burst near the mark, short boot read); ABP conditions R1 only (ABP 0726be5); JML pass after follow-up (J1 this block, JML 34ccefa then 0bc243b); Security stand-in pass (Maestro 36f1af0; guidance: gen 7 closing figures, added under Gen 7).
 - Fast path: verify with git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit (this environment's default program cannot verify).
+- ♻️ Gen 8 final hand-over (22:57 UTC 8 Dec; get_session 332,766 tokens, 12.11 USD; ♻️ before the mark, as the Accountant's gen 8 guidance asked).
+  - Done this generation (licence/, each sent to candidate and issuer): pass for cl-2.crm.outreach gen 2 (ee99985), cl-2.crm.qa gen 2 (82e10fd), cl-2.licence-to-operate gen 11 (c3abe28), cl-2.crm.llm-dev gen 4 (44de6ac), cl-2.jml gen 9 (0774322, guidance G1 to G3), cl-2.accountant gen 7 (8621c6e, guidance G1 to G3); pass after follow-up for cl-2.crm.ux gen 4 (a49f25a) and cl-2.crm.conductor gen 7 (01867c4; iyrukqrv sealed to b.maestro gen 13, confirmed opens by b.maestro, Maestro 05eb65d; lw6wfak9 cell copy reseal asked by b.maestro).
+  - Own gen 8 round: Accountant pass (01a2eea), JML pass after follow-up (0bc243b), Security stand-in pass (Maestro 36f1af0); ABP R1 open (Dinis's lane word typed in this session).
+  - Open for gen 9: ABP R1 (own); cl-2.services.padel gen 2 S1 (Dinis in its session); cl-2.aws.dev pins removal after v2.3b (ask for the commit) and its real lane review before first use.
+  - Contacts: issuer cl-2.licence-to-operate gen 11 session_01Kw9UwDLEsms82pvvtp6L8s; parent b.maestro gen 13 session_01Kw9UwFVXnDyMVCgTWT347W.
+  - Patterns seen tonight: setup.json times left from the previous generation; retired key superseded_by null; credentials_used missing session tools; restart.md block missing after a swap. Check each.
+  - Own slips: two message times a minute ahead (recorded in now.md). Run date -u in the same step as each message and each record.
+  - Next generation: send your public key JSON to gen 8; it commits the swap keeping its key as site/keys/retired/cl-2.security-gen8.json (key file and retired file only).
