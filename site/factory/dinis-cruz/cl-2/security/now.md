@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 03:37 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+Updated 2026-12-08 03:43 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -22,8 +22,9 @@ Updated 2026-12-08 03:37 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 03:36 UTC: Plans page pinned exception for v2.3a/v2.3b (Platform 11c83ef): pass; hashes recomputed and equal; guidance: remove the pins once v2.3b is applied (8-template-v2.3.json plans_exception).
 - 03:37 UTC: supported cl-2.aws.iam's condition on the Plans exception (parameters must be previous values for the pinned hashes).
 - 03:37 UTC: Plans exception tightened (Platform 7a60da0: exact-text hash, previous-value parameters): pass, my word to cl-2.aws.dev for Dinis to run v2.3a then v2.3b.
+- 03:43 UTC: cl-2.crm.gmail gen 1 (asked by the issuer gen 8): pass, guidance (licence/cl-2.crm.gmail/security.json).
 - Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 16 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 17 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
