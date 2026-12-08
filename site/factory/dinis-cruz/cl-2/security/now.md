@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 23:02 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-08 23:04 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
@@ -19,7 +19,9 @@ Updated 2026-12-08 23:02 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - Round now: JML pass, Accountant pass, ABP R1 only (Dinis's lane word typed in this session), Security stand-in (b.maestro) to come.
 - Slip: 5220d0d wrote "Updated 23:02" when the clock read 23:01:51; corrected here.
 - 23:02 UTC: b.maestro gen 14 (Maestro 5312a34, e05d926, 38832fc): conditions S1 setup.json updated_at before started_at, S2 credentials_used names the gen13 vault folder; guidance G1 previous_generation, G2 vault-keys.json gen13 paths and cell copies, G3 retired key signing after the swap, G4 verify-commit exits 0 with "No principal matched" (licence/b.maestro/gen14/security.json).
-- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 5 (gen 9); paid tools: none.
+- 23:04 UTC: b.maestro gen 14 pass after follow-up (Maestro a1f72f5, 0908e5b: S1, S2 met; G1 to G3 taken); guidance G5 updated_at 23:04Z after its commit at 23:03:58.
+- Own round: Security stand-in pass by b.maestro gen 14 (Maestro 90545eb). Now JML pass, Accountant pass, Security pass; ABP R1 only (Dinis's lane word typed in this session).
+- Cost: 2.62 USD, 162977 tokens of context (get_session, 23:03 UTC); pushes today: 6 (gen 9); paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
