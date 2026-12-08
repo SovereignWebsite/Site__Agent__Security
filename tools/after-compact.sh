@@ -25,6 +25,7 @@ echo "Git signer in this clone: $(git config --local --get user.signingkey >/dev
 AREA=""
 case "$KEYF" in
   site/keys/cl-2.security.json) AREA=site/factory/dinis-cruz/cl-2/security ;;
+  site/keys/cl-2.crm.security.json) AREA=site/factory/dinis-cruz/cl-2/crm-security ;;
 esac
 if [ -n "$AREA" ] && [ -d "$AREA" ]; then
   echo "== Your area: $AREA =="
