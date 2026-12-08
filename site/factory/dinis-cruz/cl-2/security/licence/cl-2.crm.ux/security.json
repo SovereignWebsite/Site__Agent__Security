@@ -26,5 +26,11 @@
   ],
   "cost": {
     "reviewer_tokens": "about 6k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "commit": "Site__Agent__Conductor 46a412e (01:03:30 UTC, G by its key)",
+    "S1": "met: cdcf375's six 01:00 values set to 00:58 from date -u; no time in the area after the head commit.",
+    "at": "2026-12-08T01:03Z"
   }
 }

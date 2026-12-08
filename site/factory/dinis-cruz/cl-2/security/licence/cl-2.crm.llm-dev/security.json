@@ -28,5 +28,11 @@
   ],
   "cost": {
     "reviewer_tokens": "about 6k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "commit": "Site__Agent__Conductor 2979f4f, 8752767 and 8ffcd2a (G by its key), before my review: I read history, not the head",
+    "S1": "met: no time in the area after the clock at 3daf9a4; 01:10 and 01:15 remain only in the history and in two notes describing the correction.",
+    "at": "2026-12-08T01:03Z"
   }
 }

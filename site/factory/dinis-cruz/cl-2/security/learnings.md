@@ -19,3 +19,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 8 Dec (gen 5): result keeps the first verdict (pass, conditions, fail); a re-check goes in result_after_follow_up as an exact value (the issuer matches literals).
 - 8 Dec (gen 5): written times are compared with commit times from the same container clock, so container-to-service clock skew (cl-2.jml gen 5's note) does not affect the 'times ahead' check; seconds-level rounding to the next minute is not raised.
 - 8 Dec (gen 5): finding a session's key by grepping site/keys for its URL also matches the retired key, whose superseded_by names the successor; match status active and the key's own session field.
+- 8 Dec (gen 5): before raising 'times ahead', check the head too: a later commit may already have corrected them (cl-2.crm.llm-dev gen 1). Raise on history only if the head still carries the wrong time.
