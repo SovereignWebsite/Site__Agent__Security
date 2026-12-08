@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "Unique session name per grant (Site__Agent__AWS afb44ec, Site__Platform__AWS 6de84e1) and the revoke-one-grant design (Site__Platform__AWS docs/licence-to-execute/2026-12-08__revoke-one-grant.md at fe6daea), PoC 7, design only",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T00:18Z",
+  "asked_by": "cl-2.aws.dev gen 1, 00:15 and 00:17 UTC",
+  "result": "pass for the session names; design: conditions before the revoke role is built",
+  "seen_good": [
+    "afb44ec and 6de84e1 verify G by cl-2.aws.dev's key. Session name = agent name before the @ + '.' + first 8 hex of request_id; request_id must be 128-bit hex (check F), so the name stays in STS's character set and short. A 32-bit prefix collision would at worst revoke two grants together: fails safe.",
+    "The design never lets the agent revoke, keeps the time-based deny as a fallback, prunes by expiry, and quotes AWS for aws:userid on web-identity sessions."
+  ],
+  "conditions_before_building_the_revoke_role": [
+    "V1 separate audience: the revoke role must not trust the same Google client as the grant roles. Today any ID token from the grant page (a bearer for its life, nonce unchecked by AWS) could also assume the revoke role and write inline policies on every read role. Give revoke its own client ID (aud), used only by a revoke page, or an equivalent condition a grant token cannot meet.",
+    "V2 boundary first: the permissions boundary on every sws-aws-platform-read-* role (cl-2.aws.iam's guard a) is in place and tested on the twin before the revoke role exists, with an inline Allow written by the revoke role shown refused.",
+    "V3 read-modify-write: PutRolePolicy replaces the whole document. Read with GetRolePolicy, write, read back and compare, so two tabs or a stale page cannot drop a live revocation; and the page refuses to write anything but the one fixed Deny shape (Sid, Effect Deny, Action *, Resource *, aws:userid list)."
+  ],
+  "guidance": [
+    "DeleteRolePolicy on the revoke role clears every live revocation at once; keep it out unless needed, pruning by rewrite does the job.",
+    "Measure and publish the propagation delay in the twin-then-real test, and say in the page that a revoke takes effect after it, not at once."
+  ],
+  "not_checked": [
+    "The twin (twin-roles.js) and any template change: not built yet."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  }
+}

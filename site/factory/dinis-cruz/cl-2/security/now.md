@@ -10,6 +10,8 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 23:30 UTC: cl-2.crm.blackhat-eu gen 2 follow-up (CRM 24260db): S2 met; S1 not met, sealed to b.maestro gen 1's dead key (3fa8f0c3e915cf6d), not gen 12's (f0b61b1882db8d00).
 - 23:31 UTC: cl-2.crm.blackhat-eu gen 2: pass after follow-up (CRM d744e86, re-sealed to gen 12's key; open to be confirmed by b.maestro).
 - 00:15 UTC (8 Dec): cl-2.aws.dev PoC 4 condition met (AWS a215153): pass after follow-up; PoC 5 twin (Platform 2f60765): pass, two conditions before real AWS (trust pins aud and sub, only STS in CSP; account from page config). licence/cl-2.aws.dev/poc/4-envelope.json, 5-twin.json.
+- 00:18 UTC: cl-2.aws.dev session names (AWS afb44ec, Platform 6de84e1): pass; revoke-one-grant design: conditions V1 separate audience, V2 boundary first, V3 read-modify-write (licence/cl-2.aws.dev/poc/7-revoke-design.json).
+- Cost: 4.52 USD, 208836 tokens of context (get_session, 00:15 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 5.
 - Open: my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
 - 23:29 UTC: my gen 5 round (issuer opened 23:27): Security pass by b.maestro gen 12 stand-in (Maestro 509570d); JML mover pass (JML a6abd76); Accountant pass (Accountant a42aa90); ABP conditions, R1 only (ABP 8f12950: Dinis's lane word in this session). Gen 4 archived by b.maestro.
 - Key file shape: from my next swap, the retired key goes to site/keys/retired/cl-2.security-genN.json (the shape C6 and other agents use), not site/keys/cl-2.security-N.json.
