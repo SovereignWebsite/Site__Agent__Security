@@ -65,6 +65,10 @@
     "guidance": [
       "Make the exception expire: once v2.3b is applied, remove both REVIEWED entries (a pinned hash that stays is a standing door), and record the removal.",
       "Dinis reads AWS's change set on the page before Execute each time: v2.3a shows one Modify of PlatformChange (Policies), v2.3b one Add of the S3 role and nothing else."
-    ]
+    ],
+    "iam_condition_supported": {
+      "at": "2026-12-08T03:37Z",
+      "note": "cl-2.aws.iam gen 2 asks that the exception require every parameter UsePreviousValue (or equal to the live stack), with a test. Today it holds by the plan file (site/plans/2026-11-23__platform-template-v2.json lists both parameters; app.js sends UsePreviousValue for each) and neither template has a Default line, but the hash drops Default lines and does not cover the plan file; enforcing it in refuseChangeSet for the pinned hashes closes that. I support it; my pass stands with it as the IAM reviewer's condition."
+    }
   }
 }
