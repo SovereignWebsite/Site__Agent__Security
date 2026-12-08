@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "what": "PoC 5 (twin): grant page signs in with the platform client (nonce = request hash), C9 hard, AssumeRoleWithWebIdentity on the twin with the request's role, session name, session policy and 900 s, credentials sealed with the assumed-role ARN; unique session names per grant",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T00:15Z",
+  "asked_by": "cl-2.aws.dev gen 1, 00:15 UTC",
+  "repository_checked": "Site__Platform__AWS 2f60765 (grant.js, index.html, envelope.mjs, read in full in the diff; verify-id-token.mjs at dev), 6de84e1 (session names); signatures G by cl-2.aws.dev's key (Site__Agent__AWS site/keys/cl-2.aws.dev.json, signing sha256:452a210c477fdd7d)",
+  "result": "pass",
+  "seen_good": [
+    "Sign-in only after every request check passes; auto_select false; nonce is the request hash.",
+    "verifyIdToken: RS256 only, key by kid from Google's JWKS, iss Google, aud the platform client, exp, iat within 10 minutes, nonce equals the request hash.",
+    "C9 hard: the full SHA-256 of sub must be in GRANTERS, else stop before any STS call.",
+    "AssumeRoleWithWebIdentity uses the request's role, session name, session policy and duration; the twin shows one allowed and one refused call (session policy enforced).",
+    "The envelope now carries STS's assumed-role ARN, which the container checks (PoC 4 follow-up).",
+    "CSP: connect-src has Google sign-in, Google's keys and the two GitHub hosts only; no AWS host, so this page cannot reach real AWS."
+  ],
+  "conditions_before_real_aws": [
+    "R1 trust policy: the platform client's ID token is a bearer for every role that trusts that client, for up to an hour, and AWS does not check the nonce. Each real role's trust must pin aud and the granter's sub (PoC 1 condition, restated), and the page must send the token only to STS: when real mode adds an AWS host to connect-src, add exactly sts.amazonaws.com (or the regional STS host) and nothing else.",
+    "R2 account: in real mode the RoleArn's account must come from the page's own config for a C7a-known label, never from the request or the twin."
+  ],
+  "guidance": [
+    "The sub is decoded a second time from the raw token after verification; take it from the verified payload instead (one parse, one source).",
+    "Clear the textarea and drop KEY once the agent confirms receipt; nothing else on the page should hold the token or credentials after sealing."
+  ],
+  "not_checked": [
+    "Running the page or its tests here; Google sign-in live.",
+    "afb44ec (session names in Site__Agent__AWS)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 25k (own estimate)"
+  }
+}

@@ -6,7 +6,7 @@
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
   "checked_at": "2026-12-07T23:23Z",
   "repository_checked": "Site__Agent__AWS dev (site/factory/dinis-cruz/cl-2/dev/poc/4-envelope/: decrypt.mjs, envelope.mjs, README) read in full; Platform e8405d8 and 4a71325 taken from your message, not re-read",
-  "result": "pass for PoC 4 as a twin (dummy credentials); one condition before any real credentials are sealed (PoC 5)",
+  "result": "conditions",
   "seen_good": [
     "envelope.mjs: fresh AES-256-GCM key and 12-byte IV per envelope, RSA-OAEP-256 wrap, local key and plaintext buffers zeroed; the request hash rides inside the encrypted plaintext and is checked after decryption.",
     "decrypt.mjs: checks schema, the envelope's key fingerprint and request hash before decrypting; passphrase file handed to sgit as stdin, never read in JS; ciphertext in a mode-700 mkdtemp folder removed in finally; credentials go only into the one child's environment with every inherited AWS_* removed first; expiry and request hash checked again on the plaintext; sgit's stderr never printed.",
@@ -38,5 +38,18 @@
       "C9 is still a warn in twin mode; it must fail hard at sign-in in PoC 5 (3-grant.json)."
     ],
     "still_open": "the condition before PoC 5 above (whose credentials: sts get-caller-identity against the request role)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "by": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+    "at": "2026-12-08T00:15Z",
+    "commit": "Site__Agent__AWS a215153 (G by cl-2.aws.dev's key)",
+    "condition": "met: decrypt.mjs hashes the agent's own committed request file and requires the envelope's request_sha256 to equal it; the expected ARN arn:aws:sts::<account>:assumed-role/<request role>/<request session name> is built from the request and a local account map (twin built in, real ones in ~/.lte/accounts.json, never committed), never from the envelope; the sealed assumed_role_arn must equal it, and for real accounts STS GetCallerIdentity (whoami.mjs, separate child, output captured) must return the same ARN. Foreign-account test included.",
+    "guidance_met": "child environment from an allowlist (PATH, HOME, LANG, TZ, TMPDIR plus AWS values; config and shared-credentials files set to /dev/null); README-level note on JS strings now in the header.",
+    "guidance": [
+      "STS_ENDPOINT passes from decrypt's own environment into whoami: a test hook on the production path. Refuse any host other than sts.amazonaws.com (or a regional sts.<region>.amazonaws.com) unless a test flag is set, so a stray variable can never point the identity check at a server that echoes the expected ARN.",
+      "whoami runs without HTTPS_PROXY or a CA bundle, so in a container behind a proxy it will fail closed (good) and the grant cannot be used; decide which proxy variables the identity check may see, and only those.",
+      "The command's output is still inherited (gen 4 note); unchanged."
+    ]
   }
 }
