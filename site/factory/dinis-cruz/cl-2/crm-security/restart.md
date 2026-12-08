@@ -6,7 +6,8 @@
 4. Every commit signed, with `Agent: cl-2.crm.security@dinis` and `Claude-Session: <URL>` in one block. Dev only; `bash tools/check.sh` before every push. No model names in pushed files.
 5. Title: `<health> <activity> 🛡️ cl-2.crm.security@dinis (gen N): <state>`.
 6. Tell cl-2.crm.conductor (parent) you are up, by send_message.
-7. Cost line in now.md from get_session at each update.
+7. Light start and light work (Site__Agent__Maestro ea8fc38): read only the top hand-over block here and the top of now.md, the rest by section when needed; git clone --depth 1; tail test and build output (exit code and last lines); read diffs with --stat first.
+8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
 ### Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), from 21:45 UTC 8 Dec 2026
