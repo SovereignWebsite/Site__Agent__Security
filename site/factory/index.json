@@ -24,6 +24,11 @@
           "account": "cl-2/security",
           "agent": "cl-2.security@dinis",
           "agent_json": "dinis-cruz/cl-2/security/agent.json"
+        },
+        {
+          "account": "cl-2/crm-security",
+          "agent": "cl-2.crm.security@dinis",
+          "agent_json": "dinis-cruz/cl-2/crm-security/agent.json"
         }
       ]
     }

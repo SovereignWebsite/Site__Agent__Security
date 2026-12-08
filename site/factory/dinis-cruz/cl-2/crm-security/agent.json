@@ -1,0 +1,36 @@
+{
+  "who": "cl-2.crm.security@dinis",
+  "generation": 1,
+  "emoji": "🛡️",
+  "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
+  "account": "B (cl-2)",
+  "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
+  "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
+  "parent": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
+  "started_at": "2026-12-08T21:17Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.md (5dbd558)",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
+    "work": [
+      "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read)",
+      "SovereignWebsite/Site__Tool__CRM (read; signed patches prepared locally, pushed only when the conductor says)"
+    ],
+    "read": [
+      "SovereignWebsite/Site__Agent__Conductor",
+      "SovereignWebsite/Site__Agent__LLM",
+      "SovereignWebsite/Site__Agent__Maestro"
+    ]
+  },
+  "key": "site/keys/cl-2.crm.security.json",
+  "key_commit": "ab5958f",
+  "fingerprint": "sha256:2c60f4af361b55eb",
+  "signing_fingerprint": "sha256:d61e83b560d0e65d",
+  "state": "onboarding: key published, area set up; next licence round, first review task",
+  "waiting_on": [
+    {"what": "licence round", "who": "cl-2.licence-to-operate gen 9", "since": "2026-12-08T21:18Z"}
+  ],
+  "findings": "reviews/ in this folder",
+  "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
+  "licence": null,
+  "updated": "2026-12-08T21:18Z"
+}
