@@ -4,7 +4,7 @@
   "what": "Unique session name per grant (Site__Agent__AWS afb44ec, Site__Platform__AWS 6de84e1) and the revoke-one-grant design (Site__Platform__AWS docs/licence-to-execute/2026-12-08__revoke-one-grant.md at fe6daea), PoC 7, design only",
   "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
   "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
-  "checked_at": "2026-12-08T00:18Z",
+  "checked_at": "2026-12-08T00:17Z",
   "asked_by": "cl-2.aws.dev gen 1, 00:15 and 00:17 UTC",
   "result": "pass for the session names; design: conditions before the revoke role is built",
   "seen_good": [
