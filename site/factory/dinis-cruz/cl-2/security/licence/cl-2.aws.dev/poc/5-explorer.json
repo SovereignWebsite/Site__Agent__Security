@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.aws.dev (PoC 5 grant page, request explorer)",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T01:12Z",
+  "asked_by": "queued in gen 5's hand-over: check redaction covers STS XML and JSON answers, tokens and SigV4 headers before PoC 6",
+  "commits": "Site__Platform__AWS f1ec2ce (explorer), 1e27ffa (SubjectFromWebIdentityToken, split tokens, access key id shape, tests); read at origin/dev head 1e27ffa",
+  "method": "redactText, redactForm and redactHeaders exported from site/poc/grant/explorer.mjs, run in node on probe inputs (scratch only, nothing committed there)",
+  "result": "pass for twin; conditions before real AWS",
+  "evidence": [
+    "STS XML answer: SessionToken, SecretAccessKey, AccessKeyId, SubjectFromWebIdentityToken all hidden.",
+    "STS JSON answer (PascalCase keys): SessionToken and SecretAccessKey hidden.",
+    "Form body: WebIdentityToken hidden by redactForm and by the eyJ pattern in redactText.",
+    "SigV4 headers as a plain object: Credential access key id and Signature hidden, X-Amz-Security-Token hidden.",
+    "Every AWS call in grant.js goes through the twin (T.handle) with a plain-object headers argument; SigV4 credentials are passed to SigV4.sign, not to fetch; the envelope note holds ciphertext only and creds is cleared after sealing."
+  ],
+  "conditions": [
+    "X1 key names case-insensitive: redactText's HIDE pattern has no i flag, so camelCase keys leak in full ({\"sessionToken\":\"IQoJ...\",\"secretAccessKey\":\"...\"} shows both values; only the AKIA/ASIA shape is caught). Add the i flag and match the AWS SDK names too.",
+    "X2 XML elements with attributes: <SessionToken xmlns=\"...\">value</SessionToken> shows the value. Match <(HIDE)\\b[^>]*> instead of <(HIDE)>.",
+    "X3 headers in any shape: redactHeaders uses Object.entries, so headers given as an array of pairs show every value (and a Headers object shows none). Normalise with new Headers(h) first, then redact by name.",
+    "X4 the request URL and the error text: the url field and String(err.message) are kept unredacted. Pass both through redactText (query-string tokens such as X-Amz-Security-Token or WebIdentityToken in a GET to STS)."
+  ],
+  "guidance": [
+    "A fallback for a session token shape: long base64 runs (say 100 or more characters of [A-Za-z0-9+/=]) outside the envelope, hidden unless allow-listed.",
+    "A JWT whose dots are percent-encoded (%2E) leaves its signature segment visible; harmless alone, but decode before matching.",
+    "Add the probe cases above to test/poc-explorer.test.mjs."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Rendering of entries in the page (escaping of shown values); the graph and explainer text."
+  ]
+}
