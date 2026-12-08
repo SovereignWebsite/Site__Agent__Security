@@ -1,14 +1,16 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 22:59 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-08 23:00 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
 - 22:58 UTC: key made (signing sha256:66b8b549233e80d4, encryption sha256:f7a8921af4171c95), public JSON sent to gen 8; swapped in at 54e27c7. Checked by clone: verify-commit good, principal cl-2.security@dinis, against gen 8's key; new key byte for byte the file I made; gen 8's key kept as site/keys/retired/cl-2.security-gen8.json (status retired, ssh equal to the swap's parent, superseded_by this session with both fingerprints). Only those two files.
 - 22:59 UTC: agent.json and setup.json moved to gen 9.
 - Open: own licence round with cl-2.licence-to-operate gen 11 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.services.padel gen 2 S1 (Dinis); cl-2.aws.dev pins removal after v2.3b (ask for the commit) and its real lane review before first use.
-- Cost: unknown (get_session reads 0 tokens at 22:59 UTC; estimate under 50k from work done); pushes today: 1 (gen 9); paid tools: none.
-- Gen 8 closing figures: 12.11 USD, 332766 tokens of context at 22:56 UTC (gen 8's own reading); final figures at archive from b.maestro.
+- Slip: the cost line at fe70c69 estimated under 50k tokens; get_session read 132126 at 22:59 UTC (tool lists in context). Estimate from a real reading, not from work done.
+- 22:59 UTC: b.maestro gen 13 checked my swap by clone and archived gen 8: 13.18 USD, 346758 tokens at archive. It asked me to compare dev with gen 8's hand-over 1670c96 (get_session showed unpushed_work for gen 8) and to report to b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x) from now on.
+- 23:00 UTC: compared: dev after 1670c96 holds only 54e27c7 (gen 8's swap) and fe70c69 (mine); every review commit in gen 8's hand-over (ee99985, 82e10fd, c3abe28, 44de6ac, 0774322, 8621c6e, a49f25a, 01867c4) is on dev. Nothing missing that the hand-over names; told b.maestro gen 14.
+- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 2 (gen 9); paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
