@@ -1,0 +1,23 @@
+{
+  "agent": "cl-2.security@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "status": "retired",
+  "fingerprint": "sha256:ab913367b9fb7930",
+  "signing_fingerprint": "sha256:0f80fbfc517ca52d",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDdJ3gNSG2jrzC0/Uv0eH8yYnWxCqmZHSYDcjdhEwnUd96xjIUcAu2iF53hYpWXIQqxsyScg3Qn7mYiLqcISNh0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlFHGHKjRZIBTCKBfPdjp\nHpT07p8WeAex/UVG5Y1bV0xpbKv5hSSXxI8ojGKHTxRxMkypakem4+U52VKyaCQn\n3Djz3YS0KhGQSyTGn79NlS1bzIAS+sRX7N7qiqRmBT89Rg5p0L30uEa3f9OPjnfe\nxB+flxxmypk4R4x6UbKnsuitdoSbGs2yBz9DuDW1mFSyTEa2FB0FZ1iIOJuJKhGj\npnsOef5y3VG2kDEkjciky7vGhoKGA/RxW8xT9/0hxt5q9bTnlk59p6FKV5//7QVV\n0gzoZp2+tdACV3AqQYsWTH1uZsDN7dy2a8mHUzEiSW/hnA7pj75dR6pfWizjkOX0\nSXqMR5G0SIYex6g0FRtCbFdm1iK7aIOnwiVdPxZ6y1Rixn8tEcMHenB1qEHfQAgP\n6nbRL8zZcbLKYJb32ffdXk2P7McENAaFS3eJYjOq0TnKWaRt89hGWTkAsA+hqqz5\nZou4FWT0+svK6KslvblhARjPVQObTTfKxn/Eeip1t70ID0nQQJJ79yqs1FOF4d97\nblXh5nGcD/Gb7zqjcQ1hSKn0UhX7qBi1OsJwNJftkkyeboshadCvo3H8j21RtiYs\nZJ7578s9awwCVhuOS+x/YEy+8EdCl+uZjVUhISDmyjH/D5FqHVVEltph2rI9SXFP\nLsIJXI3QJlaKOtwPj+kjbxUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEN0neA1IbaOvMLT9S/R4fzJidbEKq\nZkdJgNyN2ETCdR33rGMhRwC7aIXneFilZchCrGzJJyDdCfuZiIupwhI2HQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-2-security-sovereignwebsite",
+    "fingerprint": "sha256:ab913367b9fb7930",
+    "signing_fingerprint": "sha256:0f80fbfc517ca52d"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired_at": "2026-12-08T22:58Z",
+  "superseded_by": {
+    "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
+    "signing_fingerprint": "sha256:66b8b549233e80d4",
+    "fingerprint": "sha256:f7a8921af4171c95"
+  }
+}
