@@ -22,3 +22,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 8 Dec (gen 5): before raising 'times ahead', check the head too: a later commit may already have corrected them (cl-2.crm.llm-dev gen 1). Raise on history only if the head still carries the wrong time.
 
 - Gen 7 (8 Dec): the issuer's issue.py refuses a hook whose text names the secret folder's path anywhere, comments included (LtO 09e4126); describe it in words. Co-author trailers carry no model name ("Claude" only).
+- Gen 7 (8 Dec): `bash tools/check.sh | tail -1 && git push` pushes even when check.sh fails (the pipe's status is tail's). Run check.sh unpiped and push only on exit 0. Never quote a key-shaped string, even a fake one.
