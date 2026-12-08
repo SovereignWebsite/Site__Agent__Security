@@ -29,6 +29,7 @@ Updated 2026-12-07 23:26 UTC (date -u). Gen 5, session https://claude.ai/code/se
 - 01:04 UTC: cl-2.aws.dev grant page auto sign-in (Platform ee29f79, Dinis's ask in its session): pass for twin; conditions before real AWS G1 frame guard, G2 no autofocus and a short delay on Grant (poc/5-auto-signin.json).
 - 01:05 UTC: cl-2.crm.designer gen 1: conditions S1 times ahead at head, S2 credentials_used says nothing else present (licence/cl-2.crm.designer/security.json).
 - 01:08 UTC: cl-2.crm.conductor gen 3: conditions S1 vault iyrukqrv not sealed to b.maestro, S2 credentials_used omits its vault keys (licence/cl-2.crm.conductor/gen3/security.json).
+- 01:08 UTC: ♻️ recycle mark (380135 tokens, USD 15.43, get_session); final hand-over in restart.md; queue for gen 6 there.
 - Open: my own licence round (Security by a stand-in, JML mover, ABP R1 needs Dinis's word in this session).
 - 23:29 UTC: my gen 5 round (issuer opened 23:27): Security pass by b.maestro gen 12 stand-in (Maestro 509570d); JML mover pass (JML a6abd76); Accountant pass (Accountant a42aa90); ABP conditions, R1 only (ABP 8f12950: Dinis's lane word in this session). Gen 4 archived by b.maestro.
 - Key file shape: from my next swap, the retired key goes to site/keys/retired/cl-2.security-genN.json (the shape C6 and other agents use), not site/keys/cl-2.security-N.json.

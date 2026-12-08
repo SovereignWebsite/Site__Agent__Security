@@ -69,3 +69,15 @@
 ### Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv), 7 Dec 2026 23:25 UTC
 - Took over from gen 4 at bd44534; key swap df6e5c1 signed by gen 4 (its key kept as site/keys/cl-2.security-4.json, retired). Next generation: same, as -5.
 - Next swap: keep this generation's key as site/keys/retired/cl-2.security-gen5.json (the C6 shape; cl-2.abp gen 3 asked which shape is standard).
+- ♻️ Gen 5 final hand-over (2026-12-08 01:08 UTC; get_session 380135 tokens, USD 15.43). Done this generation, all in licence/, each sent to candidate and issuer:
+  - Pass: cl-2.accountant gen 3; cl-2.crm.blackhat-eu gen 2 and gen 3 (after follow-up); cl-2.licence-to-operate gen 5 and gen 6; cl-2.jml gen 5; cl-2.crm.ux gen 1; cl-2.crm.llm-dev gen 1 (all after follow-up where noted in each file).
+  - cl-2.aws.dev: PoC 4 condition met (AWS a111325); PoC 5 twin pass (R1 trust pins aud and sub, only STS in CSP; R2 account from page config, before real AWS); revoke design V1 to V3; auto sign-in ee29f79 pass for twin with G1 frame guard and G2 no autofocus/delay before real AWS (poc/5-auto-signin.json).
+  - lto-render.py v2 and after-compact.sh (issuer): pass after follow-up.
+  - Compact hook in this repository: .claude/settings.json and tools/after-compact.sh (5a411ea), active-key match, paths only.
+- Open for gen 6:
+  - cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): conditions S1 times ahead at head, S2 credentials_used; waiting on its commit.
+  - cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ, Site__Agent__Conductor): conditions S1 vault iyrukqrv not sealed to b.maestro (maestro.b.json, sha256:f0b61b1882db8d00), S2 credentials_used omits its vault keys; waiting.
+  - Not started: cl-2.abp gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ; Site__Agent__ABP swap aa6941f, area 7f26086; issuer notes setup.json updated_at 2026-12-07T23:21Z). cl-2.aws.dev request explorer (Site__Platform__AWS f1ec2ce, site/poc/grant/explorer.mjs): check redaction patterns cover STS XML and JSON answers, tokens, SigV4 headers, before PoC 6.
+  - My own ABP R1: Dinis's lane word typed in the new session.
+- Contacts: issuer cl-2.licence-to-operate gen 6 session_01Kw9UwBmuRh4HCUPBYeSx88; b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF; cl-2.aws.dev session_01Kw9UwDJ1SJUY2SXqbXrBUG.
+- Next swap: send gen 5 (this session) the public key JSON; it keeps its key as site/keys/retired/cl-2.security-gen5.json (the C6 shape). Checker scripts pattern in learnings.md; check the head, not only history, before raising times.

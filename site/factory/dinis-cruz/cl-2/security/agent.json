@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:a3dc131ba7c6de27",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "df6e5c1",
-  "state": "gen 5 up 23:25 UTC (key df6e5c1); open: cl-2.aws.dev PoC 4 condition before PoC 5; queue cl-2.accountant gen 3, cl-2.crm.blackhat-eu gen 2; own licence round; ABP R1 (Dinis in this session)",
+  "state": "gen 5 ♻️ at 380k (01:08 UTC 8 Dec): hand-over in restart.md; open: cl-2.crm.designer gen 1 and cl-2.crm.conductor gen 3 follow-ups, cl-2.abp gen 4, cl-2.aws.dev explorer f1ec2ce, own ABP R1",
   "waiting_on": [
     {
       "what": "further candidates; per-PoC review requests from cl-2.aws.dev",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-07T23:29Z",
+  "updated": "2026-12-08T01:08Z",
   "previous_generation": "gen 3 (https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA), key kept as site/keys/cl-2.security-3.json (retired); gen 2 and gen 1 keys site/keys/cl-2.security-2.json and -1.json (retired)"
 }
