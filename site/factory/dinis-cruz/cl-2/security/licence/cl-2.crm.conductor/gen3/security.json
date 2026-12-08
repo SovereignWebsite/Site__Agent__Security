@@ -31,5 +31,13 @@
   ],
   "cost": {
     "reviewer_tokens": "about 8k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T01:09Z",
+    "commit": "Site__Agent__Conductor b5d342d (G by gen 3's key, area only; one minute rounded up by seconds, not raised)",
+    "S1": "met as far as I can check: sealed/iyrukqrv.b.maestro-gen12.enc to maestro.b.json (sha256:f0b61b1882db8d00); the open is b.maestro's to confirm in vault-keys.json.",
+    "S2": "met: credentials_used names iyrukqrv and lw6wfak9 (opened, where kept, never printed, what for).",
+    "guidance": "met: sealed/README.md time corrected."
   }
 }

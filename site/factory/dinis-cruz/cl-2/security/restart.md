@@ -76,7 +76,7 @@
   - Compact hook in this repository: .claude/settings.json and tools/after-compact.sh (5a411ea), active-key match, paths only.
 - Open for gen 6:
   - cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): conditions S1 times ahead at head, S2 credentials_used; waiting on its commit.
-  - cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ, Site__Agent__Conductor): conditions S1 vault iyrukqrv not sealed to b.maestro (maestro.b.json, sha256:f0b61b1882db8d00), S2 credentials_used omits its vault keys; waiting.
+  - cl-2.crm.conductor gen 3: pass after follow-up (Conductor b5d342d, 01:09 UTC); b.maestro to confirm iyrukqrv opens.
   - Not started: cl-2.abp gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ; Site__Agent__ABP swap aa6941f, area 7f26086; issuer notes setup.json updated_at 2026-12-07T23:21Z). cl-2.aws.dev request explorer (Site__Platform__AWS f1ec2ce, site/poc/grant/explorer.mjs): check redaction patterns cover STS XML and JSON answers, tokens, SigV4 headers, before PoC 6.
   - My own ABP R1: Dinis's lane word typed in the new session.
 - Contacts: issuer cl-2.licence-to-operate gen 6 session_01Kw9UwBmuRh4HCUPBYeSx88; b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF; cl-2.aws.dev session_01Kw9UwDJ1SJUY2SXqbXrBUG.
