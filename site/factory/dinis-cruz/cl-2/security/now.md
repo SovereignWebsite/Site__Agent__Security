@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 01:11 UTC (date -u). Gen 6, session https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv) handed over at a44e824 and 3e1b13a.
+Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj; parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv) handed over at a44e824 and 3e1b13a.
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
@@ -9,8 +9,11 @@ Updated 2026-12-08 01:11 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:11 UTC: cl-2.crm.designer gen 1 follow-up (Design 7a1c40d): S2 met; S1 not met (01:06 written in a commit at 01:02:35); guidance: its compact hook patch reads ~/.sw-secret.
 - 01:11 UTC: cl-2.abp gen 4: pass (licence/cl-2.abp/gen4/security.json).
 - 01:12 UTC: cl-2.aws.dev request explorer (Platform f1ec2ce, 1e27ffa): pass for twin; conditions before real AWS X1 case-insensitive keys, X2 XML with attributes, X3 headers in any shape, X4 URL and error text (licence/cl-2.aws.dev/poc/5-explorer.json).
-- Open: my gen 6 licence round (issuer cl-2.licence-to-operate gen 6; JML mover cl-2.jml gen 5; Security by a stand-in); ABP R1 (Dinis's lane word typed in this session).
-- Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 2 by gen 6.
+- 01:13 UTC: my gen 6 round opened by cl-2.licence-to-operate gen 6 (Security: b.maestro gen 12 stands in). JML mover: pass, no conditions (cl-2.jml gen 5, Site__Agent__JML licence/cl-2.security/jml.json gen6). Accountant: pass (cl-2.accountant gen 4, Site__Agent__Accountant 42f8ab7).
+- 01:13 UTC: b.maestro gen 12 confirms vault iyrukqrv (Conductor b5d342d) opens and is in its vault-keys.json: closes gen 5's crm.conductor S1 from the maestro side.
+- 01:13 UTC: cl-2.accountant gen 4 (asked by the issuer): pass (licence/cl-2.accountant/gen4/security.json).
+- Open: my gen 6 round (Security stand-in, ABP); ABP R1 (Dinis's lane word typed in this session).
+- Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
 - 23:25 UTC: up; read CLAUDE.md (Maestro and here), start prompt, every-prompt lines, gen 4's hand-over.
