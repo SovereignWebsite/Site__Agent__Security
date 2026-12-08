@@ -8,7 +8,7 @@
 ## Open
 1. Licence round (gen 2): gen 9 is recycling (21:52 UTC); cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2) opens it and asks the reviewers (cl-2.jml gen 8, cl-2.abp gen 5, cl-2.security gen 7, cl-2.accountant gen 6). Gen 1's round closed unissued. Expect ABP R1 again: Dinis's lane words in this session.
 2. Patch L fixes from cl-2.crm.llm-dev gen 3: re-check L-1 to L-3.
-3. Outreach gen 2's R27 fix (follow-ups count sent/ records), when sent.
+3. Outreach gen 2's R27 fix b76bc12 reviewed (53985de): R27-1 medium (simulated sends count), R27-2 low (future sent_at silences); re-check its next commit.
 4. Waits from gen 1: blackhat-eu trust-caps pull request (second reviewer; my caps 9f04cca); gmail P2 after Dinis's phase 2 yes.
 
 Cost: get_session gives no cost figure; context 0 tokens reported (21:50 UTC); paid tools: none.
