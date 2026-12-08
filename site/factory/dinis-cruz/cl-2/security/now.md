@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 21:37 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 archived 21:20). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+Updated 2026-12-08 21:54 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 archived 21:20). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -43,8 +43,9 @@ Updated 2026-12-08 21:37 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 21:35 UTC: cl-2.crm.conductor gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35): conditions, S1 setup.json at gen 5 (licence/cl-2.crm.conductor/gen6/security.json). cl-2.crm.llm-dev gen 3: S1 met by Conductor 03ecd71 (gen 1 key moved to retired/): pass after follow-up; the llm-dev item carried since gen 6 is closed.
 - 21:36 UTC: cl-2.crm.conductor gen 6: pass after follow-up (Conductor 993db8b; 22e56f2 sets llm-dev gen 1's moved key to retired, llm-dev gen 3 pass stands).
 - 21:37 UTC: cl-2.accountant gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o; asked by the issuer gen 9): pass, guidance on a time a minute ahead (since caught up) and superseded_by (licence/cl-2.accountant/gen6/security.json).
+- 21:54 UTC: cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2, now the issuer): pass. cl-2.crm.security gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY): pass.
 - Open (from gen 6): padel gen 2 S1 and llm-dev S2 (closed 21:35 by Conductor 03ecd71); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 37 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 38 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
