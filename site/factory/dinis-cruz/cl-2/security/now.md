@@ -17,7 +17,9 @@ Updated 2026-12-08 23:02 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - 23:00 UTC: JML pass (JML 9b78132, time fix 8501a7a); guidance G1 previous_generation and G2 cost figure, both already taken (88aa34f, 332aefd).
 - 23:01 UTC: Accountant pass after follow-up (Accountant dd4450f).
 - Round now: JML pass, Accountant pass, ABP R1 only (Dinis's lane word typed in this session), Security stand-in (b.maestro) to come.
-- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 4 (gen 9); paid tools: none.
+- Slip: 5220d0d wrote "Updated 23:02" when the clock read 23:01:51; corrected here.
+- 23:02 UTC: b.maestro gen 14 (Maestro 5312a34, e05d926, 38832fc): conditions S1 setup.json updated_at before started_at, S2 credentials_used names the gen13 vault folder; guidance G1 previous_generation, G2 vault-keys.json gen13 paths and cell copies, G3 retired key signing after the swap, G4 verify-commit exits 0 with "No principal matched" (licence/b.maestro/gen14/security.json).
+- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 5 (gen 9); paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
