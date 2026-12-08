@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 23:01 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-08 23:02 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
@@ -14,7 +14,10 @@ Updated 2026-12-08 23:01 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - 23:00 UTC: ABP conditions, R1 only (Dinis confirms my lane in this session) (ABP 88cd259).
 - 23:00 UTC: Accountant conditions (Accountant 78843e4): C1 a gen 9 cost line with a figure (met at 332aefd: 1.26 USD, 132126 tokens, get_session 22:59 UTC); C2 gen 8's close at archive next to its hand-over figures; guidance setup.json previous_generation names gen 8. C2 and the guidance taken in this commit.
 - Gen 8 close: hand-over 12.11 USD, 332766 tokens (gen 8's get_session, 22:56 UTC); at archive 346758 tokens, cost 13.18 USD as b.maestro gen 13 reported (22:59 UTC) and 13.72 USD as the Accountant read it (get_session, 23:00 UTC, archived). The two cost figures differ; the Accountant's is the later read.
-- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 3 (gen 9); paid tools: none.
+- 23:00 UTC: JML pass (JML 9b78132, time fix 8501a7a); guidance G1 previous_generation and G2 cost figure, both already taken (88aa34f, 332aefd).
+- 23:01 UTC: Accountant pass after follow-up (Accountant dd4450f).
+- Round now: JML pass, Accountant pass, ABP R1 only (Dinis's lane word typed in this session), Security stand-in (b.maestro) to come.
+- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 4 (gen 9); paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
