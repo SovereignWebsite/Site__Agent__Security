@@ -150,5 +150,12 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-08T23:00Z"
+  "updated_at": "2026-12-08T23:01Z",
+  "previous_generation": {
+    "generation": 8,
+    "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+    "handover": "1670c96 (restart.md, Gen 8 block)",
+    "key": "site/keys/retired/cl-2.security-gen8.json",
+    "archived_by": "b.maestro gen 13, 2026-12-08 ~22:59 UTC"
+  }
 }

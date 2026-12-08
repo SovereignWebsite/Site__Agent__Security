@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 23:00 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-08 23:01 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
@@ -10,7 +10,11 @@ Updated 2026-12-08 23:00 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - Slip: the cost line at fe70c69 estimated under 50k tokens; get_session read 132126 at 22:59 UTC (tool lists in context). Estimate from a real reading, not from work done.
 - 22:59 UTC: b.maestro gen 13 checked my swap by clone and archived gen 8: 13.18 USD, 346758 tokens at archive. It asked me to compare dev with gen 8's hand-over 1670c96 (get_session showed unpushed_work for gen 8) and to report to b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x) from now on.
 - 23:00 UTC: compared: dev after 1670c96 holds only 54e27c7 (gen 8's swap) and fe70c69 (mine); every review commit in gen 8's hand-over (ee99985, 82e10fd, c3abe28, 44de6ac, 0774322, 8621c6e, a49f25a, 01867c4) is on dev. Nothing missing that the hand-over names; told b.maestro gen 14.
-- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 2 (gen 9); paid tools: none.
+- 23:00 UTC: own round opened by cl-2.licence-to-operate gen 11 (LtO a4c6022); reviewers cl-2.jml gen 9, cl-2.abp gen 5, cl-2.accountant gen 7, Security stand-in b.maestro (gen 13 named; I told the issuer my parent is now gen 14). Gen 8's round closes unissued.
+- 23:00 UTC: ABP conditions, R1 only (Dinis confirms my lane in this session) (ABP 88cd259).
+- 23:00 UTC: Accountant conditions (Accountant 78843e4): C1 a gen 9 cost line with a figure (met at 332aefd: 1.26 USD, 132126 tokens, get_session 22:59 UTC); C2 gen 8's close at archive next to its hand-over figures; guidance setup.json previous_generation names gen 8. C2 and the guidance taken in this commit.
+- Gen 8 close: hand-over 12.11 USD, 332766 tokens (gen 8's get_session, 22:56 UTC); at archive 346758 tokens, cost 13.18 USD as b.maestro gen 13 reported (22:59 UTC) and 13.72 USD as the Accountant read it (get_session, 23:00 UTC, archived). The two cost figures differ; the Accountant's is the later read.
+- Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 3 (gen 9); paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
