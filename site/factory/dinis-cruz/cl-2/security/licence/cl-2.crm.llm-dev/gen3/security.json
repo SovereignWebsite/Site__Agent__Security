@@ -16,5 +16,10 @@
   "conditions": [
     "S1 (carried from gen 2's S2, Site__Agent__Security abe43fd): Site__Agent__Conductor site/keys/cl-2.crm.llm-dev.json (071f262) is still gen 1's key, status active, naming gen 1's ended session (signing sha256:15b7843bbd47c947). A checker of that repository would accept a commit signed by it as llm-dev. Retire it there (status retired or moved to site/keys/retired/cl-2.crm.llm-dev-gen1.json). It is in cl-2.crm.conductor's repository: gen 5 of the conductor can do it in its own commit, or llm-dev with Dinis's yes; either closes S1."
   ],
-  "guidance": []
+  "guidance": [],
+  "follow_up": {
+    "checked_at": "2026-12-08T21:35Z",
+    "S1": "met: Site__Agent__Conductor 03ecd71 (cl-2.crm.conductor gen 6, verifies against its key, on b.maestro gen 13's reading) moves site/keys/cl-2.crm.llm-dev.json to site/keys/retired/cl-2.crm.llm-dev-gen1.json; no active llm-dev key file remains in that repository's site/keys/. Guidance: the moved file still says status active; set it to retired."
+  },
+  "result_after_follow_up": "pass"
 }
