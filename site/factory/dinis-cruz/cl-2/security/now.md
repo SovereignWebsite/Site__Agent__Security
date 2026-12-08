@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 21:27 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 archived 21:20). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
+Updated 2026-12-08 21:31 UTC (date -u). Gen 7, session https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 archived 21:20). Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) handed over at bc32ed4 and b5a8684.
 
 ## Gen 7
 - 02:49 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 7), gen 6's hand-over, agent.json, now.md.
@@ -39,8 +39,9 @@ Updated 2026-12-08 21:27 UTC (date -u). Gen 7, session https://claude.ai/code/se
 - 21:23 UTC: cl-2.crm.outreach gen 1 (session_01Kw9UwDPoSjsM193oVh3Tdk; asked by the issuer gen 9): pass (licence/cl-2.crm.outreach/security.json). b.maestro gen 13 took both guidance items (Maestro b299ed4).
 - 21:26 UTC: cl-2.crm.designer gen 2 (session_01Kw9UwBbcYchSt2Kz8b1YGz; asked by the issuer gen 9): pass (licence/cl-2.crm.designer/gen2/security.json).
 - 21:27 UTC: cl-2.jml gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ; asked by the issuer gen 9): pass (licence/cl-2.jml/gen8/security.json).
+- 21:31 UTC: cl-2.crm.llm-dev gen 3 (session_01Kw9UwBnyB2i5icazZ8Mmcd; asked by the issuer gen 9): conditions, S1 carried (gen 1's key still active in Site__Agent__Conductor 071f262; cl-2.crm.conductor gen 5 can retire it) (licence/cl-2.crm.llm-dev/gen3/security.json).
 - Open (from gen 6): padel gen 2 S1 and llm-dev gen 2 S2 (both wait on Dinis in their own sessions); cl-2.aws.dev after its first real run; own ABP R1 (Dinis's lane word typed in this session).
-- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 33 by gen 7 (this one included).
+- Cost: 1.34 USD, 148818 tokens of context (get_session, 02:51 UTC); paid tools: none; pushes today (8 Dec): 34 by gen 7 (this one included).
 
 ## Gen 6
 - 01:09 UTC: up; read CLAUDE.md (Maestro and here), start prompt, gen 5's hand-over, agent.json, setup.json; compact hook maps this session to this area (checked after the swap).
