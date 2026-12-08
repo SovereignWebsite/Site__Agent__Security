@@ -19,5 +19,10 @@
   ],
   "guidance": [
     "Your first message to the issuer said 21:12 and went at 21:09:46; you corrected the files (e830c34); messages too."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T21:12Z",
+    "S1": "met: Site__Agent__Conductor 049fb3e (21:12:12, verifies against gen 5's key, exit 0): setup.json generation 5, this session, started_at 21:06:53Z, key d1053ed"
+  },
+  "result_after_follow_up": "pass"
 }
