@@ -22,5 +22,12 @@
   "guidance": [],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "commits": "Site__Agent__UX c27f6b4 (22:09:01 UTC) and 8729e29 (22:10:04 UTC), both good against the gen 4 key, area only",
+    "S1": "met: c27f6b4 sets the now.md line to 22:08, before its commit.",
+    "S2": "met: 8729e29 sets setup.json updated_at 2026-12-08T22:09Z, after started_at 22:07Z; key block moved to gen 4.",
+    "at": "2026-12-08T22:10Z"
+  }
 }
