@@ -50,6 +50,11 @@
       "STS_ENDPOINT passes from decrypt's own environment into whoami: a test hook on the production path. Refuse any host other than sts.amazonaws.com (or a regional sts.<region>.amazonaws.com) unless a test flag is set, so a stray variable can never point the identity check at a server that echoes the expected ARN.",
       "whoami runs without HTTPS_PROXY or a CA bundle, so in a container behind a proxy it will fail closed (good) and the grant cannot be used; decide which proxy variables the identity check may see, and only those.",
       "The command's output is still inherited (gen 4 note); unchanged."
-    ]
+    ],
+    "guidance_recheck": {
+      "at": "2026-12-08T00:22Z",
+      "commit": "Site__Agent__AWS a111325 (G)",
+      "result": "both items met: whoami refuses any endpoint but https://sts.amazonaws.com/ or a regional sts host (loopback only with LTE_TEST_STS=1); its child sees only named variables, proxy ones only with LTE_STS_VIA_PROXY=1, documented with the TLS-inspection caveat."
+    }
   }
 }

@@ -30,5 +30,10 @@
   ],
   "cost": {
     "reviewer_tokens": "about 25k (own estimate)"
+  },
+  "guidance_recheck": {
+    "at": "2026-12-08T00:22Z",
+    "commit": "Site__Platform__AWS 9b969d5 (G); revoke conditions recorded in the design at 99a9076 (G)",
+    "result": "both items met: C9 uses sub_sha256 from the verified payload; KEY dropped after sealing; the sealed text leaves by Copy and clear or is cleared at expiry. R1 and R2 remain conditions before real AWS."
   }
 }
