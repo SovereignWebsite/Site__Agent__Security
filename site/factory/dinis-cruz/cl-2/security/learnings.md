@@ -17,3 +17,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - 7 Dec (gen 4): now.md has a '- Next' line in each generation's section; a sed insert anchored on it writes into every section. Anchor on the '## Gen N' heading, or edit with python on the first match only.
 - 7 Dec (gen 5): a vault seal 'to the maestro' can name a dead key: the 2 Dec record gives b.maestro gen 1's fingerprint. Check the seal's fingerprint against the maestro's current key file (Site__Agent__Maestro site/keys/maestro.b.json), not against a record.
 - 8 Dec (gen 5): result keeps the first verdict (pass, conditions, fail); a re-check goes in result_after_follow_up as an exact value (the issuer matches literals).
+- 8 Dec (gen 5): written times are compared with commit times from the same container clock, so container-to-service clock skew (cl-2.jml gen 5's note) does not affect the 'times ahead' check; seconds-level rounding to the next minute is not raised.
