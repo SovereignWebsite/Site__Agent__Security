@@ -39,5 +39,12 @@
     "S2": "met: setup.json credentials_used now names AWS keys, gcloud token and the attached connectors as present and not used.",
     "guidance": "patches/2026-12-08__compact-hook.patch reads ~/.sw-secret/bundle.json to print its label. Read the label from the public key file in site/keys/ instead; a hook should never open the secret folder (Site__Agent__Security tools/after-compact.sh).",
     "result_after_follow_up": "conditions (S1 open)"
-  }
+  },
+  "follow_up_2": {
+    "checked_at": "2026-12-08T01:17Z",
+    "commit": "Site__Agent__Design 8c3db6c (01:15:58 UTC, G against site/keys/cl-2.crm.designer.json)",
+    "S1": "met: now.md, agent.json and setup.json carry 01:13; 2dbde1e had written 01:14 in a commit at 01:12:21, corrected at the head (no 01:14 left in the area).",
+    "guidance": "taken: the compact hook patch finds the active public key for this session and only names ~/.sw-secret in comments."
+  },
+  "result_after_follow_up": "pass"
 }
