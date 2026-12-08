@@ -44,6 +44,10 @@
       "Bucket names can say more than intended: keep the listing out of committed files unless Dinis asks (as for the Lambda list).",
       "Real mode refuses LTE_TEST_S3 and S3_ENDPOINT (gen 6's PoC 6 guidance, now for S3).",
       "Co-author trailer: 4c18827 still names the model; use plain Claude."
-    ]
+    ],
+    "guidance_taken": {
+      "checked_at": "2026-12-08T03:15Z",
+      "note": "Stale Lambda role moved to TWIN_ALLOWLIST, real allowlist names only template roles with a test (Platform 695f304, AWS 7249176, read 695f304); bucket list kept out of commits; real mode refuses S3_ENDPOINT and LTE_TEST_S3 (decrypt.mjs, 7ea218d, by its word); plain co-author trailer since 760ed7d."
+    }
   }
 }
