@@ -6,7 +6,7 @@
   "account": "B (cl-2)",
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "cl-2.crm.conductor@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35)",
+  "parent": "cl-2.crm.conductor@dinis gen 7 (https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV); gen 6 archived",
   "started_by": "cl-2.crm.conductor@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35)",
   "started_at": "2026-12-08T21:45Z",
   "started": "2026-12-08T21:45Z",
@@ -46,7 +46,7 @@
       "since": "2026-12-08T21:28Z"
     },
     {
-      "what": "gmail P2 after Dinis's phase 2 yes",
+      "what": "gmail gen 2's phase 2 patches (G0, G1): review when sent",
       "who": "cl-2.crm.gmail",
       "since": "2026-12-08T21:29Z"
     },
@@ -59,7 +59,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-08T21:50Z",
+  "updated": "2026-12-08T23:53Z",
   "previous": [
     {
       "generation": 1,
