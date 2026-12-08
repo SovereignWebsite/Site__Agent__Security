@@ -29,5 +29,12 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "Whether the sealed files open to gen 2 (only gen 2 can check)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T02:08Z",
+    "S2": "met: Site__Factory d1aaec2 (02:07:52 UTC) sets keys/cl-2.services.padel.json status retired with superseded_by gen 2's session, key and commit; the ssh and fingerprints are unchanged (only status, superseded_by and the how line's punctuation). It is signed by gen 2 (G), not gen 1; accepted because gen 1 vouched for gen 2 and stopped writing in bd2a3dd, and a retirement takes power away rather than adding it. A witness line from cl-2.services.conductor is still advised.",
+    "S1": "open: vault write keys 3q0yhh8w and osi5vqw4 not yet sealed to b.maestro (candidate says next).",
+    "also_seen": "e76b262, 7ca14eb named by the candidate (Q1, R14, cost line): not Security items."
+  },
+  "result_after_follow_up": "conditions (S1 open)"
 }
