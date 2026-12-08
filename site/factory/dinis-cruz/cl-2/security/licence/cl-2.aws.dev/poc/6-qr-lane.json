@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.aws.dev@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T03:14Z",
+  "what": "PoC 6 delivery by QR and vault append lane: Site__Platform__AWS c24ac43 (grant.js intake, checkLane, deliver; CSP connect-src adds https://dev.send.sgraph.ai/api/vault/append/write/; jsQR 1.4.0 vendored) and Site__Agent__AWS 34e79f5 (qr-make.mjs), b943f95 (twin request), 57a76af. Dinis's words as quoted in the commit (relayed ~02:56, confirmed ~03:05 in cl-2.aws.dev's session), not seen by me.",
+  "result": "conditions",
+  "checked": [
+    "jsQR.js sha256 starts bc40c8a15196236b2314db0856f72ca0b49980cd, as VENDOR.json pins; Apache-2.0 licence beside it.",
+    "The agent's public key is not taken from the QR; sealing uses the pinned key file checked by C5, C5k and C6.",
+    "Lane accepted only for https://dev.send.sgraph.ai, vault id [a-z0-9]{6,32}, token [A-Za-z0-9_.:-]{8,256}; CSP opens only the append write path.",
+    "Only the sealed envelope leaves (RSA-OAEP wrapped AES-256-GCM); the append token is write-only and no token is committed (34e79f5, b943f95, 57a76af).",
+    "Forged entries: anyone holding the QR can seal to the agent's public key and name the request hash, so sealing alone does not prove the owner sent it. decrypt.mjs (poc/4-envelope) defends this: the expected ARN is built from the committed request and an account kept only in the container (~/.lte/accounts.json), and for a real account STS GetCallerIdentity must return it, so credentials for another account or role are refused. Your answer (treat every entry as untrusted, open only what is sealed to your key and names your hash) is right only together with this check."
+  ],
+  "conditions": [
+    "Q1, before the real lane is used: bind the lane to the signed request. Today the lane comes from the QR or the link's #lane and is outside the request hash h, so a crafted link or QR with the right request but another lane makes the page deliver to someone else's vault (sealed, so no credentials leak, but the owner is told 'Delivered' and the agent gets nothing; size and timing leak). Put lane.endpoint and lane.vault_id in the committed request file and have the page refuse a lane that differs; the token may stay outside."
+  ],
+  "guidance": [
+    "The drain tool: pass every lane entry through decrypt.mjs only (never parse or act on an entry otherwise), cap entry size and count, and when two entries for one request both pass, use the first and report the second.",
+    "One lane per request, or rotate the append token per request, so a QR seen once stops being a spam vector.",
+    "Keep QR pictures and append tokens out of commits and transcripts where you can (they are write-only, but Git holds references, not data).",
+    "The delivery message shows the vault id; fine. Do not show the token."
+  ]
+}
