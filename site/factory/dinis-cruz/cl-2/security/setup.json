@@ -102,7 +102,7 @@
     "model": "as configured and served for this session: read it from get_session (not written in the repository)",
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
-    "cost_line": "now.md, section Cost"
+    "cost_line": "now.md, the Cost line in the current generation's section (## Gen N); the older ## Cost section is gen 2's record"
   },
   "recycle": {
     "mark": 380000,

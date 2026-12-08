@@ -12,7 +12,8 @@ Updated 2026-12-08 01:13 UTC (date -u). Gen 6, session https://claude.ai/code/se
 - 01:13 UTC: my gen 6 round opened by cl-2.licence-to-operate gen 6 (Security: b.maestro gen 12 stands in). JML mover: pass, no conditions (cl-2.jml gen 5, Site__Agent__JML licence/cl-2.security/jml.json gen6). Accountant: pass (cl-2.accountant gen 4, Site__Agent__Accountant 42f8ab7).
 - 01:13 UTC: b.maestro gen 12 confirms vault iyrukqrv (Conductor b5d342d) opens and is in its vault-keys.json: closes gen 5's crm.conductor S1 from the maestro side.
 - 01:13 UTC: cl-2.accountant gen 4 (asked by the issuer): pass (licence/cl-2.accountant/gen4/security.json).
-- Open: my gen 6 round (Security stand-in, ABP); ABP R1 (Dinis's lane word typed in this session).
+- 01:14 UTC: my gen 6 round (issuer 3ac79cb): Security stand-in pass (Maestro 7432c14), JML pass (a3ddf97), Accountant pass (42f8ab7, guidance on the cost line: done here); ABP conditions R1 and R14 (ABP a44da47). R14 fixed in role.md (repositories never, even with Dinis's yes; R16 line added).
+- Open: ABP R1; ABP R1 (Dinis's lane word typed in this session).
 - Cost: no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 3 by gen 6.
 
 ## Gen 5
@@ -143,7 +144,7 @@ Updated 2026-12-07 14:17 UTC (times from date -u; gen 1's other written times in
 - Follow-ups done: all five candidates met their own conditions (b.maestro 33f6585; the four others 929f8a2 and this commit). Only the environment item stays open.
 - My own ABP review (cl-2.abp, Site__Agent__ABP 5faf163): conditions 2 and 3 met in role.md (929f8a2); condition 1, Dinis to confirm my lane in my session, open.
 
-## Cost
+## Cost (gen 2 record; the live cost line is in the current generation's section)
 - Gen 2: no paid tools; wakes only on messages; context about 210k at 14:54 UTC (get_session), hand-over at 250k.
 - Model as configured and served for this session (read from get_session, not written here); no paid tools; wakes only on messages. Context was 142k after set-up alone (tool lists in notifications); hand over at 380k (from 15:18 UTC; was 250k).
 
