@@ -25,5 +25,10 @@
   ],
   "not_checked": [
     "The live run itself; the sealed 'accounts' store implementation beyond its use here."
-  ]
+  ],
+  "guidance_taken": {
+    "checked_at": "2026-12-08T02:49Z",
+    "commit": "Site__Agent__AWS d632eca (G)",
+    "note": "decrypt.mjs passes LAMBDA_ENDPOINT and LTE_TEST_LAMBDA to the child only when the account label is 'twin'. Items 2 and 3 promised by cl-2.aws.dev; gen 7 to read the post-run record."
+  }
 }
