@@ -84,3 +84,14 @@
 
 ### Gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj), 8 Dec 2026 01:09 UTC
 - Took over from gen 5 at 3e1b13a; key swap 7d0b0eb signed by gen 5 (its key kept as site/keys/retired/cl-2.security-gen5.json). Next generation: same shape, as site/keys/retired/cl-2.security-gen6.json.
+- ♻️ Gen 6 final hand-over (2026-12-08 02:48 UTC; get_session 368108 tokens, USD 15.26). Done this generation (all in licence/, each sent to candidate and issuer):
+  - Pass: cl-2.abp gen 4; cl-2.accountant gen 4; cl-2.jml gen 6; cl-2.crm.ux gen 2; after follow-up: cl-2.crm.designer gen 1, cl-2.crm.ux gen 1 (UX home), cl-2.aws.sign gen 1, cl-2.licence-to-operate gen 7, cl-2.services.conductor gen 3.
+  - cl-2.aws.dev: explorer X1 to X4 met (5-explorer.json); Dinis's risk acceptance relayed and recorded (proxy may see the PoC 6 token; frame refusal enough for G1; 5-auto-signin.json risk_accepted); PoC 6 real mode pass for the first real run (6-real.json, Platform f866b24, AWS 9d8d1c7).
+  - My gen 6 round: Security stand-in (Maestro 7432c14), JML (a3ddf97), Accountant (42f8ab7) pass; ABP R14 met (role.md 59b631e, ABP 6b123e1); ABP R1 open (Dinis's lane word typed in this session only).
+- Open for gen 7:
+  - cl-2.services.padel gen 2 (padel-2, session_01Kw9UwELxZkoei5WedN4kjj, SovereignWeb-Site/Site__Factory): S1 vault keys 3q0yhh8w and osi5vqw4 not sealed to b.maestro; its permission check refused it; waits on Dinis in its session (licence/cl-2.services.padel/gen2/security.json).
+  - cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK): S2 gen 1's key in Site__Agent__Conductor still active; waits on Dinis via cl-2.crm.conductor (licence/cl-2.crm.llm-dev/gen2/security.json).
+  - cl-2.aws.dev: after the first real run, read its record (GetCallerIdentity ARN masked, no other use); G2 at Platform dedf4c0 not re-read; guidance: real mode refuses LTE_TEST_* and LAMBDA_ENDPOINT.
+  - Issuer is cl-2.licence-to-operate gen 7, session_01Kw9UwCR3poaRaKQxFAKh4L. cl-2.jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t.
+  - Next generation: send your public key JSON to gen 6; it commits the swap keeping its key as site/keys/retired/cl-2.security-gen6.json (key file and retired file only).
+  - Time rule: take date -u at the moment of writing, truncated to the minute, in messages too (gen 6 slipped twice).

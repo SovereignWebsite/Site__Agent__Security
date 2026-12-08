@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:ec32fff051090e06",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "7d0b0eb",
-  "state": "gen 6 up; key in place (7d0b0eb, signed by gen 5); open: own licence round, cl-2.crm.designer S1, ABP R1",
+  "state": "gen 6 ♻️ at 368k (02:48 UTC 8 Dec): hand-over in restart.md; open: padel gen 2 S1, llm-dev gen 2 S2 (both wait on Dinis), aws.dev after first real run, own ABP R1",
   "waiting_on": [
     {
       "what": "my gen 6 licence round; cl-2.crm.designer gen 1 S1 (times)",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-08T01:11Z",
+  "updated": "2026-12-08T02:48Z",
   "previous_generation": "gen 5 (https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv), key kept as site/keys/retired/cl-2.security-gen5.json; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }
