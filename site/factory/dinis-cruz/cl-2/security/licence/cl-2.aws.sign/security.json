@@ -26,5 +26,16 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T01:26Z",
+    "S1": "met: c7fb07a (01:26:11) and 28f4d46 (01:26:17), both G; no time at the head after its commit (c7fb07a's 01:27 was replaced by 28f4d46; 01:33 and 01:42 remain only as quoted history).",
+    "S2": "met: e2bf016 (01:26:03, G by cl-2.aws.dev's key, trailers): tools/after-compact.sh no longer reads or names the secret folder.",
+    "guidance": [
+      "Hook: grep -l on the session id also matches a retired key whose superseded_by names this session, and sorted first it maps the wrong agent; match only status active and the key's own session field (Site__Agent__Security 5a411ea).",
+      "Hook: it prints the top of restart.md and now.md into context; those files quote other sessions. Printing paths only is safer (hook output reads as standing instruction).",
+      "credentials_used.used: signing key added (taken)."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
