@@ -5,8 +5,8 @@
   "generation": 3,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "started by cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT, archived); now reporting to gen 9 (https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg)",
-    "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
+    "agent": "started by cl-2.crm.conductor@dinis gen 8 (archived); reporting to gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS); gen 9 archived",
+    "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
     "started_by_session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT"
   },
   "started_at": "2026-12-09T09:26Z",
