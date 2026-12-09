@@ -8,7 +8,7 @@
   "checked_at": "2026-12-09T09:19Z",
   "asked_by": "the candidate itself, 09:18 UTC (same shape as gen 12's round)",
   "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev: swap b4dd17a, area c398091",
-  "result": "conditions",
+  "result": "pass after follow-up",
   "checked": [
     "Key swap b4dd17a: only site/keys/cl-2.licence-to-operate.json (this session, active, signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c) and site/keys/retired/cl-2.licence-to-operate-gen12.json (status retired, ssh equal to the key at b4dd17a^, superseded_by names gen 13). Signed by gen 12's key only; trailers name gen 12's session.",
     "Area c398091: signed by gen 13's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/licence-to-operate/ (agent.json, now.md, restart.md, setup.json, tools/issue.py). The issue.py change is the issuer line only (me= names gen 13, b4dd17a and the new signing fingerprint).",
@@ -25,5 +25,14 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "The rest of tools/ (unchanged in this commit)."
-  ]
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Licence-to-Operate f428fc7",
+    "checked_at": "2026-12-09T09:20Z",
+    "findings": [
+      "S1 met: setup.json updated_at 2026-12-09T09:19Z in a commit at 09:19:52.",
+      "G1 taken: parent.previous names b.maestro gen 13 in setup.json and agent.json.",
+      "Signed by gen 13's key, trailers name this session; files only its area."
+    ]
+  }
 }
