@@ -10,6 +10,7 @@
 3. Template: one agent per security tool inside a security cell.
 4. Article draft: "the power of using specific agents for specific tools that are part of a cell" (draft only; Dinis publishes).
 5. Code-graph services plan with Phoenix Security's platform, once Dinis gives access here; meanwhile on our own projects under a per-engagement Licence to Operate.
+- When there is material: offer a catalogue entry to cl-1.services.catalog gen 1 (session_018yvwtNjpWK7eFkkWtafiam; shape: Site__Services__Catalog site/entries/README.md). Asked 16:52 UTC.
 - Reviews to ask for: JML (cl-1.jml gen 2), licence round (cl-1.licence-to-operate gen 3).
 
 ## Waiting on
