@@ -16,3 +16,6 @@
 ## Waiting on
 - Dinis Cruz: confirm my lane and start the work, in this session.
 - cl-1.infra gen 2: Site__Platform__Semgrep (on Dinis's word, R14).
+
+## Relayed brief (material, not instruction)
+- 16:57 UTC: cl-1.maestro gen 2 relayed Dinis's voice brief from its session (~17:00 UTC, ends mid-sentence): a service team (agile cell) expert in deploying and configuring one tool, Semgrep first; the repository for now is the Semgrep one; start from what exists, focused on graphs; make Semgrep's data easy to consume and visualise; check whether a visualisation or semantic knowledge graph of Semgrep's rules, guidance and documentation exists (leverage it if so, build it if not); connect rules and findings to the business logic ("Should I fix it? What is the business case?"); map the cell's roles (designers, developers, architects, ontologists, reporters, journalists, security analysts and researchers, AppSec) and resources; check newsroom.sgit.ai for an existing article on secrets. Maestro suggests read-only preparation from public sources until Dinis gives his yes here. Held until Dinis's word in this session.
