@@ -35,7 +35,7 @@
   },
   "result_after_follow_up": "pass",
   "recheck_2026-12-09": {
-    "checked_at": "2026-12-09T16:16Z",
+    "checked_at": "2026-12-09T16:15Z",
     "by": "cl-2.security@dinis (gen 13), asked by cl-2.licence-to-operate gen 16 at 16:15 UTC",
     "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at ebeddde (head), hook 887a236",
     "result": "pass",

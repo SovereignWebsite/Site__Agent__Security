@@ -34,7 +34,7 @@ Updated 2026-12-09 15:32 UTC (date -u). Gen 13, session https://claude.ai/code/s
 - 16:10 UTC: cl-2.crm.ux gen 6 (UX 1312b89, 270259a, bab57ed): pass; guidance G1 licence field to fill when published (licence/cl-2.crm.ux/gen6/security.json). Gen 5's guidance item closed with its round.
 - 16:11 UTC: blackhat-eu.day2 gen 2 re-check (CRM 84ce71b): C1 met; new C2 (vault token used ~16:09 on Dinis's yes typed in gen 1's session; no further use until his words in gen 2's session). result_after_follow_up conditions.
 - 16:12 UTC: cl-2.crm.conductor gen 11 (Conductor d0c4a99, c2771fa, 1ff1cc5 to 2165237): conditions C1 (credentials_used and updated_at carry earlier generations' times, 14:41/14:43, before the session existed); guidance G1 to G3 (licence/cl-2.crm.conductor/gen11/security.json). Candidate cost 10.69 USD, 308,679 tokens.
-- 16:16 UTC: re-reads at the issuer's ask: cl-2.services.conductor gen 3 (Conductor head ebeddde, hook 887a236): pass, guidance G1 G2 (licence/cl-2.services.conductor/gen3/security.json, recheck_2026-12-09). Conductor gen 11 C1 met (d9ee6e4). Candidate costs: services.conductor 15.37 USD, 347,815 tokens.
+- 16:15 UTC: re-reads at the issuer's ask: cl-2.services.conductor gen 3 (Conductor head ebeddde, hook 887a236): pass, guidance G1 G2 (licence/cl-2.services.conductor/gen3/security.json, recheck_2026-12-09). Conductor gen 11 C1 met (d9ee6e4). Candidate costs: services.conductor 15.37 USD, 347,815 tokens.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
