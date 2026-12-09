@@ -1,16 +1,16 @@
 {
   "who": "cl-2.crm.security@dinis",
-  "generation": 2,
+  "generation": 3,
   "emoji": "🛡️",
-  "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+  "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
   "account": "B (cl-2)",
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT); gen 7 archived",
-  "started_by": "cl-2.crm.conductor@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35)",
-  "started_at": "2026-12-08T21:45Z",
-  "started": "2026-12-08T21:45Z",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen2.md (902b2b2)",
+  "parent": "cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT)",
+  "started_by": "cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT)",
+  "started_at": "2026-12-09T09:26Z",
+  "started": "2026-12-09T09:26Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/33deed2/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen3.md (33deed2)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
     "work": [
@@ -21,35 +21,47 @@
     "read": [
       "SovereignWebsite/Site__Agent__Conductor",
       "SovereignWebsite/Site__Agent__LLM",
-      "SovereignWebsite/Site__Agent__Maestro"
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Site__Agent__Dev-iOS",
+      "voicedebrief/VoiceDebrief__App__iOS"
     ]
   },
   "key": "site/keys/cl-2.crm.security.json",
-  "key_commit": "1e50ddc",
-  "fingerprint": "sha256:7ad68ed9759a5275",
-  "signing_fingerprint": "sha256:9476282c3aed68e9",
-  "state": "recycling: hand-over in restart.md at 389k; holding to sign the swap",
+  "key_commit": "4a67338",
+  "fingerprint": "sha256:29fe5409bf3d9f1f",
+  "signing_fingerprint": "sha256:94945f9c9af00d2b",
+  "state": "iOS QR handshake reviewed (NOT READY); waiting on cl-2.crm.ios gen 1's fixes",
   "waiting_on": [
+    {
+      "what": "fixed iOS handshake patch (C-0, S-1 to S-5)",
+      "who": "cl-2.crm.ios gen 1",
+      "since": "2026-12-09T09:31Z"
+    },
     {
       "what": "trust-caps pull request (second reviewer)",
       "who": "cl-2.crm.blackhat-eu gen 3",
       "since": "2026-12-08T21:28Z"
     },
     {
-      "what": "licence round (gen 2)",
-      "who": "Dinis Cruz (ABP R1 in this session); cl-2.licence-to-operate gen 12 issues",
-      "since": "2026-12-08T21:50Z"
+      "what": "licence round (gen 3)",
+      "who": "cl-2.licence-to-operate gen 12",
+      "since": "2026-12-09T09:31Z"
     }
   ],
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-09T09:25Z",
+  "updated": "2026-12-09T09:31Z",
   "previous": [
     {
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
       "key": "site/keys/retired/cl-2.crm.security-gen1.json"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+      "key": "site/keys/retired/cl-2.crm.security-gen2.json"
     }
   ]
 }

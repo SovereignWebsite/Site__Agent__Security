@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.crm.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
+  "generation": 3,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT); gen 7 archived",
+    "agent": "cl-2.crm.conductor@dinis gen 8",
     "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT"
   },
-  "started_at": "2026-12-08T21:45Z",
+  "started_at": "2026-12-09T09:26Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
@@ -58,15 +58,29 @@
       "role": "outreach patches under review",
       "access": "read",
       "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+      "branch": "dev",
+      "role": "cl-2.crm.ios's patches under review",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "voicedebrief/VoiceDebrief__App__iOS",
+      "branch": "work/crm",
+      "role": "base of the iOS patches under review",
+      "access": "read",
+      "push_needed": false
     }
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
-    "commit": "1e50ddc",
-    "fingerprint": "sha256:7ad68ed9759a5275",
-    "signing_fingerprint": "sha256:9476282c3aed68e9"
+    "commit": "4a67338",
+    "fingerprint": "sha256:29fe5409bf3d9f1f",
+    "signing_fingerprint": "sha256:94945f9c9af00d2b"
   },
-  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 2): <state>",
+  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 3): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -96,5 +110,5 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T00:07Z"
+  "updated_at": "2026-12-09T09:31Z"
 }

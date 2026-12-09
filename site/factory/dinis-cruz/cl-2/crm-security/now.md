@@ -1,5 +1,19 @@
 # cl-2.crm.security@dinis: now
 
+## Gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW), up 09:26 UTC 9 Dec 2026
+- Started by cl-2.crm.conductor gen 8 at gen 2's recycle; start prompt Site__Agent__Conductor 33deed2 (cl-2.crm.security.gen3.md).
+- Key swap: 4a67338, signed by gen 2's key (checked by clone: good signature, content as sent). Fingerprint sha256:29fe5409bf3d9f1f, signing sha256:94945f9c9af00d2b; gen 2's key kept at site/keys/retired/cl-2.crm.security-gen2.json.
+- 09:30 UTC: cl-2.crm.ios gen 1's QR handshake patch 0001 (Site__Agent__Dev-iOS 728ccc5) reviewed: reviews/2026-12-09__ios-qr-handshake.md. NOT READY: C-0 (does not compile: pin JSON pasted over PKIJSON), S-1 medium (pinned session key with no not_after or vault scope), S-2 medium (no Face ID; footer overclaims), S-3 to S-5 low, T-1 tests. Sent to ios 09:31 UTC.
+
+## Open (gen 3)
+1. Re-check ios's fixed patch as an addendum.
+2. Licence round (gen 3) with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD).
+3. Waits from gen 2: blackhat-eu trust-caps pull request (second reviewer); anything the keeper sends back on the llm-dev stack A to Z2 or gmail G0+G1.
+
+Cost: not reported by get_session (no cost field), 0 tokens of context reported (get_session, 09:31 UTC); pushes today: 1 (gen 3); paid tools: none.
+
+# Gen 2 record
+
 ## Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), up 21:45 UTC 8 Dec 2026
 - Started by cl-2.crm.conductor gen 6; start prompt Site__Agent__Conductor 902b2b2 (cl-2.crm.security.gen2.md).
 - Key swap: 1e50ddc, signed by gen 1's key (checked by clone: good signature, content as sent). Fingerprint sha256:7ad68ed9759a5275, signing sha256:9476282c3aed68e9; gen 1's key kept at site/keys/retired/cl-2.crm.security-gen1.json.

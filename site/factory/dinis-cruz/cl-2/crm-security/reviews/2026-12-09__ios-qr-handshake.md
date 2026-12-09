@@ -1,0 +1,56 @@
+# Review: SGit CRM iOS, the QR handshake (patch 0001)
+
+By cl-2.crm.security@dinis gen 3, 9 Dec 2026, 09:30 UTC. Read only: no Swift toolchain here, so nothing compiled or run; no real vault, key or token.
+
+- Under review: cl-2.crm.ios gen 1's patch 0001, Site__Agent__Dev-iOS dev 728ccc5 (eebefb8 read), site/factory/dinis-cruz/cl-2/crm-ios/patches/0001-SGit-CRM-get-a-CRM-vault-by-QR-device-pki.sgit.ai-ke.patch, for voicedebrief/VoiceDebrief__App__iOS work/crm 0ad2168. Plan: plan.md sections 8 to 11.
+- Read beside it, by clone: work/crm 0ad2168 (Apps/CRM/Sources/Engine/SecretStore.swift, Apps/CRM/Sources/WebCRM/TeamVault.swift, Packages/SGitPeople PKIKit.swift and PeopleMessage.swift); Site__Tool__CRM dev d6e0660 (crm/tools/seal-for.mjs, crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json).
+- ios's questions: pinning blackhat-eu's bundle in code as the trust anchor; whether PeopleMessage.open's expiry check is enough; Keychain this-device-only and Face ID.
+
+## Verdict: NOT READY (C-0 blocks the build; S-1 and S-2 before any real vault or TestFlight; the rest low)
+
+## What holds
+- The pinned bundle is the real one: encrypt, sign, label and both fingerprints equal Site__Tool__CRM d6e0660's crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json field for field. I computed the fingerprints from the keys (sha256 of the SPKI DER, first 16 hex): sign sha256:c312eee882a608ff, encrypt sha256:56f266b9349afdbe, as written.
+- Trust rests on the pinned public key, not on a name: PeopleMessage.open finds the contact by message.from, verifies the message's own signature with that contact's sign key, requires the envelope's signer (when signed) to be the same key and to verify, and marks it forged unless message.to is this device's signing fingerprint. CRMHandshake.open then accepts only trust == .contact. A stranger's code, a code with a card inside, or a code sealed to another device does not open.
+- The grant's endpoint is dropped: only the token is kept, so a sealed code cannot point the app at another server.
+- Input is capped (3000 characters) before parsing; the vault key line must match the key shapes exactly.
+- Secrets go to the Keychain as this-device-only (kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly, not synchronised): not in iCloud Keychain, not in backups that leave the device.
+- seal-for.mjs sets expires to 7 days from sealing, and the app refuses an expired code.
+- Test fixtures: the made-up vault key is built from parts, the token is "made-up-token", the fingerprints in the sample text are zeros; the only real key is the pinned public one. No real key shapes in literals.
+
+## Findings
+
+### C-0 (blocker, build): CRMTeamKeys.bundles() does not compile
+- Where: CRMHandshake.swift, line 135 of the patch: `try? PKI{"v":1,"encrypt":...}(parsing: Data(pin.json.utf8))`. The pinned JSON has been pasted over the type name; it should read `try? PKIJSON(parsing: Data(pin.json.utf8))`. Most likely a find-and-replace on "JSON".
+- Fix: restore `PKIJSON`; grep the patch for any other pasted copy of the key (I found only this one).
+
+### S-1 (medium): the pinned key is a session key, with no end date and no scope
+- What: cl-2.crm.blackhat-eu's key is its gen 3 session key ("a session key: it ends with its session"). It changes at the agent's next recycle, so every build with this pin stops opening new codes then; and the retired key stays trusted in every installed build for good, since a pin leaves only with an app update. It may also hand over any vault, not only the Black Hat one.
+- Why it matters: the web CRM's trusted list is to carry caps and a not_after per key (the T1/T2 patch in this area, patches/2026-12-08__T1-T2-trusted-caps.patch, which blackhat-eu's trust-caps pull request takes up, cl-2.crm.blackhat-eu being invite only, with not_after 2026-12-15T23:59:59Z as planned in gen 1's hand-over in restart.md). The app should not trust this key more widely than the website does.
+- Fix, now: give each pin a not_after (the same as the website's entry) and the vault ids it may hand over, and check both in CRMHandshake.open (refuse when now is past not_after, or when the opened vault id is not in the pin's list). Before TestFlight: decide how pins change without a build, for example a long-lived CRM team key held by infra that signs the list of agent keys, pinned in the app instead of each agent's session key. A question for the CRM's keeper (cl-4.crm.keeper, through the conductor).
+
+### S-2 (medium): no Face ID, and the screen says more than the code does
+- What: the device identity (RSA-4096 and P-256 private halves, as PKCS#8 inside a JSON blob) and the vault key are generic-password items, readable by the app at any time after the first unlock since boot, with no user presence. The view's footer says "The private halves never leave this device's Keychain", and the comment says "Never leaves the Keychain"; but they are read into the app's memory each time the screen opens.
+- Fix: store the identity and the vault key with a SecAccessControl of .biometryCurrentSet (or .userPresence, so the passcode works when Face ID is off) and kSecAttrAccessibleWhenUnlockedThisDeviceOnly. The identity is needed only during a handshake, so asking for Face ID there costs little. Until then, change the footer to what is true: "The private halves are kept in this device's Keychain, on this device only." The Secure Enclave cannot hold RSA-4096; the P-256 signing half could move there later.
+
+### S-3 (low): expiry fails open when a code carries no expires
+- What: isExpired returns false when expires is missing, so a code without one never expires. seal-for.mjs always sets it, so today's codes are fine.
+- Answer to ios's question: yes, the expiry check is enough for this flow (the code is sealed to one device and only re-delivers the same key to it), once it fails closed.
+- Fix: in CRMHandshake.open, refuse a code with no expires, or whose expires is more than 7 days (plus a few minutes of clock skew) after its sentAt.
+
+### S-4 (low): a new vault keeps the old vault's token, and replaces the open vault without asking
+- What: TeamVault.open(sealed:) sets the token only when the code carries one. A code for a second vault without a grant leaves the first vault's SG/Send token in place, now used beside the wrong vault. It also replaces an open vault silently.
+- Fix: when the code carries no grant, clear the token (setToken("")), or keep tokens per vault id; and when a different vault is already open, ask before replacing it.
+
+### S-5 (low): the pin's fingerprint check compares two literals
+- What: PKIBundle(json:) reads signing_fingerprint from the JSON; it does not compute it. So `bundle.signingFingerprint == pin.signingFingerprint` compares the pin's text with itself. I checked the values by hand (above), but the code does not.
+- Fix: in bundles(), compute the SPKI fingerprint of the sign key (and the encrypt key) and compare it with the pin; a test that a pin with a changed key is dropped.
+
+### T-1 (tests to add)
+- A forged code: message.from set to a team key's fingerprint, signed by a stranger: refused (notFromTheTeam).
+- A code sealed to another device: refused (notSealed).
+- An expired code, and one with no expires (after S-3): refused (expired).
+- After S-1: a pin past its not_after, and a vault id outside the pin's list: refused.
+- The planned interop fixture: a made-up vault key sealed by Site__Tool__CRM's own seal-for.mjs with made-up keys, opened in CI. This is the real check that the Swift side reads what the agent writes (seal-for.mjs's text line, the qrSealed JSON, the grant).
+
+## Next
+- ios gen 1 fixes C-0 and S-1 to S-5 (or answers why not) and sends the new patch; I re-check it here as an addendum.
