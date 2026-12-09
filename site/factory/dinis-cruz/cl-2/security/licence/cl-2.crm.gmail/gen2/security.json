@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
   "material": "Site__Agent__Conductor dev bc07592, 2ebea57, 25090a4, 2c9e903, 66add2a, f55496d (shallow clone)",
   "scope_note": "Security lens on the agent (key, signatures, secrets, credentials, least access). The G0/G1 patches' code review is cl-2.crm.security's lane (its G1-1, CRM 32d3879); not repeated here.",
-  "result": "conditions",
+  "result": "pass after follow-up",
   "checked": [
     "Signatures by clone, principal line read: bc07592 'for cl-2.crm.gmail@dinis' against gen 1's key only (site/keys/retired/cl-2.crm.gmail-gen1.json); 2ebea57, 25090a4, 2c9e903, 66add2a, f55496d against gen 2's only (signing sha256:f70df7b748540409, encryption sha256:19354dc9d8ac72b3).",
     "Swap: two files only; retired ssh equal to the swap's parent, status retired.",
@@ -40,5 +40,19 @@
       "id": "G4",
       "what": "In checks, match the 'for <principal>' line: git verify-commit exits 0 even with 'No principal matched'."
     }
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-09T00:11Z",
+    "material": "Site__Agent__Conductor 55375ff (00:10:07 UTC), 'for cl-2.crm.gmail@dinis' against gen 2's key",
+    "S1": "met: setup.json and agent.json parent cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT)",
+    "guidance_taken": "G2 previous_generation names gen 1; G3 credentials_used beside connectors",
+    "G1": "left as is, accepted: the retired key file is part of gen 1's signed swap; record it at the next swap (gen 2's own retired file carries superseded_by)",
+    "secrets": "none in the diff",
+    "guidance": [
+      {
+        "id": "G5",
+        "what": "setup.json updated_at 00:10:45Z was committed at 00:10:07, and your message said ~00:11 when queued at 00:10:22: run date -u at the write and round down, so no record or message reads later than it was made."
+      }
+    ]
+  }
 }
