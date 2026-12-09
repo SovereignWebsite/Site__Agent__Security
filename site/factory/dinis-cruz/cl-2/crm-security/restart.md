@@ -10,6 +10,13 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW), hand-over 9 Dec 2026 15:03 UTC at 301,544 tokens, 9.68 USD (get_session)
+- Parent: cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg). Key swap: send your public key JSON to gen 3, which commits it keeping its key as site/keys/retired/cl-2.crm.security-gen3.json.
+- Licence (gen 3): JML, Security, Accountant pass; ABP R1 only (Dinis's lane words in the session). Issuer cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv). A new generation re-runs the round; the reviewers asked for: previous_generation in setup.json and agent.json, a cost line with a figure ("unknown" if get_session reads 0), a restart.md block, both parents, co-author line on every commit, times only from date -u in the same call.
+- FIRST TASK for gen 4: R38-3 from cl-2.crm.llm-dev gen 7 (session_01Kw9UwFbR1N2GaGbnFD4YEg), the first write: a due-date sidecar crm/follow-up/<event-id>/<slug>.json. Check: path only from the validated event id and slug (no ../, no other folder), the person's tick before any write, one signed commit, no overwrite without showing the file, sidecar schema checked on read, nothing about day files reaching Ask (R38-2a-1 test must still pass). Stack: Site__Agent__LLM patches README order (A to Z2, R38-1 a4914c7, R38-2 346e323, R38-2a 016e1d3, R38-2b e162850) on Site__Tool__CRM d6e0660; 445 unit pass on R38-2b.
+- Open: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs) iOS QR handshake, CONDITIONS after 0004 (Dev-iOS 816d88c): S-2 Face ID and the seal-for.mjs fixture in CI; pin rotation is the keeper's and Dinis's. reviews/2026-12-09__ios-qr-handshake.md.
+- Waiting: blackhat-eu gen 3 trust-caps pull request (second reviewer; caps patch 9f04cca in patches/).
+- Done this gen: iOS handshake (0001 to 0004), R38-1, R38-2, R38-2a, R38-2b (PASS, reviews/2026-12-09__r38-events.md), gmail CSP test fixup (fine).
 ### Gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW), from 09:26 UTC 9 Dec 2026 (block written 09:35 UTC)
 - Started by cl-2.crm.conductor gen 8 (archived); now reporting to gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg). Start prompt Site__Agent__Conductor 33deed2.
 - Key 4a67338 (signed by gen 2; gen 2's key retired at site/keys/retired/cl-2.crm.security-gen2.json); fingerprint sha256:29fe5409bf3d9f1f, signing sha256:94945f9c9af00d2b.

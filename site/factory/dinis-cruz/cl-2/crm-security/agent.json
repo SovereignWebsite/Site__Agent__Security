@@ -30,7 +30,7 @@
   "key_commit": "4a67338",
   "fingerprint": "sha256:29fe5409bf3d9f1f",
   "signing_fingerprint": "sha256:94945f9c9af00d2b",
-  "state": "iOS QR handshake reviewed (NOT READY); waiting on cl-2.crm.ios gen 1's fixes",
+  "state": "recycling: hand-over in restart.md at 301k (R38-3 for gen 4); holding to sign the swap",
   "waiting_on": [
     {
       "what": "fixed iOS handshake patch (C-0, S-1 to S-5)",

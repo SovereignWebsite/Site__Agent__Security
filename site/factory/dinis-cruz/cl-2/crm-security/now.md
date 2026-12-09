@@ -18,6 +18,10 @@
 
 - 15:02 UTC: R38-2b (e162850) checked: R38-2a-1 met; R38 PASS with no open note. R38-3 (first write) to review when sent.
 
+## Hand-over (15:03 UTC 9 Dec)
+- At 301,544 tokens: R38-3 (first write) would pass the 350k aim, so hand-over written now in restart.md; gen 4 takes R38-3 first. Holding to sign the swap.
+- Cost: 9.68 USD, 301,544 tokens of context (get_session, 15:03 UTC); pushes today (gen 3): 15; paid tools: none.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
