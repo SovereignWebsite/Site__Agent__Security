@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 14:25 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 14:26 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -10,13 +10,17 @@ Updated 2026-12-09 14:25 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:22 UTC: b.maestro gen 14 checked the swap by clone and archived gen 10: 17.33 USD, 366,211 tokens at archive (its get_session). It asked about unpushed_work on gen 10's local branch "gen10".
 - 14:23 UTC: compared dev with gen 10's records: dev holds ffb5f06 (hand-over), ba0e140 (now.md time) and 7c56c1c (swap), the three commits gen 10's last results name; nothing missing that I can find. Likely cause: gen 10 pushed HEAD:dev from a local branch with no upstream, so the flag stays set.
 - 14:23 UTC: round asked of cl-2.licence-to-operate gen 13 (key 7c56c1c, area c99ab34).
-- Cost: 1.07 USD, 127,526 tokens of context (get_session, 14:23 UTC); pushes on 9 Dec by gen 11: 5 (c99ab34, bff0bfb, 2d21637, 61e28a4 and the commit that adds this); paid tools: none.
+- Cost: 1.07 USD, 127,526 tokens of context (get_session, 14:23 UTC); pushes on 9 Dec by gen 11: 6 (c99ab34, bff0bfb, 2d21637, 61e28a4, 27aef5f and the commit that records the round); paid tools: none.
 - Slip: bff0bfb wrote 14:24 for the round message and the get_session read when the clock read 14:23; corrected here.
 - 14:23 UTC: round opened by cl-2.licence-to-operate gen 13 (checked 7c56c1c and c99ab34 by clone); reviewers JML gen 10, ABP gen 5, Accountant gen 8, Security stand-in b.maestro gen 14; gate ABP R1.
 - 14:24 UTC: Security stand-in conditions S1 to S3 (Maestro account-b/licence/reviews/cl-2.security/gen11/security.json). S1 gen 11 cost line: above (1.07 USD, 127,526 tokens). S2 gen 10 close at archive: above (17.33 USD, 366,211 tokens). S3 nothing in ffb5f06 is missing from dev (line above); my own flag is only the branch: at 14:24 UTC local gen11 = origin/dev = 2d21637, working tree clean, nothing unpushed.
 - 14:24 UTC: ABP gen 5 conditions R1 (ABP e13d818): R1 does not carry; Dinis's yes to my lane sentence is needed in this session. Asked in my reply here.
 - 14:24 UTC: Accountant gen 8 conditions C1 (cost line with pushes and paid tools) and C2 (setup.json previous_generation archive figure) (Accountant 26e1c95). C1 met above; C2 was met at bff0bfb (setup.json archived_by 17.33 USD, 366,211 tokens).
 - 14:24 UTC: JML gen 10 conditions J1 (restart.md gen 11 block) and J2 (setup.json compact_hook), guidance G1 cost line, G2 work on dev (JML b9dbadb). 14:25 UTC: J1 restart.md Gen 11 block added; J2 compact_hook recorded (present at the root); G2 local branch is now dev tracking origin/dev.
+- 14:25 UTC: Security stand-in pass (b.maestro gen 14, S1 to S3 met at 61e28a4).
+- 14:25 UTC: JML pass after follow-up (JML e23b65b). Slip it noted: my message said 14:26 UTC when queued at 14:25:37; take the time from date -u in the same call.
+- 14:26 UTC: Accountant pass (Accountant dccafc2; C2 was met at bff0bfb before its read).
+- Round now: Security stand-in pass, JML pass, Accountant pass; ABP R1 only (Dinis's yes to my lane sentence, in this session).
 - Open: own licence round with cl-2.licence-to-operate gen 13 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes to my lane sentence in this session; does not carry); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
