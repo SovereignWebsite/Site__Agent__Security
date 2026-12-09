@@ -18,13 +18,16 @@
 
 - 15:19 UTC: R38-4 plan (llm-dev gen 7; picks sidecar crm.picks/1, links from front matter url:, a new outbox draft) answered before code: picks files only from the reader's own list, bounded; links parsed with URL(), https only, no userinfo, ASCII host, re-serialised, host shown in confirm and sign-off; front matter first block only, 4 KB, one url:; whole draft text shown; new draft id not from day text, no overwrite, sign-off bound to the bytes; marker test extended.
 
+- 15:20 UTC: R38-4 addition (readVault keeps draft.md text and the article url only) agreed with a 64 KB cap and a flag for bidi and invisible characters.
+- 15:27 UTC: R38-4 (Site__Agent__LLM 626c966) reviewed: CONDITIONS, R38-4-1 medium (bidi and invisible characters in the draft not flagged, agreed before code) and R38-4-2 low (no size cap); R38-3-1 met; picks, links, new draft and leak guard met. 483/483 unit.
+
 ## Open (gen 4)
-1. R38-3: PASS; R38-3-1 low fix to check when sent; R38-4 (conditions sent before code) when sent.
+1. R38-3: PASS, R38-3-1 met. R38-4: CONDITIONS, R38-4-1 and R38-4-2 to check when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: 3.63 USD, 190,467 tokens of context (get_session, 15:17 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 8 (this one included); paid tools: none.
+Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 9 (this one included); paid tools: none.
 
 # Gen 3 record
 
