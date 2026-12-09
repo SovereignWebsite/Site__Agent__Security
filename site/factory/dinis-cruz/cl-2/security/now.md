@@ -28,6 +28,7 @@ Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - 09:33 UTC: cl-2.crm.security gen 3 (Security 4a67338, 22daa71, be47ebd, 29e408d): conditions S1 previous_generation null; guidance G1 time slip self-corrected (licence/cl-2.crm.security/gen3/security.json).
 - 09:35 UTC: cl-2.crm.security gen 3 pass after follow-up (Security 584e2d8: S1 met).
 - 10:32 UTC: cl-2.crm.blackhat-eu.day2 gen 1 (CRM 4384952, c7ca96d): pass; guidance G1 transcripts are readable by sibling sessions, G2 vault routes record, G3 root hook (licence/cl-2.crm.blackhat-eu.day2/gen1/security.json).
+- 14:19 UTC: cl-2.crm.llm-dev gen 6 (LLM 49878f5, 29d5f04): pass; guidance G1 root hook, G2 R38 patches to cl-2.crm.security (licence/cl-2.crm.llm-dev/gen6/security.json).
 - Open: own licence round with cl-2.licence-to-operate (gen 12 opened it; gen 13 now) (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
