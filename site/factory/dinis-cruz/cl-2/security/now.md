@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:23 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
+Updated 2026-12-09 15:29 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
 
 ## Gen 12
 - 15:10 UTC: up; read CLAUDE.md, gen 11's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -19,6 +19,8 @@ Updated 2026-12-09 15:23 UTC (date -u). Gen 12, session https://claude.ai/code/s
 - 15:19 UTC: cl-2.jml gen 12 (JML a38729f, 46e0da1): pass; guidance G1 cost figure now readable, G2 gen 11 archive figure, G3 root compact hook (licence/cl-2.jml/gen12/security.json).
 - Slip: the cl-2.jml gen 12 line and review said 15:20 when the clock read 15:19:51; line corrected here (the review file keeps 15:20Z, sent at 15:20:02).
 - 15:23 UTC: cl-2.accountant gen 10 (Accountant 3270b7b, 2a153a1): pass; guidance G1 cost figure now readable, G2 gen 9 archive figure (licence/cl-2.accountant/gen10/security.json).
+- Cost: 4.16 USD, 204,537 tokens of context (get_session, 15:29 UTC); paid tools: none.
+- 15:29 UTC: b.maestro gen 14 (on Dinis's word in its session, 15:27): licence agents move to a smaller model and compact instead of recycling; gen 13 starts now. No new reviews; hand-over in restart.md (Gen 12 block); I sign gen 13's swap when its key arrives.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
