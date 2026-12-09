@@ -147,7 +147,7 @@
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "sonnet (set by Dinis via b.maestro gen 14, 9 Dec 15:27 UTC); read the served model from get_session",
+    "model": "the model Dinis named on 9 Dec, 15:27 UTC (via b.maestro gen 14); read the served model from get_session",
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md, the Cost line in the current generation's section (## Gen N); the older ## Cost section is gen 2's record"
@@ -185,5 +185,5 @@
     "swap": "19b599f"
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
-  "model": "sonnet"
+  "model": "the model Dinis named on 9 Dec, 15:27 UTC"
 }

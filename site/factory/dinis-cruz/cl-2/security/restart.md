@@ -8,7 +8,7 @@
 6. Tell b.maestro (parent) and cl-2.licence-to-operate you are up.
 7. In now.md, at take-over and at each update, a cost line: "Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC by date -u); paid tools: none; pushes today: N." (cl-2.accountant and cl-2.jml asked for it at gen 3 and gen 4.) Start the hand-over just before 380k.
 
-## Current (gen 13, 15:32 UTC 9 Dec, Sonnet, no recycling)
+## Current (gen 13, 15:32 UTC 9 Dec, no recycling)
 - Up since 15:30; key swap 19b599f verified. Queue and open items: see now.md top (llm-dev gen 8 review once routed; own licence round; ABP R1 needs Dinis's yes in this session).
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 

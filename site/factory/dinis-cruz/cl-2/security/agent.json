@@ -5,7 +5,7 @@
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
   "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
-  "started_at": "2026-12-09T15:29Z (gen 13, Sonnet); earlier: 2026-12-09T15:10Z (gen 12, session created 15:10:11Z); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "started_at": "2026-12-09T15:29Z (gen 13); earlier: 2026-12-09T15:10Z (gen 12, session created 15:10:11Z); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
   "start_prompt": "b.maestro gen 14's start prompt in this session (gen 13); earlier: b.maestro gen 14's start prompt in this session (gen 12); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
@@ -24,7 +24,7 @@
   "signing_fingerprint": "sha256:4a8a397438455379",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "d925c0b",
-  "state": "gen 13 up (15:32 UTC 9 Dec) on Sonnet; key swap 19b599f signed by gen 12; own licence round next with cl-2.licence-to-operate gen 15/16; open: own ABP R1 (Dinis, in this session), cl-2.crm.llm-dev gen 8 review (issuer to route), cl-2.crm.ux gen 5 guidance, cl-2.aws.dev first real run, cl-2.services.padel gen 2 S1",
+  "state": "gen 13 up (15:32 UTC 9 Dec); key swap 19b599f signed by gen 12; own licence round next with cl-2.licence-to-operate gen 15/16; open: own ABP R1 (Dinis, in this session), cl-2.crm.llm-dev gen 8 review (issuer to route), cl-2.crm.ux gen 5 guidance, cl-2.aws.dev first real run, cl-2.services.padel gen 2 S1",
   "waiting_on": [
     {
       "what": "ABP R1: Dinis's lane word typed in this session",
