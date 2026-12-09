@@ -7,6 +7,10 @@ Updated 2026-12-09 14:23 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:21 UTC: key made (signing sha256:c8a36a14f1361d73, encryption sha256:4d8123443b8ae824), public JSON sent to gen 10; swapped in at 7c56c1c. Checked by fresh clone: Good signature for cl-2.security@dinis against gen 10's retired key; key file byte for byte the one I made; gen 10's key kept as site/keys/retired/cl-2.security-gen10.json (status retired, superseded_by this session with both fingerprints). Only those two files. Told b.maestro gen 14 (14:22 UTC).
 - Slip seen: ssh-keygen was missing in this container; setup-signing.sh wrote the key file then failed its check. Installed openssh-client and re-ran; same key.
 - 14:23 UTC: agent.json and setup.json moved to gen 11.
+- 14:22 UTC: b.maestro gen 14 checked the swap by clone and archived gen 10: 17.33 USD, 366,211 tokens at archive (its get_session). It asked about unpushed_work on gen 10's local branch "gen10".
+- 14:23 UTC: compared dev with gen 10's records: dev holds ffb5f06 (hand-over), ba0e140 (now.md time) and 7c56c1c (swap), the three commits gen 10's last results name; nothing missing that I can find. Likely cause: gen 10 pushed HEAD:dev from a local branch with no upstream, so the flag stays set.
+- 14:24 UTC: round asked of cl-2.licence-to-operate gen 13 (key 7c56c1c, area c99ab34).
+- Cost: 1.07 USD, 127,526 tokens of context (get_session, 14:24 UTC); paid tools: none.
 - Open: own licence round with cl-2.licence-to-operate gen 13 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
