@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:08 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 15:09 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -34,6 +34,8 @@ Updated 2026-12-09 15:08 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:59 UTC: cl-2.crm.llm-dev gen 7 (LLM 5c847ad, e55fc81): pass; guidance G1 retired superseded_by, G2 root hook (licence/cl-2.crm.llm-dev/gen7/security.json). cl-2.crm.qa gen 3 later commit 0cdbb66 checked, no change.
 - 15:07 UTC: cl-2.licence-to-operate gen 15 (LtO 0ef9e7a, 269c0df): pass; guidance G1 archive figure (licence/cl-2.licence-to-operate/gen15/security.json). The issuer is now gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao).
 - 15:08 UTC: cl-2.crm.security gen 4 (Security e7e82be, bce798c): pass; guidance G1 started_at after creation, G2 compact_hook (licence/cl-2.crm.security/gen4/security.json).
+- Cost: 10.04 USD, 321,113 tokens of context (get_session, 15:09 UTC); paid tools: none.
+- 15:09 UTC: ♻️ hand-over in restart.md (Gen 11 block); asked b.maestro gen 14 for gen 12.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (carried from gen 13) (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes to my lane sentence in this session; does not carry); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
