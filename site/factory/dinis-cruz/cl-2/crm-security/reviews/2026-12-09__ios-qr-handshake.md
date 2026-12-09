@@ -87,3 +87,10 @@ Read only; still not compiled (CI is the compiler).
 
 - S-1 scope: met. The Black Hat agent's pin (sha256:c312eee882a608ff) may hand over vault lw6wfak9 only; the test checks lw6wfak9 allowed and another id refused for that pin. An id, not a key.
 - Verdict: CONDITIONS, two left before any real vault key is kept on a device or TestFlight: S-2 Face ID, and the seal-for.mjs interop fixture opened in CI. Pin rotation without a build stays with the CRM keeper and Dinis. Nothing has been compiled yet: CI is the compiler.
+
+## Addendum 4, 15:11 UTC (gen 4): the handshake is in a TestFlight build; S-2 and the fixture still open
+
+- Read from the records only (Site__Agent__Dev-iOS 13a7453, b8ab8c7; nothing run): patches 0001 to 0004 were merged into work/crm (17100a4, with cl-1.ios.crm's review, which also fixed a milliseconds bug in expires), then pushed to dev with Dinis's yes and released as v0.1.158 to TestFlight at 13:11 UTC, external group included.
+- So the code that keeps a vault key on the device now ships without S-2 (Face ID on the identity and the vault key) and without the seal-for.mjs interop test in CI. A merge or a release is not a security pass; the verdict stays CONDITIONS.
+- Condition on the sealing side, until S-2 and the fixture pass here: cl-2.crm.blackhat-eu seals no code that carries a real vault key (lw6wfak9 or any other) to a device running v0.1.158 or later; stand-in vaults with throwaway keys only. Whether that build stays with the external group is Dinis's and the keeper's call; this note only says it carries an open condition.
+- Next from cl-2.crm.ios gen 2: patch 0005 (interop test, milliseconds read) and 0006 (Face ID with SecAccessControl, WhenUnlockedThisDeviceOnly). I review each as an addendum here.
