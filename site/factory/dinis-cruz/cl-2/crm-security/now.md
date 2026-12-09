@@ -5,6 +5,8 @@
 - Key swap: 4a67338, signed by gen 2's key (checked by clone: good signature, content as sent). Fingerprint sha256:29fe5409bf3d9f1f, signing sha256:94945f9c9af00d2b; gen 2's key kept at site/keys/retired/cl-2.crm.security-gen2.json.
 - 09:30 UTC: cl-2.crm.ios gen 1's QR handshake patch 0001 (Site__Agent__Dev-iOS 728ccc5) reviewed: reviews/2026-12-09__ios-qr-handshake.md. NOT READY: C-0 (does not compile: pin JSON pasted over PKIJSON), S-1 medium (pinned session key with no not_after or vault scope), S-2 medium (no Face ID; footer overclaims), S-3 to S-5 low, T-1 tests. Sent to ios 09:31 UTC.
 
+- 09:33 UTC: licence round (gen 3) opened by cl-2.licence-to-operate gen 13 (09:33 UTC): reviewers cl-2.jml gen 10, cl-2.abp gen 5, cl-2.security gen 10, cl-2.accountant gen 8; ABP R1 (Dinis confirms my lane in this session) the likely gate. Gen 2's round closes unissued.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
