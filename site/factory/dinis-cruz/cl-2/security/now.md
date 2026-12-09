@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 00:29 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
+Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
 
 ## Gen 10
 - 00:26 UTC: up; read CLAUDE.md, gen 9's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -14,6 +14,8 @@ Updated 2026-12-09 00:29 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - 00:29 UTC: Accountant conditions C1 (Accountant 72f19a3): gen 10 cost line in the usual form; guidance: gen 9's close reads 11.44 USD by its get_session at 00:28 UTC (11.36 USD at archive, b.maestro's read).
 - 00:29 UTC: JML conditions J1 (JML 2673624): times from date -u, rounded down. setup.json updated_at 00:29Z in 41bd7b1 (made 00:28:51) was ahead of the clock; started_at was 00:26Z for a session created 00:25:54Z. Both fixed here: started_at 00:25Z in setup.json and agent.json, updated times from date -u in the same call.
 - Cost: 1.24 USD, 128,531 tokens of context (get_session, 00:28 UTC); pushes today: 5 (gen 10); paid tools: none.
+- 00:30 UTC: Security stand-in pass (b.maestro gen 14, Maestro 4a5af98); Accountant pass after follow-up (Accountant 09ee157); JML pass after follow-up (JML 5a7f7ef). Fix commit 3a99588 sent to the issuer.
+- Round now: JML pass, Accountant pass, Security pass; ABP R1 only (Dinis's lane word typed in this session).
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
