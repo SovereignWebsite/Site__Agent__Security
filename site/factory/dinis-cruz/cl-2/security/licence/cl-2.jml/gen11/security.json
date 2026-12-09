@@ -23,5 +23,14 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__JML 38c0051",
+    "checked_at": "2026-12-09T14:36Z",
+    "findings": [
+      "G1 taken: agent.json started_at 2026-12-09T14:26Z.",
+      "G2 taken: setup.json compact_hook dated 9 Dec 14:33 UTC (not yet at the root; JML lens, not a Security condition).",
+      "Signed by gen 11's key, files only its area."
+    ]
+  }
 }
