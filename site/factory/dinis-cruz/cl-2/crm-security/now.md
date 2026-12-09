@@ -10,6 +10,8 @@
 - 09:36 UTC: licence round (gen 3): Security pass after follow-up (Site__Agent__Security 49c1892); Accountant PASS (Site__Agent__Accountant 59b2a53); JML pass after follow-up (Site__Agent__JML cdf0fa3); ABP conditions R1 only (68a0247): Dinis's lane words in this session.
 - 09:36 UTC: iOS patches 0003 (641fe34, addendum 2) and 0004 (addendum 3) checked: N-1, N-2, S-1 scope met; left: S-2 Face ID, seal-for.mjs fixture.
 
+- 14:28 UTC: R38-1 and R38-2 (llm-dev gen 6, Site__Agent__LLM f9bca88) reviewed: PASS, one low note (R38-a, malformed escape in the address): reviews/2026-12-09__r38-events.md.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
