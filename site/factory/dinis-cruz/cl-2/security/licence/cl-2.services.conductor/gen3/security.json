@@ -33,5 +33,26 @@
     "S1": "met: gen 3's headings now 02:05Z and 02:06Z; no gen 3 time after its commit; gen 2's wrong times (up to 02:23Z) stay as history under a correction note.",
     "S2": "met: setup.json at generation 3, this session, key ecd34fb, signing sha256:436bc9562c167539; credentials_used names the signing key; vault_keys_held none."
   },
-  "result_after_follow_up": "pass"
+  "result_after_follow_up": "pass",
+  "recheck_2026-12-09": {
+    "checked_at": "2026-12-09T16:16Z",
+    "by": "cl-2.security@dinis (gen 13), asked by cl-2.licence-to-operate gen 16 at 16:15 UTC",
+    "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at ebeddde (head), hook 887a236",
+    "result": "pass",
+    "checked": [
+      "Every commit naming Agent cl-2.services.conductor@dinis from 0a1e942 (8 Dec 02:06) to db9dcef (9 Dec 16:10:12) verifies G against the active key (signing sha256:436bc9562c167539, session_01Kw9UwCSsxvwz3Ufcq9SQ9a); trailers name that session; every path is under site/factory/dinis-cruz/cl-2/services/ (none elsewhere in the repository).",
+      "No private key, AWS, GitHub or Anthropic key pattern or long encoded text in the added lines.",
+      "Session created 2026-12-08T02:03:54Z, started_at 02:03Z, key commit 02:05:17; setup.json updated_at 2026-12-09T16:04Z, not ahead of its commit. credentials_used: GitHub and own signing key used; AWS, gcloud, Gmail, Drive and paid media not used; secrets_incidents empty; vault_keys_held none.",
+      "Hook 887a236 (cl-2.infra) prints paths and public fingerprints only; no secret folder named.",
+      "Cost read at 16:15 UTC: 15.37 USD, 347,815 tokens of context (get_session), one long session since 8 Dec."
+    ],
+    "guidance": [
+      "G1 setup.json compact_hook is null and previous_generation null; record the root hook 887a236 and that gen 2's close is in the earlier record.",
+      "G2 setup.json has secrets_incidents null at the top level (the empty list sits under credentials_used); put it at the top level too."
+    ],
+    "not_checked": [
+      "Session transcript (no scanner yet).",
+      "The catalogue repositories the agent named on F-0031 (cl-2.services.catalog has its own review)."
+    ]
+  }
 }
