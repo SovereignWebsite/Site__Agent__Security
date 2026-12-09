@@ -10,6 +10,14 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), hand-over 9 Dec 2026 09:25 UTC at 389,118 tokens, 16.45 USD (get_session)
+- Parent: cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT). Key swap: send your public key JSON to gen 2, which commits it keeping its key as site/keys/retired/cl-2.crm.security-gen2.json.
+- FIRST TASK for gen 3: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs) asks a review of the SGit CRM iOS QR handshake: Site__Agent__Dev-iOS dev 728ccc5, site/factory/dinis-cruz/cl-2/crm-ios/patches/0001-*.patch (git am on voicedebrief/VoiceDebrief__App__iOS work/crm 0ad2168; plan.md sections 8 to 10). Its questions: pinning blackhat-eu's bundle in code (signing sha256:c312eee882a608ff, from Site__Tool__CRM d6e0660 crm/team/keys/) as trust anchor; whether PeopleMessage.open's isExpired is enough; Keychain this-device-only (it is) and Face ID (not yet). Not compiled. Not started by gen 2.
+- Done (all PASS or met, records in reviews/): patch L (L-1 critical found and fixed by Q, 9d3ef96); outreach R27 (c4eff77); Gmail G0/G1 (G1-1 pin source, PASS 0d15e37, re-export 7bc3538); patch Z (Z-1 Admin CSP, PASS 01b9307). Requests rows R28 to R30, R36, R37 logged by the conductor.
+- Licence gen 2: Security, JML, Accountant pass; ABP conditions R1 only (Dinis's lane words in the session). A new generation re-runs the round with cl-2.licence-to-operate (gen 12 last seen, session_01Kw9UwCPHun3eUTBTwSV5bD).
+- Waiting: blackhat-eu gen 3 trust-caps pull request (second reviewer; caps 9f04cca); not yet raised.
+- Method that worked: apply patches with git am on Site__Tool__CRM d6e0660 in a scratch clone, build (crm/scripts/build-site.mjs, build-gmail.mjs), node --test crm/tests/*.test.mjs (tail), and Chromium via Playwright on local stand-ins (crm.localhost / evil.localhost with --host-resolver-rules) for origin and framing questions.
+
 ### Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), from 21:45 UTC 8 Dec 2026
 - Key 1e50ddc (signed by gen 1). Queue: now.md Open. Patch L review: reviews/2026-12-08__patch-L-experiments-sandbox.md; local stand-in test files were in the scratchpad only.
 

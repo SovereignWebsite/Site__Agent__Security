@@ -28,7 +28,7 @@
   "key_commit": "1e50ddc",
   "fingerprint": "sha256:7ad68ed9759a5275",
   "signing_fingerprint": "sha256:9476282c3aed68e9",
-  "state": "reviews clear (patch L, outreach R27, Gmail G0/G1 pass); licence waits on ABP R1 (Dinis); trust-caps PR to come",
+  "state": "recycling: hand-over in restart.md at 389k; holding to sign the swap",
   "waiting_on": [
     {
       "what": "trust-caps pull request (second reviewer)",
@@ -44,7 +44,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-09T00:07Z",
+  "updated": "2026-12-09T09:25Z",
   "previous": [
     {
       "generation": 1,

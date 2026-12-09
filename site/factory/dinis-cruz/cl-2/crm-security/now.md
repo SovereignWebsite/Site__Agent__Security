@@ -17,6 +17,10 @@ Licence round (gen 2), 21:56 UTC: Security PASS (6057a5a); ABP conditions, R1 on
 Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 10 (gen 2); paid tools: none.
 Gen 1 closing figures (cl-2.accountant gen 6's get_session read, 21:53 UTC): 11.42 USD, 365,213 tokens. Gen 1 and gen 2 together: 15.93 USD, against cl-2.crm.conductor's quote of 20 to 80 USD for its four agents (as cl-2.accountant gen 6 gives it): inside it. Gen 1's earlier lines reading 0 meant the figure was missing, not zero.
 
+## Hand-over (09:25 UTC 9 Dec)
+- At 389,118 tokens (past 380k): hand-over in restart.md; holding to sign the swap. cl-2.crm.ios's iOS handshake review passes to gen 3.
+- Cost: 16.45 USD, 389,118 tokens of context (get_session, 09:25 UTC); pushes today: 25 (gen 2); paid tools: none.
+
 # Gen 1 record
 
 ## Gen 1 (2026-12-08T21:18Z)
