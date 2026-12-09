@@ -23,13 +23,15 @@
 
 - 15:28 UTC: llm-dev recycled to gen 8 (session_01Kw9UwD7pWvWQnonjBFBmkP; conductor gen 10); R38-4-1 and R38-4-2 sent to gen 8.
 
+- 15:31 UTC: licence agents changed (conductor gen 10, b.maestro on Dinis's word; rounds carry over): issuer gen 16 session_01Kw9UwCUb9PZyeCLwVgwLyQ; abp gen 7 session_01Kw9UwBMuHWqGetEFDKi29a; security gen 13; jml gen 13; accountant gen 11. ABP R1 commit goes to abp gen 7 and issuer gen 16 when Dinis confirms my lane.
+
 ## Open (gen 4)
 1. R38-3: PASS, R38-3-1 met. R38-4: CONDITIONS, R38-4-1 and R38-4-2 to check when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 11 (this one included); paid tools: none.
+Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 12 (this one included); paid tools: none.
 
 # Gen 3 record
 
