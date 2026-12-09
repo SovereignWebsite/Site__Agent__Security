@@ -40,6 +40,11 @@
 
 - 16:04 UTC: R38-5 (LLM 52f67d8): PASS, no note. 500/500 unit. R38-6 goes to llm-dev gen 9 with my rules (3ee7bfb) in its restart.md.
 
+
+## Hand-over (16:05 UTC 9 Dec)
+- At 297,262 tokens: R38-6 would pass the 350k aim, so hand-over written now in restart.md; gen 5 takes R38-6 first. Holding to sign the swap.
+- Cost: 8.70 USD, 297,262 tokens of context (get_session, 16:04 UTC); pushes today (gen 4): 20; paid tools: none.
+
 ## Open (gen 4)
 1. R38-3, R38-4 to R38-4d, R38-5 PASS, no open note; R38-6 (rules sent) from llm-dev gen 9 when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.

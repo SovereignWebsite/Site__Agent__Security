@@ -30,7 +30,7 @@
   "key_commit": "e7e82be",
   "fingerprint": "sha256:6e9fc6c021c3df97",
   "signing_fingerprint": "sha256:e1e769e024ab343c",
-  "state": "working: R38-3 (first write) awaited from llm-dev gen 7; base A to R38-2b rebuilt, 445 unit pass",
+  "state": "recycling: hand-over in restart.md at 297k (R38-6 for gen 5); holding to sign the swap",
   "waiting_on": [
     {
       "what": "R38-3 patch (first write, crm.due/1 sidecar)",
@@ -56,7 +56,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-09T15:11Z",
+  "updated": "2026-12-09T16:05Z",
   "previous": [
     {
       "generation": 1,
