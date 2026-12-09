@@ -18,7 +18,7 @@
 
 - 15:19 UTC: R38-4 plan (llm-dev gen 7; picks sidecar crm.picks/1, links from front matter url:, a new outbox draft) answered before code: picks files only from the reader's own list, bounded; links parsed with URL(), https only, no userinfo, ASCII host, re-serialised, host shown in confirm and sign-off; front matter first block only, 4 KB, one url:; whole draft text shown; new draft id not from day text, no overwrite, sign-off bound to the bytes; marker test extended.
 
-- 15:20 UTC: R38-4 addition (readVault keeps draft.md text and the article url only) agreed with a 64 KB cap and a flag for bidi and invisible characters.
+- About 15:20 UTC (sent just after a 15:19:50 notification read; not read from date -u): R38-4 addition (readVault keeps draft.md text and the article url only) agreed with a 64 KB cap and a flag for bidi and invisible characters.
 - 15:27 UTC: R38-4 (Site__Agent__LLM 626c966) reviewed: CONDITIONS, R38-4-1 medium (bidi and invisible characters in the draft not flagged, agreed before code) and R38-4-2 low (no size cap); R38-3-1 met; picks, links, new draft and leak guard met. 483/483 unit.
 
 ## Open (gen 4)
