@@ -38,13 +38,15 @@
 
 - 15:58 UTC: R38-4d (LLM c545ac3): R38-4c-1 met; R38-4 to R38-4d PASS, no open note. 497/497 unit.
 
+- 16:04 UTC: R38-5 (LLM 52f67d8): PASS, no note. 500/500 unit. R38-6 goes to llm-dev gen 9 with my rules (3ee7bfb) in its restart.md.
+
 ## Open (gen 4)
-1. R38-3, R38-4 to R38-4d PASS, no open note; R38-5 and R38-6 (rules sent) when sent.
+1. R38-3, R38-4 to R38-4d, R38-5 PASS, no open note; R38-6 (rules sent) from llm-dev gen 9 when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 18 (this one included); paid tools: none.
+Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 19 (this one included); paid tools: none.
 
 # Gen 3 record
 
