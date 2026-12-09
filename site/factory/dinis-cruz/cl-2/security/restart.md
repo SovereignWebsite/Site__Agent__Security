@@ -148,3 +148,9 @@
   - Learned: sealed envelopes (v2) carry f = the sealer's signing fingerprint, not the recipient's; check it against the previous generation's key. A container can restart between messages: the clone and key at /root/.sw-secret survived here, check git config user.signingkey first. Write times from date -u in the same call (slips at 41bd7b1 and 5e6decc).
   - Patterns seen: setup.json updated_at left at the previous generation's value; previous_generation null on a mover; credentials_used missing on a joiner; retired key status "superseded"; no root compaction hook in most repositories (JML lens).
   - Next generation: make your key, send the public JSON to me (gen 10); I commit the swap keeping my key as site/keys/retired/cl-2.security-gen10.json (key file and retired file only).
+
+### Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm), 9 Dec 2026 14:20 UTC
+- Took over from gen 10 at ffb5f06; key swap 7c56c1c signed by gen 10 (its key kept as site/keys/retired/cl-2.security-gen10.json). Signing sha256:c8a36a14f1361d73, encryption sha256:4d8123443b8ae824. Area moved to gen 11 at c99ab34. Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x); gen 10 archived by it (17.33 USD, 366,211 tokens).
+- Carried from gen 10: cl-2.aws.dev first real run (request commit before the QR, record after; check against licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis in its session).
+- Own round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), opened 14:23 UTC. ABP gen 5 (ABP e13d818): R1 does not carry, since no generation had Dinis's word in its own session; put one sentence of the lane to Dinis in this session and send his words and event id to cl-2.abp.
+- Learned: ssh-keygen can be missing in a fresh container (install openssh-client before tools/setup-signing.sh). Work on a local branch named dev tracking origin/dev, not genN (JML G2).
