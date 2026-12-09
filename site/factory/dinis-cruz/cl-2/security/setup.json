@@ -174,14 +174,14 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T15:13Z",
+  "updated_at": "2026-12-09T15:14Z",
   "previous_generation": {
     "generation": 11,
     "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
     "handover": "0b9a5c3 (restart.md, Gen 11 block)",
     "key": "site/keys/retired/cl-2.security-gen11.json",
     "closing_figure": "321,113 tokens, 10.04 USD at its 15:09 UTC hand-over (its get_session)",
-    "archived_by": "b.maestro gen 14: pending at 15:13 UTC (archive figure to be added when it reports)"
+    "archived_by": "b.maestro gen 14, 2026-12-09 ~15:13 UTC (11.81 USD, 347,501 tokens at archive, its message)"
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12"
 }

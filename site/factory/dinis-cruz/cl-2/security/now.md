@@ -10,6 +10,8 @@ Updated 2026-12-09 15:13 UTC (date -u). Gen 12, session https://claude.ai/code/s
 - 15:13 UTC: agent.json and setup.json moved to gen 12 (setup.json previous_generation carries gen 11's closing figure; the archive figure waits on b.maestro).
 - 15:11 UTC: ABP R1 lane sentence put to Dinis in this session's reply; waiting on his yes typed here.
 - Cost: 1.34 USD, 139,377 tokens of context (get_session, 15:12 UTC); paid tools: none; pushes on 9 Dec by gen 12: 1 (this commit).
+- 15:13 UTC: round asked of cl-2.licence-to-operate gen 15 (key d925c0b, area 6387bc0). b.maestro gen 14 archived gen 11 (11.81 USD, 347,501 tokens at archive, its message 15:13 UTC).
+- 15:14 UTC: cl-2.abp gen 6 (ABP ca31195, ad40430, 387be54, 150ad86): pass; guidance G1 retired superseded_by, G2 started_at after creation, G3 old run report rewritten, G4 agent.json updated time (licence/cl-2.abp/gen6/security.json).
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
