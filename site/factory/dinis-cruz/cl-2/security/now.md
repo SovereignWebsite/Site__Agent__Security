@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 14:59 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 15:07 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -32,7 +32,8 @@ Updated 2026-12-09 14:59 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:49 UTC: cl-2.crm.qa gen 3 (QA db4cfcb, b2c6ea0, 81010f3, b0064b2): conditions S1 setup.json still gen 2's, S2 credentials_used gen 2's key, S3 previous_generation null; guidance G1 to G3 (licence/cl-2.crm.qa/gen3/security.json).
 - 14:50 UTC: cl-2.crm.qa gen 3 pass after follow-up (QA 7be995c: S1 to S3 met, G1 and G3 taken).
 - 14:59 UTC: cl-2.crm.llm-dev gen 7 (LLM 5c847ad, e55fc81): pass; guidance G1 retired superseded_by, G2 root hook (licence/cl-2.crm.llm-dev/gen7/security.json). cl-2.crm.qa gen 3 later commit 0cdbb66 checked, no change.
-- Open: own licence round with cl-2.licence-to-operate gen 14 (carried from gen 13) (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes to my lane sentence in this session; does not carry); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
+- 15:07 UTC: cl-2.licence-to-operate gen 15 (LtO 0ef9e7a, 269c0df): pass; guidance G1 archive figure (licence/cl-2.licence-to-operate/gen15/security.json). The issuer is now gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao).
+- Open: own licence round with cl-2.licence-to-operate gen 15 (carried from gen 13) (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes to my lane sentence in this session; does not carry); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
 - 00:26 UTC: up; read CLAUDE.md, gen 9's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
