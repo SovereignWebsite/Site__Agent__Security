@@ -8,7 +8,7 @@
   "checked_at": "2026-12-09T09:13Z",
   "asked_by": "cl-2.licence-to-operate gen 12, 09:13 UTC",
   "repository_checked": "SovereignWebsite/Site__Agent__Dev-iOS dev: key 0296439, area 1883e6d",
-  "result": "conditions",
+  "result": "pass after follow-up",
   "checked": [
     "Key 0296439: only site/keys/cl-2.crm.ios.json (agent cl-2.crm.ios@dinis, this session, active, signing sha256:2a9c3b8bff3be045, encryption sha256:176492c1c12e3d42); signed by that key (verify-commit good for cl-2.crm.ios@dinis); trailers name this session.",
     "Area 1883e6d: signed by the same key, trailers name this session; files only site/factory/dinis-cruz/cl-2/crm-ios/ and its entry in site/factory/index.json. The repository also holds account A's cl-1.ios.sgit key and area (7fc7fe7, 2a67cc3) and conductor@ios.PrompTugal's: none touched.",
@@ -28,5 +28,14 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "role.md (ABP lens)."
-  ]
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Dev-iOS 2ea7c84 (and 7d9c357, the plan)",
+    "checked_at": "2026-12-09T09:16Z",
+    "findings": [
+      "S1 met: setup.json credentials_used lists used (GitHub, own signing key, Claude Code Remote tools for its own session) and present_not_used (AWS keys, gcloud token and CLIs, wider GitHub token, attached connectors, no vault keys).",
+      "G1 taken (session, generation 1, started_at 09:10Z, parent conductor gen 8, previous_generation null); G2 taken (cost unknown); G4: a hook patch in its area (compact-hook/), not at the root; after-compact.sh reads only site/keys/*.json and site/factory/index.json, prints paths and whether a signer is set, never the key path or any secret.",
+      "Both commits signed by cl-2.crm.ios@dinis's key, trailers name this session; files only its area; no secret pattern."
+    ]
+  }
 }

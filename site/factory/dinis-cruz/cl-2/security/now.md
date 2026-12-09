@@ -21,6 +21,7 @@ Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - 00:35 UTC: cl-2.accountant gen 8 (Accountant 74a2691, 4bec23c): pass; guidance G1 retired file status superseded, not retired (licence/cl-2.accountant/gen8/security.json).
 - 00:42 UTC: cl-2.crm.llm-dev gen 5 told me of CRM patches Z, Z1, Z2 (LLM d1c36d9) for information; patch code is cl-2.crm.security's lane (its Z review 05adbc6). No action.
 - 09:13 UTC: cl-2.crm.ios gen 1 (Dev-iOS 0296439, 1883e6d): conditions S1 credentials_used missing; guidance G1 setup.json fields, G2 cost read of 0, G3 shared repository, G4 root hook (licence/cl-2.crm.ios/gen1/security.json).
+- 09:16 UTC: cl-2.crm.ios gen 1 pass after follow-up (Dev-iOS 2ea7c84: S1 met; its compact-hook patch reads public files only).
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
