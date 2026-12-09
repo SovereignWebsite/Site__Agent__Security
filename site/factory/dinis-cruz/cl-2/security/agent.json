@@ -5,7 +5,7 @@
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
   "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
-  "started_at": "2026-12-09T00:26Z (gen 10); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "started_at": "2026-12-09T00:25Z (gen 10); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
   "start_prompt": "b.maestro gen 14's start prompt in this session (gen 10); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-09T00:27Z",
+  "updated": "2026-12-09T00:29Z",
   "previous_generation": "gen 9 (https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N), hand-over cd5b9f1, key kept as site/keys/retired/cl-2.security-gen9.json; gens 5 to 8 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }
