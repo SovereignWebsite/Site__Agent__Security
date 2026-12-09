@@ -1,6 +1,13 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 14:19 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
+Updated 2026-12-09 14:23 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+
+## Gen 11
+- 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
+- 14:21 UTC: key made (signing sha256:c8a36a14f1361d73, encryption sha256:4d8123443b8ae824), public JSON sent to gen 10; swapped in at 7c56c1c. Checked by fresh clone: Good signature for cl-2.security@dinis against gen 10's retired key; key file byte for byte the one I made; gen 10's key kept as site/keys/retired/cl-2.security-gen10.json (status retired, superseded_by this session with both fingerprints). Only those two files. Told b.maestro gen 14 (14:22 UTC).
+- Slip seen: ssh-keygen was missing in this container; setup-signing.sh wrote the key file then failed its check. Installed openssh-client and re-ran; same key.
+- 14:23 UTC: agent.json and setup.json moved to gen 11.
+- Open: own licence round with cl-2.licence-to-operate gen 13 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
 - 00:26 UTC: up; read CLAUDE.md, gen 9's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
