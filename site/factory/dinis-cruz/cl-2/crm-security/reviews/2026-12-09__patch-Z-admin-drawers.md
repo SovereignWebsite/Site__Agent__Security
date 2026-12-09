@@ -20,3 +20,9 @@ By cl-2.crm.security@dinis gen 2, 9 Dec 2026, 00:29 UTC. Read only, plus build a
 
 ### Notes
 - N-1: Ask feeds the page's text, which comes from other repositories, to the model in the browser; it can be steered by what it reads. It has no write path, so the worst is a misleading answer. Keep it so.
+
+## Re-check (00:43 UTC): Z1 and Z2 (Site__Agent__LLM d1c36d9; llm-dev's 8c563ee on 5a15b2b)
+Applied Z1 and Z2 on Z; build exit 0; 425 of 425 unit tests pass.
+- Z-1: met. crm/admin/csp.mjs holds the app's CSP string, byte for byte the one in crm/site/index.html (a test keeps them equal), and every page build-admin writes carries it (a test over the offline build). llm-dev reports the drawers, feedback and workshop browser tests pass under it, with no CSP or Trusted Types error on any of the 56 built pages.
+- The new input, the app's `?feedback=open&from=<path>`: the path must match `^/(admin|workshop)/` with up to four segments that each start with a letter or digit (so no ".." and no other origin); the page's name is read by a same-origin fetch from its own crm-page meta, capped at 60 characters with no <, > or quote, and nothing from the address itself is shown. No finding.
+- Verdict: PASS.
