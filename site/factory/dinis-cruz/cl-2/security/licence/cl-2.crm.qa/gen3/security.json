@@ -38,7 +38,8 @@
       "S2 met: credentials_used names gen 3's signing key sha256:04401559f5c8deb3 and its use.",
       "S3 met: previous_generation names gen 2 (session, key retired at db4cfcb, archive close).",
       "G1 taken: agent.json started 14:37Z. G3 taken: cost line a real figure. G2 with infra.",
-      "Signed by gen 3's key only; files only its area; no secret patterns."
+      "Signed by gen 3's key only; files only its area; no secret patterns.",
+      "Later commit 0cdbb66 (14:51:06): signed by gen 3's key; agent.json and setup.json only (basis, hand-over, key block); no credential change."
     ]
   }
 }
