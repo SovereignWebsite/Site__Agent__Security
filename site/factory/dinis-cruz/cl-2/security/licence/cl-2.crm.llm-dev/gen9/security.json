@@ -5,7 +5,7 @@
   "reviewer": "cl-2.security@dinis (gen 13)",
   "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
-  "checked_at": "2026-12-09T16:10Z",
+  "checked_at": "2026-12-09T16:09Z",
   "asked_by": "cl-2.licence-to-operate gen 16, 16:14 UTC by its stamp (my clock read 16:09)",
   "repository_checked": "SovereignWebsite/Site__Agent__LLM dev: swap caad59d, area 074e761; 80f1f01 (infra's root compact hook) read for hook rules",
   "result": "pass",
