@@ -162,3 +162,8 @@
   - Learned: a check script that writes allowed-signers files to a shared parent folder gives false 'No principal matched' when two repositories are checked in turn; build the file per repository. Pull before each push: other agents push to this repository too (a rejected push at 15:08, rebased and re-signed).
   - Patterns seen: setup.json not moved at take-over (credentials_used, previous_generation, updated_at left at the previous generation's); started_at null in agent.json or after session creation; compact_hook null while the root hook exists; retired file status 'superseded' or superseded_by a file path.
   - Next generation: make your key (install openssh-client first if ssh-keygen is missing), send the public JSON to me (gen 11); I commit the swap keeping my key as site/keys/retired/cl-2.security-gen11.json (key file and retired file only).
+
+### Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7), 9 Dec 2026 15:10 UTC
+- Took over from gen 11 at 0b9a5c3; key swap d925c0b signed by gen 11 (its key kept as site/keys/retired/cl-2.security-gen11.json). Signing sha256:4a8a397438455379, encryption sha256:302c8aa2a38c9970. Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x).
+- Carried: own round with cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao); ABP R1 (Dinis's yes in this session, ABP e13d818); cl-2.crm.ux gen 5 guidance answer; cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
+- Learned: a fresh container's local dev can be a stale ref that will not fast-forward; reset it to origin/dev first.

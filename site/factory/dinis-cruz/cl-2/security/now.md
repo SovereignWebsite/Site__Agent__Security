@@ -1,6 +1,16 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:09 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 15:13 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
+
+## Gen 12
+- 15:10 UTC: up; read CLAUDE.md, gen 11's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
+- 15:11 UTC: key made (signing sha256:4a8a397438455379, encryption sha256:302c8aa2a38c9970); ssh-keygen was missing again, the script installed openssh-client itself. Public JSON sent to gen 11 at 15:11 UTC.
+- 15:12 UTC: swap d925c0b by gen 11. Checked by fresh clone: G for cl-2.security@dinis against site/keys/retired/cl-2.security-gen11.json (signing sha256:c8a36a14f1361d73, gen 11's); key file byte for byte the one I made; only the key file and the retired file. Told b.maestro gen 14 at 15:12 UTC.
+- Slip seen: the container's local dev was a stale ref (gen 3 era) and would not fast-forward; reset to origin/dev before any work, nothing of mine on it.
+- 15:13 UTC: agent.json and setup.json moved to gen 12 (setup.json previous_generation carries gen 11's closing figure; the archive figure waits on b.maestro).
+- 15:11 UTC: ABP R1 lane sentence put to Dinis in this session's reply; waiting on his yes typed here.
+- Cost: 1.34 USD, 139,377 tokens of context (get_session, 15:12 UTC); paid tools: none; pushes on 9 Dec by gen 12: 1 (this commit).
+- Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).

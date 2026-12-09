@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
-  "generation": 11,
+  "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+  "generation": 12,
   "account": "B (cl-2)",
   "parent": {
     "agent": "b.maestro gen 14 (signs as maestro.b@account-b.dinis)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  "started_at": "2026-12-09T14:20Z",
+  "started_at": "2026-12-09T15:10Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -16,13 +16,13 @@
   },
   "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "start_prompt": "b.maestro gen 14's start prompt in this session (gen 11); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
+  "start_prompt": "b.maestro gen 14's start prompt in this session (gen 12); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/security/",
     "access": "push",
-    "last_pushed": "ffb5f06 (gen 10 hand-over); 7c56c1c key swap to gen 11"
+    "last_pushed": "0b9a5c3 (gen 11 hand-over); d925c0b key swap to gen 12"
   },
   "working_repositories": [
     {
@@ -52,9 +52,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.security.json",
-    "commit": "7c56c1c (signed by gen 10)",
-    "signing_fingerprint": "sha256:c8a36a14f1361d73",
-    "fingerprint": "sha256:4d8123443b8ae824",
+    "commit": "d925c0b (signed by gen 11)",
+    "signing_fingerprint": "sha256:4a8a397438455379",
+    "fingerprint": "sha256:302c8aa2a38c9970",
     "previous_generations": [
       {
         "generation": 1,
@@ -132,10 +132,18 @@
         "fingerprint": "sha256:e4337009dcd5cff9",
         "status": "retired",
         "note": "swap 7c56c1c signed by gen 10"
+      },
+      {
+        "generation": 11,
+        "file": "site/keys/retired/cl-2.security-gen11.json",
+        "signing_fingerprint": "sha256:c8a36a14f1361d73",
+        "fingerprint": "sha256:4d8123443b8ae824",
+        "status": "retired",
+        "note": "swap d925c0b signed by gen 11"
       }
     ]
   },
-  "title": "<health> <activity> 🛡️ cl-2.security@dinis (gen 11): <state>",
+  "title": "<health> <activity> 🔐 cl-2.security@dinis (gen 12): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -166,13 +174,14 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T15:09Z",
+  "updated_at": "2026-12-09T15:13Z",
   "previous_generation": {
-    "generation": 10,
-    "session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
-    "handover": "ffb5f06 (restart.md, Gen 10 block)",
-    "key": "site/keys/retired/cl-2.security-gen10.json",
-    "archived_by": "b.maestro gen 14, 2026-12-09 ~14:22 UTC (17.33 USD, 366,211 tokens at archive, its get_session)"
+    "generation": 11,
+    "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+    "handover": "0b9a5c3 (restart.md, Gen 11 block)",
+    "key": "site/keys/retired/cl-2.security-gen11.json",
+    "closing_figure": "321,113 tokens, 10.04 USD at its 15:09 UTC hand-over (its get_session)",
+    "archived_by": "b.maestro gen 14: pending at 15:13 UTC (archive figure to be added when it reports)"
   },
-  "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 by gen 11"
+  "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12"
 }
