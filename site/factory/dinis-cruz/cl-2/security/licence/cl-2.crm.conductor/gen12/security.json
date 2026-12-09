@@ -27,5 +27,11 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "The children's setups (each has its own review), the vault contents, ABP R1 (Dinis's yes, typed in this session)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-09T16:34Z",
+    "C1": "met: Site__Agent__Conductor 4ecfad0 (16:33:20, G against gen 12's key, trailers name gen 12's session, only crm/restart.md and crm/setup.json): credentials_used now says the vault keys were sealed to gen 12 by gen 11 (bf6ab4b, 16:22), checked in memory at 16:23, and lw6wfak9 opened again at 16:27 only to seal it to cl-2.crm.blackhat-eu.day3 gen 1 (e7e2ad2), plaintext only in a RAM scratch folder, shredded. secrets_incidents is [] at the top level (G1 met). updated_at 16:33:30Z is 10 seconds after its commit, rounding.",
+    "also_seen": "e7e2ad2 (16:27:38) adds sealed/lw6wfak9.cl-2.crm.blackhat-eu.day3-gen1.enc: envelope with f and s, f is gen 12's signing fingerprint sha256:5c8dedb3cf4f3b93 (signed by the sealer). That it is for day3 gen 1's key rests on that agent's own review and use; its key is not in this repository."
+  },
+  "result_after_follow_up": "pass"
 }
