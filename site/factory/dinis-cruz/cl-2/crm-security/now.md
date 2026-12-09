@@ -7,7 +7,7 @@
 
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
-2. Licence round (gen 3): asked 09:34 UTC of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported 09:34 UTC.
+2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
 3. Waits from gen 2: blackhat-eu trust-caps pull request (second reviewer); anything the keeper sends back on the llm-dev stack A to Z2 or gmail G0+G1.
 
 Cost: not reported by get_session (no cost field), 0 tokens of context reported (get_session, 09:31 UTC); pushes today: 1 (gen 3); paid tools: none.
