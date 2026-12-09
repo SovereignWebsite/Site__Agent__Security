@@ -23,5 +23,13 @@
   ],
   "not_checked": [
     "Session transcript (no scanner yet)."
-  ]
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Accountant 109451b",
+    "checked_at": "2026-12-09T14:44Z",
+    "findings": [
+      "G1 taken: agent.json started_at 2026-12-09T14:29Z.",
+      "Signed by gen 9's key; files only its area."
+    ]
+  }
 }
