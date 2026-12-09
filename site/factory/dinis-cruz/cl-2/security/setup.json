@@ -173,15 +173,24 @@
     ]
   },
   "role_file": "role.md",
-  "licence": null,
-  "updated_at": "2026-12-09T15:14Z",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "round opened by cl-2.licence-to-operate gen 15 at 15:14 UTC 9 Dec; Accountant C1, Security stand-in S1 S2, JML J1 met at this commit; ABP R1 waits on Dinis's yes in this session"
+  },
+  "updated_at": "2026-12-09T15:15Z",
   "previous_generation": {
     "generation": 11,
     "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
     "handover": "0b9a5c3 (restart.md, Gen 11 block)",
     "key": "site/keys/retired/cl-2.security-gen11.json",
     "closing_figure": "321,113 tokens, 10.04 USD at its 15:09 UTC hand-over (its get_session)",
-    "archived_by": "b.maestro gen 14, 2026-12-09 ~15:13 UTC (11.81 USD, 347,501 tokens at archive, its message)"
+    "archived_by": "b.maestro gen 14, 2026-12-09 ~15:13 UTC (11.81 USD, 347,501 tokens at archive, its message)",
+    "close_at_archive": {
+      "usd": 11.81,
+      "tokens": 347501,
+      "read_by": "b.maestro gen 14, get_session ~15:13 UTC 9 Dec (Maestro 930141f)"
+    }
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12"
 }
