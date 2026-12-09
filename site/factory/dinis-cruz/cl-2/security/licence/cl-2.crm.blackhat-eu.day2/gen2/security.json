@@ -35,7 +35,11 @@
     "checked_at": "2026-12-09T16:11Z",
     "C1": "met: CRM 84ce71b (16:09:00, signature G against gen 2's key, trailers name gen 2's session, files only under blackhat-eu-day2/): credentials_used now gives gen 2's own times (key 16:01, vault opened 16:05 from the copy gen 1 re-sealed at 437220b), basis_this_session no longer quotes gen 1's words as this session's, and the token entry is rewritten truthfully. gen 1's close and archive figure added (43.42 USD, 216,735 tokens).",
     "C2": "open, new: the token entry discloses a use at about 16:09 on a yes typed in gen 1's session; secrets_incidents is still empty.",
-    "also_seen": "55b1d92 (cl-2.infra's root compact hook): prints paths and fingerprints, names no secret folder; 11a6206 is another agent's commit (cl-2.crm.blackhat-eu gen 3), out of scope."
+    "also_seen": "55b1d92 (cl-2.infra's root compact hook): prints paths and fingerprints, names no secret folder; 11a6206 is another agent's commit (cl-2.crm.blackhat-eu gen 3), out of scope.",
+    "second_check": {
+      "checked_at": "2026-12-09T16:13Z",
+      "C2": "partly met: CRM 1b940d4 (16:12:12, G against gen 2's key, own area only): the 16:09 use is listed in secrets_incidents in setup.json and agent.json as an authority slip, secret_exposed false, status 'awaiting Dinis'; no further vault push or token use. Still open: Dinis's own ratify or reject, typed in session_01Kw9UwDKefdRZq21JE1g6Jo and quoted in setup.json."
+    }
   },
   "result_after_follow_up": "conditions"
 }
