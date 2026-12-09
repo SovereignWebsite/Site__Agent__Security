@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
+Updated 2026-12-09 14:19 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
 
 ## Gen 10
 - 00:26 UTC: up; read CLAUDE.md, gen 9's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
