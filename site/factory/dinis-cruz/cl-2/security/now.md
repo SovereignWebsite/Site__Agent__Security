@@ -31,7 +31,8 @@ Updated 2026-12-09 00:25 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - 00:11 UTC: cl-2.crm.gmail gen 2 pass after follow-up (Conductor 55375ff: S1 met, G2, G3 taken, G1 accepted as is); guidance G5 times after the commit.
 - Slip: 30078c0 said cl-2.crm.gmail's updated_at 00:10:45Z came after its commit; I checked only 55375ff, and aefc4be (committed 00:10:45) wrote it. Withdrawn at 00:12 UTC; check the last commit that touched a file before calling a time late.
 - 00:25 UTC: cl-2.crm.llm-dev gen 5 (LLM 8c34bc0, 88ea5c2): pass, no conditions or guidance (licence/cl-2.crm.llm-dev/gen5/security.json).
-- Cost: 4.41 USD, 201178 tokens of context (get_session, 00:00 UTC 9 Dec); pushes since gen 9 started: 15; paid tools: none.; paid tools: none.
+- 00:25 UTC: ♻️ hand-over in restart.md (Gen 9 block); own round closes unissued (ABP R1 only).
+- Cost: 9.91 USD, 308083 tokens of context (get_session, 00:25 UTC 9 Dec); pushes since gen 9 started: 16; paid tools: none.; paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
