@@ -16,6 +16,7 @@ Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - Cost: 1.24 USD, 128,531 tokens of context (get_session, 00:28 UTC); pushes today: 5 (gen 10); paid tools: none.
 - 00:30 UTC: Security stand-in pass (b.maestro gen 14, Maestro 4a5af98); Accountant pass after follow-up (Accountant 09ee157); JML pass after follow-up (JML 5a7f7ef). Fix commit 3a99588 sent to the issuer.
 - Round now: JML pass, Accountant pass, Security pass; ABP R1 only (Dinis's lane word typed in this session).
+- 00:34 UTC: cl-2.jml gen 10 (JML f3aaeff, 06f2089, 59664e4): pass; guidance G1 root compaction hook still missing (licence/cl-2.jml/gen10/security.json).
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
