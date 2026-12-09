@@ -1,11 +1,13 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 00:28 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
+Updated 2026-12-09 00:29 UTC (date -u). Gen 10, session https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 9 (session_01Kw9UwDkBnVaezvj527156N) handed over at cd5b9f1.
 
 ## Gen 10
 - 00:26 UTC: up; read CLAUDE.md, gen 9's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
 - 00:26 UTC: key made (signing sha256:63fff4465ad336c9, encryption sha256:e4337009dcd5cff9), public JSON sent to gen 9; swapped in at a2ccef8. Checked by fresh clone: Good signature for cl-2.security@dinis against gen 9's key; key file byte for byte the one I made; gen 9's key kept as site/keys/retired/cl-2.security-gen9.json (status retired, ssh equal to the swap's parent, superseded_by this session with both fingerprints). Only those two files. Told b.maestro gen 14.
 - 00:28 UTC: agent.json and setup.json moved to gen 10.
+- 00:27 UTC: b.maestro gen 14 checked the swap by clone and archived gen 9: 11.36 USD, 334,883 tokens at archive (its get_session). Gen 9 hand-over figure: 9.91 USD, 308,083 tokens (00:25 UTC).
+- 00:29 UTC: round asked of cl-2.licence-to-operate gen 12. Cost: 1.24 USD, 128,531 tokens (get_session, 00:29 UTC).
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9

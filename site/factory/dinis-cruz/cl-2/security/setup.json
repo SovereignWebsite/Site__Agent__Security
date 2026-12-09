@@ -158,12 +158,12 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T00:27Z",
+  "updated_at": "2026-12-09T00:29Z",
   "previous_generation": {
     "generation": 9,
     "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
     "handover": "cd5b9f1 (restart.md, Gen 9 block)",
     "key": "site/keys/retired/cl-2.security-gen9.json",
-    "archived_by": "b.maestro gen 14 (pending at this commit)"
+    "archived_by": "b.maestro gen 14, 2026-12-09 ~00:27 UTC (11.36 USD, 334,883 tokens at archive, its get_session)"
   }
 }
