@@ -72,3 +72,13 @@ Read only; still not compiled (CI is the compiler).
 ### New, low
 - N-1: sentAt is not checked against now. A team-signed code with sentAt and expires both far in the future passes S-3's 7-day rule and stays valid until then. Refuse sentAt later than now plus 10 minutes. Low: it needs a team key's signature.
 - N-2: two tests are bound to today's date. theTeamKeysAreThePinnedOnes and pinsAreCheckedByComputedFingerprintAndEnd call bundles() with the real clock, so CI goes red from 16 Dec 2026 for a reason no one changed. Pass a fixed now before notAfter, and keep one test that the real-clock pin list is not empty, named so its failure says "the pin has ended: renew it".
+
+## Addendum 2, 09:36 UTC: patch 0003 (Site__Agent__Dev-iOS fbaf869, local 360c582)
+
+### Verdict: CONDITIONS (vault scope set to lw6wfak9, Face ID, seal-for.mjs fixture)
+
+- N-1: met. sentAt later than now plus 10 minutes is refused; test aSentAtInTheFutureIsRefused.
+- N-2: met. The pin tests use a fixed day (2026-12-10); one real-clock test, noPinnedCRMAgentKeyHasEnded, fails on purpose with "pin the agent's new key".
+- T-1 forged: accepted where it is. SGitPeople's own MessageTests already cover it (aMessagePassedOnIsForged: a message saying it is from Ana, signed by Eve, opens as forged; aMessageWrittenToSomeoneElseAndResealedIsForged), and CRMHandshake accepts only trust == .contact.
+- S-1 scope: blackhat-eu gen 3 gave its vault id through the conductor (09:35 UTC): lw6wfak9 only. Condition: set the pin's vaults to ["lw6wfak9"], and test that allows("sha256:c312eee882a608ff", vaultID: "lw6wfak9") is true and any other id is false. aVaultOutsideAPinsScopeIsRefused tests an unknown key, not a pinned key's scope.
+- Still open: S-2 Face ID; the seal-for.mjs fixture.
