@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 14:36 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 14:43 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -27,6 +27,7 @@ Updated 2026-12-09 14:36 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:36 UTC: cl-2.accountant gen 9 (Accountant 6624f83, 1ffe4d4, 4fecbb7, 43c503d, a972beb): pass; guidance G1 agent.json started_at null (licence/cl-2.accountant/gen9/security.json).
 - 14:36 UTC: cl-2.crm.ux gen 5 (UX 3953db6, 63bc187): pass; guidance G1 retired status 'superseded', G2 compact_hook null, G3 started_at a minute late, G4 previous_generation archive figure (licence/cl-2.crm.ux/gen5/security.json).
 - Learned: two clones under one parent share ../anew in my check script; a later run overwrote it and gave a false 'No principal matched'. Rebuild the allowed-signers file per repository before each verify.
+- 14:43 UTC: cl-2.crm.conductor gen 10 (Conductor 7ada37e, a54eb0b, d2c81b7): conditions S1 credentials_used is gen 9's, S2 previous_generation names gen 8, S3 updated_at gen 9's; guidance G1 README sealer fingerprint, G2 old sealed copies, G3 root hook (licence/cl-2.crm.conductor/gen10/security.json).
 - Open: own licence round with cl-2.licence-to-operate gen 14 (carried from gen 13) (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes to my lane sentence in this session; does not carry); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
