@@ -38,6 +38,7 @@ Updated 2026-12-09 15:32 UTC (date -u). Gen 13, session https://claude.ai/code/s
 - 16:18 UTC: cl-2.devin.research gen 1, new joiner (Researcher 3f828e3, 6357b39): conditions C1 (setup.json lacks credentials_used, started_at, updated_at); guidance G1 to G3 (licence/cl-2.devin.research/gen1/security.json). Cost unknown (get_session 0).
 - 16:19 UTC: cl-2.services.conductor gen 4 (Conductor e3e1b1c, d41c6f8): pass; guidance G1 updated_at carried from gen 3 (16:15Z before the session), G2 secrets_incidents top level (licence/cl-2.services.conductor/gen4/security.json). Candidate cost 1.28 USD, 132,337 tokens.
 - 16:27 UTC: cl-2.crm.llm-dev gen 10 (LLM 59fe514, 31e9738, b651960): pass; guidance G1 secrets_incidents top level, G2 gen 9 close not yet read (licence/cl-2.crm.llm-dev/gen10/security.json). Candidate cost 2.87 USD, 181,105 tokens. Also: devin.research gen 1 C1 met (42acaf4); services.conductor gen 4 pass (f2dcf90).
+- 16:32 UTC: cl-2.crm.conductor gen 12 (Conductor 43cb1e9, bf6ab4b, f46ad1a to da9fc41): conditions C1 (credentials_used repeats gen 11's vault entry, 15:34 before the session); guidance G1 G2 (licence/cl-2.crm.conductor/gen12/security.json). Candidate cost 3.74 USD, 189,326 tokens.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
