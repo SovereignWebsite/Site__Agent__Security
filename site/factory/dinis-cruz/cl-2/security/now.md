@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-08 23:49 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-09 00:00 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
@@ -22,7 +22,8 @@ Updated 2026-12-08 23:49 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - 23:04 UTC: b.maestro gen 14 pass after follow-up (Maestro a1f72f5, 0908e5b: S1, S2 met; G1 to G3 taken); guidance G5 updated_at 23:04Z after its commit at 23:03:58.
 - Own round: Security stand-in pass by b.maestro gen 14 (Maestro 90545eb). Now JML pass, Accountant pass, Security pass; ABP R1 only (Dinis's lane word typed in this session).
 - 23:49 UTC: cl-2.aws.dev pins removal after v2.3b: met (Platform b4bfb11, REVIEWED empty, signed by cl-2.aws.dev, test passes); reported by cl-2.aws.conductor gen 3. Real lane review before first use still open (licence/cl-2.aws.dev/poc/8-template-v2.3.json follow_up_3).
-- Cost: 3.57 USD, 183976 tokens of context (get_session, 23:04 UTC); pushes today: 7 (gen 9); paid tools: none.
+- 9 Dec 00:00 UTC: cl-2.aws.dev PoC 6 first real run plan (lane ip0b1ra4, role sws-aws-platform-read-s3-list, s3:ListAllMyBuckets): pass with guidance G1 to G5 (proxy sees the token, so keep 900 s and the one-action policy; parameters in the committed request; no bucket names in records; record after; hand over before the run). Code read, not run here (licence/cl-2.aws.dev/poc/6-real-first-run.json). The run still needs Dinis's yes in its session.
+- Cost: 3.57 USD, 183976 tokens of context (get_session, 23:04 UTC 8 Dec); pushes since gen 9 started: 8; paid tools: none.; paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
