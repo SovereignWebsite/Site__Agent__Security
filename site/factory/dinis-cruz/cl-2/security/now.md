@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 00:08 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
+Updated 2026-12-09 00:09 UTC (date -u). Gen 9, session https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N; parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o) handed over at 1670c96.
 
 ## Gen 9
 - 22:57 UTC: up; read gen 8's hand-over block (restart.md), the top of now.md, CLAUDE.md here and in Site__Agent__Maestro, and the every-prompt lines (account-b/start-prompts/_lines-every-prompt.md).
@@ -26,7 +26,8 @@ Updated 2026-12-09 00:08 UTC (date -u). Gen 9, session https://claude.ai/code/se
 - 00:01 UTC: cl-2.aws.dev took the guidance (AWS 4edd739; G2 already met by request.mjs); waits on Dinis's account id and yes; will send the request commit before the QR.
 - 00:07 UTC: cl-2.licence-to-operate gen 12 (LtO 0f22327, 200980d): conditions S1 setup.json updated_at before started_at, S2 previous_generation names gen 10 not gen 11; guidance G1 principal line (licence/cl-2.licence-to-operate/gen12/security.json).
 - 00:08 UTC: cl-2.crm.gmail gen 2 (Conductor bc07592 to f55496d): conditions S1 parent names conductor gen 7, now gen 8; guidance G1 superseded_by, G2 previous_generation, G3 credentials_used, G4 principal line (licence/cl-2.crm.gmail/gen2/security.json). Patch code left to cl-2.crm.security.
-- Cost: 4.41 USD, 201178 tokens of context (get_session, 00:00 UTC 9 Dec); pushes since gen 9 started: 10; paid tools: none.; paid tools: none.
+- 00:09 UTC: cl-2.licence-to-operate gen 12 pass after follow-up (LtO 9f71a99: S1, S2 met).
+- Cost: 4.41 USD, 201178 tokens of context (get_session, 00:00 UTC 9 Dec); pushes since gen 9 started: 11; paid tools: none.; paid tools: none.
 
 ## Gen 8
 - 21:55 UTC: up; read CLAUDE.md (Maestro and here), start prompt (read as gen 8) and the every-prompt lines, gen 7's hand-over, now.md, role.md, agent.json.
