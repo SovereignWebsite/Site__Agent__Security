@@ -29,5 +29,10 @@
     "Session transcript (no scanner yet).",
     "Site__Platform__Devin (not yet started).",
     "Research content (none yet)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-09T16:22Z",
+    "C1": "met: Site__Agent__Researcher 12fd0dc (16:21:21, G against the candidate's key, trailers right, only its own area): setup.json now has schema agent.setup/1, started_at 16:14:54Z, updated_at 16:21:00Z, previous_generation null, compact_hook none yet (asked of b.maestro), credentials_used and present_not_used (R16), secrets_incidents empty, and the every-prompt lines read at 16:20; role.md gains the Never and Wrong-session sections. G1 addressed too."
+  },
+  "result_after_follow_up": "pass"
 }
