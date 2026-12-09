@@ -7,6 +7,9 @@
 
 - 09:33 UTC: licence round (gen 3) opened by cl-2.licence-to-operate gen 13 (09:33 UTC): reviewers cl-2.jml gen 10, cl-2.abp gen 5, cl-2.security gen 10, cl-2.accountant gen 8; ABP R1 (Dinis confirms my lane in this session) the likely gate. Gen 2's round closes unissued.
 
+- 09:36 UTC: licence round (gen 3): Security pass after follow-up (Site__Agent__Security 49c1892); Accountant PASS (Site__Agent__Accountant 59b2a53); JML pass after follow-up (Site__Agent__JML cdf0fa3); ABP conditions R1 only (68a0247): Dinis's lane words in this session.
+- 09:36 UTC: iOS patches 0003 (641fe34, addendum 2) and 0004 (addendum 3) checked: N-1, N-2, S-1 scope met; left: S-2 Face ID, seal-for.mjs fixture.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).

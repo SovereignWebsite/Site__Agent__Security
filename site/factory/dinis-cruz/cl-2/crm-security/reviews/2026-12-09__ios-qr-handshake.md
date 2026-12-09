@@ -82,3 +82,8 @@ Read only; still not compiled (CI is the compiler).
 - T-1 forged: accepted where it is. SGitPeople's own MessageTests already cover it (aMessagePassedOnIsForged: a message saying it is from Ana, signed by Eve, opens as forged; aMessageWrittenToSomeoneElseAndResealedIsForged), and CRMHandshake accepts only trust == .contact.
 - S-1 scope: blackhat-eu gen 3 gave its vault id through the conductor (09:35 UTC): lw6wfak9 only. Condition: set the pin's vaults to ["lw6wfak9"], and test that allows("sha256:c312eee882a608ff", vaultID: "lw6wfak9") is true and any other id is false. aVaultOutsideAPinsScopeIsRefused tests an unknown key, not a pinned key's scope.
 - Still open: S-2 Face ID; the seal-for.mjs fixture.
+
+## Addendum 3, 09:36 UTC: patch 0004 (Site__Agent__Dev-iOS 816d88c, local e1aab71)
+
+- S-1 scope: met. The Black Hat agent's pin (sha256:c312eee882a608ff) may hand over vault lw6wfak9 only; the test checks lw6wfak9 allowed and another id refused for that pin. An id, not a key.
+- Verdict: CONDITIONS, two left before any real vault key is kept on a device or TestFlight: S-2 Face ID, and the seal-for.mjs interop fixture opened in CI. Pin rotation without a build stays with the CRM keeper and Dinis. Nothing has been compiled yet: CI is the compiler.
