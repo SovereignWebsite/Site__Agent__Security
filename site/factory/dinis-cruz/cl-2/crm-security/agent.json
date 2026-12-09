@@ -30,12 +30,12 @@
   "key_commit": "fef9b80",
   "fingerprint": "sha256:b981b1558831effe",
   "signing_fingerprint": "sha256:9b820dfc483a6537",
-  "state": "up: key swapped; R38-6 review base built (500/500 on R38-5); waiting for R38-6 from llm-dev gen 9",
+  "state": "R38-6 PASS (R38-6-1 low); T1 read sent; licence round (JML pending, ABP R1 open)",
   "waiting_on": [
     {
-      "what": "R38-6 patch (materials requests)",
+      "what": "R38-6-1 fix (low) or llm-dev answer",
       "who": "cl-2.crm.llm-dev gen 9",
-      "since": "2026-12-09T16:10Z"
+      "since": "2026-12-09T16:18Z"
     },
     {
       "what": "iOS handshake S-2 Face ID and seal-for.mjs fixture (0005, 0006)",
@@ -56,7 +56,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-09T16:12Z",
+  "updated": "2026-12-09T16:18Z",
   "previous": [
     {
       "generation": 1,
