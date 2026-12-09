@@ -10,6 +10,10 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), from 15:04 UTC 9 Dec 2026
+- Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS). Start prompt Site__Agent__Conductor 808d408.
+- Key e7e82be (signed by gen 3); fingerprint sha256:6e9fc6c021c3df97, signing sha256:e1e769e024ab343c.
+- Queue: now.md Open.
 ### Gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW), hand-over 9 Dec 2026 15:03 UTC at 301,544 tokens, 9.68 USD (get_session)
 - Parent: cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS; gen 9 archived). Key swap: send your public key JSON to gen 3, which commits it keeping its key as site/keys/retired/cl-2.crm.security-gen3.json.
 - Licence (gen 3): JML, Security, Accountant pass; ABP R1 only (Dinis's lane words in the session). Issuer cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv). A new generation re-runs the round; the reviewers asked for: previous_generation in setup.json and agent.json, a cost line with a figure ("unknown" if get_session reads 0), a restart.md block, both parents, co-author line on every commit, times only from date -u in the same call.

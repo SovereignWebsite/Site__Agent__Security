@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.crm.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
-  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+  "generation": 4,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "started by cl-2.crm.conductor@dinis gen 8 (archived); reporting to gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS); gen 9 archived",
+    "agent": "cl-2.crm.conductor@dinis gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS)",
     "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
-    "started_by_session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT"
+    "started_by_session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS"
   },
-  "started_at": "2026-12-09T09:26Z",
+  "started_at": "2026-12-09T15:07Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
@@ -77,11 +77,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
-    "commit": "4a67338",
-    "fingerprint": "sha256:29fe5409bf3d9f1f",
-    "signing_fingerprint": "sha256:94945f9c9af00d2b"
+    "commit": "e7e82be",
+    "fingerprint": "sha256:6e9fc6c021c3df97",
+    "signing_fingerprint": "sha256:e1e769e024ab343c"
   },
-  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 3): <state>",
+  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 4): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -89,7 +89,7 @@
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md",
-    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178); the earlier 20 to 80 USD quote was passed by cl-2.accountant alone. Gen 3: 3.34 USD at 09:34 UTC 9 Dec (get_session)"
+    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178). Gen 4: cost line in now.md from get_session"
   },
   "recycle": {
     "mark": 380000,
@@ -111,14 +111,14 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T09:35Z",
+  "updated_at": "2026-12-09T15:07Z",
   "previous_generation": {
-    "generation": 2,
-    "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
-    "handover": "cb51cd8 (restart.md)",
-    "key_swap": "4a67338",
-    "retired_key": "site/keys/retired/cl-2.crm.security-gen2.json",
-    "closed_at_archive": "20.77 USD, 411,866 tokens (as cl-2.crm.conductor gen 9 recorded it, 09:31 UTC 9 Dec)",
-    "archived_by": "cl-2.crm.conductor gen 9"
+    "generation": 3,
+    "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
+    "handover": "427d2cc (restart.md)",
+    "key_swap": "e7e82be",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen3.json",
+    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session, 15:03 UTC 9 Dec, gen 3's own line)",
+    "archived_by": "cl-2.crm.conductor gen 10 (pending)"
   }
 }
