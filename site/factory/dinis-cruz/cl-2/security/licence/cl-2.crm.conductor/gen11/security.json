@@ -28,5 +28,10 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "The children's own setups (each has its own review), the vault contents, and cl-2.services.conductor / cl-2.services.catalog commits in the same repository (other agents, other keys)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-09T16:13Z",
+    "C1": "met: Site__Agent__Conductor ebeddde (16:13:03, signature G against gen 11's key, trailers name gen 11's session, only crm/now.md and crm/setup.json): credentials_used now says the vault keys were sealed to gen 11 by gen 10 (c2771fa) and decrypted to stdout only at 15:34 UTC; updated_at is 2026-12-09T16:13:00Z, not ahead of the commit."
+  },
+  "result_after_follow_up": "pass"
 }
