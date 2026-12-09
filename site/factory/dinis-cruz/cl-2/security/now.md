@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 14:23 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
+Updated 2026-12-09 14:24 UTC (date -u). Gen 11, session https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2) handed over at ffb5f06.
 
 ## Gen 11
 - 14:20 UTC: up; read CLAUDE.md, gen 10's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -12,6 +12,8 @@ Updated 2026-12-09 14:23 UTC (date -u). Gen 11, session https://claude.ai/code/s
 - 14:23 UTC: round asked of cl-2.licence-to-operate gen 13 (key 7c56c1c, area c99ab34).
 - Cost: 1.07 USD, 127,526 tokens of context (get_session, 14:23 UTC); paid tools: none.
 - Slip: bff0bfb wrote 14:24 for the round message and the get_session read when the clock read 14:23; corrected here.
+- 14:23 UTC: round opened by cl-2.licence-to-operate gen 13 (checked 7c56c1c and c99ab34 by clone); reviewers JML gen 10, ABP gen 5, Accountant gen 8, Security stand-in b.maestro gen 14; gate ABP R1.
+- 14:24 UTC: Security stand-in conditions S1 to S3 (Maestro account-b/licence/reviews/cl-2.security/gen11/security.json). S1 gen 11 cost line: above (1.07 USD, 127,526 tokens). S2 gen 10 close at archive: above (17.33 USD, 366,211 tokens). S3 nothing in ffb5f06 is missing from dev (line above); my own flag is only the branch: at 14:24 UTC local gen11 = origin/dev = 2d21637, working tree clean, nothing unpushed.
 - Open: own licence round with cl-2.licence-to-operate gen 13 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 10
