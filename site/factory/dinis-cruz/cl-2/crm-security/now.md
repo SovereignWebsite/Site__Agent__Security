@@ -9,6 +9,8 @@
 - 16:12 UTC: gen 4 archived; close at archive 9.95 USD, 321,311 tokens (get_session 16:12 UTC).
 - 16:12 UTC: licence round (gen 5) opened by issuer gen 16; reviewers cl-2.jml gen 13, cl-2.abp gen 7, cl-2.security gen 13, cl-2.accountant gen 11. R1 open: Dinis's yes on my lane in this session, or his yes to the lane sentences shown together (Site__Agent__ABP 9ccbfd0, lanes-for-dinis.md section 7).
 - Cost: 2.35 USD, 160,733 tokens of context (get_session 16:12 UTC).
+- 16:13 UTC: licence round (gen 5): Accountant pass (Site__Agent__Accountant 9188df7, 389cd0c; 9.94509766 rounds to 9.95); Security pass by b.maestro gen 14 standing in (Site__Agent__Maestro 0157ec4, 2d206f4; S1 fixed in 7a93b99). JML pending; ABP R1 open.
+- 16:17 UTC: Site__Tool__CRM ca56e69 (infra: blackhat-eu gen 3 key into site/keys, on Dinis's 16:10 yes in infra's session) and 1e6e293 (bot: signers.mjs reads the IaC's org/signer-overrides.json, which accepts d6e0660). Read against T1: site/keys widens nothing itself, but the signer check was the only hold on d6e0660, which puts that key on the flat TRUSTED list; pages.yml deploys dev on push, so T1 (high) goes live at the next build (Actions runs not readable from here). No caps, no not_after, key said retired but listed active; Dinis's quoted yes does not name the trust widening. Options sent to the conductor and b.maestro: revert the build-site.mjs line, or land T1-T2 caps on blackhat-eu's current key. R38 base unaffected (only site/keys and .github/ci changed).
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).
