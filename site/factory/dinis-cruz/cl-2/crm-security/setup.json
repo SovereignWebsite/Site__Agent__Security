@@ -5,8 +5,9 @@
   "generation": 3,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "cl-2.crm.conductor@dinis gen 9 (https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg); gen 8 archived",
-    "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg"
+    "agent": "started by cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT, archived); now reporting to gen 9 (https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg)",
+    "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
+    "started_by_session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT"
   },
   "started_at": "2026-12-09T09:26Z",
   "basis": {
@@ -88,7 +89,7 @@
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md",
-    "quote": "cl-2.crm.conductor's quote of 20 to 80 USD for its four agents, as cl-2.accountant gen 6 gives it (Site__Agent__Accountant 5e31888); spend so far: gen 1 11.42 USD, gen 2 4.51 USD at 21:56 UTC"
+    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178); the earlier 20 to 80 USD quote was passed by cl-2.accountant alone. Gen 3: 3.34 USD at 09:34 UTC 9 Dec (get_session)"
   },
   "recycle": {
     "mark": 380000,
@@ -110,5 +111,14 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-09T09:31Z"
+  "updated_at": "2026-12-09T09:35Z",
+  "previous_generation": {
+    "generation": 2,
+    "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+    "handover": "cb51cd8 (restart.md)",
+    "key_swap": "4a67338",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen2.json",
+    "closed_at_archive": "20.77 USD, 411,866 tokens (as cl-2.crm.conductor gen 9 recorded it, 09:31 UTC 9 Dec)",
+    "archived_by": "cl-2.crm.conductor gen 9"
+  }
 }

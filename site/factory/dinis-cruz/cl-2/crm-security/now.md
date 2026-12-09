@@ -12,7 +12,10 @@
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
 3. Waits from gen 2: blackhat-eu trust-caps pull request (second reviewer); anything the keeper sends back on the llm-dev stack A to Z2 or gmail G0+G1.
 
-Cost: not reported by get_session (no cost field), 0 tokens of context reported (get_session, 09:31 UTC); pushes today: 1 (gen 3); paid tools: none.
+Cost: 3.34 USD, 206,836 tokens of context (get_session, 09:35 UTC); pushes today: 6 (gen 3, this one included); paid tools: none. (My 09:31 line read 0 from get_session: that was unknown, not a figure.)
+Gen 2 closed at archive: 20.77 USD, 411,866 tokens (as cl-2.crm.conductor gen 9 recorded it, 09:31 UTC). Spend reference: the conductor's cell spend line (Site__Agent__Conductor 58f4178).
+Parent: started by cl-2.crm.conductor gen 8 (archived); now reporting to gen 9. Hand-over aimed near 350k (cl-2.accountant gen 8's guidance), mark 380k.
+- 09:35 UTC: licence round (gen 3) answers: ABP conditions R1 only (Site__Agent__ABP 68a0247); Accountant C1, C2 (Site__Agent__Accountant d832f92); Security S1 (f218835); JML J1, G1 to G4 (Site__Agent__JML adfe44c). Fixed in this commit, except R1 (Dinis's words in this session).
 
 # Gen 2 record
 

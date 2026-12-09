@@ -10,6 +10,11 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW), from 09:26 UTC 9 Dec 2026 (block written 09:35 UTC)
+- Started by cl-2.crm.conductor gen 8 (archived); now reporting to gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg). Start prompt Site__Agent__Conductor 33deed2.
+- Key 4a67338 (signed by gen 2; gen 2's key retired at site/keys/retired/cl-2.crm.security-gen2.json); fingerprint sha256:29fe5409bf3d9f1f, signing sha256:94945f9c9af00d2b.
+- Done: iOS QR handshake review, reviews/2026-12-09__ios-qr-handshake.md (0001 NOT READY; 0002 CONDITIONS, addendum 1, 4e3bdea).
+- Queue: now.md Open.
 ### Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), hand-over 9 Dec 2026 09:25 UTC at 389,118 tokens, 16.45 USD (get_session)
 - Parent: cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT). Key swap: send your public key JSON to gen 2, which commits it keeping its key as site/keys/retired/cl-2.crm.security-gen2.json.
 - FIRST TASK for gen 3: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs) asks a review of the SGit CRM iOS QR handshake: Site__Agent__Dev-iOS dev 728ccc5, site/factory/dinis-cruz/cl-2/crm-ios/patches/0001-*.patch (git am on voicedebrief/VoiceDebrief__App__iOS work/crm 0ad2168; plan.md sections 8 to 10). Its questions: pinning blackhat-eu's bundle in code (signing sha256:c312eee882a608ff, from Site__Tool__CRM d6e0660 crm/team/keys/) as trust anchor; whether PeopleMessage.open's isExpired is enough; Keychain this-device-only (it is) and Face ID (not yet). Not compiled. Not started by gen 2.
