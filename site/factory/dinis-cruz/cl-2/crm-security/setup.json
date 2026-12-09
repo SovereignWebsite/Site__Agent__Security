@@ -110,8 +110,11 @@
     ]
   },
   "role_file": "role.md",
-  "licence": null,
-  "updated_at": "2026-12-09T15:07Z",
+  "licence": {
+    "file": "",
+    "commit": ""
+  },
+  "updated_at": "2026-12-09T15:11Z",
   "previous_generation": {
     "generation": 3,
     "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
@@ -126,5 +129,6 @@
     "file": ".claude/settings.json (repository root)",
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
     "state": "present"
-  }
+  },
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/808d408/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen4.md (808d408)"
 }

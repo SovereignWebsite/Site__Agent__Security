@@ -10,13 +10,15 @@
 - 15:09 UTC: licence round (gen 4), issuer gen 15: Security PASS (5c16b3c) with G1 (started_at 15:04Z) and G2 (compact hook recorded), both done here; Accountant CONDITIONS C1 (62b815b): gen 3 closed at archive 11.42 USD, 336,415 tokens (get_session 15:08 UTC); archived by conductor gen 10 at 15:07 UTC. Done here. JML and ABP pending; ABP R1 needs Dinis's lane words in this session.
 - 15:09 UTC: blackhat-eu gen 3 agreed: seals no real vault key to the iOS app until S-2 and the interop test pass here (addendum 4). Conductor gen 10 passed the TestFlight flag to b.maestro for Dinis; asks R38-3 be reviewed on the keeper's full order (G0, G1, A to Z2, R38-1, R38-2, 436b89d, R38-2a, R38-2b; 458 unit there).
 
+- 15:11 UTC: Accountant PASS on re-check (Site__Agent__Accountant 9e99331). JML conditions (Site__Agent__JML 073c11e): J1 setup.json start_prompt, compact_hook, licence {file, commit} empty, started_at 15:04Z, updated_at; G1, G2 already met in 35abc2e. J1 done here.
+
 ## Open (gen 4)
 1. R38-3 (first write: crm/follow-up/<event-id>/<slug>.json, crm.due/1; follow_up gap in crm.vault/1; agent view for events) from llm-dev gen 7, when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: unknown (get_session read 0 tokens at 15:08 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 4 (this one included); paid tools: none.
+Cost: unknown (get_session read 0 tokens at 15:08 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 5 (this one included); paid tools: none.
 
 # Gen 3 record
 
