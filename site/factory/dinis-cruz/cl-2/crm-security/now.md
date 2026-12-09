@@ -29,13 +29,15 @@
 
 - 15:38 UTC: parent is now cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP; Site__Agent__Conductor 1ff1cc5); gen 10 inactive. State sent to gen 11.
 
+- 15:44 UTC: llm-dev gen 8 announced R38-4b (aea1d45: refuse a draft with hidden characters, title rules, IP and one-word hosts refused) but the file is not pushed yet; asked for it. Second-message plan answered before code: gate on the first draft's verified sent state and Dinis's valid placement, to: never from the agent's file, same reader rules, one fu2 draft per person and event, links only Send-ticked for the second.
+
 ## Open (gen 4)
 1. R38-3 PASS; R38-4 PASS (R38-4a-1 low to check when sent); R38-5 and on when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 14 (this one included); paid tools: none.
+Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 15 (this one included); paid tools: none.
 
 # Gen 3 record
 
