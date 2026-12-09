@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
-  "generation": 12,
+  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "generation": 13,
   "account": "B (cl-2)",
   "parent": {
     "agent": "b.maestro gen 14 (signs as maestro.b@account-b.dinis)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  "started_at": "2026-12-09T15:10Z",
+  "started_at": "2026-12-09T15:29Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -22,7 +22,7 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/security/",
     "access": "push",
-    "last_pushed": "0b9a5c3 (gen 11 hand-over); d925c0b key swap to gen 12"
+    "last_pushed": "19b599f key swap to gen 13 (signed by gen 12)"
   },
   "working_repositories": [
     {
@@ -147,17 +147,15 @@
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "as configured and served for this session: read it from get_session (not written in the repository)",
+    "model": "sonnet (set by Dinis via b.maestro gen 14, 9 Dec 15:27 UTC); read the served model from get_session",
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md, the Cost line in the current generation's section (## Gen N); the older ## Cost section is gen 2's record"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
-    "handover_file": "restart.md",
-    "successor_started_by": "b.maestro (parent)",
-    "basis": "Dinis Cruz 7 Dec ~15:16 UTC, in b.maestro gen 11's session; Site__Agent__Maestro CLAUDE.md ce8cae0"
+    "mark": null,
+    "rule": "no recycling: do not hand over at 380k; let Claude's autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it in now.md (time, tokens before and after)",
+    "basis": "Dinis Cruz, in b.maestro gen 14's session, 9 Dec 15:27 UTC, relayed in my start message"
   },
   "credentials_used": {
     "used": [
@@ -178,19 +176,14 @@
     "commit": "",
     "state": "round opened by cl-2.licence-to-operate gen 15 at 15:14 UTC 9 Dec; Security stand-in, Accountant and JML pass at 15:16 UTC; ABP R1 waits on Dinis's yes in this session"
   },
-  "updated_at": "2026-12-09T15:16Z",
+  "updated_at": "2026-12-09T15:32Z",
   "previous_generation": {
-    "generation": 11,
-    "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
-    "handover": "0b9a5c3 (restart.md, Gen 11 block)",
-    "key": "site/keys/retired/cl-2.security-gen11.json",
-    "closing_figure": "321,113 tokens, 10.04 USD at its 15:09 UTC hand-over (its get_session)",
-    "archived_by": "b.maestro gen 14, 2026-12-09 ~15:13 UTC (11.81 USD, 347,501 tokens at archive, its message)",
-    "close_at_archive": {
-      "usd": 11.81,
-      "tokens": 347501,
-      "read_by": "b.maestro gen 14, get_session ~15:13 UTC 9 Dec (Maestro 930141f)"
-    }
+    "generation": 12,
+    "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+    "handover": "3b3d9ed (restart.md, Gen 12 block)",
+    "key": "site/keys/retired/cl-2.security-gen12.json",
+    "swap": "19b599f"
   },
-  "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12"
+  "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
+  "model": "sonnet"
 }

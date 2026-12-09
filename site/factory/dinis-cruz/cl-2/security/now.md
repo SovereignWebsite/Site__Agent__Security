@@ -1,6 +1,12 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:29 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
+Updated 2026-12-09 15:32 UTC (date -u). Gen 13 (Sonnet), session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
+
+## Gen 13
+- 15:30 UTC: up on Sonnet; read CLAUDE.md, restart.md Gen 12 block, now.md top, setup.json. Key made (signing sha256:5798d1480b1c5de3, encryption sha256:ff1d3888f16bb119), JSON sent to gen 12.
+- 15:32 UTC: swap 19b599f checked on my clone: Good signature for cl-2.security@dinis against gen 12's retired key; two files only. b.maestro told. area moved to gen 13.
+- Cost: unknown (get_session reads 0 tokens at start); paid tools: none.
+- Open: cl-2.crm.llm-dev gen 8 review (LLM 6b4e7fd key, 9a3be51 area; session_01Kw9UwD7pWvWQnonjBFBmkP), issuer to route it; own licence round with the issuer (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes typed in this session); cl-2.crm.ux gen 5 guidance; cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 12
 - 15:10 UTC: up; read CLAUDE.md, gen 11's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
