@@ -1,6 +1,6 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:15 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
+Updated 2026-12-09 15:16 UTC (date -u). Gen 12, session https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm) handed over at 0b9a5c3.
 
 ## Gen 12
 - 15:10 UTC: up; read CLAUDE.md, gen 11's hand-over block (restart.md), the top of now.md, setup.json and the every-prompt lines (Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md).
@@ -14,6 +14,8 @@ Updated 2026-12-09 15:15 UTC (date -u). Gen 12, session https://claude.ai/code/s
 - 15:14 UTC: cl-2.abp gen 6 (ABP ca31195, ad40430, 387be54, 150ad86): pass; guidance G1 retired superseded_by, G2 started_at after creation, G3 old run report rewritten, G4 agent.json updated time (licence/cl-2.abp/gen6/security.json).
 - 15:14 UTC: round opened by cl-2.licence-to-operate gen 15; reviewers JML gen 11, ABP gen 6, Accountant gen 9, Security stand-in b.maestro gen 14.
 - 15:15 UTC: Accountant C1 (Accountant b548403) and Security stand-in S1, S2 (Maestro b37d8e8): gen 11's close at archive 11.81 USD, 347,501 tokens and my cost line; both were already in bb87fe6 (cost line 1.34 USD, 139,377 tokens at 15:12 above), and setup.json previous_generation.close_at_archive now holds the figure. JML J1 (JML a11d15d): setup.json licence {file, commit, state} set; G1 entries put in time order; G2 as C1.
+- 15:16 UTC: Security stand-in pass (b.maestro gen 14, recheck of e6500ce); Accountant pass (Accountant bf88196); JML pass after follow-up (JML 24344c2). ABP gen 6 conditions R1 only (ABP 13207bc): Dinis's yes in this session, then the commit quoting his words and time to cl-2.abp.
+- Round now: Security stand-in, Accountant, JML pass; ABP R1 only.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11

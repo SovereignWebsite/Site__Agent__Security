@@ -176,9 +176,9 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "round opened by cl-2.licence-to-operate gen 15 at 15:14 UTC 9 Dec; Accountant C1, Security stand-in S1 S2, JML J1 met at this commit; ABP R1 waits on Dinis's yes in this session"
+    "state": "round opened by cl-2.licence-to-operate gen 15 at 15:14 UTC 9 Dec; Security stand-in, Accountant and JML pass at 15:16 UTC; ABP R1 waits on Dinis's yes in this session"
   },
-  "updated_at": "2026-12-09T15:15Z",
+  "updated_at": "2026-12-09T15:16Z",
   "previous_generation": {
     "generation": 11,
     "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
