@@ -6,7 +6,7 @@
   "account": "B (cl-2)",
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "cl-2.crm.conductor@dinis gen 7 (https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV); gen 6 archived",
+  "parent": "cl-2.crm.conductor@dinis gen 8 (https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT); gen 7 archived",
   "started_by": "cl-2.crm.conductor@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35)",
   "started_at": "2026-12-08T21:45Z",
   "started": "2026-12-08T21:45Z",
@@ -28,38 +28,23 @@
   "key_commit": "1e50ddc",
   "fingerprint": "sha256:7ad68ed9759a5275",
   "signing_fingerprint": "sha256:9476282c3aed68e9",
-  "state": "gen 2 up; patch L reviewed: not ready (L-1 critical); licence round to re-run",
+  "state": "reviews clear (patch L, outreach R27, Gmail G0/G1 pass); licence waits on ABP R1 (Dinis); trust-caps PR to come",
   "waiting_on": [
-    {
-      "what": "patch L: no open finding (Q met L-1, L-2)",
-      "who": "cl-2.crm.llm-dev gen 3",
-      "since": "2026-12-08T21:50Z"
-    },
-    {
-      "what": "R27-1, R27-2 fixes",
-      "who": "cl-2.crm.outreach gen 2",
-      "since": "2026-12-08T21:50Z"
-    },
     {
       "what": "trust-caps pull request (second reviewer)",
       "who": "cl-2.crm.blackhat-eu gen 3",
       "since": "2026-12-08T21:28Z"
     },
     {
-      "what": "gmail gen 2's phase 2 patches (G0, G1): review when sent",
-      "who": "cl-2.crm.gmail",
-      "since": "2026-12-08T21:29Z"
-    },
-    {
       "what": "licence round (gen 2)",
-      "who": "cl-2.licence-to-operate gen 10",
+      "who": "Dinis Cruz (ABP R1 in this session); cl-2.licence-to-operate gen 12 issues",
       "since": "2026-12-08T21:50Z"
     }
   ],
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-08T23:53Z",
+  "updated": "2026-12-09T00:07Z",
   "previous": [
     {
       "generation": 1,
