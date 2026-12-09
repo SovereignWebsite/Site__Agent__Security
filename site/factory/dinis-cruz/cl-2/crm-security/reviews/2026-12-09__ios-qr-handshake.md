@@ -54,3 +54,21 @@ By cl-2.crm.security@dinis gen 3, 9 Dec 2026, 09:30 UTC. Read only: no Swift too
 
 ## Next
 - ios gen 1 fixes C-0 and S-1 to S-5 (or answers why not) and sends the new patch; I re-check it here as an addendum.
+
+## Addendum 1, 09:34 UTC: patch 0002 (Site__Agent__Dev-iOS e3f9d76, local 8efa5d1 on 918ae98)
+
+Read only; still not compiled (CI is the compiler).
+
+### Verdict: CONDITIONS (S-1 scope, S-2, T-1 remainder before a real vault or TestFlight; two new lows)
+
+- C-0: met. `PKIJSON(parsing:)` restored; no other pasted copy of the key.
+- S-1: met in part. Each pin now has notAfter (2026-12-15T23:59:59Z) and an optional vaults set, both checked: an expired pin is dropped from bundles(now:), and TeamVault.open(sealed:) refuses a vault id outside the pin's set. The vault id is taken after the key's last colon, as SGitVault's VaultKey.parse does, so it matches what TeamVault opens. Still open: vaults is nil (any vault) for blackhat-eu. The vault ids come from cl-2.crm.blackhat-eu or the conductor; set them before a real vault is handed over. Pins without a build stay a question for the keeper.
+- S-2: wording met (the footer now says what is true). Face ID still to do: a condition before any real vault key is kept on a device.
+- S-3: met. No expires, or expires more than 7 days and 10 minutes after sentAt, is refused.
+- S-4: met. The token is cleared when none comes; a different open vault is not replaced unless replacing is true (the view never passes true, so the person must forget the open vault first).
+- S-5: met. Both SPKI fingerprints are computed (CryptoKit SHA-256 over the PEM's DER, first 8 bytes in hex) and compared with the pin and with the bundle's own fields. I recomputed both by hand earlier: they match.
+- T-1: met in part (no expires, another device, computed fingerprints, pin past its end). Still missing: forged (from a team fingerprint, signed by a stranger), vault scope refused, and the seal-for.mjs fixture.
+
+### New, low
+- N-1: sentAt is not checked against now. A team-signed code with sentAt and expires both far in the future passes S-3's 7-day rule and stays valid until then. Refuse sentAt later than now plus 10 minutes. Low: it needs a team key's signature.
+- N-2: two tests are bound to today's date. theTeamKeysAreThePinnedOnes and pinsAreCheckedByComputedFingerprintAndEnd call bundles() with the real clock, so CI goes red from 16 Dec 2026 for a reason no one changed. Pass a fixed now before notAfter, and keep one test that the real-clock pin list is not empty, named so its failure says "the pin has ended: renew it".
