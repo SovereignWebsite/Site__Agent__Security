@@ -8,8 +8,8 @@
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
   "parent": "started by cl-2.crm.conductor@dinis gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS)",
   "started_by": "cl-2.crm.conductor@dinis gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS)",
-  "started_at": "2026-12-09T15:07Z",
-  "started": "2026-12-09T15:07Z",
+  "started_at": "2026-12-09T15:04Z",
+  "started": "2026-12-09T15:04Z",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/808d408/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen4.md (808d408)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
@@ -80,7 +80,8 @@
     "handover": "427d2cc (restart.md)",
     "key_swap": "e7e82be",
     "retired_key": "site/keys/retired/cl-2.crm.security-gen3.json",
-    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session, 15:03 UTC 9 Dec, gen 3's own line)",
-    "archived_by": "cl-2.crm.conductor gen 10 (pending)"
+    "archived_by": "cl-2.crm.conductor gen 10, 15:07 UTC 9 Dec",
+    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session 15:03 UTC, gen 3's own line)",
+    "closed_at_archive": "11.42 USD, 336,415 tokens (get_session 15:08 UTC, as cl-2.accountant gen 9 read it)"
   }
 }

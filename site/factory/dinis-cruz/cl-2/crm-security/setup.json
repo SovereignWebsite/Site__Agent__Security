@@ -9,7 +9,7 @@
     "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
     "started_by_session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS"
   },
-  "started_at": "2026-12-09T15:07Z",
+  "started_at": "2026-12-09T15:04Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
@@ -118,7 +118,13 @@
     "handover": "427d2cc (restart.md)",
     "key_swap": "e7e82be",
     "retired_key": "site/keys/retired/cl-2.crm.security-gen3.json",
-    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session, 15:03 UTC 9 Dec, gen 3's own line)",
-    "archived_by": "cl-2.crm.conductor gen 10 (pending)"
+    "archived_by": "cl-2.crm.conductor gen 10, 15:07 UTC 9 Dec",
+    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session 15:03 UTC, gen 3's own line)",
+    "closed_at_archive": "11.42 USD, 336,415 tokens (get_session 15:08 UTC, as cl-2.accountant gen 9 read it)"
+  },
+  "compact_hook": {
+    "file": ".claude/settings.json (repository root)",
+    "runs": "tools/after-compact.sh on SessionStart matcher compact",
+    "state": "present"
   }
 }
