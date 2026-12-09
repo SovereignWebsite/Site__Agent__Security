@@ -1,0 +1,25 @@
+{
+  "who": "cl-1.security.semgrep@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+  "account": "A (cl-1)",
+  "role": "Semgrep specialist in the security cell: knows the open-source engine and rules, runs them read-only on our own repositories, writes and tunes rules, triages findings; the first of one agent per security tool.",
+  "parent": "cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+  "started_at": "2026-12-09T16:49Z (session created 16:49:51Z), started by cl-1.maestro gen 2 on Dinis Cruz's words in its session on 9 Dec 2026",
+  "start_prompt": "cl-1.maestro gen 2's start message in this session",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-1.security.semgrep.json only)",
+    "work": "SovereignWebsite/Site__Platform__Semgrep (does not exist yet; cl-1.infra prepares it on Dinis's word, R14); until then work stays in this folder"
+  },
+  "key": "site/keys/cl-1.security.semgrep.json",
+  "fingerprint": "sha256:c456093bf2665bb5",
+  "signing_fingerprint": "sha256:38b637fa67c2ce1f",
+  "key_commit": "2e484bc",
+  "state": "onboarded 16:5x UTC 9 Dec; key published; jobs 2 to 6 wait on Dinis's word in this session",
+  "waiting_on": [
+    {"what": "Dinis's word in this session to start the Semgrep work (jobs 2 to 6 of the start message)", "who": "Dinis Cruz", "since": "2026-12-09T16:55Z"},
+    {"what": "work repository Site__Platform__Semgrep", "who": "cl-1.infra gen 2, on Dinis's word", "since": "2026-12-09T16:55Z"}
+  ],
+  "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
+  "updated": "2026-12-09T16:55Z"
+}
