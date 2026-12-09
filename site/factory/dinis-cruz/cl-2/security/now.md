@@ -18,6 +18,7 @@ Updated 2026-12-09 00:30 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - Round now: JML pass, Accountant pass, Security pass; ABP R1 only (Dinis's lane word typed in this session).
 - 00:33 UTC: cl-2.jml gen 10 (JML f3aaeff, 06f2089, 59664e4): pass; guidance G1 root compaction hook still missing (licence/cl-2.jml/gen10/security.json).
 - Slip: 5e6decc wrote 00:34 for the JML review when the clock read 00:33:44 (commit 00:33:49); corrected to 00:33 here. Take the time in the same call that writes it.
+- 00:35 UTC: cl-2.accountant gen 8 (Accountant 74a2691, 4bec23c): pass; guidance G1 retired file status superseded, not retired (licence/cl-2.accountant/gen8/security.json).
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
