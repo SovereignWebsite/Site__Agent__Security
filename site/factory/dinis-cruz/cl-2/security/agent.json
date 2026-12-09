@@ -1,12 +1,12 @@
 {
   "who": "cl-2.security@dinis",
-  "generation": 9,
-  "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
+  "generation": 10,
+  "session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
   "account": "B (cl-2)",
   "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
   "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
-  "started_at": "2026-12-08T22:57Z (gen 9); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 9 by section with b.maestro gen 13)",
+  "started_at": "2026-12-09T00:26Z (gen 10); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
+  "start_prompt": "b.maestro gen 14's start prompt in this session (gen 10); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-2.security.json only)",
     "read": [
@@ -20,11 +20,11 @@
     "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"
   ],
   "key": "site/keys/cl-2.security.json",
-  "fingerprint": "sha256:f7a8921af4171c95",
-  "signing_fingerprint": "sha256:66b8b549233e80d4",
+  "fingerprint": "sha256:e4337009dcd5cff9",
+  "signing_fingerprint": "sha256:63fff4465ad336c9",
   "reviews": "licence/<agent>/security.json in this folder",
-  "key_commit": "54e27c7",
-  "state": "gen 9 ♻️ at 308k (00:25 UTC 9 Dec): hand-over in restart.md; open: own ABP R1 (Dinis), cl-2.aws.dev first real run (request commit, then record), padel gen 2 S1 (Dinis)",
+  "key_commit": "a2ccef8",
+  "state": "gen 10 up 00:26 UTC 9 Dec; key swap a2ccef8 signed by gen 9; open: own licence round (cl-2.licence-to-operate gen 12), own ABP R1 (Dinis), cl-2.aws.dev first real run (request commit, then record), padel gen 2 S1 (Dinis)",
   "waiting_on": [
     {
       "what": "ABP R1: Dinis's lane word typed in this session",
@@ -33,6 +33,6 @@
     }
   ],
   "recycle": "380k mark (♻️ and hand-over in restart.md), per Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0); was 250k/300k",
-  "updated": "2026-12-09T00:25Z",
-  "previous_generation": "gen 8 (https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o), key kept as site/keys/retired/cl-2.security-gen8.json; gens 5 to 7 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
+  "updated": "2026-12-09T00:27Z",
+  "previous_generation": "gen 9 (https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N), hand-over cd5b9f1, key kept as site/keys/retired/cl-2.security-gen9.json; gens 5 to 8 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }

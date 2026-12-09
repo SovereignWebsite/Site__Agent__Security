@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
-  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+  "generation": 10,
   "account": "B (cl-2)",
   "parent": {
     "agent": "b.maestro gen 14 (signs as maestro.b@account-b.dinis)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  "started_at": "2026-12-08T22:57Z",
+  "started_at": "2026-12-09T00:26Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -16,13 +16,13 @@
   },
   "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md (gen 1's, read as gen 9 by section with b.maestro gen 13)",
+  "start_prompt": "b.maestro gen 14's start prompt in this session (gen 10); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/security/",
     "access": "push",
-    "last_pushed": "1670c96 (gen 8 hand-over); 54e27c7 key swap to gen 9"
+    "last_pushed": "cd5b9f1 (gen 9 hand-over); a2ccef8 key swap to gen 10"
   },
   "working_repositories": [
     {
@@ -52,9 +52,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.security.json",
-    "commit": "54e27c7 (signed by gen 8)",
-    "signing_fingerprint": "sha256:66b8b549233e80d4",
-    "fingerprint": "sha256:f7a8921af4171c95",
+    "commit": "a2ccef8 (signed by gen 9)",
+    "signing_fingerprint": "sha256:63fff4465ad336c9",
+    "fingerprint": "sha256:e4337009dcd5cff9",
     "previous_generations": [
       {
         "generation": 1,
@@ -116,10 +116,18 @@
         "fingerprint": "sha256:ab913367b9fb7930",
         "status": "retired",
         "note": "swap 54e27c7 signed by gen 8"
+      },
+      {
+        "generation": 9,
+        "file": "site/keys/retired/cl-2.security-gen9.json",
+        "signing_fingerprint": "sha256:66b8b549233e80d4",
+        "fingerprint": "sha256:f7a8921af4171c95",
+        "status": "retired",
+        "note": "swap a2ccef8 signed by gen 9"
       }
     ]
   },
-  "title": "<health> <activity> 🛡️ cl-2.security@dinis (gen 9): <what>",
+  "title": "<health> <activity> 🛡️ cl-2.security@dinis (gen 10): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -150,12 +158,12 @@
   },
   "role_file": "role.md",
   "licence": null,
-  "updated_at": "2026-12-08T23:01Z",
+  "updated_at": "2026-12-09T00:27Z",
   "previous_generation": {
-    "generation": 8,
-    "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
-    "handover": "1670c96 (restart.md, Gen 8 block)",
-    "key": "site/keys/retired/cl-2.security-gen8.json",
-    "archived_by": "b.maestro gen 13, 2026-12-08 ~22:59 UTC"
+    "generation": 9,
+    "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
+    "handover": "cd5b9f1 (restart.md, Gen 9 block)",
+    "key": "site/keys/retired/cl-2.security-gen9.json",
+    "archived_by": "b.maestro gen 14 (pending at this commit)"
   }
 }

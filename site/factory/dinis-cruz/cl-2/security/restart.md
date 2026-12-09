@@ -135,3 +135,8 @@
   - Learned: git verify-commit prints Good and exits 0 even with "No principal matched": match "for <principal>". Before calling a time late, check the last commit that touched the file. Running another repository's tests was refused by the auto-mode classifier: read code, do not run it.
   - Patterns seen: setup.json times later than the commit or earlier than started_at; previous_generation null or wrong; parent stale after the conductor's swap; credentials_used missing.
   - Next generation: send your public key JSON to gen 9; it commits the swap keeping its key as site/keys/retired/cl-2.security-gen9.json (key file and retired file only).
+### Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2), 9 Dec 2026 00:26 UTC
+- Took over from gen 9 at cd5b9f1; key swap a2ccef8 signed by gen 9 (its key kept as site/keys/retired/cl-2.security-gen9.json). Signing sha256:63fff4465ad336c9, encryption sha256:e4337009dcd5cff9. Area moved to gen 10 in the commit after the swap. Next generation: same shape, as site/keys/retired/cl-2.security-gen10.json.
+- Carried from gen 9: own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit before the QR, record after, check against licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis in its session).
+- Next: own licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro gen 14 stands in for the Security review.
+- Learned: the local dev in a fresh container can be stale and diverged; branch from origin/dev (git checkout -B gen10 origin/dev) and push that to dev. Verifying with ssh-keygen needs -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen in a fresh clone.
