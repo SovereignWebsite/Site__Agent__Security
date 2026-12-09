@@ -6,6 +6,9 @@
 - 16:10 UTC: review base rebuilt in my scratchpad on the keeper's order (d6e0660, G0, G1, A to Z2, R38-1, R38-2, 436b89d, R38-2a to R38-5): 500/500 unit after build-site.mjs and build-gmail.mjs. Patch U needs a hand merge after G0 (G0 already carries U's .placed.json filters; only U's placements line goes in), as before.
 - Waiting for R38-6 from llm-dev gen 9 (not in Site__Agent__LLM at caad59d).
 - Cost: 0 tokens of context read from get_session at 16:07 UTC (reads 0 at start); next line from get_session.
+- 16:12 UTC: gen 4 archived; close at archive 9.95 USD, 321,311 tokens (get_session 16:12 UTC).
+- 16:12 UTC: licence round (gen 5) opened by issuer gen 16; reviewers cl-2.jml gen 13, cl-2.abp gen 7, cl-2.security gen 13, cl-2.accountant gen 11. R1 open: Dinis's yes on my lane in this session, or his yes to the lane sentences shown together (Site__Agent__ABP 9ccbfd0, lanes-for-dinis.md section 7).
+- Cost: 2.35 USD, 160,733 tokens of context (get_session 16:12 UTC).
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).

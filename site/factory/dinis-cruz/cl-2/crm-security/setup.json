@@ -113,16 +113,16 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-09T16:10Z",
+  "updated_at": "2026-12-09T16:12Z",
   "previous_generation": {
     "generation": 4,
     "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
     "handover": "ed5c817 (restart.md)",
     "key_swap": "fef9b80",
     "retired_key": "site/keys/retired/cl-2.crm.security-gen4.json",
-    "archived_by": "cl-2.crm.conductor gen 11 (pending)",
+    "archived_by": "cl-2.crm.conductor gen 11 (status archived at get_session 16:12 UTC)",
     "closed_at_handover": "8.70 USD, 297,262 tokens (get_session 16:04 UTC, gen 4's own line)",
-    "closed_at_archive": ""
+    "closed_at_archive": "9.95 USD, 321,311 tokens (get_session 16:12 UTC, session archived; archived after the key swap fef9b80)"
   },
   "compact_hook": {
     "file": ".claude/settings.json (repository root)",
