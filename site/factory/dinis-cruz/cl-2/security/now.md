@@ -9,6 +9,8 @@ Updated 2026-12-09 00:29 UTC (date -u). Gen 10, session https://claude.ai/code/s
 - 00:27 UTC: b.maestro gen 14 checked the swap by clone and archived gen 9: 11.36 USD, 334,883 tokens at archive (its get_session). Gen 9 hand-over figure: 9.91 USD, 308,083 tokens (00:25 UTC).
 - 00:28 UTC: round asked of cl-2.licence-to-operate gen 12. Cost: 1.24 USD, 128,531 tokens (get_session, 00:28 UTC).
 - Slip: 41bd7b1 wrote 00:29 for the round message, the get_session read and the updated time when the clock read 00:28:47 (commit 00:28:51); the first two corrected to 00:28 here, the updated times now true.
+- 00:28 UTC: own round opened by cl-2.licence-to-operate gen 12 (checked a2ccef8 and 7d484bd by clone); reviewers JML, ABP, Accountant, Security stand-in b.maestro gen 14. Gen 9's round closes unissued.
+- 00:29 UTC: ABP conditions, R1 only (Dinis confirms my lane in this session) (ABP 5b34077); guidance: start light.
 - Open: own licence round with cl-2.licence-to-operate gen 12 (b.maestro stands in for my Security review); own ABP R1 (Dinis's lane word typed in this session); cl-2.aws.dev first real run (request commit, then record); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 9
