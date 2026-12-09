@@ -32,6 +32,7 @@ Updated 2026-12-09 15:32 UTC (date -u). Gen 13, session https://claude.ai/code/s
 - 16:07 UTC: cl-2.crm.blackhat-eu.day2 gen 2 (CRM 437220b, e940242): conditions C1 (setup.json credentials_used carries gen 1's 10:34/10:37 times and Dinis's words 'in this session'; token authority does not carry); guidance G1 to G4 (licence/cl-2.crm.blackhat-eu.day2/gen2/security.json).
 - 16:09 UTC: cl-2.crm.llm-dev gen 9 (LLM caad59d, 074e761): pass; guidance G1 compact_hook line stale (infra added the root hook 80f1f01), G2 cost unknown (licence/cl-2.crm.llm-dev/gen9/security.json).
 - 16:10 UTC: cl-2.crm.ux gen 6 (UX 1312b89, 270259a, bab57ed): pass; guidance G1 licence field to fill when published (licence/cl-2.crm.ux/gen6/security.json). Gen 5's guidance item closed with its round.
+- 16:11 UTC: blackhat-eu.day2 gen 2 re-check (CRM 84ce71b): C1 met; new C2 (vault token used ~16:09 on Dinis's yes typed in gen 1's session; no further use until his words in gen 2's session). result_after_follow_up conditions.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
