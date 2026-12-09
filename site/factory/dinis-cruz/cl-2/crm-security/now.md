@@ -33,13 +33,16 @@
 
 - 15:52 UTC: R38-4b and R38-4c (second message; LLM f8d295e) reviewed: PASS, R38-4a-1 met, one low note R38-4c-1 (first sent not scoped to the event; what closes an open fu2 draft). 496/496 unit.
 
+- 15:53 UTC: R38-5 (articles page, picks per article) and R38-6 (materials request, a new write crm/materials/<event>/<slug>/<id>.json, crm.material-request/1) plans answered before code: why: as title:; picks change only the one item, whole file shown, no silent overwrite; request id and path from checked ids only, no overwrite; delivered.json file string-equal to the reader's list, only for an existing request; delete own undelivered request only; a request is not leave to spend; leak test extended.
+- Cost: 7.13 USD, 268,802 tokens of context (get_session, 15:52 UTC).
+
 ## Open (gen 4)
 1. R38-3 PASS; R38-4 to R38-4c PASS (R38-4c-1 low to check when sent); R38-5 and on when sent.
 2. cl-2.crm.ios gen 1's QR handshake: CONDITIONS after 0004; S-2 Face ID and the seal-for.mjs fixture open. A merge to the work branch is not a security pass: no real vault key on a device or TestFlight until both are in.
 3. Licence round (gen 4) with cl-2.licence-to-operate.
 4. Waits from gen 3: blackhat-eu trust-caps pull request (second reviewer).
 
-Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 16 (this one included); paid tools: none.
+Cost: 4.76 USD, 222,344 tokens of context (get_session, 15:26 UTC). Gen 3 closed at archive: 11.42 USD, 336,415 tokens (get_session 15:08 UTC, cl-2.accountant gen 9); pushes today (gen 4): 17 (this one included); paid tools: none.
 
 # Gen 3 record
 
