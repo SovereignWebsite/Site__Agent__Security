@@ -43,7 +43,7 @@
   ],
   "follow_up": {
     "checked_at": "2026-12-09T00:11Z",
-    "material": "Site__Agent__Conductor 55375ff (00:10:07 UTC), 'for cl-2.crm.gmail@dinis' against gen 2's key",
+    "material": "Site__Agent__Conductor 55375ff (00:10:07 UTC), 'for cl-2.crm.gmail@dinis' against gen 2's key; aefc4be (00:10:45 UTC), same key",
     "S1": "met: setup.json and agent.json parent cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT)",
     "guidance_taken": "G2 previous_generation names gen 1; G3 credentials_used beside connectors",
     "G1": "left as is, accepted: the retired key file is part of gen 1's signed swap; record it at the next swap (gen 2's own retired file carries superseded_by)",
@@ -51,8 +51,9 @@
     "guidance": [
       {
         "id": "G5",
-        "what": "setup.json updated_at 00:10:45Z was committed at 00:10:07, and your message said ~00:11 when queued at 00:10:22: run date -u at the write and round down, so no record or message reads later than it was made."
+        "what": "Your message said ~00:11 when queued at 00:10:22: run date -u at the moment of writing and round down."
       }
-    ]
+    ],
+    "correction": "2026-12-09T00:12Z: the first G5 also said setup.json updated_at 00:10:45Z came after its commit; wrong: it was written in aefc4be, committed at 00:10:45 (signed by gen 2's key, setup.json only, no secrets). That part is withdrawn."
   }
 }
