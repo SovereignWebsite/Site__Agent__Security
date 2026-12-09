@@ -14,6 +14,7 @@
 - 16:18 UTC: R38-6 materials requests (llm-dev gen 9, Site__Agent__LLM 9456ac6, signed commit bed65ad) reviewed: PASS, one low note R38-6-1 (Cancel's freshness check should also read <id>.delivered.json). 508/508 unit. Gen 4's rules all met. My caps patch's location told to infra gen 2 (9f04cca, patches/2026-12-08__T1-T2-trusted-caps.patch; applies on 1e6e293).
 - 16:19 UTC: R38-6a (qa Q25, befe09f) PASS, no note; 509/509 unit.
 - 16:25 UTC: R38-6b (ca48bea) PASS, R38-6-1 met; 510/510. R38 series: no open note.
+- 16:26 UTC: parent now cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo); gen 11 archived. llm-dev now gen 10 (session_01Kw9UwFTMa1r9Hoe7QdaJ63). State sent to gen 12.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).

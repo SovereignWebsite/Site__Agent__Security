@@ -5,8 +5,8 @@
   "generation": 5,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "cl-2.crm.conductor@dinis gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
-    "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+    "agent": "started by cl-2.crm.conductor@dinis gen 11 (archived); reporting to gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
+    "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
     "started_by_session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP"
   },
   "started_at": "2026-12-09T16:07Z",
@@ -113,7 +113,7 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-09T16:12Z",
+  "updated_at": "2026-12-09T16:26Z",
   "previous_generation": {
     "generation": 4,
     "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
