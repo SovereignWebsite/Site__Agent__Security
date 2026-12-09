@@ -12,6 +12,8 @@
 
 - 14:28 UTC: R38-1 and R38-2 (llm-dev gen 6, Site__Agent__LLM f9bca88) reviewed: PASS, one low note (R38-a, malformed escape in the address): reviews/2026-12-09__r38-events.md.
 
+- 14:33 UTC: issuer now cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv; gen 13 archived, open rounds carried); reviewers now jml gen 11, accountant gen 9, security gen 11 (conductor gen 9, 14:32 UTC). My round: JML, Security, Accountant pass; ABP R1 only.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
