@@ -1,16 +1,16 @@
 {
   "who": "cl-2.crm.security@dinis",
-  "generation": 4,
+  "generation": 5,
   "emoji": "🛡️",
-  "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+  "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
   "account": "B (cl-2)",
   "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
   "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "started by cl-2.crm.conductor@dinis gen 10 (archived or inactive); reporting to gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
-  "started_by": "cl-2.crm.conductor@dinis gen 10 (https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS)",
-  "started_at": "2026-12-09T15:04Z",
-  "started": "2026-12-09T15:04Z",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/808d408/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen4.md (808d408)",
+  "parent": "cl-2.crm.conductor@dinis gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
+  "started_by": "cl-2.crm.conductor@dinis gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
+  "started_at": "2026-12-09T16:07Z",
+  "started": "2026-12-09T16:07Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/04e217b/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen5.md (04e217b)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
     "work": [
@@ -27,19 +27,19 @@
     ]
   },
   "key": "site/keys/cl-2.crm.security.json",
-  "key_commit": "e7e82be",
-  "fingerprint": "sha256:6e9fc6c021c3df97",
-  "signing_fingerprint": "sha256:e1e769e024ab343c",
-  "state": "recycling: hand-over in restart.md at 297k (R38-6 for gen 5); holding to sign the swap",
+  "key_commit": "fef9b80",
+  "fingerprint": "sha256:b981b1558831effe",
+  "signing_fingerprint": "sha256:9b820dfc483a6537",
+  "state": "up: key swapped; R38-6 review base built (500/500 on R38-5); waiting for R38-6 from llm-dev gen 9",
   "waiting_on": [
     {
-      "what": "R38-3 patch (first write, crm.due/1 sidecar)",
-      "who": "cl-2.crm.llm-dev gen 7",
-      "since": "2026-12-09T15:07Z"
+      "what": "R38-6 patch (materials requests)",
+      "who": "cl-2.crm.llm-dev gen 9",
+      "since": "2026-12-09T16:10Z"
     },
     {
-      "what": "iOS handshake S-2 Face ID and seal-for.mjs fixture",
-      "who": "cl-2.crm.ios gen 1",
+      "what": "iOS handshake S-2 Face ID and seal-for.mjs fixture (0005, 0006)",
+      "who": "cl-2.crm.ios gen 2 (session from the conductor)",
       "since": "2026-12-09T09:36Z"
     },
     {
@@ -48,15 +48,15 @@
       "since": "2026-12-08T21:28Z"
     },
     {
-      "what": "licence round (gen 4)",
-      "who": "cl-2.licence-to-operate gen 14",
-      "since": "2026-12-09T15:07Z"
+      "what": "licence round (gen 5)",
+      "who": "cl-2.licence-to-operate gen 16",
+      "since": "2026-12-09T16:10Z"
     }
   ],
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-09T16:05Z",
+  "updated": "2026-12-09T16:10Z",
   "previous": [
     {
       "generation": 1,
@@ -72,16 +72,21 @@
       "generation": 3,
       "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
       "key": "site/keys/retired/cl-2.crm.security-gen3.json"
+    },
+    {
+      "generation": 4,
+      "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+      "key": "site/keys/retired/cl-2.crm.security-gen4.json"
     }
   ],
   "previous_generation": {
-    "generation": 3,
-    "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
-    "handover": "427d2cc (restart.md)",
-    "key_swap": "e7e82be",
-    "retired_key": "site/keys/retired/cl-2.crm.security-gen3.json",
-    "archived_by": "cl-2.crm.conductor gen 10, 15:07 UTC 9 Dec",
-    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session 15:03 UTC, gen 3's own line)",
-    "closed_at_archive": "11.42 USD, 336,415 tokens (get_session 15:08 UTC, as cl-2.accountant gen 9 read it)"
+    "generation": 4,
+    "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+    "handover": "ed5c817 (restart.md)",
+    "key_swap": "fef9b80",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen4.json",
+    "archived_by": "cl-2.crm.conductor gen 11 (pending)",
+    "closed_at_handover": "8.70 USD, 297,262 tokens (get_session 16:04 UTC, gen 4's own line)",
+    "closed_at_archive": ""
   }
 }

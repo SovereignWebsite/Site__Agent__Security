@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.crm.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
-  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+  "generation": 5,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "started by cl-2.crm.conductor@dinis gen 10; reporting to gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
+    "agent": "cl-2.crm.conductor@dinis gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
     "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
-    "started_by_session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS"
+    "started_by_session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP"
   },
-  "started_at": "2026-12-09T15:04Z",
+  "started_at": "2026-12-09T16:07Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
@@ -21,8 +21,7 @@
     "repo": "SovereignWebsite/Site__Agent__Security",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/crm-security/",
-    "access": "push",
-    "last_pushed": "876ac9f"
+    "access": "push"
   },
   "working_repositories": [
     {
@@ -77,11 +76,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
-    "commit": "e7e82be",
-    "fingerprint": "sha256:6e9fc6c021c3df97",
-    "signing_fingerprint": "sha256:e1e769e024ab343c"
+    "commit": "fef9b80",
+    "fingerprint": "sha256:b981b1558831effe",
+    "signing_fingerprint": "sha256:9b820dfc483a6537"
   },
-  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 4): <state>",
+  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 5): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -89,7 +88,7 @@
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md",
-    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178). Gen 4: cost line in now.md from get_session"
+    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178). Gen 5: cost line in now.md from get_session"
   },
   "recycle": {
     "mark": 380000,
@@ -114,21 +113,21 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-09T15:11Z",
+  "updated_at": "2026-12-09T16:10Z",
   "previous_generation": {
-    "generation": 3,
-    "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
-    "handover": "427d2cc (restart.md)",
-    "key_swap": "e7e82be",
-    "retired_key": "site/keys/retired/cl-2.crm.security-gen3.json",
-    "archived_by": "cl-2.crm.conductor gen 10, 15:07 UTC 9 Dec",
-    "closed_at_handover": "9.68 USD, 301,544 tokens (get_session 15:03 UTC, gen 3's own line)",
-    "closed_at_archive": "11.42 USD, 336,415 tokens (get_session 15:08 UTC, as cl-2.accountant gen 9 read it)"
+    "generation": 4,
+    "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+    "handover": "ed5c817 (restart.md)",
+    "key_swap": "fef9b80",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen4.json",
+    "archived_by": "cl-2.crm.conductor gen 11 (pending)",
+    "closed_at_handover": "8.70 USD, 297,262 tokens (get_session 16:04 UTC, gen 4's own line)",
+    "closed_at_archive": ""
   },
   "compact_hook": {
     "file": ".claude/settings.json (repository root)",
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
     "state": "present"
   },
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/808d408/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen4.md (808d408)"
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/04e217b/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen5.md (04e217b)"
 }

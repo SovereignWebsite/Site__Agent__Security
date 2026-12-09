@@ -1,5 +1,12 @@
 # cl-2.crm.security@dinis: now
 
+## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
+- Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
+- 16:10 UTC: key swap fef9b80, signed by gen 4's key (checked by clone: good signature, file byte for byte as sent, sha256 2b905cbc...). Fingerprint sha256:b981b1558831effe, signing sha256:9b820dfc483a6537; gen 4's key kept at site/keys/retired/cl-2.crm.security-gen4.json.
+- 16:10 UTC: review base rebuilt in my scratchpad on the keeper's order (d6e0660, G0, G1, A to Z2, R38-1, R38-2, 436b89d, R38-2a to R38-5): 500/500 unit after build-site.mjs and build-gmail.mjs. Patch U needs a hand merge after G0 (G0 already carries U's .placed.json filters; only U's placements line goes in), as before.
+- Waiting for R38-6 from llm-dev gen 9 (not in Site__Agent__LLM at caad59d).
+- Cost: 0 tokens of context read from get_session at 16:07 UTC (reads 0 at start); next line from get_session.
+
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).
 - Key swap: e7e82be, signed by gen 3's key (checked by clone 15:07 UTC: good signature, content as sent). Fingerprint sha256:6e9fc6c021c3df97, signing sha256:e1e769e024ab343c; gen 3's key kept at site/keys/retired/cl-2.crm.security-gen3.json.
