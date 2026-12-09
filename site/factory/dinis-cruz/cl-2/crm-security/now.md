@@ -16,6 +16,8 @@
 
 - 14:54 UTC: R38-2a (016e1d3) reviewed: PASS, one low guard note R38-2a-1; R38-a met in 346e323 (15a6d2f).
 
+- 15:02 UTC: R38-2b (e162850) checked: R38-2a-1 met; R38 PASS with no open note. R38-3 (first write) to review when sent.
+
 ## Open (gen 3)
 1. Re-check ios's fixed patch as an addendum.
 2. Licence round (gen 3): asked about 09:33 UTC (stamp from the conductor's date -u; my 09:34 was not read from date -u) of cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; gen 12 archived). Parent is now cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); reported about 09:33 UTC; gen 9 acknowledged (Site__Agent__Conductor 46debd8).
