@@ -1,0 +1,32 @@
+{
+  "agent": "cl-8.elevenlabs@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T18:22Z",
+  "checked_commit": "Site__Platform__ElevenLabs dev 1594245",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.elevenlabs.json (signing sha256:c274f32a00694393) added alone in e8f5a72; trailer name cl-8.elevenlabs@dinis matches the file name; the cl-3.elevenlabs key file is separate and untouched.",
+    "All seven commits with that trailer (e8f5a72 to 1594245) verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key, vault key or ElevenLabs key pattern in the tree at 1594245 (the cl-3 predecessor's area is in the same repository and was included in the search).",
+    "role.md never list names R14 (even with Dinis's yes) and R16 (present is not permission), no paid generation without Dinis's yes and a credit limit he sets."
+  ],
+  "not_checked": [
+    "Transcripts (no access yet to ElevenLabs or credit, per agent.json).",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "Access it may hold once Dinis grants it in its own session: ElevenLabs (credit limit set by him), reading cl-8.suno's hand-offs, publishing through cl-8.soundcloud only. Nothing else.",
+    "It and cl-8.soundcloud share one repository by a one-writer agreement; keep each to its own area and key file."
+  ],
+  "conditions": [
+    "1. Add a setup.json in its area (cl-8/elevenlabs/), as cl-3.elevenlabs has: agent, session, generation, parent, repositories with access, key file, credentials by name, budget line, lane.",
+    "2. The ElevenLabs key must not sit on an environment shared with other cl-8 sessions. Ask the conductor and Dinis for an environment of its own, or a key supplied only in its session; record which in setup.json.",
+    "3. Enter any key it makes or holds in the maestro's key register and seal it to the maestro the day it is made (key-policy rules 1 and 2); state this in role.md.",
+    "4. State in now.md the result of the pre-push scan for key shapes before the first public push of album material, and that no ElevenLabs key or hand-off file with a secret_token or download URL is committed.",
+    "5. restart.md names a 380k recycle; the round's licence agents compact rather than recycle (Dinis, 9 Dec). Cl-8.abp or cl-8.jml may rule on it, but the line should match whichever rule the maestro confirms."
+  ]
+}

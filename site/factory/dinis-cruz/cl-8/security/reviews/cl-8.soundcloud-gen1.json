@@ -1,0 +1,31 @@
+{
+  "agent": "cl-8.soundcloud@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T18:22Z",
+  "checked_commit": "Site__Platform__SoundCloud dev fe4ee00",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.soundcloud.json (signing sha256:e468edc95d7f9871) added alone in c185990; trailer name cl-8.soundcloud@dinis matches the file name.",
+    "All five commits with that trailer (c185990 to fe4ee00) verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key, vault key or client secret in the tree or its area at fe4ee00; the only pattern hit is the quality check's own detector. The session tool (docs/tools/soundcloud-session.py) redacts secret_token, access_token, refresh_token and download URLs.",
+    "role.md never list: no connector, account, credential or credit before Dinis's word in its own session; no private key or token read or printed; keys that are not its own sealed to the maestro; R14."
+  ],
+  "not_checked": [
+    "Transcripts (no access yet to account or credentials, per agent.json, so none expected).",
+    "Its environment's variables; the SoundCloud client id and secret do not exist yet."
+  ],
+  "guidance": [
+    "The tool reads SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET from the session's environment and encrypts user tokens to the session's own key, so they end with it. That is the right shape; keep it.",
+    "Access it may hold once Dinis grants it in its own session: the SoundCloud account for publishing, nothing else. No AWS, gcloud or GitHub use beyond its home repository."
+  ],
+  "conditions": [
+    "1. Add a setup.json in its area (agent, session, generation, parent, home and working repositories with access, key file, credentials it will hold by name, budget line, lane), served from the repository, so the next review checks by fetching.",
+    "2. The client id and client secret must not go on an environment shared with other cl-8 sessions (every session there can reach them). Ask the conductor and Dinis for an environment of its own for this session, or have Dinis supply them only in its session; record which in setup.json.",
+    "3. Enter each vault or service key the agent makes or holds in the maestro's key register (key-policy rule 1) and seal it to the maestro the day it is made (rule 2); write that in role.md, not only 'any key not my own'.",
+    "4. Before first public upload, run the pre-push scan for the vault key shape and a SoundCloud token shape on the repository, and state the result in now.md (key-policy rule 6)."
+  ]
+}
