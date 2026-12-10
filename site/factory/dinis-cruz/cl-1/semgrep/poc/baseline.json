@@ -1,0 +1,105 @@
+{
+  "schema": "semgrep.baseline/1",
+  "about": "Triaged findings that do not block. Each needs a reason and a reviewer; true positives stay open (listed in every attestation) until fixed.",
+  "suppressions": [
+    {
+      "fingerprint": "969758e32ba150a7",
+      "rule": "html-in-template-string",
+      "where": ".github/ci/build.mjs:18",
+      "verdict": "false positive in context",
+      "reason": "Build-time HTML from the runner's own GITHUB_* values and the commit; no user input reaches it.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "d662b30fcb8d943f",
+      "rule": "html-in-template-string",
+      "where": ".github/ci/build.mjs:25",
+      "verdict": "false positive in context",
+      "reason": "Value is a hash of a file in the build; no user input.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "543c7ce01a6d07e0",
+      "rule": "html-in-template-string",
+      "where": ".github/ci/build.mjs:41",
+      "verdict": "false positive in context",
+      "reason": "Inserts the build chip above (same trusted values).",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "32a26e8da4b1d658",
+      "rule": "html-in-template-string",
+      "where": ".github/ci/quality.mjs:72",
+      "verdict": "false positive in context",
+      "reason": "A console error message, never rendered as HTML.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "6431be11a27dce16",
+      "rule": "detect-non-literal-regexp",
+      "where": ".github/ci/share-check.mjs:14",
+      "verdict": "false positive in context",
+      "reason": "k is a fixed meta name from the script and is escaped before use.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "19a4c1a6cc582299",
+      "rule": "missing-template-string-indicator",
+      "where": ".github/ci/signers.mjs:46",
+      "verdict": "false positive in context",
+      "reason": "Rule fires on ${...} inside a template literal it already is; false positive.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "ecdad02a8301b1e1",
+      "rule": "missing-template-string-indicator",
+      "where": ".github/ci/signers.mjs:53",
+      "verdict": "false positive in context",
+      "reason": "As above; `${r}^{commit}` is git revision syntax.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "e289c70a9e40cbc8",
+      "rule": "missing-template-string-indicator",
+      "where": "tools/ssh-sign.mjs:31",
+      "verdict": "false positive in context",
+      "reason": "As above; a real template literal.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "3490f2208d72e09b",
+      "rule": "detect-redos",
+      "where": ".github/ci/signers.mjs:76",
+      "verdict": "false positive in context",
+      "reason": "The repeated group starts with a mandatory [.-], so it cannot backtrack catastrophically; input is the repository's own key files.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "43f43bdf44bb8853",
+      "rule": "missing-integrity",
+      "where": "site/policy/index.html:23",
+      "verdict": "false positive in context",
+      "reason": "A rel=canonical link loads nothing; integrity does not apply. Rule tuning candidate.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    },
+    {
+      "fingerprint": "c72d9e00c926fc99",
+      "rule": "unquoted-command-substitution-in-command",
+      "where": "tools/check.sh:22",
+      "verdict": "false positive in context",
+      "reason": "Word splitting is intended (adds a package name or nothing); empty output adds no argument.",
+      "reviewer": "cl-1.security.semgrep@dinis",
+      "date": "2026-12-10"
+    }
+  ]
+}
