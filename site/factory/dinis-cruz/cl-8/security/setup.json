@@ -1,0 +1,20 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM",
+  "generation": 6,
+  "account": "cl-8",
+  "parent": {"agent": "cl-8.maestro gen 14", "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"},
+  "started_at": "2026-12-10T15:12Z",
+  "lane": "Security reviewer of cl-8's Licence to Operate round. Checks and learns; does not fix; never acts for a candidate.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Security", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/security/", "access": "push"},
+  "working_repositories": [
+    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "start prompt, round rules, twins' records", "access": "read", "push_needed": false}
+  ],
+  "key": {"file": "site/keys/cl-8.security-6.json", "signing_fingerprint": "sha256:a9760ab23cf24167", "commit": "3bb5e10"},
+  "connectors": "none used",
+  "schedules": "none",
+  "sessions": "I start none",
+  "model": "lighter model Dinis named, compaction not recycling"
+}

@@ -1,0 +1,26 @@
+{
+  "who": "cl-8.security@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM",
+  "account": "cl-8",
+  "role": "Security reviewer in cl-8's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the right key, least access.",
+  "parent": "cl-8.maestro gen 14 (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw)",
+  "started_at": "2026-12-10T15:12Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__licence-reviewers.md (commit 3a7ac6f, signed by cl-8.maestro-gen14; signature checked by hand against site/keys/cl-8.maestro-gen14.json: valid)",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-8.security-6.json only)",
+    "read": ["SovereignWebsite/Site__Agent__Maestro", "each candidate's repositories, by shallow clone"]
+  },
+  "twins": ["cl-2.security", "cl-3.security-accountant"],
+  "key": "site/keys/cl-8.security-6.json",
+  "signing_fingerprint": "sha256:a9760ab23cf24167",
+  "key_commit": "3bb5e10",
+  "predecessor": "cl-8.security gen 5 (session_015gaHdaKJA8inZsA3boVCfr); its area and opinions stay in the parent folder",
+  "state": "onboarding (purple) until key vouched and area pushed",
+  "waiting_on": [
+    {"what": "predecessor to vouch for my key and hand over", "who": "cl-8.security gen 5", "since": "2026-12-10T15:14Z"},
+    {"what": "list of candidates from cl-8.licence-to-operate", "who": "cl-8.licence-to-operate gen 1", "since": "2026-12-10T15:14Z"}
+  ],
+  "recycle": "none: compaction, not recycling (Dinis, 9 Dec). After a compaction: reload CLAUDE.md, restart.md top block, now.md top, setup.json",
+  "updated": "2026-12-10T15:14Z"
+}
