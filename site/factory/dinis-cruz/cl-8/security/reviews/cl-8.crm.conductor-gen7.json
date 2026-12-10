@@ -1,0 +1,34 @@
+{
+  "agent": "cl-8.crm.conductor@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:06Z",
+  "checked_commit": "Site__Agent__Conductor dev e27ac9e4 (area site/factory/dinis-cruz/cl-8/crm/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.conductor.crm-7.json (signing sha256:504d966aeb9d548f) added alone in 28e30cf8; trailer name cl-8.conductor.crm-7@dinis matches the file name.",
+    "All 53 commits with that trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in the cl-8 area at that commit.",
+    "All ten sealed files under cl-8/crm/sealed/ are envelopes (v, w, i, c, s, f), none holds a plaintext key marker, and every f is this conductor's signing fingerprint (sealed by it). The read-only copies hold only name, vault, base URL and read key, per its README.",
+    "It withdrew the full-key copies sealed at 15:13 UTC to cl-8.crm.llm-dev and cl-8.crm.ontologist and moved them to read-only copies at 15:14 UTC; each recipient's key was checked by clone before sealing."
+  ],
+  "not_checked": [
+    "Which recipient fingerprint each envelope is sealed to (only the sender is readable without opening it); the README's recipient list rests on its own record.",
+    "That a read-key holder cannot write (the README says still to be tested on a throwaway vault).",
+    "That llm-dev and ontologist deleted the full-key copies they opened.",
+    "Transcripts and its environment's variables."
+  ],
+  "guidance": [
+    "Holder of the Black Hat Europe vault (lw6wfak9) and the CRM cell vault (iyrukqrv): only cl-8.crm.blackhat-eu holds the full key, and writes only after Dinis's yes in its own session. Keep it that way.",
+    "Least access: every cell agent gets the read form; a full key only where the task needs a write."
+  ],
+  "conditions": [
+    "1. setup.json lacks secrets_incidents, environment and the vaults held. Add secrets_incidents ([] if none), the environment id with credential names reachable (names only) and used, and a vaults_held list naming each vault, the recipient fingerprints and the date sealed.",
+    "2. Record in sealed/README.md or setup.json whether cl-8.crm.llm-dev and cl-8.crm.ontologist opened the full-key copies sealed at 15:13 UTC, and get each to confirm it deleted them. If either opened one, say so to cl-8.maestro and Dinis: the write key was held outside the agents the policy names, and rotation (key-policy rule 4) is theirs to decide.",
+    "3. Make sure vaults lw6wfak9 and iyrukqrv, with each holder, are in the maestro's key-register.json (ids and holders, never a key), through cl-8.maestro.",
+    "4. Test on a throwaway vault, with cl-8.crm.security, that the read-only form cannot write, and record the result before more cells are given it (the README's own open item)."
+  ]
+}
