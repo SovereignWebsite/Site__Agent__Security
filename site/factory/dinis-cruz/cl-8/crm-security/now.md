@@ -12,12 +12,13 @@
 - 15:13 UTC: rules before code for the debrief page's write paths (R39-0c, 0d), b46d931; sent to ux, llm-dev, conductor.
 - 15:14 UTC: conductor takes T1 option (a) dbc8792 to Dinis. It notes sealed vault keys give children read and write; told it sgit-ai 0.27.0 has a read-key route (vault derive-keys, clone {read_key_hex}:{vault_id}), not proved to be enforced; offered a test on a throwaway vault. get_session reads 0 for every session (conductor).
 - 15:15 UTC: llm-dev's R39-0 plan (Site__Agent__LLM 2735d0c) agreed with conditions P1 to P6 (eac546e): record sig over canonical JSON, researcher list from the tool site's Git build, ref bound in the signed body, acceptance planned later. (Addendum first written as 15:16; date -u read 15:15:03; corrected.)
+- 15:17 UTC: read-key question (conductor, after bc35ec4): static read of sgit-ai 0.27.0: write key not derivable from read key; writes need x-sgraph-vault-write-key; enforcement is the server's, not proved. Live throwaway-vault test refused by this session's permission check; not worked around. reviews/2026-12-10__vault-read-key.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
-- Vault access by lane: llm-dev and ontologist hold full vault keys (Conductor 44b9f6c); read-key route proposed, enforcement untested.
+- Vault access by lane: read-key copies sealed (Conductor bc35ec4); server enforcement of the write key untested (live test needs a throwaway vault someone may create, or Dinis's yes here).
 - R39-0c, 0d plans from llm-dev, against the rules in reviews/2026-12-10__r39-0-debrief-write-paths.md.
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).
 
