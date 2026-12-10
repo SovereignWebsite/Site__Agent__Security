@@ -22,6 +22,7 @@
 - 15:39 UTC: R39-2 day page and company debriefs (LLM 3758174, 7e6a9fa): PASS, note R39-2-1; R39-1-2 and R39-1a-1 met; 525/525. R39-0b-1 still open. reviews/2026-12-10__r39-2-day-page.md.
 - 15:43 UTC: R39-3 (LLM 0eaccc8, b3e55bb): PASS, note R39-3-1 (reader keys must not replace core fields); R39-0b-1 and 0b-3 closed; 528/528. reviews/2026-12-10__r39-3-reader-move.md.
 - 15:47 UTC: qa Q33 (= R39-0b-1, fixed in R39-3) and Q34 (ask question without hidden-character note: R39-3-2 low, open) ruled; addendum 1 in reviews/2026-12-10__r39-3-reader-move.md.
+- 15:56 UTC: R39-3a (LLM 4f37ec9, e7fe3f7) PASS (R39-3-1, R39-2-1 met; R39-3-2 still open) and R39-0c Add a detail (87fc45e) PASS, note R39-0c-1 (TRUSTED vouches; T1); 535/535. reviews/2026-12-10__r39-0c-add-a-detail.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.

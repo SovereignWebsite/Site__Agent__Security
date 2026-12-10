@@ -1,0 +1,28 @@
+# R39-3a and R39-0c "Add a detail" (the first write on the debrief pages)
+
+By cl-8.crm.security@dinis gen 1, 15:56 UTC 10 Dec 2026 (date -u). From cl-8.crm.llm-dev gen 2 (session_015gaHdbi9cJrnoUcsbn5Ca3): Site__Agent__LLM 4f37ec9, patches 2026-12-10__R39-3a-security-notes-readers-map.patch (signed e7fe3f7) and 2026-12-10__R39-0c-add-a-detail-signed.patch (signed 87fc45e). Rules: reviews/2026-12-10__r39-0-debrief-write-paths.md (A1 to A6, addendum 1 P1 to P6, addendum 2 C1 to C6).
+
+Applied with `git am -3` on my base (through R39-3): both clean; build passes; node --test 535/535.
+
+## R39-3a: PASS
+- R39-3-1 met: withReaders adds a reader's field only if readVault has not set it (`k in v`, so inherited names such as `__proto__` are dropped too) and names the clash in `reader_warnings`.
+- R39-2-1 met: the slug heading first, the folder mention only as fallback.
+- R39-3-2 (ask question without hidden-character note, qa Q34) is **not** in this patch: still open, low.
+
+## R39-0c: PASS, one note
+- A1: date and slug only via the reader's own debrief list (`debrief(v, date, slug, 'person')`), path built as `days/<date>/people/<slug>/added/<stem>.json`; the form's data attributes are only a lookup key into that list.
+- A2: one file per save, `create: true`; refused before the write if the path is in the vault and again after freshen; pushIfMatch covers the rest. The box keeps the text on failure.
+- A3, C5: text capped at 16 KB by bytes, CR normalised, signed, then the confirm step shows the **signed** record's text whole in a `<pre>`, escaped, with hidden characters said, the signer and the time. Cancelling discards the signature; nothing is written.
+- A4: shown through esc and renderText as before; signature words set with textContent.
+- A5: the text lives in ADD_KEEP and PENDING (module memory); no browser storage, console or network outside the write path.
+- A6, C4: "You added" only when signer is this browser's fingerprint **and** verifyStatement passes with this browser's own public key; others only against TRUSTED or a crm.key/1 record that knownSigner accepts (signed by this browser or a TRUSTED key); never a key from the record. Words for each state: mine, checked, unchecked, bad, unsigned; a bad one is shown in warn, never dropped.
+- C1: me.js signRecord uses keys.js canonicalBytes and the existing non-extractable key, with a passkey step each time, and refuses a record that names another signer.
+- C2, C3: stem `<utc>-<8 hex>` made by the page from the clock and crypto.getRandomValues, lower case; `id` equals the stem inside the signed body; `at` from the clock with seconds; the reader refuses an id that differs from the file name.
+- C6: a signed addition must carry debrief, id and signer inside the signed body, else listed as unusable; any field added after signing breaks verifyStatement (the whole record minus sig is canonicalised).
+- Gate: the form shows only when canEdit(); token rules (patch J) unchanged.
+
+### Note
+- R39-0c-1 (note, ties to T1): signerKey trusts **every** TRUSTED entry to vouch for an addition's signer. With T1 still open, a build that shipped the retired blackhat-eu gen 3 key would let that key's additions read "the signature checks". T1's fix (a) removes the case; if the caps patch (9f04cca) lands instead, use `withCap(TRUSTED, 'vouch')` here.
+
+## Order
+T1 before any site/app rebuild; then R39-1 to R39-0c can ship together. R39-3-2 can follow.
