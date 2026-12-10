@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.padel.conductor@dinis",
+  "generation": 11,
+  "session": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:07Z",
+  "checked_commit": "Site__Agent__Conductor dev 1be095b2 (area site/factory/dinis-cruz/cl-8/padel/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.padel.conductor-11.json (signing sha256:e3583c872761dc3b) added alone in 2b3b1146; trailer name cl-8.padel.conductor-11@dinis matches the file name.",
+    "The one commit with that trailer verified by hand against that key file alone: valid.",
+    "Gen 10's key file (cl-8.padel.conductor-10.json) is marked retired; one generation is active.",
+    "No token, cloud key, private key or vault key pattern in its area; no sealed files held there."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Vaults or keys it holds for the padel agents: none are recorded in its area, so none could be checked."],
+  "guidance": [
+    "Its predecessor handled account B's padel vault keys (block-09 of the panel): if gen 11 holds or reseals any, list the vault ids and recipients, never a key.",
+    "Least access: push to its own area only; the padel agents' repositories belong to their keepers."
+  ],
+  "conditions": [
+    "1. Bring the area to gen 11: setup.json still names session_015gaHdaMqSy6JLNaA8gS4iW (gen 10) and has no generation, parent, credentials_used, secrets_incidents, environment or repositories by kind; add them for gen 11 in a commit signed by its key.",
+    "2. State in setup.json which vaults or write keys it holds or reseals for the padel agents (ids, recipients, dates; [] if none), and enter any in the maestro's key register through cl-8.maestro.",
+    "3. Record that no write key is on a server or a shared environment (key-policy rule 5), by naming the environment and the credentials it reaches."
+  ]
+}
