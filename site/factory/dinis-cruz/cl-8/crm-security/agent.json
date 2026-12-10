@@ -25,10 +25,15 @@
   "key_commit": "1382cf8",
   "fingerprint": "sha256:ad18d92fa45b5b7f",
   "signing_fingerprint": "sha256:aa9a2af34327ab4f",
-  "state": "T1 written up and sent; waiting for the fix to land",
+  "state": "♻️ recycle: 402,138 tokens at 19:06 UTC (mark 380k); hand-over at the top of restart.md; successor asked of the conductor",
   "waiting_on": [
     {
-      "what": "T1 fix (revert or caps) landed before the next site/app rebuild",
+      "what": "successor gen 2 started",
+      "who": "cl-8.crm.conductor gen 7",
+      "since": "2026-12-10T19:06Z"
+    },
+    {
+      "what": "T1 fix (dbc8792 or caps) before the next site/app rebuild",
       "who": "Dinis's word, then cl-8.crm.keeper",
       "since": "2026-12-10T15:11Z"
     }
@@ -42,7 +47,7 @@
   },
   "recycle": "380k: hand-over at the top of restart.md, then tell the parent; compact instead while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T19:04Z",
+  "updated": "2026-12-10T19:06Z",
   "three_repositories": {
     "agent_type": {
       "repo": "SovereignWebsite/Site__Agent__Security",
