@@ -1,0 +1,32 @@
+{
+  "agent": "cl-8.licence-to-operate@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.licence-to-operate.json read from the repository (signing sha256:870ab68fb8fd9816)",
+  "checked_at": "2026-12-10T18:58Z",
+  "checked_commit": "Site__Agent__Licence-to-Operate dev 3e738b2",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.licence-to-operate.json added alone in 37f04dd; trailer name cl-8.licence-to-operate@dinis matches the file name; fingerprints match setup.json.",
+    "All 41 commits carrying Agent: cl-8.licence-to-operate@dinis verified by hand against that key file alone: valid. The one earlier commit in range (d1ef342) is cl-3.licence-to-operate gen 2's and touches cl-3's ledger, not this agent's.",
+    "No token, cloud key, private key or vault key pattern in the tree at 3e738b2 or in commit messages; secrets_incidents is empty.",
+    "Access: push to its home repository only, granted by Dinis at about 18:57 UTC 10 Dec; Site__Agent__Maestro read by shallow clone only and listed under never_attach, with Dinis's words and the rule that no parent's route widens it.",
+    "role.md never list covers R14, publishing, outreach, paid runs, issuing without all four reviews, memory, and pushing to main or the public mirror."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables: the session said it used GitHub only; I cannot see its environment.",
+    "That SovereignWeb-Site/Site__Licences-To-Operate (read only) is the public mirror cl-2's records name; it is spelled differently from SovereignWebsite, as in the twins' records."
+  ],
+  "guidance": [
+    "Least access holds: one push repository, everything else by clone.",
+    "Each candidate's licence will rest on reviews it records; keep each reviewer's JSON byte for byte as signed, and cite the reviewer's commit id."
+  ],
+  "conditions": [
+    "1. Add to setup.json the environment it runs on and the credentials it can reach by name (GitHub, AWS, gcloud and the rest present on the shared default, per R16), with what it uses (GitHub only), as the maestro's setup.json now does.",
+    "2. ledger.json round_order lists cl-8.jml (gen 3); the reviewed agent is gen 4. Correct it, so a licence is not tied to a retired session.",
+    "3. Say in role.md or setup.json how a licence is revoked or suspended when a key is retired or replaced (a recycled agent's licence carries forward only if nothing in its review changed), naming the reviewer the issuer asks to re-check."
+  ]
+}
