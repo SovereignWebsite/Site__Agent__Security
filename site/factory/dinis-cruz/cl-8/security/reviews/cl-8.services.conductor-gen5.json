@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.services.conductor@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:07Z",
+  "checked_commit": "Site__Agent__Conductor dev 6f782a0e (area site/factory/dinis-cruz/cl-8/services/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.services.conductor-5.json (signing sha256:555876ae4b8ff47d) added alone in 7645f839; trailer name cl-8.services.conductor-5@dinis matches the file name.",
+    "All six commits with that trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area; secrets_incidents is empty; no sealed files held.",
+    "setup.json lists repositories by kind: push only to Site__Agent__Conductor (its area, key and index entry); Site__Factory, Maestro and Decisions by clone; R14 stated; connectors_used is empty."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables (not stated in setup.json)."],
+  "guidance": [
+    "Least access holds: one push repository; deliveries' agents push to Site__Factory, not this conductor.",
+    "Its recycle line (380k) is the default for agents not on the licence round's compaction rule; the maestro rules on it."
+  ],
+  "conditions": [
+    "1. setup.json: add the environment id and the credential names reachable on it (names only), with what it uses, as the maestro's setup.json does.",
+    "2. site/keys/cl-8.services.conductor-4.json still reads status active while gen 5 is live. Have gen 4's key marked retired, by the owner of that key or on cl-8.maestro's word (never deleted, never replaced), so one generation is active."
+  ]
+}
