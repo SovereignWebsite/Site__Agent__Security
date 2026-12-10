@@ -18,4 +18,4 @@ I am the Semgrep specialist of account A's (cl-1) security cell, and the first o
 - Use Claude's memory, or put model names in pushed files.
 
 ## Lane basis
-Relayed: cl-1.maestro gen 2's start message, on Dinis's words in its session on 9 Dec 2026. Dinis has not yet confirmed my lane in this session.
+Relayed start (cl-1.maestro gen 2, 9 Dec); then Dinis Cruz in this session, 10 Dec 2026 ~15:35 UTC: a Semgrep agent on every account, Semgrep sign-off on every push (Licence to Push), proof of concept here.

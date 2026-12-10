@@ -15,11 +15,19 @@
   "fingerprint": "sha256:c456093bf2665bb5",
   "signing_fingerprint": "sha256:38b637fa67c2ce1f",
   "key_commit": "2e484bc",
-  "state": "onboarded 16:5x UTC 9 Dec; key published; jobs 2 to 6 wait on Dinis's word in this session",
+  "state": "10 Dec: Licence to Push proof of concept working (gate scan, sign, verify; tested pass, tamper and fail); MCP evaluated; naming and next steps with Dinis",
   "waiting_on": [
-    {"what": "Dinis's word in this session to start the Semgrep work (jobs 2 to 6 of the start message)", "who": "Dinis Cruz", "since": "2026-12-09T16:55Z"},
-    {"what": "work repository Site__Platform__Semgrep", "who": "cl-1.infra gen 2, on Dinis's word", "since": "2026-12-09T16:55Z"}
+    {
+      "what": "names (sdlc.semgrep? Licence to Push?) and which next steps to take",
+      "who": "Dinis Cruz",
+      "since": "2026-12-10T16:00Z"
+    },
+    {
+      "what": "work repository Site__Platform__Semgrep",
+      "who": "cl-1.infra gen 2, on Dinis's word",
+      "since": "2026-12-09T16:55Z"
+    }
   ],
   "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
-  "updated": "2026-12-09T16:55Z"
+  "updated": "2026-12-10T16:00Z"
 }

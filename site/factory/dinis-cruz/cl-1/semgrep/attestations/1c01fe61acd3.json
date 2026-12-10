@@ -1,0 +1,82 @@
+{
+  "schema": "semgrep.attestation/1",
+  "repository": "SovereignWebsite/Site__Agent__Security",
+  "commit": "1c01fe61acd3749f61df834cbcbdb980f8b18077",
+  "tree": "8d4a9695e67e989563cc631518a96f5a73d9fc2c",
+  "scanned_at": "2026-12-10T15:42:50Z",
+  "engine": "semgrep 1.189.0 (open source, metrics off, no login)",
+  "ruleset": {
+    "file_sha256": "4aa12c85d8d754e216a07423ca36dfab05455fbbb3eea5c4364459cd7f1a1bf7",
+    "own_rules_sha256": "a87cdc2dda6335d9cd3708c3d88aec9de40cb5ca6f71c925733544c1f2f09d3c",
+    "semgrep_rules_commit": "8eb1ac1eaf0926a8b0434a68552f74edcda40db4",
+    "baseline_sha256": "0ef462db69a2c732bec488f4a44a660e26c4ba1ad8f385d8fa7c2729f3140889"
+  },
+  "counts": {
+    "rules_run": null,
+    "results": 30,
+    "suppressed_by_baseline": 22,
+    "open": 8,
+    "errors": 0
+  },
+  "open_findings": [
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 30,
+      "severity": "WARNING",
+      "fingerprint": "efb8968e8400f2c4"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 34,
+      "severity": "WARNING",
+      "fingerprint": "903db10027b07b00"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 84,
+      "severity": "WARNING",
+      "fingerprint": "5117907dc7a75346"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 85,
+      "severity": "WARNING",
+      "fingerprint": "5610333969b94c00"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 99,
+      "severity": "WARNING",
+      "fingerprint": "b628e792f89f2f7d"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/pages.yml",
+      "line": 107,
+      "severity": "WARNING",
+      "fingerprint": "efb8968e8400f2c4"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/signers.yml",
+      "line": 16,
+      "severity": "WARNING",
+      "fingerprint": "07907dd3a3725c2f"
+    },
+    {
+      "rule": "gha-action-not-pinned-to-sha",
+      "path": ".github/workflows/signers.yml",
+      "line": 20,
+      "severity": "WARNING",
+      "fingerprint": "346cc0710caf79d1"
+    }
+  ],
+  "verdict": "pass",
+  "verdict_rule": "pass when no open ERROR finding and no scan error; WARNING and INFO findings are listed for the reviewer",
+  "signer": "cl-1.security.semgrep@dinis"
+}

@@ -4,6 +4,11 @@
 - 16:49 UTC session up; 16:50 key made; 2e484bc key commit pushed (signed); 16:55 area made and listed in site/factory/index.json.
 - Cost: see get_session; paid tools: none; pushes today: 2.
 
+## 10 Dec 2026
+- ~15:35 UTC Dinis Cruz in this session: Semgrep has no good graph visualisation (from his talk with them); evaluate their MCP server; a Semgrep agent on every account; start with pushing code: every push signed by its author and signed off by the Semgrep agent (Licence to Push, later Licence to Code); see what open-source Semgrep tools and CI we can run; client tier lets CI turn the volume up.
+- Done: semgrep 1.189.0 (open source) here; first scan and triage (triage/2026-12-10__Site__Agent__Security.md); own rules with tests (poc/rules/); gate scan, sign, verify (poc/gate.sh), tested pass, tamper and fail; attestation attestations/1c01fe61acd3.json; design licence-to-push.md; mcp-evaluation.md.
+- Next, on Dinis's word: names; Licence to Push with cl-1.licence-to-operate; attested check in IaC (infra); pin GitHub Actions; one developer agent through the loop; then graph visualisation of rules and findings.
+
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
 2. Semgrep in depth: run the open-source engine read-only on our own repositories; write and tune rules; triage; demo write-up, rules and scripts, one-page pitch.
