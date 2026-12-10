@@ -17,6 +17,7 @@
 - 15:23 UTC: R39-1 mini debriefs read only (LLM 5e45b28, 4349a28): PASS, notes R39-1-1, 1-2; 516/516 on a88ddfc plus G0, G1, A to R38-6d (U by hand). reviews/2026-12-10__r39-1-debriefs.md. (First pushed as 15:31, written without reading the clock; date -u read 15:23:56; corrected.)
 - 15:26 UTC: R39-1a (LLM 81dd951): PASS, note R39-1a-1; 517/517. Addendum 1 in reviews/2026-12-10__r39-1-debriefs.md.
 - 15:29 UTC: R38-7 (LLM 35851f3, 17dc5b9; qa Q27, Q28): PASS, no note; 519/519. reviews/2026-12-10__r38-7.md.
+- 15:33 UTC: R39-0b Added since, read only (LLM 5a615c1, 6d18aa5): PASS with R39-0b-1 (low, fix before landing: "signed by" shown from an unchecked field), notes 0b-2, 0b-3; 521/521; my own leak check over event Ask records and pages passes. reviews/2026-12-10__r39-0b-added-since.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
