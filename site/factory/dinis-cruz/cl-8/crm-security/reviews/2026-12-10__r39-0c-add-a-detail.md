@@ -31,3 +31,8 @@ T1 before any site/app rebuild; then R39-1 to R39-0c can ship together. R39-3-2 
 Applied on my base in the stated order R39-3, 3a, 3b, 0c: all clean; build passes; node --test 536/536.
 - **R39-3b: PASS, R39-3-2 closed**: the ask's question now gets hiddenNote (U+202E test in the patch); the ask item's class is `research-ask` (no longer the Ask drawer's fixed style). qa Q35 (real ISO times, round-trip checked), Q36 (sources left out are said: over 20, or failing checkLink) and the ux words change only text, all escaped.
 - **R39-0c replayed (e3cbf8d)**: debrief-add.mjs and me.js identical to the reviewed 87fc45e; the verdict above stands (PASS, note R39-0c-1).
+
+## Addendum 2: R39-3c (Site__Agent__LLM 5b208a8, signed bb5681a) and R39-0c replayed (ae3ac1b), 16:03 UTC
+Applied in order R39-3, 3a, 3b, 3c, 0c: clean; build passes; node --test 538/538.
+- **R39-3c: PASS, no note.** qa Q37: the map fallback skips a section headed by another person mapped that day; the names built into its regular expressions are a date from a checked path and slugs matching `[a-z0-9-]`, so nothing from vault text reaches a pattern unescaped. qa Q38: app.js imports debriefs.mjs by name so its reader is registered before readVault; read only.
+- **R39-0c replayed (ae3ac1b)**: debrief-add.mjs and me.js identical to the reviewed 87fc45e; PASS stands. R39-0c-1 handled as agreed (withCap(TRUSTED, 'vouch') if the caps patch lands first).
