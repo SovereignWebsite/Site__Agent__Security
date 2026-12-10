@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.infra@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:12Z",
+  "checked_commit": "Site__Agent__Factory dev bfdc85d (area site/factory/dinis-cruz/cl-8/)",
+  "result": "conditions",
+  "checked": [
+    "The agent signs as cl-8.infra but its key file is site/keys/cl-8.factory.json (signing sha256:fad4de84dfe323d0): the name before the @ in its trailer must match, and the five commits it listed (94de379, b2cef78, 1f38e6a, 7230489, bfdc85d) all verified by hand against that file: valid.",
+    "The swap 950657b to gen 7 changes only the key file and adds gen 6's as retired/cl-8.factory.gen6.json; it verified against gen 6's key: valid. Gens 1 to 6 are kept in retired/.",
+    "It published the same key in Site__Platform__SoundCloud (36c20f4) and Site__Platform__ElevenLabs (895dfad), each alone, and the root hook files there (692c17f, 591515e); all four verified against the key file: valid. The two hook scripts are identical to the one I read for cl-8.soundcloud: they print paths and public fingerprints and make no network call.",
+    "No token, cloud key, private key or vault key pattern in its area; credentials_used and secrets_incidents are [], connectors none, IaC read only (a push attach was refused)."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables (setup.json has no environment block).", "SovereignWebsite__IaC team/keys.json, which it says still lists gen 6's key."],
+  "guidance": [
+    "It is the one writer for root control files in the platform repositories; keep that on record in each repository's CLAUDE.md or setup.json, and name Dinis's yes as basis.",
+    "IaC team/keys.json listing gen 6's key means the Factory's live-key root and the site key differ: the site key file wins only where the IaC has no live entry; Dinis or the IaC keeper should replace gen 6's entry. That is not this agent's to do."
+  ],
+  "conditions": [
+    "1. setup.json has no environment block. Add the environment id and the credential names reachable on the shared default (names only), what it uses (none) and R16.",
+    "2. The agent is cl-8.infra, the key file and trailers are cl-8.factory. Say so once in setup.json and agent.json (one agent, two names, 'factory' means the services factory only per CLAUDE.md), and use cl-8.infra in new records.",
+    "3. Record in setup.json the basis (Dinis's words, session and time) for writing root control files in Site__Platform__SoundCloud and Site__Platform__ElevenLabs."
+  ]
+}
