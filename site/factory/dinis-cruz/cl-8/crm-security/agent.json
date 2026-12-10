@@ -1,0 +1,40 @@
+{
+  "who": "cl-8.crm.security@dinis",
+  "generation": 1,
+  "emoji": "🛡️",
+  "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
+  "account": "cl-8",
+  "cell": "CRM cell (cl-8), taking over from cl-2's CRM and Black Hat Europe follow-up",
+  "role": "Security review of everything in the CRM cell before it lands: patches (R38 rebased, R39), key and vault handling, trust lists and the app. Findings with a severity and a fix; PASS or findings per patch. Not a licence reviewer; not cl-8.security (area cl-8/, not mine).",
+  "parent": "cl-8.crm.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5)",
+  "started_by": "cl-8.crm.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5)",
+  "started_at": "2026-12-10T15:07Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/79e6524/site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.security.md (79e6524, signature checked against site/keys/cl-8.conductor.crm-7.json: good)",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, dev; this folder, site/keys/cl-8.crm.security.json and my index entry only)",
+    "work": [
+      "SovereignWebsite/Site__Tool__CRM (read; what I review)",
+      "SovereignWebsite/Site__Agent__LLM (read; patches under review)"
+    ],
+    "read": [
+      "SovereignWebsite/Site__Agent__Conductor",
+      "SovereignWebsite/Site__Agent__Maestro"
+    ]
+  },
+  "key": "site/keys/cl-8.crm.security.json",
+  "key_commit": "1382cf8",
+  "fingerprint": "sha256:ad18d92fa45b5b7f",
+  "signing_fingerprint": "sha256:aa9a2af34327ab4f",
+  "state": "onboarding: key pushed, area up; next T1 on Site__Tool__CRM dev",
+  "waiting_on": [],
+  "findings": "reviews/ in this folder",
+  "predecessor": {
+    "agent": "cl-2.crm.security@dinis gen 5",
+    "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+    "area": "site/factory/dinis-cruz/cl-2/crm-security/",
+    "last_commit": "5b55a1f"
+  },
+  "recycle": "380k: hand-over at the top of restart.md, then tell the parent; compact instead while Dinis works with me",
+  "licence": null,
+  "updated": "2026-12-10T15:09Z"
+}
