@@ -13,5 +13,8 @@
     "fingerprint": "sha256:9d471e43b61b323e",
     "signing_fingerprint": "sha256:a9760ab23cf24167"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "id": "cl-8.security-6",
+  "generation": 6,
+  "supersedes": "cl-8.security (gen 5, session_015gaHdaKJA8inZsA3boVCfr; its key file stays as it is until cl-8.maestro and Dinis retire it)"
 }
