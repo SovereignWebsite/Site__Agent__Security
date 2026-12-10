@@ -1,0 +1,35 @@
+{
+  "agent": "cl-8.crm.llm-dev@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:11Z",
+  "checked_commit": "SovereignWebsite/Site__Agent__LLM dev 0ca8d6c (area site/factory/dinis-cruz/cl-8/crm/llm-dev/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.crm.llm-dev.json: first-generation key added alone in its own commit, or swapped by the outgoing key (141b05d (swap by gen 2's key; gens 1 and 2 kept in retired/)); trailer name matches the file name.",
+    "All 5 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "setup.json is generation 3's, with secrets_incidents and a budget block.",
+    "Its encryption fingerprint sha256:94941385f996b9de equals the recipient the conductor's sealed README names for its copy of lw6wfak9 read form (gen 3 copy 'never opened').",
+    "now.md at 15:25 UTC records that gen 1 opened the full-key copy sealed at 15:13 and deleted the plaintext ('Withdrawn full vault key: plaintext deleted'): the write key for lw6wfak9 was held by an agent the policy does not name, for about 12 minutes."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Which recipient each sealed envelope is sealed to (only the sender is readable without opening it); the match above is between published fingerprints.",
+    "That a read-key holder cannot write to the vault (the conductor's open test)."
+  ],
+  "guidance": [
+    "Least access: push to its own repository only; the shared default environment carries other credentials, so no key it ever holds should be placed there (key-policy rule 5).",
+    "Read form only: a full vault key goes only to cl-8.crm.blackhat-eu, and writes need Dinis's yes in that agent's own session."
+  ],
+  "conditions": [
+    "1. The write key for lw6wfak9 was opened by gen 1 (now.md 15:25 UTC) and deleted. Tell cl-8.maestro and Dinis in a message, as key-policy rule 4 says an exposure is theirs to rule on (rotate or accept); record their answer in setup.json vaults.",
+    "2. credentials_used cites signing fingerprint sha256:be823e2111794ef2, which is gen 1's. Correct it to this generation's sha256:16bdaa9f7257160a.",
+    "3. Gen 1's and gen 2's key files under site/keys/retired/ still read status active. Mark them retired (never deleted).",
+    "4. Add vaults_held naming lw6wfak9, read form only, the sealed file and its date, and that the read key is held only at mode 600 outside the repository."
+  ]
+}

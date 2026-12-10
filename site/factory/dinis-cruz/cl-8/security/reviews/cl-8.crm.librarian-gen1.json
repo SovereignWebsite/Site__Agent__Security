@@ -1,0 +1,32 @@
+{
+  "agent": "cl-8.crm.librarian@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:11Z",
+  "checked_commit": "SovereignWebsite/Site__Agent__Librarian dev 256d3b3 (area site/factory/dinis-cruz/cl-8/crm-librarian/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.crm.librarian.json: first-generation key added alone in its own commit, or swapped by the outgoing key (d284816); trailer name matches the file name.",
+    "All 10 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "setup.json is generation 1's, with secrets_incidents and a budget block.",
+    "Its encryption fingerprint sha256:055b990458080455 equals the recipient the conductor's sealed README names for its copy of lw6wfak9 read form."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Which recipient each sealed envelope is sealed to (only the sender is readable without opening it); the match above is between published fingerprints.",
+    "That a read-key holder cannot write to the vault (the conductor's open test)."
+  ],
+  "guidance": [
+    "Least access: push to its own repository only; the shared default environment carries other credentials, so no key it ever holds should be placed there (key-policy rule 5).",
+    "Read form only: a full vault key goes only to cl-8.crm.blackhat-eu, and writes need Dinis's yes in that agent's own session."
+  ],
+  "conditions": [
+    "1. credentials_used lists only its signing key. Add GitHub and the session tools it uses and what is present but not used (R16).",
+    "2. Add vaults_held naming lw6wfak9, read form only, the sealed file and date, and that the read key is held only at mode 600 outside the repository."
+  ]
+}
