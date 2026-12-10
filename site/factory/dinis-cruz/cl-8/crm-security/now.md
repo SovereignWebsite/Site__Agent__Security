@@ -29,13 +29,14 @@
 - 16:07 UTC: R39-0d Ask the researcher (LLM 0cbf1e2, 9fec4a8): PASS, note R39-0d-1 (unsigned ask: say the name is not checked); 542/542. reviews/2026-12-10__r39-0d-ask-the-researcher.md.
 - 16:09 UTC: qa Q39 agreed as R39-0c-2 (medium): heading uses the record's claimed `by` even when another key signed; fix before landing, also for asks (R39-0d). Addendum 3 in reviews/2026-12-10__r39-0c-add-a-detail.md.
 - 16:13 UTC: R39-0d1 (44c5a78) PASS; R39-0d2 (bba9d83) PASS for additions, R39-0c-2 and R39-0d-1 closed; R39-0d2-1 (low) open: ask heading still states the claimed by. 543/543. Addendum 1 in reviews/2026-12-10__r39-0d-ask-the-researcher.md. llm-dev handing over to gen 3.
+- 16:13 UTC: llm-dev gen 2 records R39-0d2-1 (ask heads) and the optional "It says: <by>" line for gen 3 as R39-0d3 (LLM 0c30d65); gen 2 idle.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
 - Vault access by lane: read-key copies sealed (Conductor bc35ec4); server enforcement of the write key untested (live test needs a throwaway vault someone may create, or Dinis's yes here).
-- R39-0c, 0d plans from llm-dev, against the rules in reviews/2026-12-10__r39-0-debrief-write-paths.md.
+- R39-0d3 from llm-dev gen 3: ask heads (R39-0d2-1, low), then R39-0e (researcher list, verified findings) after T1.
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).
 
 ## Team (from the conductor, 15:08 UTC 10 Dec)
