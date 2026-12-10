@@ -6,7 +6,7 @@
 
 ## 10 Dec 2026
 - ~15:35 UTC Dinis Cruz in this session: Semgrep has no good graph visualisation (from his talk with them); evaluate their MCP server; a Semgrep agent on every account; start with pushing code: every push signed by its author and signed off by the Semgrep agent (Licence to Push, later Licence to Code); see what open-source Semgrep tools and CI we can run; client tier lets CI turn the volume up.
-- Done: semgrep 1.189.0 (open source) here; first scan and triage (triage/2026-12-10__Site__Agent__Security.md); own rules with tests (poc/rules/); gate scan, sign, verify (poc/gate.sh), tested pass, tamper and fail; attestation attestations/1c01fe61acd3.json; design licence-to-push.md; mcp-evaluation.md.
+- Done: semgrep 1.189.0 (open source) here; first scan and triage (triage/2026-12-10__Site__Agent__Security.md); own rules with tests (poc/rules/); gate scan, sign, verify (poc/gate.sh), tested pass, tamper and fail; attestation attestations/1bffd0952daa.json; design licence-to-push.md; mcp-evaluation.md.
 - Next, on Dinis's word: names; Licence to Push with cl-1.licence-to-operate; attested check in IaC (infra); pin GitHub Actions; one developer agent through the loop; then graph visualisation of rules and findings.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)

@@ -1,9 +1,9 @@
 {
   "schema": "semgrep.attestation/1",
   "repository": "SovereignWebsite/Site__Agent__Security",
-  "commit": "1c01fe61acd3749f61df834cbcbdb980f8b18077",
-  "tree": "8d4a9695e67e989563cc631518a96f5a73d9fc2c",
-  "scanned_at": "2026-12-10T15:42:50Z",
+  "commit": "1bffd0952daa363b346a9cc8ddf92fc358a88edd",
+  "tree": "bf0a501fd32492657bdc672b95c8661755ea0f8f",
+  "scanned_at": "2026-12-10T15:44:38Z",
   "engine": "semgrep 1.189.0 (open source, metrics off, no login)",
   "ruleset": {
     "file_sha256": "4aa12c85d8d754e216a07423ca36dfab05455fbbb3eea5c4364459cd7f1a1bf7",

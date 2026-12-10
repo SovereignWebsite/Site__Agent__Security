@@ -13,12 +13,13 @@ A developer agent holds a **Licence to Push** only if its pushes carry two signa
 5. CI runs the **loud tier**: more packs and audit rules. Because the client tier and the baseline have already dealt with known noise, anything new in CI is either a gap in the client rules or something that went wrong; both are worth a human look.
 
 ## What the attestation holds
-Repository, commit and tree hash, time, engine version (open source, metrics off, no login), hashes of the ruleset, our own rules and the baseline, the pinned semgrep-rules commit, counts (results, triaged, open, errors), every open finding, and the verdict. Example: `attestations/1c01fe61acd3.json` (+ `.sig`) for this repository at commit 1c01fe6: 30 results, 22 triaged as false positives with reasons in `poc/baseline.json`, 8 open (real: GitHub Actions used by tag, not pinned to a commit hash), verdict pass (no open ERROR).
+Repository, commit and tree hash, time, engine version (open source, metrics off, no login), hashes of the ruleset, our own rules and the baseline, the pinned semgrep-rules commit, counts (results, triaged, open, errors), every open finding, and the verdict. Example: `attestations/1bffd0952daa.json` (+ `.sig`) for this repository at commit 1bffd09: 30 results, 22 triaged as false positives with reasons in `poc/baseline.json`, 8 open (real: GitHub Actions used by tag, not pinned to a commit hash), verdict pass (no open ERROR).
 
 ## Tested on 10 Dec 2026
 - Clean run on this repository: pass, signed, verified.
 - Tampered attestation (open count edited): refused, "incorrect signature".
 - A commit with a script that commits unsigned and pushes to main: verdict fail (agent-unsigned-commit, agent-push-to-main).
+- Lesson: a rebase before the push changes the commit hash, so the first attestation (for 1c01fe6) named a commit that never reached the remote. Attest the commit that is actually pushed: rebase first, then attest; the CI check should match on tree as well as commit.
 - Our own rule misfired once (agent-prints-token-env matched the word "tokens" in tools/after-compact.sh); tuned and a test case added. This is the work the Semgrep agent is for.
 
 ## Can we detect code pushed without it?

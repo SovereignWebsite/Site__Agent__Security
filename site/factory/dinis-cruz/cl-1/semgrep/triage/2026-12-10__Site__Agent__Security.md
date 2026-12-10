@@ -1,4 +1,4 @@
-# Triage: Site__Agent__Security at 1c01fe6, 10 Dec 2026
+# Triage: Site__Agent__Security at 1bffd09, 10 Dec 2026
 
 Engine semgrep 1.189.0 (open source, metrics off). Rules: semgrep-rules 8eb1ac1 packs javascript, generic/secrets, bash, html, yaml/github-actions; our poc/rules/agent-hygiene.yml. 425 rules, 371 files, ~14 s.
 
