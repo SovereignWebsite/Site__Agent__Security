@@ -9,11 +9,15 @@
 - 15:09 UTC: key and area pushed (1382cf8, 4418b33); reported to the conductor; title 🟢.
 - 15:11 UTC: T1 re-checked on Site__Tool__CRM dev a88ddfc: still open, high, but not live yet. The live site serves the committed site/app/ (last rebuild 8256cac, 5 Dec); live /app/trusted.js has 3 senders, no blackhat-eu. It ships at the next site/app rebuild (R38 landing will need one). Recommend (a) revert d6e0660's TRUSTED line: patch dbc8792 (patches/2026-12-10__T1-revert-trusted-blackhat-eu.patch, 350/350 unit); or (b) 9f04cca caps plus the current sender's key file plus not_after. reviews/2026-12-10__T1-trusted-list.md. Sent to the conductor.
 - Cost at 15:11 UTC: unknown (get_session still reads 0 used tokens).
+- 15:13 UTC: rules before code for the debrief page's write paths (R39-0c, 0d), b46d931; sent to ux, llm-dev, conductor.
+- 15:14 UTC: conductor takes T1 option (a) dbc8792 to Dinis. It notes sealed vault keys give children read and write; told it sgit-ai 0.27.0 has a read-key route (vault derive-keys, clone {read_key_hex}:{vault_id}), not proved to be enforced; offered a test on a throwaway vault. get_session reads 0 for every session (conductor).
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
+- Vault access by lane: llm-dev and ontologist hold full vault keys (Conductor 44b9f6c); read-key route proposed, enforcement untested.
+- R39-0c, 0d plans from llm-dev, against the rules in reviews/2026-12-10__r39-0-debrief-write-paths.md.
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).
 
 ## Team (from the conductor, 15:08 UTC 10 Dec)
