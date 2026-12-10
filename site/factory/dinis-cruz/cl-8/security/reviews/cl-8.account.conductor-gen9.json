@@ -1,0 +1,30 @@
+{
+  "agent": "cl-8.account.conductor@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:08Z",
+  "checked_commit": "Site__Agent__Conductor dev 7a5d3e81 (area site/factory/dinis-cruz/cl-8/account/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.conductor.account@dinis.json (signing sha256:181985ca673bfe75) added in ccd63c5c, swapped to gen 9 by gen 8 in 0729e72b; its trailer name is the agent id before the @, and the signer check resolves it to this file.",
+    "All 18 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "Key swap chain is signed by the previous generation each time (cc69de0b, 6d296ef2, 0729e72b); gen 8's key is kept in site/keys/retired/."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Vaults or keys it holds beyond what its files state."
+  ],
+  "guidance": [
+    "Least access: push to its own area; starts agents only at its parent's word."
+  ],
+  "conditions": [
+    "1. setup.json is generation 3's (session_015gaHdcLuCbFVF89fH5VnSP, no credentials_used, secrets_incidents or vaults_held). Bring it to gen 9 with its environment, the credential names it reaches and uses, secrets_incidents ([] if none), and any vault or key it holds or reseals (ids, recipients, dates; never a key).",
+    "2. This conductor starts and archives agents, so state in setup.json that it holds no credential an agent it starts does not need, and which environment each started agent runs on (shared default or its own), as the platform agents' reviews asked.",
+    "3. Say in setup.json that cl-8.conductor.account@dinis.json is the live key file and cl-8.conductor.account.json (superseded) is not, so a reader does not take the older file for current."
+  ]
+}

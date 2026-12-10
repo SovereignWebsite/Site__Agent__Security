@@ -1,0 +1,29 @@
+{
+  "agent": "cl-8.send.conductor@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:08Z",
+  "checked_commit": "Site__Agent__Conductor dev 7a5d3e81 (area site/factory/dinis-cruz/cl-8/send/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.send.conductor-5.json (signing sha256:fd25e1b12dd2b747) added in 0c92a375; its trailer name is the agent id before the @, and the signer check resolves it to this file.",
+    "All 1 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Vaults or keys it holds beyond what its files state."
+  ],
+  "guidance": [
+    "The Send cell holds a vault service and per-role agents (architect, dev, qa, security, designer, synthetic): any write key it hands out must go as sealed files with recipients named, never in the area files."
+  ],
+  "conditions": [
+    "1. There is no setup.json in cl-8/send/. Add one for gen 5: agent, session, generation, parent, key file and commit, repositories by kind with access, environment id and credential names reachable and used, secrets_incidents, vaults_held, budget and lane.",
+    "2. Only the key commit carries its session so far: area files (agent.json, now.md, restart.md) still describe an earlier generation. Bring them to gen 5 in a commit signed by its key.",
+    "3. Mark gen 4's key file (cl-8.send.conductor-4.json) retired while gen 5 is live, if it still reads active, by its owner or on cl-8.maestro's word (never deleted)."
+  ]
+}
