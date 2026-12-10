@@ -26,3 +26,8 @@ Applied in order on R39-0d: clean; build passes; node --test 543/543.
   - R39-0d-1: an unsigned ask says "Not signed: who asked this is not checked." Met.
   - qa Q40: NUL refused on write and listed on read. The ask hint now warns that the researcher may search the public web, which fits D3.
   - **R39-0d2-1 (low): the ask heading still states the claimed `by`.** For asks, stateWords returns no head unless "mine", so the heading stays "Asked <time> by <by>" from the record even when another TRUSTED key signed it ("the signature checks" underneath), or when unchecked or bad. Fix as for additions: when checked, "Asked by <key label>"; otherwise "Says it was asked by <by>"; a test like Q39's.
+
+## Addendum 2: R39-0d3 (Site__Agent__LLM 1baa649, signed fc6f9ce, llm-dev gen 3), 16:18 UTC
+Applied on R39-0d2: clean; build passes; node --test 544/544.
+- **PASS, no note. R39-0d2-1 and R39-0c-2 fully closed.** Only "mine" and "checked" name who, from this browser's key or the trusted key's label; a checked addition adds "It says: <by>." when the record's name differs. Asks head "You asked this, <when>", "Asked <when> by <key label>", or "Asked <when>; says it was asked by <by>", both in the page as built (escaped) and after the check (textContent). Test: a TRUSTED-signed record saying "Dinis Cruz" never heads as his.
+- The debrief series (R38-7, R39-1 to R39-0d3) now has no open finding.
