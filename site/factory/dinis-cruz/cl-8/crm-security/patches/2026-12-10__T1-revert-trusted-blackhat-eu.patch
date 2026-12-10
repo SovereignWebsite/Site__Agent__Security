@@ -1,0 +1,33 @@
+From dbc879219c433653ac6b03fc2452eb0fb2498cb8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 10 Dec 2026 15:11:16 +0000
+Subject: [PATCH] crm/scripts/build-site.mjs: stop trusting retired
+ cl-2.crm.blackhat-eu gen 3's key (T1, revert d6e0660's TRUSTED line)
+
+Account B's CRM work has moved to cl-8 and blackhat-eu gen 3 is retired; its key stays in the browser trust list,
+global and uncapped, and the next site/app rebuild would ship it. A cl-8 sender, when one needs sealed invitations,
+comes back with caps ['invite'] and not_after (cl-2.crm.security's trusted-caps patch 9f04cca).
+
+Agent: cl-8.crm.security@dinis
+Claude-Session: https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ crm/scripts/build-site.mjs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/crm/scripts/build-site.mjs b/crm/scripts/build-site.mjs
+index 97bccbe..f946486 100644
+--- a/crm/scripts/build-site.mjs
++++ b/crm/scripts/build-site.mjs
+@@ -30,7 +30,7 @@ export function buildSite(out = join(ROOT, 'crm/_build/site')) {
+   cpSync(join(ROOT, 'crm/vendor/qrcode-generator'), join(out, 'vendor/qrcode-generator'), { recursive: true });
+   // The senders whose sealed codes this site opens: the CRM keepers' published keys (crm/team/keys/): crm.dev.a (codes it
+   // already issued) and cl-2.crm.dev, its successor (30 Nov 2026).
+-  const TRUSTED = ['crm-dev-a-agenticcells', 'cl-2-crm-dev-sovereignwebsite', 'cl-1-maestro-sovereignwebsite', 'cl-2-crm-blackhat-eu-sovereignwebsite'].map((n) => { const b = JSON.parse(readFileSync(join(ROOT, `crm/team/keys/${n}.json`), 'utf8')); return { label: b.agent || b.label, bundle: { v: b.v, encrypt: b.encrypt, sign: b.sign, label: b.label, fingerprint: b.fingerprint, signing_fingerprint: b.signing_fingerprint } }; });
++  const TRUSTED = ['crm-dev-a-agenticcells', 'cl-2-crm-dev-sovereignwebsite', 'cl-1-maestro-sovereignwebsite'].map((n) => { const b = JSON.parse(readFileSync(join(ROOT, `crm/team/keys/${n}.json`), 'utf8')); return { label: b.agent || b.label, bundle: { v: b.v, encrypt: b.encrypt, sign: b.sign, label: b.label, fingerprint: b.fingerprint, signing_fingerprint: b.signing_fingerprint } }; });
+   writeFileSync(join(out, 'trusted.js'), `// Built by crm/scripts/build-site.mjs from crm/team/keys/: the senders whose sealed codes this site opens.\nexport const TRUSTED = ${JSON.stringify(TRUSTED, null, 2)};\n`);
+   // Feedback's recipients (org-task0089; Dinis, org-dec00060: Dinis and the team's agents): people checked from their
+   // pki.sgit.ai record against the pinned root, agents from crm/team/keys/. Public keys only. A missing or failing entry is
+-- 
+2.43.0
+

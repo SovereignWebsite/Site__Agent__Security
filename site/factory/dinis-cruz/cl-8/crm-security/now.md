@@ -6,9 +6,12 @@
 - Read: CLAUDE.md, START.md, the conductor's lines for every prompt, the hand-over to cl-8 (cl-2/crm/2026-12-10__handover-to-cl-8.md), predecessor cl-2.crm.security gen 5 (restart.md top, now.md top; last commit 5b55a1f).
 - Quote: reviews 5 to 10 USD, from account B's figures for the same role; not a firm quote. No paid tools.
 - Cost at 15:09 UTC: unknown (get_session read 0 used tokens at start, which is not a figure).
+- 15:09 UTC: key and area pushed (1382cf8, 4418b33); reported to the conductor; title 🟢.
+- 15:11 UTC: T1 re-checked on Site__Tool__CRM dev a88ddfc: still open, high, but not live yet. The live site serves the committed site/app/ (last rebuild 8256cac, 5 Dec); live /app/trusted.js has 3 senders, no blackhat-eu. It ships at the next site/app rebuild (R38 landing will need one). Recommend (a) revert d6e0660's TRUSTED line: patch dbc8792 (patches/2026-12-10__T1-revert-trusted-blackhat-eu.patch, 350/350 unit); or (b) 9f04cca caps plus the current sender's key file plus not_after. reviews/2026-12-10__T1-trusted-list.md. Sent to the conductor.
+- Cost at 15:11 UTC: unknown (get_session still reads 0 used tokens).
 
 ## Open (taken over from cl-2.crm.security gen 5)
-- T1 (high): Site__Tool__CRM browser trust list (crm/scripts/build-site.mjs TRUSTED) holds retired cl-2 blackhat-eu gen 3's key, global and uncapped (d6e0660); a88ddfc swapped only the commit signer key. Re-check on dev today; write what must change (revert, or caps patch 9f04cca); send to the conductor. Fix lands with cl-8.crm.keeper on Dinis's word.
+- T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).

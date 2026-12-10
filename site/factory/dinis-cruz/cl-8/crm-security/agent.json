@@ -25,8 +25,14 @@
   "key_commit": "1382cf8",
   "fingerprint": "sha256:ad18d92fa45b5b7f",
   "signing_fingerprint": "sha256:aa9a2af34327ab4f",
-  "state": "onboarding: key pushed, area up; next T1 on Site__Tool__CRM dev",
-  "waiting_on": [],
+  "state": "T1 written up and sent; waiting for the fix to land",
+  "waiting_on": [
+    {
+      "what": "T1 fix (revert or caps) landed before the next site/app rebuild",
+      "who": "Dinis's word, then cl-8.crm.keeper",
+      "since": "2026-12-10T15:11Z"
+    }
+  ],
   "findings": "reviews/ in this folder",
   "predecessor": {
     "agent": "cl-2.crm.security@dinis gen 5",
@@ -36,5 +42,5 @@
   },
   "recycle": "380k: hand-over at the top of restart.md, then tell the parent; compact instead while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T15:09Z"
+  "updated": "2026-12-10T15:12Z"
 }
