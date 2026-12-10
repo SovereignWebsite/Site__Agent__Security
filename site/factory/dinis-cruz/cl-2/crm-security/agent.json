@@ -30,7 +30,7 @@
   "key_commit": "fef9b80",
   "fingerprint": "sha256:b981b1558831effe",
   "signing_fingerprint": "sha256:9b820dfc483a6537",
-  "state": "wrapped up (account B to cl-8, 10 Dec 14:51 UTC); holding; hand-over in restart.md",
+  "state": "wrapped up (account B to cl-8, 10 Dec 14:50 UTC); holding; hand-over in restart.md",
   "waiting_on": [
     {
       "what": "next llm-dev patch for review",
@@ -56,7 +56,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T14:51Z",
+  "updated": "2026-12-10T14:50Z",
   "previous": [
     {
       "generation": 1,
