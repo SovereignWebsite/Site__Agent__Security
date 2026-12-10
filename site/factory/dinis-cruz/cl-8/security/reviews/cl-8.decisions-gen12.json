@@ -1,0 +1,30 @@
+{
+  "agent": "cl-8.decisions@dinis",
+  "generation": 12,
+  "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:09Z",
+  "checked_commit": "Site__Agent__Decisions dev a916162 (area site/factory/dinis-cruz/cl-8/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.decisions.json is gen 12's (signing sha256:11a8733f417e1207), swapped in e507057 by the outgoing generation; gen 11's key is kept as cl-8.decisions-11.json and gens 1 to 11 are all kept as numbered files.",
+    "The swap e507057 verified by hand against gen 11's key file: valid. All 12 commits carrying this session's Claude-Session trailer verified against the current key file: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "setup.json is gen 12's: session, parent, budget, environment, secrets_incidents ([]) and repositories are present."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables: its setup.json cites get_environment of 3 Dec."
+  ],
+  "guidance": [
+    "It keeps the signed decision records the panel and the other agents rely on: a key swap is the sensitive moment, and each one so far was signed by the outgoing key; keep that rule.",
+    "Least access: push to its own repository; the agents' repositories are read only."
+  ],
+  "conditions": [
+    "1. site/keys/cl-8.decisions-11.json still reads status active while gen 12 is live. Mark it retired (never deleted), so one generation is active.",
+    "2. setup.json environment is dated 3 Dec and lists only OPEN_ROUTER_KEY and SG_SEND_ACCESS_TOKEN. Re-check with env | cut -d= -f1 in its own session and list every credential name reachable (AWS, GitHub, gcloud included, names only), what it uses and R16, as the maestro's setup.json now does.",
+    "3. Its recycle line says 380k; the maestro's CLAUDE.md sets 380k as the default, but Dinis does not recycle sessions he is working in: say which applies, so a successor is not started in the middle of his work."
+  ]
+}
