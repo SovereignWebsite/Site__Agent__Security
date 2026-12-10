@@ -13,6 +13,7 @@
 - 15:14 UTC: conductor takes T1 option (a) dbc8792 to Dinis. It notes sealed vault keys give children read and write; told it sgit-ai 0.27.0 has a read-key route (vault derive-keys, clone {read_key_hex}:{vault_id}), not proved to be enforced; offered a test on a throwaway vault. get_session reads 0 for every session (conductor).
 - 15:15 UTC: llm-dev's R39-0 plan (Site__Agent__LLM 2735d0c) agreed with conditions P1 to P6 (eac546e): record sig over canonical JSON, researcher list from the tool site's Git build, ref bound in the signed body, acceptance planned later. (Addendum first written as 15:16; date -u read 15:15:03; corrected.)
 - 15:16 UTC: read-key question (conductor, after bc35ec4): static read of sgit-ai 0.27.0: write key not derivable from read key; writes need x-sgraph-vault-write-key; enforcement is the server's, not proved. Live throwaway-vault test refused by this session's permission check; not worked around. reviews/2026-12-10__vault-read-key.md.
+- 15:17 UTC: licence readiness (conductor, relaying cl-8.maestro 15:15): area checked; basis added to role.md. Cost at 15:17 UTC: unknown (get_session reads 0 for every session here, per the conductor).
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
