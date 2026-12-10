@@ -24,6 +24,7 @@
 - 15:47 UTC: qa Q33 (= R39-0b-1, fixed in R39-3) and Q34 (ask question without hidden-character note: R39-3-2 low, open) ruled; addendum 1 in reviews/2026-12-10__r39-3-reader-move.md.
 - 15:56 UTC: R39-3a (LLM 4f37ec9, e7fe3f7) PASS (R39-3-1, R39-2-1 met; R39-3-2 still open) and R39-0c Add a detail (87fc45e) PASS, note R39-0c-1 (TRUSTED vouches; T1); 535/535. reviews/2026-12-10__r39-0c-add-a-detail.md.
 - 15:57 UTC: R39-0d plan (LLM d11c745) agreed with D1 to D5 (addendum 3): ask alone now, findings verified in R39-0e after T1; researcher prompt rule D3 for the conductor.
+- 16:00 UTC: R39-3b (LLM 3b9893a, 067b474) PASS, R39-3-2 closed; R39-0c replay e3cbf8d unchanged; 536/536. Addendum 1 in reviews/2026-12-10__r39-0c-add-a-detail.md. No open finding on R38-7 or R39-1 to R39-0c; notes only.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.

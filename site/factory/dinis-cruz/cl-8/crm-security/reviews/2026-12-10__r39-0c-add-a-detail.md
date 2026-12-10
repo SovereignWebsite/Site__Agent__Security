@@ -26,3 +26,8 @@ Applied with `git am -3` on my base (through R39-3): both clean; build passes; n
 
 ## Order
 T1 before any site/app rebuild; then R39-1 to R39-0c can ship together. R39-3-2 can follow.
+
+## Addendum 1: R39-3b (Site__Agent__LLM 3b9893a, signed 067b474) and R39-0c replayed (e3cbf8d), 16:00 UTC
+Applied on my base in the stated order R39-3, 3a, 3b, 0c: all clean; build passes; node --test 536/536.
+- **R39-3b: PASS, R39-3-2 closed**: the ask's question now gets hiddenNote (U+202E test in the patch); the ask item's class is `research-ask` (no longer the Ask drawer's fixed style). qa Q35 (real ISO times, round-trip checked), Q36 (sources left out are said: over 20, or failing checkLink) and the ux words change only text, all escaped.
+- **R39-0c replayed (e3cbf8d)**: debrief-add.mjs and me.js identical to the reviewed 87fc45e; the verdict above stands (PASS, note R39-0c-1).
