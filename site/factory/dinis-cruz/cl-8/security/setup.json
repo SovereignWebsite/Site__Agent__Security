@@ -24,6 +24,13 @@
       "role": "start prompt, round rules, twins' records",
       "access": "read",
       "push_needed": false
+    },
+    {
+      "repo": "each candidate's home repository",
+      "branch": "dev",
+      "role": "material under review, shallow clone",
+      "access": "read",
+      "push_needed": false
     }
   ],
   "key": {
@@ -70,5 +77,22 @@
     "quote_rule": "no paid run, outreach or new session without a quote in this session and Dinis's yes",
     "cost_line": "now.md, from get_session"
   },
-  "updated": "2026-12-10T18:59Z"
+  "updated": "2026-12-10T19:01Z",
+  "recycle": {
+    "mode": "compact",
+    "mark": null,
+    "rule": "no recycling: do not hand over at a mark; let Claude's autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it in now.md (time, tokens before and after)",
+    "basis": "Dinis Cruz, 9 Dec ~15:27 UTC in b.maestro gen 14's session, relayed in CLAUDE.md of Site__Agent__Maestro and my start prompt"
+  },
+  "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root of Site__Agent__Security); read 2026-12-10T19:01Z",
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Security (push; area site/factory/dinis-cruz/cl-8/security/ and site/keys/cl-8.security-6.json only)",
+    "cell": "none (role agent, no cell)",
+    "delivery": "none (reviews go in reviews/ here; sent to cl-8.licence-to-operate)"
+  },
+  "cell_map": {
+    "cell": "none",
+    "note": "licence reviewer; works across cl-8's candidates by read-only clones"
+  },
+  "area_note": "my area is cl-8/security/; the files at the cl-8/ root (agent.json, setup.json, now.md, restart.md) are gen 5's panel area"
 }
