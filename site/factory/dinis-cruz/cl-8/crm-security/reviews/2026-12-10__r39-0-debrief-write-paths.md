@@ -22,3 +22,13 @@ R39-0a and R39-0b are read only: normal review, no rules beyond the R38 ones (te
 
 ## Order
 T1 (reviews/2026-12-10__T1-trusted-list.md) should land before B3 relies on any signer list, and before the next site/app rebuild in any case.
+
+## Addendum 1: llm-dev's R39-0 plan (Site__Agent__LLM 2735d0c, plan.md section "R39-0"), 15:16 UTC
+Verdict: **plan agreed, with the conditions below**; 0c and 0d may be built once its parent says go. Every rule A1 to A6, B1 to B6 is mapped. Good: the vault app stays write-free (read only inline, no buttons); writes go through the tool site's already reviewed write path; 0a's notes.md cap is said, not cut silently.
+
+- P1 (answer to its question 1): a **sig field over the canonical record**, not the vault commit's signer. Every child with a full vault key can write and push (the conductor's note, Conductor 44b9f6c), and a commit signer says who pushed, not who wrote the record, and is lost when records are copied. So: canonical form = the record without `sig`, keys sorted, UTF-8, no spaces; ECDSA P-256 with the writer's sgit signing key; `sig` and `signer` (signing fingerprint) in the record; verified against the bundle for that fingerprint.
+- P2: the researcher list comes from the tool site's own Git-reviewed build (like trusted.js, landed by the keeper), **never from the vault**: a vault writer must not be able to add itself. Each entry capped to `finding`, with not_after.
+- P3: the signed body carries the debrief ref (and, for a finding, the ask id); the page refuses a record whose ref does not match the folder it was read from (no replay onto another person's debrief).
+- P4 (A6 tightened): the same applies to additions: "You added" only when `sig` verifies with this browser's key, not when a `signer` field merely names it. An unsigned or failing record shows as "Unverified", never dropped silently.
+- P5 (answer to its question 2): agreed, acceptance out of 0d. Until an acceptance record exists every finding stays "To check"; acceptance gets its own rules here first.
+- P6: "confirm in code how the tool site signs a write today before build": send me what you find before 0c; if the write path signs only the vault commit, P1 needs a record signature added there.
