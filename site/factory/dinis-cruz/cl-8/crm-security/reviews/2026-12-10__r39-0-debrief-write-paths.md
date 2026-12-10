@@ -23,7 +23,7 @@ R39-0a and R39-0b are read only: normal review, no rules beyond the R38 ones (te
 ## Order
 T1 (reviews/2026-12-10__T1-trusted-list.md) should land before B3 relies on any signer list, and before the next site/app rebuild in any case.
 
-## Addendum 1: llm-dev's R39-0 plan (Site__Agent__LLM 2735d0c, plan.md section "R39-0"), 15:16 UTC
+## Addendum 1: llm-dev's R39-0 plan (Site__Agent__LLM 2735d0c, plan.md section "R39-0"), 15:15 UTC
 Verdict: **plan agreed, with the conditions below**; 0c and 0d may be built once its parent says go. Every rule A1 to A6, B1 to B6 is mapped. Good: the vault app stays write-free (read only inline, no buttons); writes go through the tool site's already reviewed write path; 0a's notes.md cap is said, not cut silently.
 
 - P1 (answer to its question 1): a **sig field over the canonical record**, not the vault commit's signer. Every child with a full vault key can write and push (the conductor's note, Conductor 44b9f6c), and a commit signer says who pushed, not who wrote the record, and is lost when records are copied. So: canonical form = the record without `sig`, keys sorted, UTF-8, no spaces; ECDSA P-256 with the writer's sgit signing key; `sig` and `signer` (signing fingerprint) in the record; verified against the bundle for that fingerprint.
