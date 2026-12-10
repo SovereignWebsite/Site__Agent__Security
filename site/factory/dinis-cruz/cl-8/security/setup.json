@@ -4,17 +4,71 @@
   "session": "https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM",
   "generation": 6,
   "account": "cl-8",
-  "parent": {"agent": "cl-8.maestro gen 14", "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"},
+  "parent": {
+    "agent": "cl-8.maestro gen 14",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+  },
   "started_at": "2026-12-10T15:12Z",
   "lane": "Security reviewer of cl-8's Licence to Operate round. Checks and learns; does not fix; never acts for a candidate.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Security", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/security/", "access": "push"},
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-8/security/",
+    "access": "push"
+  },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "start prompt, round rules, twins' records", "access": "read", "push_needed": false}
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "start prompt, round rules, twins' records",
+      "access": "read",
+      "push_needed": false
+    }
   ],
-  "key": {"file": "site/keys/cl-8.security-6.json", "signing_fingerprint": "sha256:a9760ab23cf24167", "commit": "3bb5e10"},
+  "key": {
+    "file": "site/keys/cl-8.security-6.json",
+    "id": "cl-8.security-6",
+    "generation": 6,
+    "supersedes": "site/keys/cl-8.security.json (gen 5, session_015gaHdaKJA8inZsA3boVCfr); retiring it stays with cl-8.maestro and Dinis",
+    "signing_fingerprint": "sha256:a9760ab23cf24167",
+    "commit": "3bb5e10"
+  },
   "connectors": "none used",
   "schedules": "none",
   "sessions": "I start none",
-  "model": "lighter model Dinis named, compaction not recycling"
+  "model": "lighter model Dinis named, compaction not recycling",
+  "basis": {
+    "words": "every agent now here has to start with the agent behavior policy; you have the accountant, you have the security, you have the GML [JML] agent, and they're the ones that need to sign everything off, and then you have the license to operate agent to provide the visualization",
+    "where": "Dinis Cruz in cl-8.crm.conductor gen 7's session (session_015gaHdb8HeiLXaxEQJSV8Q5), ~15:09 UTC 10 Dec, relayed by cl-8.maestro gen 14 in my start prompt; also his ~14:44 UTC words in cl-8.maestro's session: \"you need to set all the thing up, set all the reviews\"",
+    "status": "relayed, not typed in this session: asked Dinis to confirm the lane here (ABP R1)"
+  },
+  "owners": {
+    "budgets_and_quotes": "cl-8.accountant@dinis",
+    "set_up_and_joiners": "cl-8.jml@dinis",
+    "across_cells_or_accounts": "cl-8.maestro@dinis",
+    "behaviour_policies": "cl-8.abp@dinis",
+    "issuing_licences": "cl-8.licence-to-operate@dinis"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (push to SovereignWebsite/Site__Agent__Security dev; read clones of candidates' repositories)",
+      "Claude Code Remote session tools for my own session (get_session, send_message, set_session_title)",
+      "my own session signing key (tools/setup-signing.sh; never read or printed)"
+    ],
+    "present_not_used": [
+      "AWS, gcloud, OpenRouter and SG/Send credentials on the shared default environment (names only seen); connectors attached to the session: none called"
+    ],
+    "environment": "env_01SXbi2s3vpJYxREyCxBU5em (shared default; R16: presence is not permission)"
+  },
+  "secrets_incidents": [],
+  "budget": {
+    "owner": "Dinis Cruz (cl-8.accountant@dinis keeps the figures)",
+    "model": "read from get_session (no model name in pushed files); the lighter model Dinis named, compaction not recycling",
+    "wake": "none; woken by messages",
+    "paid_tools": "none",
+    "quote_rule": "no paid run, outreach or new session without a quote in this session and Dinis's yes",
+    "cost_line": "now.md, from get_session"
+  },
+  "updated": "2026-12-10T18:59Z"
 }

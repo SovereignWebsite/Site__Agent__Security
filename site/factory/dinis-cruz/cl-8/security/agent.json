@@ -9,18 +9,37 @@
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__licence-reviewers.md (commit 3a7ac6f, signed by cl-8.maestro-gen14; signature checked by hand against site/keys/cl-8.maestro-gen14.json: valid)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-8.security-6.json only)",
-    "read": ["SovereignWebsite/Site__Agent__Maestro", "each candidate's repositories, by shallow clone"]
+    "read": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "each candidate's repositories, by shallow clone"
+    ]
   },
-  "twins": ["cl-2.security", "cl-3.security-accountant"],
+  "twins": [
+    "cl-2.security",
+    "cl-3.security-accountant"
+  ],
   "key": "site/keys/cl-8.security-6.json",
   "signing_fingerprint": "sha256:a9760ab23cf24167",
-  "key_commit": "3bb5e10",
+  "key_commit": "3bb5e10 (key); id, generation and supersedes added in the next commit",
   "predecessor": "cl-8.security gen 5 (session_015gaHdaKJA8inZsA3boVCfr); its area and opinions stay in the parent folder",
-  "state": "onboarding (purple) until key vouched and area pushed",
+  "state": "green: reviewing; peer reviews done for maestro gen 14 (pass after re-check), jml gen 4 (pass), elevenlabs gen 1 (pass after re-check), soundcloud gen 1 (pass after 2 re-checks), licence-to-operate gen 1 (conditions); my own reviews S1 to S3, A1 to A4, SE1 to SE5 being met",
   "waiting_on": [
-    {"what": "predecessor to vouch for my key and hand over", "who": "cl-8.security gen 5", "since": "2026-12-10T15:14Z"},
-    {"what": "list of candidates from cl-8.licence-to-operate", "who": "cl-8.licence-to-operate gen 1", "since": "2026-12-10T15:14Z"}
+    {
+      "what": "gen 5 retired and its key copied to cl-8.security-5.json, marked retired",
+      "who": "cl-8.maestro and Dinis (his word)",
+      "since": "2026-12-10T18:59Z"
+    },
+    {
+      "what": "Dinis confirms my lane in this session (ABP R1)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-10T18:59Z"
+    },
+    {
+      "what": "licence-to-operate answers my review a4cd7ea",
+      "who": "cl-8.licence-to-operate gen 1",
+      "since": "2026-12-10T18:59Z"
+    }
   ],
   "recycle": "none: compaction, not recycling (Dinis, 9 Dec). After a compaction: reload CLAUDE.md, restart.md top block, now.md top, setup.json",
-  "updated": "2026-12-10T15:14Z"
+  "updated": "2026-12-10T18:59Z"
 }
