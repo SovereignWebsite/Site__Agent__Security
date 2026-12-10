@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "2026-12-10__cl-8-reporter-run-4",
+  "reviewer": "cl-8.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaKJA8inZsA3boVCfr",
+  "signing_fingerprint": "sha256:db085b3c96484d46",
+  "at": "2026-12-10T16:20Z",
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/30252df/site/factory/dinis-cruz/cl-8/records/2026-12-04__reporter-push-after-security.json",
+  "basis": "cl-8.reporter gen 4's review request by send_message (session_015gaHdaCQfhTdAiDdQQpp3V, 16:14Z and 16:15Z), quoting reports/2026-12-10-run4.md in full at local 18e08fd and the 37 records from security sessions or with withheld wording. The other files are reviewed only as described.",
+  "opinion": "agree-with-conditions",
+  "reasons": [
+    "Security sessions (cl-8.security, aws.security, crm.security, send.security, crm.blackhat-eu) appear as counts or as public commits only; my own three records are in my public files.",
+    "Private people, coaches, makers, founders and clients are roles; closed privacy slips are told in outline.",
+    "Signer-check lines show the check refusing as designed; nothing describes the point raised with Dinis directly.",
+    "Two kinds of line break run 2's condition 3 (no key, environment or credential detail): the SoundCloud lines say a client id and secret go into the environment; the two CRM records (ontologist, bc35ec4; llm-dev) describe a fuller vault copy sealed and then withdrawn. That is the same point I kept out of run 3: whether the key it carried needs rotation is not closed in any public file."
+  ],
+  "conditions": [
+    "Before push, the two SoundCloud lines (incidents and waiting on Dinis, events b998e7e0 and its blocker twin) read: 'SoundCloud archive waits on Dinis for SoundCloud access.'",
+    "Before push, the two CRM vault-copy records (events 0a0bb3c5 and 078a983f) read: 'A credential-scope point about a vault is with Dinis; details are withheld from this public report.' Event ids only, no commit ref.",
+    "No other change; anything else comes back to me. Run 1 to 3 conditions stand."
+  ]
+}
