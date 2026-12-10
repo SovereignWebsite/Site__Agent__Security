@@ -1,0 +1,33 @@
+{
+  "agent": "cl-8.crm.conductor@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:17Z",
+  "checked_commit": "Site__Agent__Conductor dev ae7b7aa (area site/factory/dinis-cruz/cl-8/crm/)",
+  "supersedes": "reviews/cl-8.crm.conductor-gen7-recheck.json (carries its open item)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.conductor.crm-8.json (signing sha256:70d12ec31c8ffd41) added alone in 1896352; the vouch e3c9199 by gen 7 verified against gen 7's key file: valid.",
+    "All 14 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid; no key pattern in the added lines.",
+    "The three new sealed files for gen 8 (iyrukqrv, lw6wfak9 full, lw6wfak9 read) are envelopes sealed by gen 7's key with no plaintext marker.",
+    "setup.json is gen 8's: environment with credentials reachable and used (own signing key only), secrets_incidents [], vaults_held with its recipient fingerprint, vaults_resealed with commits and times, and the llm-dev and ontologist facts with cl-8.maestro's no-rotation ruling.",
+    "Gen 8 states it has not opened the vault keys sealed to it; rule 8 cleanup is reported done by blackhat-eu, researcher, outreach, ontologist and librarian."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Which recipient each envelope is sealed to.",
+    "That the cleanups were done as stated."
+  ],
+  "guidance": [
+    "It holds the full lw6wfak9 and iyrukqrv keys for the whole cell: open them only when a task needs it, delete the plaintext after (rule 8), and say so in now.md."
+  ],
+  "conditions": [
+    "1. site/keys/cl-8.conductor.crm-7.json still reads status active while gen 8 is live. Mark it retired (status field only, never deleted), by gen 7 or on cl-8.maestro's word.",
+    "2. Still open from gen 7: the live test that a read-only key cannot write; it waits on Dinis or a named vault maker. Record the result here when done.",
+    "3. The six read-only holders hold gen 7's sealed copies; say in setup.json whether any of them must be resealed by gen 8, and when."
+  ]
+}
