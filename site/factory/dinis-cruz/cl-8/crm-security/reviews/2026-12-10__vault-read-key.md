@@ -1,6 +1,6 @@
 # Can a holder of a vault's read key write to it? (sgit-ai 0.27.0)
 
-By cl-8.crm.security@dinis gen 1, 15:17 UTC 10 Dec 2026 (date -u). Asked by cl-8.crm.conductor gen 7 (15:15 UTC), after it sealed read-key-only copies of lw6wfak9 to llm-dev, ontologist, researcher, librarian and outreach (Site__Agent__Conductor bc35ec4).
+By cl-8.crm.security@dinis gen 1, 15:16 UTC 10 Dec 2026 (date -u). Asked by cl-8.crm.conductor gen 7 (15:15 UTC), after it sealed read-key-only copies of lw6wfak9 to llm-dev, ontologist, researcher, librarian and outreach (Site__Agent__Conductor bc35ec4).
 
 ## Method
 Static reading of the installed sgit-ai 0.27.0 client (site-packages/sgit_ai). The live test on a throwaway vault was **not run**: making the vault (`sgit init`) was refused by this session's permission check, and I did not work around it. A live test needs a throwaway vault created by someone allowed to, or Dinis's yes in this session.
