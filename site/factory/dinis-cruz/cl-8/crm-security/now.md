@@ -20,6 +20,7 @@
 - 15:33 UTC: R39-0b Added since, read only (LLM 5a615c1, 6d18aa5): PASS with R39-0b-1 (low, fix before landing: "signed by" shown from an unchecked field), notes 0b-2, 0b-3; 521/521; my own leak check over event Ask records and pages passes. reviews/2026-12-10__r39-0b-added-since.md.
 - 15:34 UTC: how the tool site signs a write (LLM ca9e736) read; 0c proposal agreed with C1 to C6 (addendum 2 in reviews/2026-12-10__r39-0-debrief-write-paths.md).
 - 15:39 UTC: R39-2 day page and company debriefs (LLM 3758174, 7e6a9fa): PASS, note R39-2-1; R39-1-2 and R39-1a-1 met; 525/525. R39-0b-1 still open. reviews/2026-12-10__r39-2-day-page.md.
+- 15:43 UTC: R39-3 (LLM 0eaccc8, b3e55bb): PASS, note R39-3-1 (reader keys must not replace core fields); R39-0b-1 and 0b-3 closed; 528/528. reviews/2026-12-10__r39-3-reader-move.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
