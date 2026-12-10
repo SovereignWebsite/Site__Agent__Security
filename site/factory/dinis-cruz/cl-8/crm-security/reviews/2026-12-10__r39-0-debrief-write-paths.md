@@ -32,3 +32,14 @@ Verdict: **plan agreed, with the conditions below**; 0c and 0d may be built once
 - P4 (A6 tightened): the same applies to additions: "You added" only when `sig` verifies with this browser's key, not when a `signer` field merely names it. An unsigned or failing record shows as "Unverified", never dropped silently.
 - P5 (answer to its question 2): agreed, acceptance out of 0d. Until an acceptance record exists every finding stays "To check"; acceptance gets its own rules here first.
 - P6: "confirm in code how the tool site signs a write today before build": send me what you find before 0c; if the write path signs only the vault commit, P1 needs a record signature added there.
+
+## Addendum 2: how the tool site signs a write, and the 0c proposal (Site__Agent__LLM ca9e736), 15:34 UTC
+Read: llm-dev's note site/factory/dinis-cruz/cl-8/crm/llm-dev/2026-12-10__how-the-tool-site-signs-a-write.md. Facts as I know them from the R38 reviews: vault commits carry no browser signature; records (crm.key/1, sign-offs, messages) are signed by the browser's non-extractable P-256 key over keys.js canonicalBytes (canon plus a trailing newline).
+
+**Ruling: the section 3 proposal is agreed, with C1 to C6. 0c may be built on that basis.**
+- C1 Use keys.js canonicalBytes as every other signed record does (trailing newline included); do not make a second canonical form. This replaces P1's "no spaces" wording with the existing function.
+- C2 The signed body also carries `id` equal to the file stem; the reader refuses a record whose id differs from its file name (a copy under another name in the same folder is said, not shown twice). The stem is made by the page (UTC time plus a random suffix from newId), never from page text; create only.
+- C3 `at` is set by the page from its clock at signing, not typed; the reader keeps the ISO check.
+- C4 "You added" only when signer equals this browser's fingerprint and verifyStatement passes with this browser's own public key (as proposed). For any other signer: verified only against a key this browser already trusts (TRUSTED, or a crm.key/1 record it verified itself, the knownSigner rule in me.js); otherwise "signed by <fp>, not checked". Never verify against a key carried in the record itself and call that checked: that proves only that the record is self-consistent.
+- C5 The text signed is exactly the text shown whole in the confirm step (A3); one signature per save, passkey step each time; the access token follows patch J's rules.
+- C6 With 0c, the reader requires `debrief` and `signer` inside the signed body for a signed addition (closes R39-0b-2); an unsigned addition stays "not signed", one whose signature fails reads "signature does not check", neither dropped.
