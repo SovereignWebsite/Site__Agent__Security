@@ -17,3 +17,12 @@ Applied with `git am -3` on my base (through R39-3c and R39-0c ae3ac1b): clean; 
 
 ## Order
 T1 first; then R39-1 to R39-0d can land together. R39-0e (researcher list, verified findings) after T1, to P2, P3.
+
+## Addendum 1: R39-0d1 (44c5a78) and R39-0d2 (bba9d83), Site__Agent__LLM 41e6592, 16:13 UTC
+Applied in order on R39-0d: clean; build passes; node --test 543/543.
+- **R39-0d1 (ux words for Add a detail): PASS.** Words, a live character count and a disabled button; the 16 KB byte cap still holds in additionFile; text still escaped.
+- **R39-0d2: PASS for additions; R39-0c-2 closed; R39-0d-1 closed; one low finding on asks.**
+  - qa Q39 for additions: "You added this" only when checked as mine; "Added by <key label>" when checked; otherwise "Says it was added by <by>", also in the server-built heading before the check runs. Met.
+  - R39-0d-1: an unsigned ask says "Not signed: who asked this is not checked." Met.
+  - qa Q40: NUL refused on write and listed on read. The ask hint now warns that the researcher may search the public web, which fits D3.
+  - **R39-0d2-1 (low): the ask heading still states the claimed `by`.** For asks, stateWords returns no head unless "mine", so the heading stays "Asked <time> by <by>" from the record even when another TRUSTED key signed it ("the signature checks" underneath), or when unchecked or bad. Fix as for additions: when checked, "Asked by <key label>"; otherwise "Says it was asked by <by>"; a test like Q39's.

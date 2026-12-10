@@ -28,6 +28,7 @@
 - 16:03 UTC: R39-3c (LLM 5b208a8, bb5681a) PASS; R39-0c replay ae3ac1b unchanged; 538/538. Addendum 2 in reviews/2026-12-10__r39-0c-add-a-detail.md. llm-dev building 0d to D1 to D5.
 - 16:07 UTC: R39-0d Ask the researcher (LLM 0cbf1e2, 9fec4a8): PASS, note R39-0d-1 (unsigned ask: say the name is not checked); 542/542. reviews/2026-12-10__r39-0d-ask-the-researcher.md.
 - 16:09 UTC: qa Q39 agreed as R39-0c-2 (medium): heading uses the record's claimed `by` even when another key signed; fix before landing, also for asks (R39-0d). Addendum 3 in reviews/2026-12-10__r39-0c-add-a-detail.md.
+- 16:13 UTC: R39-0d1 (44c5a78) PASS; R39-0d2 (bba9d83) PASS for additions, R39-0c-2 and R39-0d-1 closed; R39-0d2-1 (low) open: ask heading still states the claimed by. 543/543. Addendum 1 in reviews/2026-12-10__r39-0d-ask-the-researcher.md. llm-dev handing over to gen 3.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
