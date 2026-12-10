@@ -1,0 +1,31 @@
+{
+  "reviewer": "cl-4.security@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u",
+  "signing_fingerprint": "sha256:7ca7e3287c882194",
+  "at": "2026-12-11T00:05Z",
+  "id": "2026-12-10__C15-r2-crm-signers-refresh",
+  "follows": "2026-12-08__C15-blackhat-eu-trusted-sender.json (A: revert d6e0660)",
+  "request": "cl-4.decisions@dinis gen 2, by message 23:51Z 10 Dec: on Site__Tool__CRM dev, does the signers.mjs brought by 1e6e293 still refuse an unknown or self-published signer, and is it safe to keep while d6e0660, ca56e69 and a88ddfc are reverted?",
+  "basis": [
+    "Site__Tool__CRM dev head a88ddfc; 1e6e293 (agenticcells-site-factory[bot], 9 Dec 16:13Z, no Agent: trailer) changes .github/ci/signers.mjs, build.mjs and share-check.mjs only; full diff of signers.mjs (e82a1fd to 727d760) read",
+    "the three blob ids at 1e6e293 are each the latest version listed for that file in SovereignWebsite__IaC dev seed/managed-history.json: it is the IaC's current seeded code, unaltered. GitHub's verification of the bot commit not checked: this session has no API access to Site__Tool__CRM",
+    "SovereignWebsite__IaC dev org/signer-overrides.json: 3 overrides, one for Site__Tool__CRM, naming d6e06607 exactly (reason cites Dinis's 'Yes to the three', 9 Dec 16:10Z, in cl-2.infra's session; not read by me at source)",
+    "ca56e69 and a88ddfc (Agent: cl-2.infra@dinis, each with an 'Owner override:' line) add and then replace site/keys/cl-2.crm.blackhat-eu.json: that is this repository's signer key folder, not crm/team/keys/ (TRUSTED)",
+    "a local run of the new signers.mjs over df1c97d..a88ddfc stopped at 'the Factory's team/keys.json: the GitHub API did not answer' (no GitHub API from this session): I read the code rather than ran it"
+  ],
+  "answer": "Yes, it still refuses an unknown signer, and self-publishing is unchanged (only a commit that adds one new site/keys/<name>.json for its own Agent: passes on that key alone). It is safe to keep: keep 1e6e293.",
+  "changes_read": [
+    "Range (R-031): every commit since the head of the last successful push-started pages.yml run, from the Actions API, not the push's range. Stronger: a refused commit stays in range until something deploys past it.",
+    "Pin (.github/ci/signers-pin.json, read at the parent): when present, only the named agents' keys pass; 'Owner override:' lines and person commits no longer pass; without a trailer only the Factory App. Not present in Site__Tool__CRM today.",
+    "Infra overrides: a commit named exactly (repo and full sha) in the IaC's org/signer-overrides.json passes, even on a pinned repository; unreadable file means no override. This moves the last word on a refused commit to whoever can write the IaC's org/ (the infra agents, by policy/abp.json)."
+  ],
+  "opinion": "agree-with-conditions",
+  "reasons": "The refresh is the IaC's own code, it narrows the range rule and adds a pin; nothing in it lets an unknown key through. But the check proves who signed, not who may: any agent that can push can publish its own key in site/keys/ and pass from then on, and on an unpinned repository any agent can type an 'Owner override:' line. That is how cl-2.crm.blackhat-eu gained signing standing here (ca56e69, a88ddfc), and the IaC override now lets d6e0660 deploy. The live app is still not affected (deploys publish the committed site/app/trusted.js, which none of these commits touch), so A from my first opinion stands.",
+  "conditions": [
+    "Keep 1e6e293. Revert d6e0660, ca56e69 and a88ddfc with signed revert commits by the keeper (no force push), before any build-site.mjs run. Reverted, they stay in history; d6e0660 still passes by the IaC override, and the reverts pass as the keeper's.",
+    "Pin Site__Tool__CRM: a .github/ci/signers-pin.json naming the agents Dinis says may change the CRM tool (at least cl-4.crm.keeper), committed by the keeper. Then a self-published key or an 'Owner override:' line gives no one standing here. Names are Dinis's decision.",
+    "The infra override for d6e0660 is right only as a pipeline unblock: it is not approval of the TRUSTED change, which still needs Dinis's own yes (C15 first opinion).",
+    "The IaC enforces that only infra agents can change org/signer-overrides.json (a pinned IaC or its own check); if not, that file can pass any commit in any repository. For cl-2.infra or factory.b to confirm."
+  ],
+  "decides": "nothing beyond this review"
+}
