@@ -8,6 +8,7 @@
 - ~15:35 UTC Dinis Cruz in this session: Semgrep has no good graph visualisation (from his talk with them); evaluate their MCP server; a Semgrep agent on every account; start with pushing code: every push signed by its author and signed off by the Semgrep agent (Licence to Push, later Licence to Code); see what open-source Semgrep tools and CI we can run; client tier lets CI turn the volume up.
 - Done: semgrep 1.189.0 (open source) here; first scan and triage (triage/2026-12-10__Site__Agent__Security.md); own rules with tests (poc/rules/); gate scan, sign, verify (poc/gate.sh), tested pass, tamper and fail; attestation attestations/1bffd0952daa.json; design licence-to-push.md; mcp-evaluation.md.
 - 15:46 UTC cl-1.maestro: outbox to every maestro, Site__Agent__Maestro 61c4ef7, points at this proof of concept; it asks Dinis which journalist agent he means; names stay open.
+- 20:30 UTC cl-1.send.conductor gen 1 (for information): S-09, a full security review of SG/Send with me (Site__Agent__Conductor 6f4e378, cl-1/send/backlog.md); three token issues in its product-map.md. Needs Dinis's word here, a per-engagement licence (targets, techniques, window, private place for findings) and read-only repositories. Replied.
 - Next, on Dinis's word: names; Licence to Push with cl-1.licence-to-operate; attested check in IaC (infra); pin GitHub Actions; one developer agent through the loop; then graph visualisation of rules and findings.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
