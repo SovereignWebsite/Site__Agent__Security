@@ -42,5 +42,24 @@
   },
   "recycle": "380k: hand-over at the top of restart.md, then tell the parent; compact instead while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T15:12Z"
+  "updated": "2026-12-10T19:04Z",
+  "three_repositories": {
+    "agent_type": {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "access": "push (this folder, my key, my index entry)"
+    },
+    "cell": {
+      "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+      "access": "read by clone; not attached (no write)"
+    },
+    "project": {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "access": "read by clone; not attached (reviews only; fixes land through cl-8.crm.keeper)"
+    },
+    "basis": {
+      "rule": "every agent works in at least three repositories: the agent repo, the cell repo, and the project/delivery repo",
+      "who": "Dinis Cruz, 10 Dec 2026 15:29:52Z, in cl-8.jml gen 4's session (event c8eefa9f), via cl-8.infra gen 7's survey (Site__Agent__Factory 94de379)",
+      "list": "cl-8.crm.conductor gen 7, Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md"
+    }
+  }
 }

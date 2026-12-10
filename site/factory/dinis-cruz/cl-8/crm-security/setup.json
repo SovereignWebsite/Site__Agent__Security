@@ -23,9 +23,34 @@
     "access": "push"
   },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Tool__CRM", "branch": "dev", "role": "code under review", "access": "read", "push_needed": false},
-    {"repo": "SovereignWebsite/Site__Agent__LLM", "branch": "dev", "role": "patches under review", "access": "read", "push_needed": false},
-    {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "role": "start prompt, hand-over, plan", "access": "read", "push_needed": false}
+    {
+      "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+      "branch": "dev",
+      "role": "the cell (three-repository rule)",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "branch": "dev",
+      "role": "code under review",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__LLM",
+      "branch": "dev",
+      "role": "patches under review",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "start prompt, hand-over, plan",
+      "access": "read",
+      "push_needed": false
+    }
   ],
   "key": {
     "file": "site/keys/cl-8.crm.security.json",
@@ -43,12 +68,47 @@
     "cost_line": "now.md",
     "quote": "reviews 5 to 10 USD, from account B's figures for the same role; not a firm quote (start prompt)"
   },
-  "recycle": {"mark": 380000, "handover_file": "restart.md", "successor_started_by": "cl-8.crm.conductor (parent)", "exception": "compact rather than recycle while Dinis works with me"},
+  "recycle": {
+    "mark": 380000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-8.crm.conductor (parent)",
+    "exception": "compact rather than recycle while Dinis works with me"
+  },
   "credentials_used": {
-    "used": ["the session's GitHub access through the proxy, for clone and push", "my own session signing key, for commit signatures", "claude-code-remote (send_message, get_session, set_session_title)"],
-    "not_used": ["any cloud credential the environment carries: never read or used", "attached connectors (Drive, Docs, media and audio connectors): never called (R16)", "vault keys and SG/Send or Google tokens: none held"]
+    "used": [
+      "the session's GitHub access through the proxy, for clone and push",
+      "my own session signing key, for commit signatures",
+      "claude-code-remote (send_message, get_session, set_session_title)"
+    ],
+    "not_used": [
+      "any cloud credential the environment carries: never read or used",
+      "attached connectors (Drive, Docs, media and audio connectors): never called (R16)",
+      "vault keys and SG/Send or Google tokens: none held"
+    ]
   },
   "role_file": "role.md",
-  "licence": {"file": "", "commit": ""},
-  "updated_at": "2026-12-10T15:09Z"
+  "licence": {
+    "file": "",
+    "commit": ""
+  },
+  "updated_at": "2026-12-10T19:04Z",
+  "three_repositories": {
+    "agent_type": {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "access": "push (this folder, my key, my index entry)"
+    },
+    "cell": {
+      "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+      "access": "read by clone; not attached (no write)"
+    },
+    "project": {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "access": "read by clone; not attached (reviews only; fixes land through cl-8.crm.keeper)"
+    },
+    "basis": {
+      "rule": "every agent works in at least three repositories: the agent repo, the cell repo, and the project/delivery repo",
+      "who": "Dinis Cruz, 10 Dec 2026 15:29:52Z, in cl-8.jml gen 4's session (event c8eefa9f), via cl-8.infra gen 7's survey (Site__Agent__Factory 94de379)",
+      "list": "cl-8.crm.conductor gen 7, Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md"
+    }
+  }
 }

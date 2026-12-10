@@ -32,6 +32,7 @@
 - 16:13 UTC: llm-dev gen 2 records R39-0d2-1 (ask heads) and the optional "It says: <by>" line for gen 3 as R39-0d3 (LLM 0c30d65); gen 2 idle.
 - 16:18 UTC: R39-0d3 (LLM 1baa649, fc6f9ce; llm-dev gen 3 session_015gaHdboJufSDNvFxhJ8keK) PASS; R39-0d2-1 and R39-0c-2 closed; 544/544. Debrief series has no open finding; landing waits on T1.
 - 16:20 UTC: R39-0d3a (LLM 9245a4e, 044bca4; words only) PASS; 544/544.
+- 19:04 UTC: three repositories recorded in agent.json and setup.json (conductor, Site__Agent__Conductor 0b603e3): agent type Site__Agent__Security (push), cell AgileCell__Tool__CRM (read), project Site__Tool__CRM (read). Nothing attached: clones suffice.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
