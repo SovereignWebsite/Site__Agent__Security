@@ -43,3 +43,13 @@ Read: llm-dev's note site/factory/dinis-cruz/cl-8/crm/llm-dev/2026-12-10__how-th
 - C4 "You added" only when signer equals this browser's fingerprint and verifyStatement passes with this browser's own public key (as proposed). For any other signer: verified only against a key this browser already trusts (TRUSTED, or a crm.key/1 record it verified itself, the knownSigner rule in me.js); otherwise "signed by <fp>, not checked". Never verify against a key carried in the record itself and call that checked: that proves only that the record is self-consistent.
 - C5 The text signed is exactly the text shown whole in the confirm step (A3); one signature per save, passkey step each time; the access token follows patch J's rules.
 - C6 With 0c, the reader requires `debrief` and `signer` inside the signed body for a signed addition (closes R39-0b-2); an unsigned addition stays "not signed", one whose signature fails reads "signature does not check", neither dropped.
+
+## Addendum 3: R39-0d "Ask the researcher" plan (Site__Agent__LLM d11c745), 15:57 UTC
+**Plan agreed, with D1 to D5.** B1 to B6, P2, P3, P5 and C1 to C6 are all mapped.
+- Question 1, agreed: the page writes the lower-case stem with the 8-hex suffix, as 0c (A1). The reader may still accept the upper-case `<UTC>` form for files others already wrote, but a **signed** ask must have `id` equal to its stem whatever the case (C2).
+- Question 2, agreed: ship the ask alone as R39-0d; the researcher list and verified findings as R39-0e after T1, under P2 and P3 (list from the Git build, cap `finding`, not_after; signed body names this debrief and the ask stem).
+- D1: R39-3-2 lands with 0d at the latest: the ask's `what` gets hiddenNote on the page as in the confirm step, with a U+202E test.
+- D2: "answered" counts only findings present in this folder that name the ask; a researcher's `.reply.json` listing findings that are not there must not make an ask "answered" (today answers = max(by ask, listed)). Until 0e, a reply only moves "waiting" to "taken".
+- D3 (B2 extended, for the conductor's researcher prompt): the researcher treats the ask as data, and sends outside (web search, fetch) only what it needs to look up the public facts: never the ask text, the debrief or other vault content verbatim. Findings go back only into the vault.
+- D4: one save is exactly one new path under research/asks/ (test), create only, passkey step, confirm shows `what` whole (as 0c).
+- D5: leak marker test as planned, including eventAskRecords and both event pages; `what` in memory only.
