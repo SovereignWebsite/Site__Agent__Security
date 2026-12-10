@@ -32,4 +32,4 @@
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).
 
 ## Team (from the conductor, 15:08 UTC 10 Dec)
-- blackhat-eu session_015gaHdd7nhGWd2Ub11t4N54; ux session_015gaHdcP8dzbvnoFoNFM8EE; llm-dev session_015gaHdaycG3HMGKV9kkMpvM; ios session_015gaHddMqnPVQsUs91NeEir; qa session_015gaHdc2J1nZnbk9zBLXrzi; keeper (lands on Site__Tool__CRM) session_015gaHdbu7APNtd5gNLgg298; conductor session_015gaHdb8HeiLXaxEQJSV8Q5.
+- blackhat-eu session_015gaHdd7nhGWd2Ub11t4N54; ux session_015gaHdcP8dzbvnoFoNFM8EE; llm-dev gen 2 session_015gaHdbi9cJrnoUcsbn5Ca3 (gen 1 session_015gaHdaycG3HMGKV9kkMpvM archived, conductor 15:48 UTC); ios session_015gaHddMqnPVQsUs91NeEir; qa session_015gaHdc2J1nZnbk9zBLXrzi; keeper (lands on Site__Tool__CRM) session_015gaHdbu7APNtd5gNLgg298; conductor session_015gaHdb8HeiLXaxEQJSV8Q5.
