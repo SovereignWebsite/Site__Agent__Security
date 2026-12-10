@@ -31,3 +31,6 @@ Applied in order on R39-0d: clean; build passes; node --test 543/543.
 Applied on R39-0d2: clean; build passes; node --test 544/544.
 - **PASS, no note. R39-0d2-1 and R39-0c-2 fully closed.** Only "mine" and "checked" name who, from this browser's key or the trusted key's label; a checked addition adds "It says: <by>." when the record's name differs. Asks head "You asked this, <when>", "Asked <when> by <key label>", or "Asked <when>; says it was asked by <by>", both in the page as built (escaped) and after the check (textContent). Test: a TRUSTED-signed record saying "Dinis Cruz" never heads as his.
 - The debrief series (R38-7, R39-1 to R39-0d3) now has no open finding.
+
+## Addendum 3: R39-0d3a (Site__Agent__LLM 9245a4e, signed 044bca4), 16:20 UTC
+Words only: "It says: <by>." becomes "The file says it was added by <by>." ("asked" for asks); still set with textContent. Applied on R39-0d3: clean; build passes; 544/544. **PASS, no note.**
