@@ -15,3 +15,6 @@
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
 - R38 rebased and R39: review each as it comes (PASS through R38-6d on Site__Tool__CRM 1e6e293, cl-2 reviews/2026-12-09__r38-events.md).
+
+## Team (from the conductor, 15:08 UTC 10 Dec)
+- blackhat-eu session_015gaHdd7nhGWd2Ub11t4N54; ux session_015gaHdcP8dzbvnoFoNFM8EE; llm-dev session_015gaHdaycG3HMGKV9kkMpvM; ios session_015gaHddMqnPVQsUs91NeEir; qa session_015gaHdc2J1nZnbk9zBLXrzi; keeper (lands on Site__Tool__CRM) session_015gaHdbu7APNtd5gNLgg298; conductor session_015gaHdb8HeiLXaxEQJSV8Q5.
