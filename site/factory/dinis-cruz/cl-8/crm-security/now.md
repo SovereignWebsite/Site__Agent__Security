@@ -15,6 +15,7 @@
 - 15:16 UTC: read-key question (conductor, after bc35ec4): static read of sgit-ai 0.27.0: write key not derivable from read key; writes need x-sgraph-vault-write-key; enforcement is the server's, not proved. Live throwaway-vault test refused by this session's permission check; not worked around. reviews/2026-12-10__vault-read-key.md.
 - 15:17 UTC: licence readiness (conductor, relaying cl-8.maestro 15:15): area checked; basis added to role.md. Cost at 15:17 UTC: unknown (get_session reads 0 for every session here, per the conductor).
 - 15:23 UTC: R39-1 mini debriefs read only (LLM 5e45b28, 4349a28): PASS, notes R39-1-1, 1-2; 516/516 on a88ddfc plus G0, G1, A to R38-6d (U by hand). reviews/2026-12-10__r39-1-debriefs.md. (First pushed as 15:31, written without reading the clock; date -u read 15:23:56; corrected.)
+- 15:26 UTC: R39-1a (LLM 81dd951): PASS, note R39-1a-1; 517/517. Addendum 1 in reviews/2026-12-10__r39-1-debriefs.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
