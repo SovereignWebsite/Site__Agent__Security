@@ -26,6 +26,7 @@
 - 15:57 UTC: R39-0d plan (LLM d11c745) agreed with D1 to D5 (addendum 3): ask alone now, findings verified in R39-0e after T1; researcher prompt rule D3 for the conductor.
 - 16:00 UTC: R39-3b (LLM 3b9893a, 067b474) PASS, R39-3-2 closed; R39-0c replay e3cbf8d unchanged; 536/536. Addendum 1 in reviews/2026-12-10__r39-0c-add-a-detail.md. No open finding on R38-7 or R39-1 to R39-0c; notes only.
 - 16:03 UTC: R39-3c (LLM 5b208a8, bb5681a) PASS; R39-0c replay ae3ac1b unchanged; 538/538. Addendum 2 in reviews/2026-12-10__r39-0c-add-a-detail.md. llm-dev building 0d to D1 to D5.
+- 16:07 UTC: R39-0d Ask the researcher (LLM 0cbf1e2, 9fec4a8): PASS, note R39-0d-1 (unsigned ask: say the name is not checked); 542/542. reviews/2026-12-10__r39-0d-ask-the-researcher.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
