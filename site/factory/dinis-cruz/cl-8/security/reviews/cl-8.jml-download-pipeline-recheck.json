@@ -1,0 +1,20 @@
+{
+  "subject": "cl-8.jml download pipeline for transformation scripts",
+  "agent": "cl-8.jml@dinis",
+  "generation": 4,
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:05Z",
+  "checked_commit": "Site__Agent__JML dev cfa2a63",
+  "supersedes": "reviews/cl-8.jml-download-pipeline.json (a384561)",
+  "result": "pass",
+  "checked": [
+    "cfa2a63 verified against site/keys/cl-8.jml-4.json: valid.",
+    "Manifest version 2: the signature verifies independently in Python (SSHSIG, namespace jml-tools, key = cl-8.jml-4), and the three scripts match their sha256 and byte counts.",
+    "I read the diff of verify-tools.mjs. Condition 1 met (header: run the copy from a trusted git clone, never the downloaded one). Condition 2 met (empty or missing files fails). Condition 3 met (names must match ^[A-Za-z0-9][A-Za-z0-9._-]*$, no '.', '..' or path). Condition 4 met (bytes field checked; the OK line lists the only files to run). Condition 5 met as a convention (jml_tools {pin, min_version} in the agent's setup.json, raised after each accepted manifest). Condition 6 met (now.md records the incident and the refusal test against 7422d35's output, with times)."
+  ],
+  "not_checked": ["That the verifier runs as intended: read, not run.", "Whether any agent has adopted jml_tools in its setup.json yet.", "The allow rule itself, which is Dinis's to land."],
+  "guidance": ["Before an agent relies on the pipeline, it should hold its own copy of the pin and the first accepted version, taken from the JML repository, not from the site."],
+  "conditions": []
+}
