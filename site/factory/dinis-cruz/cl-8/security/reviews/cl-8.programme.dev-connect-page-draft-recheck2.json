@@ -4,7 +4,7 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-11T15:25Z",
+  "checked_at": "2026-12-11T15:17Z",
   "basis": "5b77e9e signature verified against the cl-8.programme.dev key; pm-side/lane_tool.py (sha256 70fc47df...b232) read in full, check() and read(); lane.js hash unchanged (8807c2c0...8989). I did not run test/reader_test.py.",
   "result": "pass",
   "findings": [

@@ -4,7 +4,7 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-11T15:15Z",
+  "checked_at": "2026-12-11T15:10Z",
   "basis": "c8f06fa signature verified against the cl-8.programme.dev key; programme/lane.js (16,844 bytes, sha256 8807c2c0...8989, equals the README) read in full; pm-side/lane_tool.py read in full; connect_build.py script wiring and README sections read. I did not run the browser tests or sgit against captured messages.",
   "result": "conditions",
   "conditions_met": [

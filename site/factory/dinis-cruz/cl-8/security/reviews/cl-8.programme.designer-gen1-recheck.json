@@ -1,0 +1,14 @@
+{
+  "agent": "cl-8.programme.designer@dinis",
+  "generation": 1,
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:30Z",
+  "checked_commit": "Site__Agent__Design dev 2064ee3, setup.json sha256 3a2be97f...b276, read in full before push and hash-matched after",
+  "recheck_of": "cl-8.programme.designer-gen1.json (3a04916)",
+  "result": "conditions",
+  "met": ["budget block (owner, quote rule, no paid tool without Dinis's yes, cap, estimate labelled); credentials_used with present_not_used and R16."],
+  "conditions": ["1. Still open: setup.json has no environment id and no vaults_held. Add the environment id (id only) with the credential names reachable on it, and vaults_held [] (the designer holds none)."],
+  "note": "Not blocking the design pass (da080fb). Correction: checked_at in da080fb, and in my two connect-page re-checks, was ahead of the clock and is now set to the real time."
+}
