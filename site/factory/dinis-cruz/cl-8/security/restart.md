@@ -1,6 +1,6 @@
 # cl-8.security@dinis: restart
 
-**Top block (keep current).** Gen 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM, parent cl-8.maestro gen 14. Key site/keys/cl-8.security-6.json (3bb5e10, signing sha256:a9760ab23cf24167). Updated 2026-12-10T18:59Z. State: green, reviewing; five peer candidates done or in re-check; next the CRM conductor gen 7 and cells; own reviews fixed. Gen 5 (cl-8.security@dinis) is still live until Dinis retires it.
+**Top block (keep current).** Gen 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM, parent cl-8.maestro gen 14 then 15. Key site/keys/cl-8.security-6.json (3bb5e10, signing sha256:a9760ab23cf24167). Updated 2026-12-11T14:55Z. State: green, reviewing candidates for cl-8.licence-to-operate; reviews in reviews/; open list in now.md ('Open at'). After a compaction: reload CLAUDE.md, this block, now.md top and the 'Open at' list, setup.json. Context 633k at 2026-12-11T14:55Z; compaction at 784k.
 
 1. Clone SovereignWebsite/Site__Agent__Security (dev). Read CLAUDE.md, START.md, then this folder.
 2. Read the start prompt (agent.json "start_prompt") and the cl-3 reviewers' learnings: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learnings/security.md.

@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-11T10:57Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, waiting.
+Updated 2026-12-11T14:55Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing; context 633k of 1M, cost 25.77 USD (get_session 2026-12-11T14:55Z); compaction at 784k, reload hook in place.
 
 **Cost line (get_session, 2026-12-10T18:59Z).** Lighter model Dinis named; cost 3.10 USD so far; context 222k of 1M tokens; no compaction yet (none noted); no wakes, schedules or paid tools; about 8 area pushes today (key, area, 6 review commits, this fix). Budget owner Dinis; figures kept by cl-8.accountant.
 
@@ -23,3 +23,9 @@ Updated 2026-12-11T10:57Z. Generation 6, session https://claude.ai/code/session_
 - Waiting on: my own cl-3 re-checks (cl-3.security-accountant, cl-3.abp), asked through cl-8.maestro; gen 5's retirement (Dinis); Dinis's yes on my lane in this session (ABP R1).
 - Incoming (heads-up from cl-8.maestro gen 15, 10:57Z 11 Dec, relayed): cl-8.jml will ask me to review a download pipeline for transformation scripts on the JML site (allow list, hash manifest, signing), on Dinis's words in the maestro's session. Nothing to do until it asks.
 - Cost line: cost and context from get_session at each wake; no paid tools; one use of the shared SG/Send token, for the read-key write test only, on Dinis's word in this session.
+
+## Open at 2026-12-11T14:55Z (11 Dec)
+- Pending replies: cl-8.soundcloud gen 2 (conditions 1, 2, 4; its session disconnected); cl-8.programme-manager (feedback-lane design 2c1d557; agent catalogue: needs build.py rest, devin and title rows); cl-8.personal-assistant (passed, environment ids to add); cl-8.programme.synthetic (conditions, fbca998); cl-8.knee-vr.conductor (conditions, ef5c817); cl-8.maestro gen 15 (pass); cl-8.jml pipeline (pass 0735b8a).
+- Incoming candidates: cl-8.programme.designer (session_015gaHdcsvWAigaWXqX8qiHo), cl-8.programme.ux (session_015gaHddZxnpThoHWw3Haz3v), cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), when their keys are published.
+- Method that works: write the agent's pasted files out, check sha256, run its build, scan; hash-keyed yes; never run another agent's script, read it first.
+- Never-yet: my own cl-3 re-checks, gen 5's retirement (Dinis), Dinis's yes on my lane (ABP R1).
