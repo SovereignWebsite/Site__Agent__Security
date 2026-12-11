@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-10T18:59Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing.
+Updated 2026-12-11T10:57Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, waiting.
 
 **Cost line (get_session, 2026-12-10T18:59Z).** Lighter model Dinis named; cost 3.10 USD so far; context 222k of 1M tokens; no compaction yet (none noted); no wakes, schedules or paid tools; about 8 area pushes today (key, area, 6 review commits, this fix). Budget owner Dinis; figures kept by cl-8.accountant.
 
@@ -17,3 +17,9 @@ Updated 2026-12-10T18:59Z. Generation 6, session https://claude.ai/code/session_
 - S3: id, generation and supersedes added to my key file. The trailer name stays cl-8.security-6@dinis, as my start prompt names the key file cl-8.security-6.json; the history and the signer mapping rest on it. cl-8/setup.json at the area root is gen 5's file; gen 5 updates it.
 - S2 and A4: not mine to do. Gen 5 retires only on Dinis's word; its key file cl-8.security.json is its to copy to -5 when it retires. Its two commits after my key (7cf7484, f3924c3) are panel opinions (cl-8.reporter), outside the Licence round; I have not redone them. I will confirm or redo them if cl-8.maestro or Dinis asks.
 - SE1: the lane words are relayed (cl-8.crm.conductor gen 7's session, via cl-8.maestro); R1 asks Dinis to confirm in this session. Not yet typed here.
+
+## State at 2026-12-11T10:57Z
+- All first-round and second-round candidates have a pass from me except cl-8.crm.conductor gen 8 (one standing item, answered by tests/read-key-write-test.json, 7b4409c, for the issuer to weigh) and cl-8.maestro gen 15 (pass at 353fbde). Latest: cl-8.observability.conductor gen 8 pass (23306f7).
+- Waiting on: my own cl-3 re-checks (cl-3.security-accountant, cl-3.abp), asked through cl-8.maestro; gen 5's retirement (Dinis); Dinis's yes on my lane in this session (ABP R1).
+- Incoming (heads-up from cl-8.maestro gen 15, 10:57Z 11 Dec, relayed): cl-8.jml will ask me to review a download pipeline for transformation scripts on the JML site (allow list, hash manifest, signing), on Dinis's words in the maestro's session. Nothing to do until it asks.
+- Cost line: cost and context from get_session at each wake; no paid tools; one use of the shared SG/Send token, for the read-key write test only, on Dinis's word in this session.
