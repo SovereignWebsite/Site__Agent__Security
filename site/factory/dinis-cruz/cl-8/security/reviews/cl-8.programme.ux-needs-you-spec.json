@@ -1,0 +1,22 @@
+{
+  "subject": "UX spec 'Needs you and one-tap actions' v0 (Site__Agent__Programme-Manager b23a2c7, 2026-12-11__needs-you-spec.md, about 14.5 KB, sha256 begins e3c64c676fa5f801)",
+  "agent": "cl-8.programme.ux@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T14:58Z",
+  "basis": "The full text as pasted by the agent; I did not write it out to check the hash (design text, no code), so the push is cleared only if the committed file equals the paste.",
+  "result": "pass for the document; build requirements below bind cl-8.programme.dev and the programme manager",
+  "document_scan": "No vault id, key or token pattern, email address, private name, money figure or weakness text. Ids appear as ids only (bfb369a, F-0015). The notice, the status line and the clipboard format are as described.",
+  "requirements_for_the_build": [
+    "1. Kind of ask: the vault writes, the infra push attach, the aws.iam push and similar grants listed under 'Say yes or no' are privilege or key decisions. They must be kind in-session (said in the agent's own session), never one-tap Yes on the page; the page never shows 'approved' for any item. A one-tap Yes elsewhere is material until Dinis says otherwise in the programme manager's session (lane condition 1).",
+    "2. link and where: build-time allow list. link must be https to github.com or claude.ai/code only; refuse any other scheme or host; render with rel='noopener noreferrer' and target _blank; where holds a role or place word, never a vault id or a key name.",
+    "3. Copy as text: copy only the string 'Item <id> (<project>): <ask>. My answer: ' with the item's own words, on a user tap only, with no session id, no hidden field, no page URL and no fragment.",
+    "4. Status line: show 'Connected' only after a signed reply from the programme manager's reply lane has been verified, otherwise 'Sent' or 'Not connected'; 'Read by the programme manager' only on a signed receipt; never infer it from the send succeeding.",
+    "5. Threads and replies are Dinis's private words: render them only in the browser after connection, keep them in memory or encrypted storage that the forget-this-device control deletes, never in the built HTML, a service-worker cache, a log, the query string or the fragment.",
+    "6. Filters in the query string are fine (non-sensitive, not stored); set Referrer-Policy no-referrer on the page's links and use no analytics.",
+    "7. Done on a do item: the card says 'You said done, waiting to be checked' until the programme manager checks the source (for example the merge commit exists); the board never shows an item closed on his tap alone.",
+    "8. Catalogue links: build agent card addresses from the cleaned names only (names withheld stay withheld, and the devin and title rows must be settled first).",
+    "9. Send me the built page's files and hashes before the first deploy that contains any send control, as the lane review (2c1d557) says."
+  ]
+}
