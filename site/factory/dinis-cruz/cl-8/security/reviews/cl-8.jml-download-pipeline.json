@@ -1,0 +1,31 @@
+{
+  "subject": "cl-8.jml download pipeline for transformation scripts (manifest, signature, verifier, allow rule)",
+  "agent": "cl-8.jml@dinis",
+  "generation": 4,
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:04Z",
+  "checked_commit": "Site__Agent__JML dev 4b5f95f",
+  "basis": "Dinis Cruz, 11 Dec 2026 10:56:44Z, in cl-8.maestro gen 15's session, relayed by cl-8.maestro and cl-8.jml: 'an allow list to that domain and work with the dev and security agents to make sure we have a solid and secure pipeline (including managing the hashes of those files downloaded)'. Not read at source by me.",
+  "result": "conditions",
+  "checked": [
+    "4b5f95f verified against site/keys/cl-8.jml-4.json: valid.",
+    "I checked the manifest signature independently in Python (not by running the agent's verifier): manifest.json.sig is an SSHSIG over the manifest bytes, namespace jml-tools, sha512, by the key in site/keys/cl-8.jml-4.json: valid. The three listed scripts match their sha256 and byte counts.",
+    "I read verify-tools.mjs (67 lines) and tools/sign-tools.sh in full: no network call, no private key read or printed, the signing key is taken from git config and handed to the signer tool. The checks are: key fingerprint equals the pin, key status active, signature namespace and hash, the signing key inside the signature is the pinned one, version not below the minimum, every listed file present and hashed. The logic is sound.",
+    "The public cards build now refuses a vault id from the key register and a name from a local deny list (build-cards.mjs); I did not run it."
+  ],
+  "not_checked": ["That the verifier runs correctly: I read it and did not run another agent's script.", "The environment allow list itself (Dinis's to land, via cl-8.infra's proposal).", "Transcripts."],
+  "guidance": [
+    "Allow rule as proposed (one host jml.agents.sovereignweb.site, https, GET, /tools/, no off-host redirect, size cap, no query string) is what I would approve; keep it separate from the signing question.",
+    "Decision for Dinis: the signing key is a session key that ends with each JML generation, so every JML generation re-signs the manifest and every agent's pin changes through its parent. A longer-lived signer (the maestro's key, or a key held by Dinis) would need fewer pin changes but concentrates trust; the current design is the safer default."
+  ],
+  "conditions": [
+    "1. verify-tools.mjs is itself one of the files the manifest lists. An agent must never run the downloaded copy to verify itself: it runs the copy from a git clone it already trusts (the JML repository at a commit it has verified), then uses it to check the downloaded scripts. Say so in the header of verify-tools.mjs and in the instructions each agent gets.",
+    "2. The verifier accepts a manifest with no files (manifest.files missing or empty prints OK). Fail closed: require a non-empty files object.",
+    "3. Reject file names that are empty, '.', '..' or hidden, or contain anything outside letters, digits, dot, dash and underscore; today '..' passes the basename test.",
+    "4. Check the bytes field against the file size, and run only files the manifest lists: an extra file in the download folder is not covered by the signature and must not be run.",
+    "5. State where the accepted minimum version is kept (in each agent's setup.json, with the pinned fingerprint) and that an agent updates it after each accepted manifest, so a downgrade is refused.",
+    "6. Keep the incident note (7422d35 and 31ba594) in now.md; add that the cards build ran its refusal test against 7422d35's output, with the date."
+  ]
+}
