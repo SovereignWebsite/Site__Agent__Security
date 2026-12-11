@@ -15,12 +15,12 @@
   "fingerprint": "sha256:c456093bf2665bb5",
   "signing_fingerprint": "sha256:38b637fa67c2ce1f",
   "key_commit": "2e484bc",
-  "state": "11 Dec: Site__Platform__Semgrep set up (key 60a1405, code 6c0bc60, page fb6e5b1, self-attestation); joining the Google cell as a case study, waiting on maestro for which cell",
+  "state": "11 Dec: Site__Platform__Semgrep set up; joined the Google platform cell (conductor cl-1.google.conductor); case study d8aded4: google-oauth rules, regression test, 2 low findings, signed Drive attestation",
   "waiting_on": [
     {
-      "what": "which Google cell (conductor session, repositories)",
-      "who": "cl-1.maestro gen 2",
-      "since": "2026-12-11T14:40Z"
+      "what": "where findings go, and Licence to Push trial with cl-1.google.dev",
+      "who": "cl-1.google.conductor gen 1",
+      "since": "2026-12-11T14:45Z"
     },
     {
       "what": "names (sdlc.semgrep, Licence to Push) and next steps",
@@ -34,5 +34,5 @@
     }
   ],
   "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
-  "updated": "2026-12-11T14:55Z"
+  "updated": "2026-12-11T14:47Z"
 }

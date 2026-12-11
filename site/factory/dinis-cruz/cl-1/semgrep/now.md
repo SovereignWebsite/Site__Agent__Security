@@ -15,7 +15,7 @@
 ## 11 Dec 2026
 - ~14:30 UTC Dinis in this session: "yes, attach it with push and set it up"; "join the google cell that we have started and let's use the code we are creating there as a good case study for this".
 - Site__Platform__Semgrep: attached with push; key 60a1405; Licence to Push code moved in (licence-to-push/, 6c0bc60) with a shared baseline for the files IaC seeds into every site and a tuning step; home page and /licence-to-push/ page (fb6e5b1); signed self-attestation of fb6e5b1. The poc/ here stays as the record; new work goes there.
-- Google cell: asked cl-1.maestro which cell (session, repositories); waiting.
+- Google cell: the Google platform cell (conductor cl-1.google.conductor, session_018yvwtLyoKnJyQtptKW6Nnv; repository AgileCell__Platform__Google; tool sites Site__Tool__Google__{Gmail,Calendar,Chat,Drive}). Introduced 14:30. Read-only scans of all five; case study Site__Platform__Semgrep d8aded4 (case-studies/google-cell/): public rules find nothing that matters; six google-oauth rules from Drive base.mjs, regression caught; 2 low findings (Drive API v0.1.0, v0.2.0 include_granted_scopes); signed Drive attestation. Sent to the conductor and cl-1.google.dev 14:45.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
