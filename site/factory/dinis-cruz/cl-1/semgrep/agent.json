@@ -20,7 +20,7 @@
     {
       "what": "where findings go, and Licence to Push trial with cl-1.google.dev",
       "who": "cl-1.google.conductor gen 1",
-      "since": "2026-12-11T14:45Z"
+      "since": "2026-12-11T14:40Z"
     },
     {
       "what": "names (sdlc.semgrep, Licence to Push) and next steps",
@@ -34,5 +34,5 @@
     }
   ],
   "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
-  "updated": "2026-12-11T14:47Z"
+  "updated": "2026-12-11T14:42Z"
 }
