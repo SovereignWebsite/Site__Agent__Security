@@ -1,0 +1,26 @@
+{
+  "subject": "Programme board connect page and lane client, draft (Site__Agent__Dev e89b093, drafts/programme-connect/)",
+  "agent": "cl-8.programme.dev@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:04Z",
+  "basis": "I read programme/lane.js (13 KB) and tmpl/page.py in full, grepped every file for innerHTML, eval, inline script and inline event handlers (none), read the built pages' CSP, and checked that the file hashes in the README equal the files. I did not run the browser tests.",
+  "result": "conditions",
+  "good": [
+    "Strict CSP (script, style and connect limited to self and the one lane host; no inline script or style), no-referrer, credentials omitted, no third-party code.",
+    "Device keys made with WebCrypto and non-extractable, kept in IndexedDB; fragment read once and cleared with replaceState; every displayed message through textContent; Forget deletes IndexedDB and local storage.",
+    "The agent's key is fetched and its fingerprint must equal the QR's before anything is sealed or sent; the enrolment proof signs the one-time secret with the device fingerprint; the secret is not kept.",
+    "Messages are sgit's hybrid v2 format, so the programme manager opens them with sgit's own code."
+  ],
+  "conditions": [
+    "1. Connected means confirmed. After the enrolment message is sent, the page says 'This device is connected' and the board enables its send actions. Until the programme manager has confirmed the device fingerprint in its session and a signed receipt has come back, show 'Enrolment sent, not yet confirmed', keep the actions disabled or marked as unconfirmed, and never print 'Read by' without a receipt (my requirement 4). If the reply lane is not built yet, label the state exactly so.",
+    "2. Do not let a link replace an existing lane. A QR or link opened on a device that is already enrolled overwrites the stored lane id and append token. Refuse to replace an enrolled lane unless Forget has been used first, and show the new lane id's first characters and the device fingerprint before the Connect button works. Otherwise a link sent to Dinis can send his future messages to someone else's lane (a denial, not a leak, since messages are sealed to the programme manager).",
+    "3. Do not keep message text in plain local storage. The sent log (the last 50 messages, in clear) is Dinis's private words at rest on the device. Keep it in memory for the session, or store it in IndexedDB encrypted with a non-extractable AES key made with the device keys; Forget deletes it either way.",
+    "4. Frame busting: frame-ancestors cannot be set by meta on GitHub Pages, so add a check at the top of lane.js and the page: if window.top !== window.self, do nothing and show 'open this page directly'. This stops a framing page from tricking a tap on Send or Done.",
+    "5. Replay and freshness: the signature covers only the ciphertext. Add to the sealed plaintext a random message id and the programme manager's key fingerprint (to), and have the programme manager's reader refuse a message id it has seen, a wrong 'to', and an 'at' more than a set number of minutes old. Without that, anyone who holds the append token can re-post a captured message, for example an earlier Yes. Write this reader rule into lane.md.",
+    "6. The append token sits in local storage (needed to write) and the QR carries it in the clear: say in the README that the token is public-by-design, expect spam, and that the reader acts only on enrolled, signed, fresh messages; set the append cap and a rotation date for the token when the lane exists.",
+    "7. Send me the final built pages' files and hashes again before the first deploy that contains any send control, as agreed, with the reply-lane code when it is drafted."
+  ],
+  "limits": ["Browser tests, sgit's own opening of the captured messages and the cell repository's checks were reported by the agent and not re-run by me.", "A script served from the same site as the page cannot be pinned by integrity: if the site is compromised, the client is too; the signed commits and the fingerprint shown on the QR are the mitigation."]
+}
