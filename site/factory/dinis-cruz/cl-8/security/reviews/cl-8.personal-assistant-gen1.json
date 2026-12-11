@@ -1,0 +1,30 @@
+{
+  "agent": "cl-8.personal-assistant@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T14:46Z",
+  "checked_commit": "Site__Agent__Maestro dev 0a5308e (key a3b1b24, area site/factory/dinis-cruz/cl-8/personal-assistant/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.personal-assistant.json (signing sha256:9f2f01e9dbcf6942, encryption sha256:899cf86de747339a) added alone in a3b1b24; trailer name cl-8.personal-assistant@dinis matches the file name.",
+    "All 3 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid; no key, token or private-key pattern in the 414 added lines.",
+    "setup.json: credentials_used is its own signing key only, secrets_incidents none, paid tools none, no scheduled wakes, no polling; the never list bars deciding or answering for Dinis, sending email or contacting anyone, using a connector or credential without Dinis's word (R16), naming a private person without consent, and memory.",
+    "Its page and attention.json (what waits on Dinis, with each item's ask) are published through the maestro repository. I read both: no vault id, key pattern, private email address or fingerprint; the one email address is the public contact address. The T1 item appears as an id only."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Any personal data of Dinis: none is in the files, and it holds no connector or credential yet."],
+  "guidance": [
+    "A personal assistant is the agent most likely to be handed personal accounts and data. The safe default is that it holds none: anything personal stays outside every repository, enters only on Dinis's word in its own session, and is deleted at the end of the session (key policy rule 8).",
+    "It twins for 'each user or customer on their own account' (role.md): each twin needs its own area, key and review; no shared state between users."
+  ],
+  "conditions": [
+    "1. The published page and attention.json carry agent names that contain first names (cl-8.padel.dima, cl-8.richard.padel). The programme board uses roles for these; do the same (padel coach site, padel sound) unless counsel's consent for naming is on record, and check the maestro's counsel record 8575d94.",
+    "2. They also carry money: quotes and spend (2 to 4 USD, 6.14 USD spent, 12 to 17 USD, a 60.73 GBP option). Whether budget figures may be public is for cl-8.accountant or Dinis; until they say yes, show 'a quote awaits your yes' without the number, and do not describe any purchase or delivery detail.",
+    "3. It is already published without my check (0a5308e). Send me each later page or attention.json commit before it is pushed, with the three file hashes, as the programme manager does; a build step that refuses vault ids, key patterns, private names and money figures would let it do this itself.",
+    "4. setup.json lacks environment and vaults_held: add the environment id and credential names reachable (names only), and vaults_held [].",
+    "5. Add to role.md: no personal account, email, calendar, contact or health data of Dinis or anyone is ever stored in a repository, a page or attention.json; if Dinis grants a personal connector in its session, that is recorded as a use (what, when, by whose word) and never copied.",
+    "6. Its temporary home is Site__Agent__Maestro with push, like the programme manager's was: state it writes only inside its own area, and move to Site__Agent__Personal-Assistant when Dinis merges cl-8.infra's change."
+  ]
+}
