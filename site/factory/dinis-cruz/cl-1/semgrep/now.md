@@ -12,6 +12,11 @@
 - 11 Dec 14:23 UTC cl-1.maestro: Site__Platform__Semgrep made by infra in SovereignWebsite__IaC dev 77f17d2 (public, github.io, me as keeper) on Dinis's "yes to all five" in cl-1.infra's session; it exists once the org apply runs. 14:25 UTC: add_repo push refused by this session's permission check (recorded, stopped, not worked around); add_repo read says not found or no access, so the org apply has probably not run yet. Needs: the repository to exist, and Dinis to allow attaching it with push in this session.
 - Next, on Dinis's word: names; Licence to Push with cl-1.licence-to-operate; attested check in IaC (infra); pin GitHub Actions; one developer agent through the loop; then graph visualisation of rules and findings.
 
+## 11 Dec 2026
+- ~14:30 UTC Dinis in this session: "yes, attach it with push and set it up"; "join the google cell that we have started and let's use the code we are creating there as a good case study for this".
+- Site__Platform__Semgrep: attached with push; key 60a1405; Licence to Push code moved in (licence-to-push/, 6c0bc60) with a shared baseline for the files IaC seeds into every site and a tuning step; home page and /licence-to-push/ page (fb6e5b1); signed self-attestation of fb6e5b1. The poc/ here stays as the record; new work goes there.
+- Google cell: asked cl-1.maestro which cell (session, repositories); waiting.
+
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
 2. Semgrep in depth: run the open-source engine read-only on our own repositories; write and tune rules; triage; demo write-up, rules and scripts, one-page pitch.

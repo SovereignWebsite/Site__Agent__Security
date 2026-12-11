@@ -9,25 +9,30 @@
   "start_prompt": "cl-1.maestro gen 2's start message in this session",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-1.security.semgrep.json only)",
-    "work": "SovereignWebsite/Site__Platform__Semgrep (does not exist yet; cl-1.infra prepares it on Dinis's word, R14); until then work stays in this folder"
+    "work": "SovereignWebsite/Site__Platform__Semgrep (push since 11 Dec on Dinis's yes in this session; keeper; key 60a1405)"
   },
   "key": "site/keys/cl-1.security.semgrep.json",
   "fingerprint": "sha256:c456093bf2665bb5",
   "signing_fingerprint": "sha256:38b637fa67c2ce1f",
   "key_commit": "2e484bc",
-  "state": "10 Dec: Licence to Push proof of concept working (gate scan, sign, verify; tested pass, tamper and fail); MCP evaluated; naming and next steps with Dinis",
+  "state": "11 Dec: Site__Platform__Semgrep set up (key 60a1405, code 6c0bc60, page fb6e5b1, self-attestation); joining the Google cell as a case study, waiting on maestro for which cell",
   "waiting_on": [
     {
-      "what": "names (sdlc.semgrep? Licence to Push?) and which next steps to take",
+      "what": "which Google cell (conductor session, repositories)",
+      "who": "cl-1.maestro gen 2",
+      "since": "2026-12-11T14:40Z"
+    },
+    {
+      "what": "names (sdlc.semgrep, Licence to Push) and next steps",
       "who": "Dinis Cruz",
       "since": "2026-12-10T16:00Z"
     },
     {
-      "what": "work repository Site__Platform__Semgrep",
-      "who": "cl-1.infra gen 2, on Dinis's word",
-      "since": "2026-12-09T16:55Z"
+      "what": "SG/Send review target and licence",
+      "who": "Dinis Cruz",
+      "since": "2026-12-10T20:30Z"
     }
   ],
   "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
-  "updated": "2026-12-10T16:00Z"
+  "updated": "2026-12-11T14:55Z"
 }

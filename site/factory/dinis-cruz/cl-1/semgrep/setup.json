@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
   "generation": 1,
   "account": "A (cl-1)",
-  "parent": {"agent": "cl-1.maestro gen 2", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+  "parent": {
+    "agent": "cl-1.maestro gen 2",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
   "started_at": "2026-12-09T16:49Z",
   "basis": {
     "words": "can you start this semgrep agent here?",
@@ -13,19 +16,50 @@
   },
   "lane": "Semgrep specialist: open-source engine and rules, read-only on our own repositories, rule writing and tuning, triage, demo and pitch; the template for one agent per security tool in a security cell.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Security", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/semgrep/", "access": "push"},
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/semgrep/",
+    "access": "push"
+  },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Platform__Semgrep", "state": "not created yet (cl-1.infra, R14)", "access": "none yet"}
+    {
+      "repo": "SovereignWebsite/Site__Platform__Semgrep",
+      "branch": "dev",
+      "role": "work repository; keeper",
+      "access": "push",
+      "attached": "2026-12-11 on Dinis's yes in this session",
+      "key_commit": "60a1405"
+    }
   ],
-  "key": {"file": "site/keys/cl-1.security.semgrep.json", "commit": "2e484bc", "fingerprint": "sha256:c456093bf2665bb5", "signing_fingerprint": "sha256:38b637fa67c2ce1f"},
-  "title": "<health> <activity> 🔍 cl-1.security.semgrep@dinis (gen N): <state>",
+  "key": {
+    "file": "site/keys/cl-1.security.semgrep.json",
+    "commit": "2e484bc",
+    "fingerprint": "sha256:c456093bf2665bb5",
+    "signing_fingerprint": "sha256:38b637fa67c2ce1f"
+  },
+  "title": "<health> <activity> \ud83d\udd0d cl-1.security.semgrep@dinis (gen N): <state>",
   "wake": "none; wakes on messages only",
-  "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote to Dinis in this session before anything paid; his yes first"},
-  "recycle": {"mark": "380k", "rule": "hand over just before 380k; if Dinis works with me in this session, compact instead"},
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "quote to Dinis in this session before anything paid; his yes first"
+  },
+  "recycle": {
+    "mark": "380k",
+    "rule": "hand over just before 380k; if Dinis works with me in this session, compact instead"
+  },
   "credentials_used": {
-    "used": ["the session's GitHub access through the proxy, for clone and push", "my own session signing key", "claude-code-remote (get_session, send_message, set_session_title)"],
-    "not_used": ["attached connectors (Google Drive, Claude Docs) and proxy-injected hosts: never called", "any vendor account (Semgrep, Phoenix Security): none"]
+    "used": [
+      "the session's GitHub access through the proxy, for clone and push",
+      "my own session signing key",
+      "claude-code-remote (get_session, send_message, set_session_title)"
+    ],
+    "not_used": [
+      "attached connectors (Google Drive, Claude Docs) and proxy-injected hosts: never called",
+      "any vendor account (Semgrep, Phoenix Security): none"
+    ]
   },
   "role_file": "role.md",
-  "updated_at": "2026-12-09T16:55Z"
+  "updated_at": "2026-12-11T14:55Z"
 }
