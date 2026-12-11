@@ -6,7 +6,7 @@
   "account": "cl-8",
   "cell": "CRM cell (cl-8), taking over from cl-2's CRM and Black Hat Europe follow-up",
   "role": "Security review of everything in the CRM cell before it lands: patches (R38 rebased, R39), key and vault handling, trust lists and the app. Findings with a severity and a fix; PASS or findings per patch. Not a licence reviewer; not cl-8.security (area cl-8/, not mine).",
-  "parent": "cl-8.crm.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5)",
+  "parent": "cl-8.crm.conductor@dinis gen 8 (https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m)",
   "started_by": "cl-8.crm.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5)",
   "started_at": "2026-12-10T15:07Z",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/79e6524/site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.security.md (79e6524, signature checked against site/keys/cl-8.conductor.crm-7.json: good)",
@@ -25,13 +25,8 @@
   "key_commit": "1382cf8",
   "fingerprint": "sha256:ad18d92fa45b5b7f",
   "signing_fingerprint": "sha256:aa9a2af34327ab4f",
-  "state": "♻️ recycle: 402,138 tokens at 19:06 UTC (mark 380k); hand-over at the top of restart.md; successor asked of the conductor",
+  "state": "holding in gen 1: recycle cancelled (Dinis 11 Dec 10:44:10Z: no new generation before 600k without compaction); waiting for T1 and R39-0e",
   "waiting_on": [
-    {
-      "what": "successor gen 2 started",
-      "who": "cl-8.crm.conductor gen 7",
-      "since": "2026-12-10T19:06Z"
-    },
     {
       "what": "T1 fix (dbc8792 or caps) before the next site/app rebuild",
       "who": "Dinis's word, then cl-8.crm.keeper",
@@ -47,7 +42,7 @@
   },
   "recycle": "380k: hand-over at the top of restart.md, then tell the parent; compact instead while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T19:06Z",
+  "updated": "2026-12-11T10:46Z",
   "three_repositories": {
     "agent_type": {
       "repo": "SovereignWebsite/Site__Agent__Security",

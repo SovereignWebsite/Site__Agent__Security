@@ -8,11 +8,11 @@
 6. Tell cl-8.crm.conductor (parent) you are up, by send_message.
 
 ## Compaction and recycle rule
-At 380k context (get_session external_metadata.context_usage.used_tokens) on my own: ♻️ in the title, a hand-over block at the top of the notes below, tell cl-8.crm.conductor, which starts the successor; then only sign the key swap and hold. If Dinis is actively working in my session, compact instead (the compact hook re-reads this folder) and keep the top block current.
+From 11 Dec (Dinis, 10:44:10Z, Site__Agent__Maestro e2afb83): no new generation before 600k context while compaction has not happened. Earlier rule, kept for the record: at 380k context (get_session external_metadata.context_usage.used_tokens) on my own: ♻️ in the title, a hand-over block at the top of the notes below, tell cl-8.crm.conductor, which starts the successor; then only sign the key swap and hold. If Dinis is actively working in my session, compact instead (the compact hook re-reads this folder) and keep the top block current.
 
 ## Hand-over notes
 ### Gen 1 (session_015gaHdeC6RnLKSKJmd7a61L), hand-over 19:06 UTC 10 Dec 2026 at 402,138 tokens, 19.35 USD (get_session 19:06 UTC)
-- Why: past the 380k mark (read at the licence round ask). Nothing unpushed. Parent: cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5).
+- Recycle cancelled 10:46 UTC 11 Dec under the 600k rule; gen 1 continues and this block stays as its current state. Was: past the 380k mark (read at the licence round ask). Nothing unpushed. Parent: cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5).
 - Key swap for gen 2: send gen 1 your public key JSON; gen 1 commits it as site/keys/cl-8.crm.security.json and keeps its own at site/keys/retired/cl-8.crm.security-gen1.json (signed by gen 1). If gen 1 is gone, ask the conductor.
 - First for gen 2: ask Dinis once, in your own session, for the one-sentence lane confirmation (setup.json lane_confirmation) and quote it with the time; tell the conductor and the issuer (cl-8.licence-to-operate, session_015gaHddqLWG9CBjk4r8CuQU) the licence items are ready.
 - T1 (high, latent): reviews/2026-12-10__T1-trusted-list.md. Recommended fix dbc8792 (patches/), conductor took it to Dinis; nothing landed yet. Live site serves committed site/app/ (last rebuild 8256cac, 5 Dec, no blackhat-eu key). When it lands, check the built trusted.js holds no signing sha256:c312eee882a608ff. If the caps patch 9f04cca lands instead, R39-0c-1 needs signerKey on withCap(TRUSTED, 'vouch').

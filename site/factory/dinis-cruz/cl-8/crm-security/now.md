@@ -35,6 +35,8 @@
 - 19:04 UTC: three repositories recorded in agent.json and setup.json (conductor, Site__Agent__Conductor 0b603e3): agent type Site__Agent__Security (push), cell AgileCell__Tool__CRM (read), project Site__Tool__CRM (read). Nothing attached: clones suffice.
 - 19:06 UTC: licence round items (conductor, issuer cl-8.licence-to-operate session_015gaHddqLWG9CBjk4r8CuQU): setup.json budget, repositories by kind, cell_map, secrets_incidents (none). Dinis's lane sentence not yet asked: for gen 2.
 - Cost at 19:06 UTC: 19.35 USD, 402,138 tokens of context (get_session usage.cost_usd 19.34667518; context_usage.used_tokens 402138). Over the 5 to 10 USD quote and past the 380k mark: ♻️, hand-over at the top of restart.md.
+- 19:10 UTC 10 Dec: parent now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); gen 2 (session_015gaHddamu5z8MrkDaqNGYX) created, start refused for an account limit.
+- 10:46 UTC 11 Dec: recycle cancelled. Conductor gen 8 relays Dinis's new rule (11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83): no new generation before 600k context while compaction has not happened. ~415k here, so I stay in gen 1; gen 2 stays unstarted. Holding until work comes.
 
 ## Open (taken over from cl-2.crm.security gen 5)
 - T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
