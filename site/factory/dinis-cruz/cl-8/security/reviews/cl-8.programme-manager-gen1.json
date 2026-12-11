@@ -1,0 +1,28 @@
+{
+  "agent": "cl-8.programme-manager@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:08Z",
+  "checked_commit": "Site__Agent__Maestro dev 03d02ffc (key 6189ed7, area site/factory/dinis-cruz/cl-8/programme-manager/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme-manager.json (signing sha256:8b5bc990607dbfb7, encryption sha256:fd04bad821544d57) added alone in 6189ed7; trailer name cl-8.programme-manager@dinis matches the file name.",
+    "Both commits carrying this session's Claude-Session trailer (6189ed7, 03d02ffc) verified by hand against that key file alone: valid; no key pattern in their added lines; they touch only its key file and its own area.",
+    "setup.json: no secrets or vaults held (vaults_held []), environment named with what it uses (GitHub, session messages) and R16, memory never used, licence questions go to cl-8.maestro.",
+    "role.md never list: no publishing outside its own site, no private person named without consent on record, no key or token read, no memory."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Any debrief page, which does not exist yet."],
+  "guidance": [
+    "Read-only lane, clones with --depth 1; keep it so. It never needs a vault key, so none should ever be sealed to it.",
+    "It will summarise other agents' files into debriefs: the JML cards incident (7422d35) shows how free text from public now.md files carries vault ids and first names."
+  ],
+  "conditions": [
+    "1. setup.json has no secrets_incidents. Add it ([] if none) and a credentials_used block listing what it uses and what is present but not used.",
+    "2. Its temporary home is Site__Agent__Maestro with push access, the repository that holds CLAUDE.md, the key register and the signers. State in role.md and setup.json that it writes only inside cl-8/programme-manager/, never to root control files, key-register.json or key files other than its own, and move to its own repository when cl-8.infra creates it.",
+    "3. Before it publishes any debrief page or PDF, add a build check like JML's: refuse output containing a vault id from the key register, a key or token pattern, or a name from a deny list of private people; copy structure and counts, not free text from other agents' files. Send me the check for review before first publish.",
+    "4. Its recycle rule (no new generation before 600k) is set, but it has no compaction reload hook yet. Ask cl-8.infra for the root hook files with Dinis's yes in the usual way; until then keep the manual reload from restart.md."
+  ]
+}
