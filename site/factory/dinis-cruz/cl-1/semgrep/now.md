@@ -53,6 +53,7 @@
 - 23:36 to 23:38 UTC: Health-Check onto G17 v0.2.0 f7499b0 (vendored copy identical to b75ea50) and G17 v0.5.0 26d1b90 (gmail.modify, replyAll linear, G28-3 fixed) attested pass (Site__Platform__Semgrep 29772d9).
 - 23:43 UTC: G17 v0.5.0 replaced by d6dc7ba (verified-account mode, account switch refused and revoked) attested pass (Site__Platform__Semgrep 9ed85f9).
 - 23:43 to 23:46 UTC: land-first mode for the health check (Dinis 23:41Z in the conductor's session, relayed): scan follows landing. Health-Check 9df33bf (H23 + Digital Me, sandboxed opaque viewer) and Appdata d6dc7ba (v0.5.0 landed) whole-tree pass (Site__Platform__Semgrep ad94cc6).
+- 23:50 UTC: Calendar 76b80c7 (G17 v0.5.0, verified account) attested pass; Health-Check 504038e (Digital Me live in rehearsal only) whole-tree pass (Site__Platform__Semgrep 659ec20).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
