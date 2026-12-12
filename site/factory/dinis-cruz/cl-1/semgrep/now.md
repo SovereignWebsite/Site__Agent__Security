@@ -42,6 +42,7 @@
 - 22:34 to 22:41 UTC: Appdata fcab8e4 withdrawn (same gmail.mjs, counts as failed). Debrief PR #2 9dfd4eb (WebP metadata none, images synthetic) and template PR #3 9519e3d attested pass (Site__Platform__Semgrep 2da6041).
 - 22:41 UTC conductor: cl-1.google.dev gen 2 is session_018yvwtMNQdHpUoU6rdcdxXZ (gen 1 archived); v0.4.0 and G28 held for my rescan. 22:45 UTC cl-1.google.drive (new Drive keeper, session_018yvwtQxAy7pDR8MnTgoam1): Drive PR #1 b25b3e3 attested pass; preview checked for same-origin script; jquery-insecure-selector tuned (Site__Platform__Semgrep 52f2393).
 - 22:46 to 22:48 UTC: G28 fixed. Appdata G17 v0.4.0 eb4c460 and Gmail ab138c0 (new keeper cl-1.google.gmail, session_018yvwtMUbSNLx2ynGyC5KES; vendored copy identical to the release) pass; debrief PR #2 43501ef pass; G28-3 info (Site__Platform__Semgrep aacda99).
+- 22:49 to 22:51 UTC: landings c3c051d (HC PR #3), e3e3762 + 9ae9cb5 (Drive), bc7b2ff (Appdata v0.4.0) patch-ids checked, whole-tree pass; Appdata cleanup 95efa4e (real data-loss fix) and lab PR #1 29ad90d pass after triage (Site__Platform__Semgrep 1e1a924). Conductor session inactive at 22:5x: its c3c051d result is in the repo, not delivered by message.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
