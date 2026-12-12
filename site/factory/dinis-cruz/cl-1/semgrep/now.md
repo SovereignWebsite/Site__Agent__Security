@@ -50,6 +50,7 @@
 - 23:25 UTC: Drive a5b17d6 (v0.5.0 landed, patch-id confirmed) whole-tree pass; Health-Check PR #4 moved to c3902dc (same change patch-id), attested pass (Site__Platform__Semgrep 8ed44c7). Remaining: Health-Check PR #4 landed commit.
 - 23:27 UTC: Health-Check deef159 (PR #4 landed, patch-id confirmed) whole-tree pass. All changes sent tonight landed with a whole-tree pass or were superseded; open low/info findings listed in the case study (Site__Platform__Semgrep e4ad50e).
 - 23:31 to 23:36 UTC: Gmail 1548823 (text-only rename) whole-tree pass; Calendar sign-in G9 f0ac0bb (freebusy only, vendored G17 identical to the release) pass (Site__Platform__Semgrep ace605b, df10b50).
+- 23:36 to 23:38 UTC: Health-Check onto G17 v0.2.0 f7499b0 (vendored copy identical to b75ea50) and G17 v0.5.0 26d1b90 (gmail.modify, replyAll linear, G28-3 fixed) attested pass (Site__Platform__Semgrep 29772d9).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
