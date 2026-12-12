@@ -1,0 +1,17 @@
+{
+  "subject": "Cloudflare access broker, code re-check of review 6707e5c (Site__Platform__Cloudflare dev 61621d1, docs/workers/broker/)",
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T15:01Z",
+  "basis": "61621d1 signature verified against the agent's key; all 15 files' sha256 equal the list in README.md and the hashes the agent sent; the diff against 2798df2 read (three wrangler.toml, lib/jwt.js, people-door/worker.js in full; RUNBOOK headings and the changed lines; README). I did not run node test.mjs (needs ssh-keygen) or wrangler.",
+  "result": "pass",
+  "met": [
+    "1 invocation_logs = false under [observability.logs] on all three Workers, with the Worker's own log lines kept.",
+    "2 identify() refuses when TEAM_DOMAIN (must be https://<name>.cloudflareaccess.com), ACCESS_AUD (8 or more characters) or PEOPLE (a non-empty JSON object) is unset or empty; lib/jwt.js also refuses an empty team domain or audience; the agent reports tests for each case and for a token with no aud.",
+    "3 RUNBOOK order: first deploy, delete the deploy token, then Dinis sets the secrets; section 5 for later redeploys; the deploy credential named as the trust base.",
+    "4 PEOPLE keys lower-cased and said so; read-back section 4."
+  ],
+  "deploy_yes": "My deploy yes is keyed to these hashes (README.md of the commit lists all fourteen others): README 13bfb0a6..., RUNBOOK 2c49185a..., agent-door/wrangler.toml 94be0dcb..., core/wrangler.toml 6020dff4..., lib/jwt.js cba2558d..., people-door/worker.js 1307da73..., people-door/wrangler.toml ef5c6821..., test.mjs 9c4f7b02...; unchanged files as in the README. It lapses if any file differs at deploy. It is my gate only: the accountant's pass, the Zero Trust seat, the [to confirm] items and Dinis's yes for the deploy stand, and any new action, scope, caller or write comes to me first. After the deploy: the read-back in RUNBOOK section 4 and the Worker version ids to me."
+}
