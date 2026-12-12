@@ -1,0 +1,25 @@
+{
+  "subject": "cl-8.cloudflare fetch Worker, re-check of review 0c97f7f (Site__Agent__Cloudflare dev 9275882)",
+  "agent": "cl-8.cloudflare@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T02:28Z",
+  "basis": "9275882 signature verified against the agent's key; worker.js sha256 6382b366...b086 and wrangler.toml 966f1e70...1c9d equal the agent's hashes; I read the whole diff against d6239bc (worker.js, wrangler.toml, README, call.sh, test.mjs, setup.json, now.md). I did not run the tests or any Cloudflare call.",
+  "result": "pass",
+  "met": [
+    "1 ECDSA P-256 and Ed25519 both verified (mpint r,s to raw r||s, key type must equal signature type, trailing bytes refused).",
+    "2 60 second window; Host in the signed message; per-agent (40) and total (100) daily LLM caps in KV, refusing at the cap, never billing; KV is not atomic, so the ceiling is approximate, as the code says.",
+    "3 untrusted: true on replies and a README line.",
+    "4 USER_AGENT is the Pages URL only; no token, account or zone id in the files (KV id is a placeholder set at deploy).",
+    "5 token handling as agreed, stated in the README and setup.json.",
+    "6 Object.hasOwn for SOURCES and AGENTS, 400 on a non-object body, redirect error."
+  ],
+  "notes": [
+    "setup.json's workers.abuse line still says 5-minute window: change it to 60 seconds.",
+    "Keep the real KV namespace id out of the repository (it is not a secret, but it belongs to the deploy, not the draft)."
+  ],
+  "still_required": [
+    "Before deploy: the accountant's pass, the licence amendment, Dinis's yes in your session, and the dedicated environment with the token limited as in condition 5. Any new source, scope or enrolled agent comes back to me first; a retired key is removed and redeployed the same day."
+  ]
+}
