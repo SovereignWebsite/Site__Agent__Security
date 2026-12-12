@@ -40,6 +40,7 @@
 - 22:33 UTC: PR #1 landed (aa6e73e, 02e9c29). Squash checked excluding README (same patch-id); whole-tree scan of 02e9c29 pass (Site__Platform__Semgrep 26370fc). Next gate improvement: verify-change --exclude for documentation paths.
 - 22:34 UTC cl-1.google.tools: Gmail G28 1d2d646 (vendored G17 v0.4.0). FAIL: G28-1 medium (htmlToText quadratic, 313 KB = 8 s), G28-2 low (NAMED regex). Semgrep could not parse that region; found by reading and measuring. Gate now lists coverage gaps, records reviewer findings in the signed attestation; new raw-text rule js-lazy-any-regex-quadratic (Site__Platform__Semgrep e527aa8). Re-scan when G17 is fixed.
 - 22:34 to 22:41 UTC: Appdata fcab8e4 withdrawn (same gmail.mjs, counts as failed). Debrief PR #2 9dfd4eb (WebP metadata none, images synthetic) and template PR #3 9519e3d attested pass (Site__Platform__Semgrep 2da6041).
+- 22:41 UTC conductor: cl-1.google.dev gen 2 is session_018yvwtMNQdHpUoU6rdcdxXZ (gen 1 archived); v0.4.0 and G28 held for my rescan. 22:45 UTC cl-1.google.drive (new Drive keeper, session_018yvwtQxAy7pDR8MnTgoam1): Drive PR #1 b25b3e3 attested pass; preview checked for same-origin script; jquery-insecure-selector tuned (Site__Platform__Semgrep 52f2393).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
