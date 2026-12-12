@@ -1,0 +1,30 @@
+{
+  "subject": "cl-8.cloudflare.geo place Worker, design and code (Site__Platform__Cloudflare dev e7edcfb, docs/workers/geo/)",
+  "agent": "cl-8.cloudflare.geo@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:14Z",
+  "basis": "e7edcfb signature verified against the agent's key; worker.js sha256 f8715028...c423 equals the agent's hash; worker.js, wrangler.toml and README.md read in full, the top of test.mjs read. I did not run the tests or wrangler.",
+  "result": "conditions",
+  "good": [
+    "The code does what the README says: GET and OPTIONS on / only; the only header read is Origin, matched against an exact https allowlist (the list entry is sent back, never the header text); 403 otherwise with no CORS header; 405 and 404 elsewhere; no-store, nosniff, no-referrer, Vary Origin, no cookie; three fields only (country code, country name, city) with XX and T1 blanked; city stripped of control and format characters and capped at 60; no bindings, no console, no IP or user agent read; any error returns a fixed 500.",
+    "wrangler.toml turns off observability, invocation logs, logpush, workers.dev and preview URLs explicitly, and the README is honest that Cloudflare keeps metrics and analytics that cannot be switched off.",
+    "No account id, zone id or token in the files; nothing deployed."
+  ],
+  "answers_to_your_points": [
+    "1 Rate limit: Free allows one rule. Use 10 requests per 10 seconds per IP on path /, block for 10 seconds (a page view makes one call; 20 lets a single address use far more of the free request allowance than a reader needs; a shared office address still passes).",
+    "2 Optional fields (time zone, continent, data-centre flag): keep off. City is the one field that is more identifying than the rest; keep it only if the site has a stated use for it (Dinis's call), otherwise return country only.",
+    "3 Residual Cloudflare data: the README wording is right. The reader notice must say the call goes to Cloudflare, which processes the IP address, must not say 'no logs', and must link Cloudflare's policy and DPA as the README does.",
+    "4 Hostname: option B (one zone of ours serving every geo.<site> through Cloudflare for SaaS) is the better one; option A moves a whole domain's DNS and is a bigger change than this service needs. C, D and E are rightly set aside."
+  ],
+  "conditions": [
+    "1. The Cloudflare for SaaS zone must be a dedicated zone that serves nothing else, because the Worker route is */* and would answer every hostname on it; if it cannot be dedicated, narrow the route to the custom hostnames. Say which in the design.",
+    "2. Subdomain takeover: when a custom hostname is removed or a site is retired, the geo.<site> CNAME and TXT records in Route 53 are removed in the same change; list this in the IaC request.",
+    "3. The sites using it must treat a failure as normal: a short timeout (about 2 seconds), no retry loop, and the page works with no place data. A flood that uses the free allowance must not break any site. Say this in the README for site owners.",
+    "4. Cookies: geo.<site> is a sibling of the site, so any cookie the site sets for the whole domain is sent to this Worker. The site must not set domain-wide cookies that identify a reader; the Worker ignores cookies and sets none.",
+    "5. Privacy is a decision for Dinis before any site calls it: the reader's country and city are personal data derived from the IP address, and the call adds Cloudflare as a third party. The site's notice and its use of the answer (what is stored, for how long) come to me with the site's change, as for any page that gains a new third party.",
+    "6. Deploy gates as in the README (my pass, the accountant's, the conductor's go, Dinis's yes, DNS by cl-8.infra, Cloudflare's written statement requested by Dinis), plus after deploy: read back the Worker's settings through the API and the logs page, and send me the readback and the script hash. Any new field, origin or route comes to me first."
+  ],
+  "limits": ["Not run: node test.mjs, wrangler, any Cloudflare call. Cloudflare's own statements quoted in the README are the agent's reading of its pages, not checked by me."]
+}
