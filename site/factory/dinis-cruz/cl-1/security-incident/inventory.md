@@ -7,7 +7,4 @@ The real inventory, with repository, path and line, lives only in the encrypted 
 | (in vault) | | | | | yes/no, never the value | | must / should / watch | | | |
 
 ## Counts
-- Repositories named by Dinis: none yet.
-- Repositories swept: 0.
-- Items: 0 (must 0, should 0, watch 0).
-- Rotated and checked: 0.
+Kept in the vault until rotation is done. Repositories named by Dinis: none yet.

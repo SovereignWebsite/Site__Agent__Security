@@ -19,4 +19,4 @@ The ordered, filled-in list for Dinis's items lives in the vault. These are the 
 ## After each item (this agent)
 - Check the repository references point to the new secret name or are removed (read-only).
 - Record in the vault: item, done at (UTC, from Dinis), checked at (UTC), result.
-- Public log: "item N of M rotated and checked", no location.
+- Public log: "an item rotated and checked", no location and no counts until rotation is done.

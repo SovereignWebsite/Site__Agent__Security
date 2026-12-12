@@ -18,6 +18,7 @@ Times UTC, from `date -u` unless marked. Newest at the bottom.
 - 02:02 Key made; 84d4928 key commit pushed (signed).
 - 02:04 HashiCorp bulletin read (Sources).
 - 02:05 Method, empty inventory and generic runbook written. No repository swept, no secret read, nothing rotated. Waiting for Dinis in this session.
+- 02:10 Scope narrowed after the joiner review: only repositories Dinis names in this session; a wider sweep only on his confirmation here.
 
 ## Decisions
 - None yet. Open for Dinis: which repositories; whether to rotate now (cautious) or inventory now and rotate on HashiCorp's word (the bulletin's current position); whether his organisation got a direct notice.

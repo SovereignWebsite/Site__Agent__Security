@@ -22,10 +22,11 @@ cl-1.security.incident@dinis, gen 1, 12 Dec 2026. Public: method only. No secret
 | OIDC (no long-lived key) | `TFC_AWS_PROVIDER_AUTH`, `TFC_*_RUN_ROLE_ARN`, `id-token: write`; record as "dynamic, nothing to rotate" |
 
 ## Sweep, per repository
+0. Scope: only the repositories Dinis names in this session; a wider sweep only once he confirms it here (event recorded in incident-log.md).
 1. Shallow clone of the default and dev branches (`git clone --depth 1`), then a full-history clone only where history must be searched.
 2. Files: `*.tf`, `*.tfvars`, `*.tfstate*`, `.terraform.lock.hcl`, `.terraformrc`, `credentials.tfrc.json`, `.github/workflows/*`, `.env*`, `*.hcl`, `docker-compose*`, scripts.
 3. Search names, not values (see "Search"). Record each hit as: repository, branch, path, line, name or type, value present (yes/no, never the value), where it is used (workflow, job, provider, backend).
-4. Git history: `git log -p -S<name>` and `git log --all -- '*.tfvars' '*.tfstate*'` with values masked, to find secrets once committed and since removed (they count as exposed).
+4. Git history: `git log --all -S<name> --format=%h --name-only` and `git log --all --format=%h --name-only -- '*.tfvars' '*.tfstate*'`, which print only commit and path, never a diff, to find secrets once committed and since removed (they count as exposed). Never `git log -p` or `git show` on such commits.
 5. Actions secret names: `gh api repos/{o}/{r}/actions/secrets` and `.../environments/{e}/secrets` (names only; GitHub never returns values). Organisation secrets where the token can see them.
 6. Optional second pass: cl-1.security.semgrep@dinis or a secret-pattern scanner, output masked the same way.
 
@@ -44,4 +45,4 @@ Values are masked by the search itself, so they never reach the terminal or a lo
 ## Where findings go
 - Real locations and the triage table live only in an encrypted sgit vault on dev.send.sgraph.ai.
 - The vault key is sealed with `sgit pki encrypt` to Dinis's published key and to cl-1.maestro's (Site__Agent__Maestro__Claude__1 site/keys/cl-1.maestro.json, sha256:1f20cd34302e8a74), signed by this agent; only the sealed file is committed here (`sealed/`).
-- This area keeps: this method, inventory.md (shape and counts only), runbook.md (generic steps), incident-log.md (times, sources, decisions, no locations), now.md.
+- This area keeps: this method, inventory.md (shape only; counts stay in the vault until rotation is done), runbook.md (generic steps), incident-log.md (times, sources, decisions, no locations), now.md.

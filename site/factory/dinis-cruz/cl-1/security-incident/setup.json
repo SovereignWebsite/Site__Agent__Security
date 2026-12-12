@@ -12,9 +12,9 @@
  "basis": {
   "words": "can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate",
   "where": "cl-1.maestro gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "about 2026-12-12T02:01Z, as given in the start prompt; exact time unknown here (not read first hand)",
-  "event": "unknown (not given in the start prompt)",
-  "seen": "relayed by cl-1.maestro gen 2 (not read first hand)"
+  "when": "2026-12-12T02:01:28Z",
+  "event": "98743dbe-b5bd-4a94-8b59-4e0cd57cd5ce (web_claude_ai), as given by cl-1.jml gen 7 in its review",
+  "seen": "relayed by cl-1.maestro gen 2 and cl-1.jml gen 7 (not read first hand)"
  },
  "relayed_intent": "cl-1.maestro gen 2, in the start prompt (start-prompt.md): context reported from a public social media post Dinis shared, unverified, that HashiCorp (an IBM company) had a security incident with no public statement for about two days, and that customers were advised to rotate every key or secret held with them; to be verified against HashiCorp's own statements.",
  "start_prompt": "site/factory/dinis-cruz/cl-1/security-incident/start-prompt.md",
@@ -40,7 +40,7 @@
   {
    "repo": "public repositories of SovereignWebsite, SovereignWeb-Site, SGit-AI, PrompTugal, the-cyber-boardroom and related organisations",
    "branch": "default branches and history",
-   "role": "read-only inventory sweep, on Dinis's word in this session",
+   "role": "read-only sweep, only once Dinis confirms it in this session (organisations named in the start prompt, not in Dinis's words)",
    "access": "read",
    "push_needed": false,
    "checked": "none yet"
@@ -76,7 +76,7 @@
   "signing_fingerprint": "sha256:d67212f82909c60a",
   "previous_generations": "none"
  },
- "title": "🟢 💤 🚨 cl-1.security.incident@dinis (gen 1)",
+ "title": "🟡 🙋 🚨 cl-1.security.incident@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -102,9 +102,10 @@
  "credentials_used": {
   "used": [
    "GitHub through the session's git and gh (GH_TOKEN, GITHUB_TOKEN by name), for this repository and read-only clones",
-   "dev.send.sgraph.ai through the proxy (SG_SEND_ACCESS_TOKEN by name, or proxy-injected), for the encrypted sgit vault only"
+   "dev.send.sgraph.ai through the proxy (SG_SEND_ACCESS_TOKEN, present, by name), for the encrypted sgit vault only; not used yet"
   ],
   "present_not_used": [
+   "GIT_ASKPASS (present; git's helper, used implicitly by git for GitHub)",
    "AWS_ACCESS_KEY_ID",
    "AWS_SECRET_ACCESS_KEY",
    "CLOUDSDK_AUTH_ACCESS_TOKEN (and the gcloud, gsutil, bq CLIs)",
@@ -120,5 +121,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-12T02:02Z"
+ "updated_at": "2026-12-12T02:10Z"
 }
