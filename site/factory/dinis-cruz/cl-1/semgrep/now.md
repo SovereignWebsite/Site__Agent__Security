@@ -32,6 +32,7 @@
 - 21:55 UTC cl-1.google.tools: Chat manifest b0fc550, Drive chat-staging removal 6721451. Both pass, attested (Site__Platform__Semgrep 27e41f8); CH-1 low (manifest skip vs files-only check) to keeper and conductor.
 - 21:59 UTC: landed squashes 0ac4c96, 5a4abaa scanned whole, pass (verify-change re-checked); jquery-insecure-method tuned for all repositories (misfire from the conductor's own status.js); Chat 79208c9 (CH-1 fixed) and Drive 8ae3470 attested (Site__Platform__Semgrep e1077ba).
 - 22:00 UTC cl-1.google.dev: Appdata 8bf1630 (CH-1 class fix). Scanning it found a gate blind spot: Semgrep's default ignore skips test/, tests/, vendor/ (and a repo .semgrepignore could hide files). Fixed (gate writes its own); re-scanned and re-signed all 8 repositories, all pass; AD-2 low (Appdata /test/ page, GIS without include_granted_scopes:false); PBES2 CBC in vendored PKI accepted (Site__Platform__Semgrep 5e92fc9).
+- 22:06 to 22:11 UTC: Gmail G8 fddb861, Health-Check f59bd5b (post-landing) and ChatGPT PR #1 1199eb5 attested, all pass (Site__Platform__Semgrep a97ccdd). Client-ID rule tuned, own client-secret rule added. HCPR-1 low (gmail.readonly breadth), HCPR-2 info (Drive share of health snapshot). PR rebase pending.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
