@@ -1,0 +1,124 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.security.incident@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-12T02:01:51Z",
+ "basis": {
+  "words": "can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate",
+  "where": "cl-1.maestro gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+  "when": "about 2026-12-12T02:01Z, as given in the start prompt; exact time unknown here (not read first hand)",
+  "event": "unknown (not given in the start prompt)",
+  "seen": "relayed by cl-1.maestro gen 2 (not read first hand)"
+ },
+ "relayed_intent": "cl-1.maestro gen 2, in the start prompt (start-prompt.md): context reported from a public social media post Dinis shared, unverified, that HashiCorp (an IBM company) had a security incident with no public statement for about two days, and that customers were advised to rotate every key or secret held with them; to be verified against HashiCorp's own statements.",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/security-incident/start-prompt.md",
+ "lane": "HashiCorp-related secrets incident: inventory by reference, triage, rotation runbook Dinis runs himself, checks and incident log.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Security",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/security-incident/",
+  "access": "push",
+  "push_works": "84d4928"
+ },
+ "working_repositories": [
+  {
+   "repo": "the repositories Dinis names in this session (not yet named)",
+   "branch": "dev",
+   "role": "inventory of HashiCorp-related secret locations, by reference only",
+   "access": "read",
+   "push_needed": false,
+   "checked": "none yet"
+  },
+  {
+   "repo": "public repositories of SovereignWebsite, SovereignWeb-Site, SGit-AI, PrompTugal, the-cyber-boardroom and related organisations",
+   "branch": "default branches and history",
+   "role": "read-only inventory sweep, on Dinis's word in this session",
+   "access": "read",
+   "push_needed": false,
+   "checked": "none yet"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "templates and tools/check-joiner.mjs",
+   "access": "read",
+   "push_needed": false,
+   "checked": "5a258a9"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "account rules (CLAUDE.md)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "658da66"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "branch": "dev",
+   "role": "cl-1.maestro's published key (site/keys/cl-1.maestro.json) to seal the vault key to",
+   "access": "read",
+   "push_needed": false,
+   "checked": "dc451f0"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.security.incident.json",
+  "commit": "84d4928",
+  "signing_fingerprint": "sha256:d67212f82909c60a",
+  "previous_generations": "none"
+ },
+ "title": "🟢 💤 🚨 cl-1.security.incident@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "compact (a session Dinis works in)",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, present in this repository at 84d4928",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh (GH_TOKEN, GITHUB_TOKEN by name), for this repository and read-only clones",
+   "dev.send.sgraph.ai through the proxy (SG_SEND_ACCESS_TOKEN by name, or proxy-injected), for the encrypted sgit vault only"
+  ],
+  "present_not_used": [
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN (and the gcloud, gsutil, bq CLIs)",
+   "OPENROUTER_API_KEY",
+   "OPEN_ROUTER_KEY",
+   "PT_PILOT_ACCESS_KEY",
+   "CLAUDE_CODE_MESSAGING_TOKEN",
+   "CLAUDE_SESSION_INGRESS_TOKEN_FILE",
+   "proxy-injected: api.mistral.ai",
+   "connectors: Google Drive, Claude Docs"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-12T02:02Z"
+}

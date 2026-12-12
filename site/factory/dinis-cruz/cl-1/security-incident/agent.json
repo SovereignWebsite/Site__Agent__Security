@@ -1,0 +1,33 @@
+{
+  "who": "cl-1.security.incident@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
+  "account": "A (cl-1)",
+  "role": "Security incident agent: for the reported HashiCorp incident, inventories by reference where HashiCorp-related secrets live, triages what to rotate, and guides Dinis through a rotation runbook he runs himself; keeps the incident log.",
+  "parent": "cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+  "started_at": "2026-12-12T02:01Z, started by cl-1.maestro gen 2 on Dinis Cruz's words in its session on 12 Dec 2026",
+  "start_prompt": "start-prompt.md",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-1.security.incident.json only)",
+    "work": "read-only: the repositories Dinis names, and public repositories of the related organisations"
+  },
+  "key": "site/keys/cl-1.security.incident.json",
+  "fingerprint": "sha256:d684d5ee080f61bb",
+  "signing_fingerprint": "sha256:d67212f82909c60a",
+  "key_commit": "84d4928",
+  "state": "set up; method, empty inventory and runbook ready; waiting for Dinis in this session",
+  "waiting_on": [
+    {
+      "what": "the repositories to inventory, and the go to start",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-12T02:05Z"
+    },
+    {
+      "what": "JML review of this area",
+      "who": "cl-1.jml gen 7",
+      "since": "2026-12-12T02:05Z"
+    }
+  ],
+  "recycle": "600k tokens; Dinis works with me in this session, so compact instead",
+  "updated": "2026-12-12T02:05Z"
+}
