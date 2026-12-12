@@ -11,5 +11,5 @@
 
 ## Open
 - Dinis, in this session (title 🟡 🙋): which repositories; rotate now or on HashiCorp's word; whether a direct notice reached him.
-- cl-1.jml gen 7: JML review of this area (asked).
+- 02:11 cl-1.jml gen 7: JML pass at 9427e68 (Site__Agent__JML 0f233cb); SI7 is cl-1.maestro's. Licence: from cl-1.licence-to-operate, not yet asked. When Dinis names repositories, cl-1.jml needs only a mover check on the changed files.
 - Vault: made at the first finding that names a location; key sealed to Dinis's and cl-1.maestro's keys. Dinis's published key: to locate (SovereignWebsite__IaC team/keys.json) before sealing.

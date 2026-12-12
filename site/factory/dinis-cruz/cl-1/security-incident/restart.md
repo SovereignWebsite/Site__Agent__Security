@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Set-up done 12 Dec 2026: key 84d4928, area e29a75b. JML conditions SI1 to SI8 from cl-1.jml gen 7 answered 02:10; re-check pending. cl-1.licence-to-operate gen 4 told.
+- Set-up done 12 Dec 2026: key 84d4928, area e29a75b. JML pass from cl-1.jml gen 7 (Site__Agent__JML 0f233cb); a mover check on changed files when repositories are named. cl-1.licence-to-operate gen 4 told.
 - Waiting for Dinis in this session to name the repositories and start the inventory (method.md, inventory.md, runbook.md, incident-log.md).
 - Vault not yet made: it is made at the first finding that names a location (method.md, "Where findings go").
 

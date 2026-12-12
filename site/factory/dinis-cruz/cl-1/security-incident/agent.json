@@ -15,19 +15,14 @@
   "fingerprint": "sha256:d684d5ee080f61bb",
   "signing_fingerprint": "sha256:d67212f82909c60a",
   "key_commit": "84d4928",
-  "state": "set up; method, empty inventory and runbook ready; waiting for Dinis in this session",
+  "state": "set up; JML pass (Site__Agent__JML 0f233cb); method, empty inventory and runbook ready; waiting for Dinis in this session",
   "waiting_on": [
     {
       "what": "the repositories to inventory, and the go to start",
       "who": "Dinis Cruz, in this session",
       "since": "2026-12-12T02:05Z"
-    },
-    {
-      "what": "JML conditions SI1-SI8 answered; re-check",
-      "who": "cl-1.jml gen 7",
-      "since": "2026-12-12T02:10Z"
     }
   ],
   "recycle": "600k tokens; Dinis works with me in this session, so compact instead",
-  "updated": "2026-12-12T02:10Z"
+  "updated": "2026-12-12T02:11Z"
 }
