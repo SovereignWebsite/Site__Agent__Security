@@ -35,6 +35,7 @@
 - 22:06 to 22:11 UTC: Gmail G8 fddb861, Health-Check f59bd5b (post-landing) and ChatGPT PR #1 1199eb5 attested, all pass (Site__Platform__Semgrep a97ccdd). Client-ID rule tuned, own client-secret rule added. HCPR-1 low (gmail.readonly breadth), HCPR-2 info (Drive share of health snapshot). PR rebase pending.
 - 22:12 to 22:14 UTC: G17 v0.2.0 (Appdata b75ea50) and AD-2 fix (8d53834) attested pass; redos on HOST measured (<1 ms at 16000 chars) and triaged (Site__Platform__Semgrep 03fd0d4).
 - 22:18 to 22:21 UTC: G17 v0.3.0 Gmail module (8f8de87) and AD-2 rebased (728fb26, same patch-id) attested pass; GM-1 low (address pattern) to dev and conductor (Site__Platform__Semgrep 349deb2).
+- 22:22 to 22:24 UTC: Health-Check PR #2 (H19, 126df6f) attested pass; key swap signed by gen 1; AWS/GitHub fixtures confirmed placeholders; PR2-1 low (redaction lacks GOCSPX) (Site__Platform__Semgrep 17876e7).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
