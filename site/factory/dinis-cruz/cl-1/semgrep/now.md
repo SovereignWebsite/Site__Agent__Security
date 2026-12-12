@@ -20,6 +20,7 @@
 - 22:23 UTC conductor sent a second subject, Site__Template__Health-Check 4b45fb3. 22:25: scanned read-only; webcrypto rules with tests, regression caught; HC-1 to HC-4 (low/info) sent as one-liners; signed attestation (Site__Platform__Semgrep 74d1898).
 - 22:26 UTC conductor (keeper of Health-Check): HC-1, HC-3 into H13; HC-2 into H15 (privacy page; encrypt-all proposed to Dinis); HC-4 as H16 for cl-1.infra. Re-scan after H13 lands.
 - 23:18 UTC conductor: fixes in 746f565. Re-scanned: HC-1, HC-3 verified, HC-2 on /privacy/, 39 tests pass; Licence to Push pass, signed (Site__Platform__Semgrep 396a596). First full loop: finding, fix, re-scan, signed attestation.
+- 12 Dec 00:11 UTC conductor: 532b6bd (grantDrive one token, no revoke; cl-1.google.dev R1). Attested, no new findings (Site__Platform__Semgrep 22ab8e5).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
