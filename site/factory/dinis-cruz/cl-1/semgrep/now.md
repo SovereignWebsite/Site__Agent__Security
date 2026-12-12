@@ -34,6 +34,7 @@
 - 22:00 UTC cl-1.google.dev: Appdata 8bf1630 (CH-1 class fix). Scanning it found a gate blind spot: Semgrep's default ignore skips test/, tests/, vendor/ (and a repo .semgrepignore could hide files). Fixed (gate writes its own); re-scanned and re-signed all 8 repositories, all pass; AD-2 low (Appdata /test/ page, GIS without include_granted_scopes:false); PBES2 CBC in vendored PKI accepted (Site__Platform__Semgrep 5e92fc9).
 - 22:06 to 22:11 UTC: Gmail G8 fddb861, Health-Check f59bd5b (post-landing) and ChatGPT PR #1 1199eb5 attested, all pass (Site__Platform__Semgrep a97ccdd). Client-ID rule tuned, own client-secret rule added. HCPR-1 low (gmail.readonly breadth), HCPR-2 info (Drive share of health snapshot). PR rebase pending.
 - 22:12 to 22:14 UTC: G17 v0.2.0 (Appdata b75ea50) and AD-2 fix (8d53834) attested pass; redos on HOST measured (<1 ms at 16000 chars) and triaged (Site__Platform__Semgrep 03fd0d4).
+- 22:18 to 22:21 UTC: G17 v0.3.0 Gmail module (8f8de87) and AD-2 rebased (728fb26, same patch-id) attested pass; GM-1 low (address pattern) to dev and conductor (Site__Platform__Semgrep 349deb2).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
