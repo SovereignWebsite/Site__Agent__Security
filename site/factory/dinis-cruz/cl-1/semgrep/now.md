@@ -46,6 +46,7 @@
 - 22:54 to 23:01 UTC: Gmail 8f7c8c3 (G28 landed) and debrief e54967b patch-ids checked, whole-tree pass; Gmail mailbox PR #1 ba92c14 pass (mail via textContent, no remote images, review before send); Appdata lab 60b50fa pass; Health-Check lab PR #4 258e1b5 pass after triage, owner note on an outside mailto address (Site__Platform__Semgrep a0dd32e). Conductor gen 1 inactive (recycling to gen 2): its PR #4 and debrief results are in the repo; send to gen 2 when its session id is known.
 - 23:04 to 23:08 UTC: conductor gen 2 (session_018yvwtQ1DEkQMk9eSaxSs2n) up; gen 1 results relayed. Health-Check PR #4 ae51017, Appdata PR #1 50ad54e (labs with design packs), Gmail PR #1 25a8d9c, Drive v0.5.0 7128937 (metadata scope optional, revoke on wider token) all pass (Site__Platform__Semgrep 66c0e12).
 - 23:09 to 23:16 UTC: final heads attested pass: Health-Check PR #4 64b9ef0, Appdata PR #1 8e5d7c7 (packs.js escaping), Drive v0.5.0 0c747da (AU-1) (Site__Platform__Semgrep ebc6493). Waiting on landed commits for whole-tree scans.
+- 23:16 to 23:24 UTC: Appdata 510bbf8 + 5c41775 (tree = attested 8e5d7c7) and Gmail 5b4d17c (patch-id confirmed) landed; whole-tree scans pass (Site__Platform__Semgrep 8684bfc). Still to come: landed commits for Health-Check PR #4 and Drive v0.5.0.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
