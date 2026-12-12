@@ -29,6 +29,7 @@
 - 21:43 UTC: PR heads moved (a9b2bb2, eabe12c) and cl-1.google.tools sent Drive v0.4.0 (21b1657). All three pass, attested (Site__Platform__Semgrep eeead20); G20 closed by superseded notices.
 - 21:46 UTC cl-1.google.tools: Chat v0.2.0 branch 423a859 (relay moved from Drive). Pass, attested (Site__Platform__Semgrep e080e3e); moved code checked by hash; one INFO triaged.
 - 21:50 UTC conductor: tree check fails for squashes on a dev that moved on (correct). 21:53: verify-change (patch-id equality, PR head still attested head), tested 3 ways; after landing, a whole-tree scan of the landed commit closes the remaining gap (Site__Platform__Semgrep a615aa5).
+- 21:55 UTC cl-1.google.tools: Chat manifest b0fc550, Drive chat-staging removal 6721451. Both pass, attested (Site__Platform__Semgrep 27e41f8); CH-1 low (manifest skip vs files-only check) to keeper and conductor.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
