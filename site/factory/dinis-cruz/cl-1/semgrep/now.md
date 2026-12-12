@@ -47,6 +47,7 @@
 - 23:04 to 23:08 UTC: conductor gen 2 (session_018yvwtQ1DEkQMk9eSaxSs2n) up; gen 1 results relayed. Health-Check PR #4 ae51017, Appdata PR #1 50ad54e (labs with design packs), Gmail PR #1 25a8d9c, Drive v0.5.0 7128937 (metadata scope optional, revoke on wider token) all pass (Site__Platform__Semgrep 66c0e12).
 - 23:09 to 23:16 UTC: final heads attested pass: Health-Check PR #4 64b9ef0, Appdata PR #1 8e5d7c7 (packs.js escaping), Drive v0.5.0 0c747da (AU-1) (Site__Platform__Semgrep ebc6493). Waiting on landed commits for whole-tree scans.
 - 23:16 to 23:24 UTC: Appdata 510bbf8 + 5c41775 (tree = attested 8e5d7c7) and Gmail 5b4d17c (patch-id confirmed) landed; whole-tree scans pass (Site__Platform__Semgrep 8684bfc). Still to come: landed commits for Health-Check PR #4 and Drive v0.5.0.
+- 23:25 UTC: Drive a5b17d6 (v0.5.0 landed, patch-id confirmed) whole-tree pass; Health-Check PR #4 moved to c3902dc (same change patch-id), attested pass (Site__Platform__Semgrep 8ed44c7). Remaining: Health-Check PR #4 landed commit.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
