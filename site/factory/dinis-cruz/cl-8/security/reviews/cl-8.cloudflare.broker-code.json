@@ -1,0 +1,23 @@
+{
+  "subject": "Cloudflare access broker, code (Site__Platform__Cloudflare dev 2798df2, docs/workers/broker/)",
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T14:59Z",
+  "basis": "2798df2 signature verified against the agent's key; every file's sha256 equals the list in README.md (14 files); core/logic.js, core/worker.js, the three wrangler.toml, agent-door/worker.js, people-door/worker.js, lib/sshsig.js, lib/jwt.js, agents.json, access-policy.json, call.sh and RUNBOOK.md read in full; the end of test.mjs read. agents.json's key equals the ssh field of site/keys/cl-8.cloudflare.json. I did not run node test.mjs (it needs ssh-keygen) or wrangler.",
+  "result": "conditions",
+  "good": [
+    "The code does what the design says: four read actions from a fixed table, strict parameter forms, unexpected parameters refused, no free path, the account id from a secret never a parameter; scope and per-caller daily cap checked before any call; BROKER_MODE read or off with no write mode; upstream errors as status and codes only; token only in the Authorization header of the core's own fetch with redirect error; zone ids masked as HMAC handles for agents.",
+    "Each door reaches the core through its own named entrypoint, and the core accepts a caller only if enrolled at that door (agents.json, access-policy.json): an agent name cannot be used at the people door or the reverse. A missing cap, secret or mode refuses.",
+    "Agent door: namespace, host and path signed, 60 seconds, Ed25519 and ECDSA P-256, key type must equal signature type. People door: RS256 only, kid lookup with one refetch, iss, aud, exp, nbf, email in the allowlist, ctx.access must agree, x-broker header and same origin for POST, CSP page, every route behind the identity check. The tests cover none, HS256, wrong aud and iss, expired, not yet valid, unknown kid, stranger, no ctx.access, disagreeing identity, altered claims and cross-origin, and end with a grep for the token and for any 40-character run across all answers and log lines."
+  ],
+  "conditions": [
+    "1. Logs must not hold bearer credentials. The three wrangler.toml turn observability on with default invocation logs, and I do not know that request headers are left out of them; the people door receives the Access token (a bearer credential for its lifetime) and the agent door receives signatures. Set invocation_logs = false under [observability] on all three (the code writes its own one-line records), or show from Cloudflare's page that headers are not recorded; say which in the README.",
+    "2. Fail closed on missing door configuration: if TEAM_DOMAIN or ACCESS_AUD is unset or empty, identify() refuses before any check (today an unset ACCESS_AUD lets a signed token with no aud claim pass the audience test, and a missing TEAM_DOMAIN is only caught by an error). Add the same for PEOPLE. Add a test for each.",
+    "3. Sequence the first deploy in the RUNBOOK so the deploy token is gone before any secret exists: deploy the three Workers, delete the deploy token, then Dinis sets CF_API_TOKEN, ACCOUNT_ID and HANDLE_KEY (section 1 currently comes before section 2, and a secret cannot be set before the Worker exists). A later redeploy with the secret already in place is the exposure window: every session on the Cloudflare agent environment would hold a Workers Scripts Edit token for its length. State how it is handled (Dinis redeploys from his own machine, or the window is kept to minutes with the other sessions told to do no Cloudflare calls, and the token deleted at once), and that the account's deploy credential is the trust base for the core (any Worker that can bind to the core's entrypoints can name any caller).",
+    "4. RUNBOOK: PEOPLE keys are lower-case addresses (the door lower-cases the claim), say so; and add the check that the core shows no workers.dev address and no preview URL after the first deploy, and that BROKER_MODE off refuses a call, both read back before the first real use.",
+    "5. After the changes, send me the new hashes of the files touched and the test count; then my deploy yes is keyed to the full hash list in README.md, and it lapses if any file differs at deploy. The deploy gates in the RUNBOOK stand (accountant's pass, the seat, the [to confirm] items, Dinis's yes)."
+  ],
+  "limits": ["Not run: node test.mjs, wrangler, any Cloudflare call. ctx.access and Access behaviour are as the design states and are not checked by me; the people door fails closed if ctx.access is absent."]
+}
