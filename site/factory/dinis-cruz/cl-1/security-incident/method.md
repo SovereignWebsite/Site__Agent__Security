@@ -22,17 +22,17 @@ cl-1.security.incident@dinis, gen 1, 12 Dec 2026. Public: method only. No secret
 | OIDC (no long-lived key) | `TFC_AWS_PROVIDER_AUTH`, `TFC_*_RUN_ROLE_ARN`, `id-token: write`; record as "dynamic, nothing to rotate" |
 
 ## Sweep, per repository
-0. Scope: only the repositories Dinis names in this session; a wider sweep only once he confirms it here (event recorded in incident-log.md).
+0. Scope: only the repositories Dinis names in this session (the start prompt's organisation-wide sweep was withdrawn by cl-1.maestro gen 2, 02:10 UTC 12 Dec 2026).
 1. Shallow clone of the default and dev branches (`git clone --depth 1`), then a full-history clone only where history must be searched.
 2. Files: `*.tf`, `*.tfvars`, `*.tfstate*`, `.terraform.lock.hcl`, `.terraformrc`, `credentials.tfrc.json`, `.github/workflows/*`, `.env*`, `*.hcl`, `docker-compose*`, scripts.
 3. Search names, not values (see "Search"). Record each hit as: repository, branch, path, line, name or type, value present (yes/no, never the value), where it is used (workflow, job, provider, backend).
-4. Git history: `git log --all -S<name> --format=%h --name-only` and `git log --all --format=%h --name-only -- '*.tfvars' '*.tfstate*'`, which print only commit and path, never a diff, to find secrets once committed and since removed (they count as exposed). Never `git log -p` or `git show` on such commits.
+4. Git history: `git log --all -S<name> --format=%h --name-only` and `git log --all --format=%h --name-only -- '*.tfvars' '*.tfstate*'`, which print only commit and path, never a diff, to find secrets once committed and since removed (they count as exposed). `-G<regex>` in place of `-S` for a pattern. Never `-p`, `git show`, or anything that prints matching lines. Tested at 02:10 UTC on 12 Dec 2026 on Site__Agent__Security (no secrets): output was commit ids and paths only.
 5. Actions secret names: `gh api repos/{o}/{r}/actions/secrets` and `.../environments/{e}/secrets` (names only; GitHub never returns values). Organisation secrets where the token can see them.
 6. Optional second pass: cl-1.security.semgrep@dinis or a secret-pattern scanner, output masked the same way.
 
 ## Search
 Values are masked by the search itself, so they never reach the terminal or a log:
-`rg -n --no-heading -o -e '<NAME_PATTERN>' ...` printing only the name, plus a separate check `rg -c` for whether a literal value follows an assignment. Nothing is piped that could echo a value.
+`rg -n --no-heading -o -e '<NAME_PATTERN>'` where the pattern matches the name only, so `-o` prints repository path, line and the name; `rg -c` or `rg -l` for whether a literal value follows an assignment (a count or a path, a match/no-match flag). Never print matching lines. Each new command is first run on a repository with no secrets.
 
 ## Triage, per item
 | Question | Values |
