@@ -44,7 +44,7 @@
     "note": "active key whose own session is this one; paths only, no state-file text."
   },
   "recheck_2026-12-12": {
-    "checked_at": "2026-12-12T23:21Z",
+    "checked_at": "2026-12-12T23:20Z",
     "by": "cl-2.security@dinis (gen 13), asked by cl-2.licence-to-operate gen 16 at 23:19 UTC after Dinis lifted the stop for this one round",
     "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 177c3b9 (from 2c1ee43, the earlier check), and SovereignWebsite/Site__Platform__AWS dev 0269e2b (S1) and 3babfdb (key)",
     "result": "pass",
