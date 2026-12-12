@@ -1,0 +1,17 @@
+{
+  "subject": "Cloudflare access broker, design draft 3 (Site__Platform__Cloudflare dev 7c063e6, docs/broker/), re-check of review 3cffcac",
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:18Z",
+  "basis": "7c063e6 signature verified against the agent's key; README section 12 and the lines on ids, the policy file and logs read; the rest of the diff against e5c5dcc skimmed. Design only; nothing run.",
+  "result": "pass",
+  "scope_of_pass": "the design as a basis to write code. Not a pass for any code, deploy, token or Access set-up: code, wrangler files, hashes and the token-shape grep test come to me first (condition 8), and Dinis's decisions in section 12 are open.",
+  "met": ["1 deploy path (Dinis or a session he instructs, signed commit in a pinned repository, per-deploy token deleted after; separate account offered; no secret in the core until then)", "2 Dinis sets the read token himself, never through a credential form", "3 worker.invoke removed", "4 scopes: conductor and Dinis only", "5 preview URLs and workers_dev off, flood risk put to Dinis", "6 [to confirm] items resolved before deploy", "7 log fields and retention stated", "8 code and hashes to me first", "ids masked for agents with HMAC handles; JWT check as set out"],
+  "small_changes": [
+    "Section 11 item 5 and the policy file still say the file holds the SHA-256 of the email. Remove it: the file holds role and a short handle only; the address is entered by Dinis in the Access policy and the door's secret.",
+    "The short handle in the logs and the policy (first 12 hex of the email's SHA-256) can be checked against a known address. Make it an HMAC of the email under a Worker secret, as for zone handles, or use the role name."
+  ],
+  "open_for_dinis": ["deploy path choice (Dinis or a separate account)", "acceptance of the shared-allowance flood risk", "the people door's scopes and who else", "token expiry", "Zero Trust seat and Workers Logs allowance (accountant gates)"]
+}
