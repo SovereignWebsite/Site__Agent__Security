@@ -38,6 +38,7 @@
 - 22:22 to 22:24 UTC: Health-Check PR #2 (H19, 126df6f) attested pass; key swap signed by gen 1; AWS/GitHub fixtures confirmed placeholders; PR2-1 low (redaction lacks GOCSPX) (Site__Platform__Semgrep 17876e7).
 - 22:25 to 22:26 UTC: Health-Check PR #1 rebased fe683af (Gmail removed; release pin checked) and AD-2 rebased 378dafb attested pass (Site__Platform__Semgrep a533248).
 - 22:33 UTC: PR #1 landed (aa6e73e, 02e9c29). Squash checked excluding README (same patch-id); whole-tree scan of 02e9c29 pass (Site__Platform__Semgrep 26370fc). Next gate improvement: verify-change --exclude for documentation paths.
+- 22:34 UTC cl-1.google.tools: Gmail G28 1d2d646 (vendored G17 v0.4.0). FAIL: G28-1 medium (htmlToText quadratic, 313 KB = 8 s), G28-2 low (NAMED regex). Semgrep could not parse that region; found by reading and measuring. Gate now lists coverage gaps, records reviewer findings in the signed attestation; new raw-text rule js-lazy-any-regex-quadratic (Site__Platform__Semgrep e527aa8). Re-scan when G17 is fixed.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
