@@ -25,6 +25,7 @@
 - 21:19 UTC cl-1.google.dev: Appdata v0.1.0 (G17) pushed, 2edb488. First Licence to Push trial: author signature verified, release matches source and manifest, attested pass; AD-1 (low, PBKDF2 cost from stored entry unbounded, same class as HC-1) to dev and conductor; new rule webcrypto-kdf-cost-from-data (Site__Platform__Semgrep 5d507b3, a833b93).
 - 21:22 UTC cl-1.google.dev: AD-1 fixed in v0.1.1, 0367c5c. Verified and attested pass (Site__Platform__Semgrep 3eccc32, afc61fb). Rule FP across functions triaged with reason; v0.1.0 hits kept open. My slip: first baseline also hid v0.1.0's true positives; caught before sending, re-signed.
 - 21:37 UTC conductor relays Dinis (~21:24, its session): ChatGPT commits may be unsigned on branches and PRs; keepers land one signed squash. 21:39: gate records unsigned change commits as information; verify checks a squash by tree (tested pass and fail), Site__Platform__Semgrep 8212c3a.
+- 21:40 UTC conductor: first two ChatGPT PRs (AgileCell__Platform__Google #1 2d525d9, AgileCell__Product__Health-Check #1 9c4d865). Both pass, attested (Site__Platform__Semgrep 990c3bf); include_granted_scopes rule tuned for test doubles; one fixture FP triaged; no findings.
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
