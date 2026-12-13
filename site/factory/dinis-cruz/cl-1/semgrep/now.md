@@ -115,3 +115,4 @@
 - 19:46 UTC: cl-1.health.site asked for Site__Health white-label 45be65b (7a29a74 first, no client id; 45be65b turns sign-in on). Blocked like the other two; told it not to turn sign-in on before my pass.
 - 19:48 UTC: Calendar calendar-safari 56fb834 and Appdata appdata-test-safari 5c8ae5b: pass, attested (Site__Platform__Semgrep 9695905). G17 v0.8.0 landed at Appdata dev ab6105c (my attested head). Health repositories still wait on Dinis's approval of the clone.
 - 19:53 UTC: Gmail google-gmail/safari e685801: pass, attested (Site__Platform__Semgrep fb93b72). Sent to cl-1.google.gmail. Health repositories still wait on Dinis's approval of the clone.
+- 20:02 UTC: Appdata 7986d44, Health-Check 7d249d9..8646e94 (G17 v0.8.0 vendored, byte-identical) and Gmail 2b297cd (whole tree after landing): all pass, attested (Site__Platform__Semgrep 39edb20). Sent to each requester. The Health repositories still wait on Dinis's approval of the clone.
