@@ -99,3 +99,4 @@
 - 11:42 UTC: Health-Check e39a30a..fde59ef (one consent with drive.appdata+drive.file; Remove older checks): pass, attested (Site__Platform__Semgrep ded287e). HC25-1 (low, conductor): index-based row deletion from a stale read. HC25-2 info. Sent to the conductor gen 4.
 - 11:53 UTC: Health-Check fde59ef..3933b8a (PR #12 squash, M1, HC24-1 privacy line): pass, attested (Site__Platform__Semgrep a2128fc). HC24-1 closed. Open: HC25-1 (low), HC22-1 residual (per-row key id on the conductor's backlog), HCPR-2, H16/HC9-2, PR2-1.
 - 12:04 UTC: Health-Check 3933b8a..da85cdc (admin and body map; HC25-1 fix): pass, attested (Site__Platform__Semgrep bfb2beb). HC25-1 closed. Open: HC22-1 residual (per-row key id, conductor backlog), HCPR-2, H16/HC9-2, PR2-1.
+- 11:53 UTC: Health-Check da85cdc..7bcdf9d (confirm text): pass, attested (Site__Platform__Semgrep 11e2516). Sent to the conductor gen 4.
