@@ -123,3 +123,4 @@
 - 20:13 UTC: Gmail 302b586 (bin-view landed), whole tree: pass, attested (Site__Platform__Semgrep fad0b83).
 - 20:16 UTC: Gmail 534b17c (new-cc landed), whole tree: pass, attested (Site__Platform__Semgrep 20f63fc). The Health repositories still wait on Dinis's approval of the clone.
 - 20:20 UTC: Gmail drafts 3959cda: pass, attested (Site__Platform__Semgrep fa304eb). Sent to cl-1.google.gmail gen 2.
+- 20:24 UTC: Gmail drafts moved to 428e38e: pass, attested.
