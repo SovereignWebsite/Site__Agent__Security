@@ -116,3 +116,4 @@
 - 19:48 UTC: Calendar calendar-safari 56fb834 and Appdata appdata-test-safari 5c8ae5b: pass, attested (Site__Platform__Semgrep 9695905). G17 v0.8.0 landed at Appdata dev ab6105c (my attested head). Health repositories still wait on Dinis's approval of the clone.
 - 19:53 UTC: Gmail google-gmail/safari e685801: pass, attested (Site__Platform__Semgrep fb93b72). Sent to cl-1.google.gmail. Health repositories still wait on Dinis's approval of the clone.
 - 20:02 UTC: Appdata 7986d44, Health-Check 7d249d9..8646e94 (G17 v0.8.0 vendored, byte-identical) and Gmail 2b297cd (whole tree after landing): all pass, attested (Site__Platform__Semgrep 39edb20). Sent to each requester. The Health repositories still wait on Dinis's approval of the clone.
+- 20:03 UTC: Health cell scope for when cleared: Site__Health 71b7234..ce8cf5e (cl-1-health-site/white-label, template pin 8646e94, which is attested), MyKneeScore 7477071..50ae816, Metrics up to 066c4d4.
