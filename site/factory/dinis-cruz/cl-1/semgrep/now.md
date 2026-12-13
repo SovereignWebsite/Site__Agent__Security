@@ -89,3 +89,4 @@
 - 02:42 UTC: Health-Check 33e68fa..680e47a (R1-02): pass, attested (Site__Platform__Semgrep a4f4077). Sent to the conductor.
 - 03:41 UTC: Health-Check 680e47a..eef5948 (round 2): pass, attested (Site__Platform__Semgrep 65714bf). Sent to the conductor.
 - 04:39 UTC: Health-Check eef5948..7a424f2 (round 3, load-guard.js): pass, attested (Site__Platform__Semgrep b8bdc91). Sent to the conductor.
+- 05:34 UTC: Health-Check 7a424f2..c66bcab (round 4, document pages restyled; privacy statements kept): pass, attested (Site__Platform__Semgrep b0cb168). Sent to the conductor.
