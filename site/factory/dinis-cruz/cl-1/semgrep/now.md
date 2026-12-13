@@ -125,3 +125,4 @@
 - 20:20 UTC: Gmail drafts 3959cda: pass, attested (Site__Platform__Semgrep fa304eb). Sent to cl-1.google.gmail gen 2.
 - 20:24 UTC: Gmail drafts moved to 428e38e: pass, attested.
 - 20:27 UTC: Gmail 7613168 (drafts landed), whole tree: pass, attested (Site__Platform__Semgrep 3c2cebe). The Health repositories still wait on Dinis's approval of the clone.
+- 21:56 UTC: MyKneeScore asked for status (range now 7477071..f7661d3; cl-1.google.dev passed it). Told it this is blocked on Dinis's approval of the clone, and to keep the client id out until my pass.
