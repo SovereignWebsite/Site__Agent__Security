@@ -101,3 +101,4 @@
 - ~11:40 UTC (corrected; first written as 12:04 without the clock): Health-Check 3933b8a..da85cdc (admin and body map; HC25-1 fix): pass, attested (Site__Platform__Semgrep bfb2beb). HC25-1 closed. Open: HC22-1 residual (per-row key id, conductor backlog), HCPR-2, H16/HC9-2, PR2-1.
 - 11:49 UTC (corrected from 11:53): Health-Check da85cdc..7bcdf9d (confirm text): pass, attested (Site__Platform__Semgrep 11e2516). Sent to the conductor gen 4.
 - 11:49 UTC: my slip: several times I wrote this morning after 10:30 were estimated rather than taken from date -u (the 3933b8a..da85cdc report said 12:03 and 12:04; it was about 11:40). Corrected here and in the case study. Rule kept: date -u before every time.
+- 12:33 UTC: Health-Check 7bcdf9d..40f60a0 (round 9): pass, attested (Site__Platform__Semgrep 81c1934). Sent to the conductor gen 4.
