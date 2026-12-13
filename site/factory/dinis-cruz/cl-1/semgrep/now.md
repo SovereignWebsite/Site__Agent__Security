@@ -108,3 +108,4 @@
 - 14:32 UTC: Health-Check 2246b1e..3a14a22: pass, attested (Site__Platform__Semgrep 1e3ce32). Sent to the conductor gen 4.
 - 15:26 UTC: Health-Check 3a14a22..5b5675c (round 10): pass, attested (Site__Platform__Semgrep c4d5c8a). Sent to the conductor gen 4.
 - 16:50 UTC: Health-Check 5b5675c..28861a2 (Safari sign-in: token request in the tap, clean-up awaited in finally): pass, attested (Site__Platform__Semgrep c78c723). Sent to the conductor gen 4.
+- 18:58 UTC: the health check's keeper is now cl-1.health.template@dinis (session_018yvwtMSUwP2sEEbWeiifEJ; from 18:37Z, Dinis 18:24Z as relayed by the conductor gen 5, session_018yvwtPeU4b5vYGzpfPYfte). Health-Check 28861a2..2ec0dce and 2ec0dce..ebbf197, plus AgileCell__Product__Health-Check dd06f13: all pass, attested (Site__Platform__Semgrep 61938ad). Sent to both. Health check scans now go to the keeper.
