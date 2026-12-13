@@ -26,6 +26,7 @@ AREA=""
 case "$KEYF" in
   site/keys/cl-2.security.json) AREA=site/factory/dinis-cruz/cl-2/security ;;
   site/keys/cl-2.crm.security.json) AREA=site/factory/dinis-cruz/cl-2/crm-security ;;
+  site/keys/cl-1.security.semgrep.json) AREA=site/factory/dinis-cruz/cl-1/semgrep ;;
 esac
 if [ -n "$AREA" ] && [ -d "$AREA" ]; then
   echo "== Your area: $AREA =="
