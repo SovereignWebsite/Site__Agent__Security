@@ -59,6 +59,7 @@
 - 13 Dec 00:14 UTC: Health-Check f3e0fe9 (PR #7) whole-tree pass; PR #6 2c1141c (held for Dinis) early scan pass with HC6-D1 design note on the remembered device key (Site__Platform__Semgrep 231be03).
 - 00:22 UTC: Health-Check 6f45aad (PR #6 landed after Dinis approved, as relayed) whole-tree pass; conductor's fix deletes a remembered key when Remember me is unticked (Site__Platform__Semgrep 7998211).
 - 00:34 UTC: Health-Check 0ac3fcc (PR #8 feedback page, local envelope demo) whole-tree pass after re-triage (Site__Platform__Semgrep 9628a1a).
+- 00:38 UTC: Health-Check 32e5b42 (asset versioning; seeded build.mjs hook with Dinis's yes as relayed) whole-tree pass (Site__Platform__Semgrep 6ab970e).
 
 ## Open (queue, in order; each waits on Dinis's word in this session)
 1. Platform or tool: check from public sources whether Semgrep is an open-source engine and rules, a commercial platform, or both; cite address and date read. Sets the framing of Site__Platform__Semgrep.
