@@ -93,3 +93,4 @@
 - 06:36 UTC: Health-Check c66bcab..6789cd4 (round 5, toc.mjs, footer mailto): pass, attested (Site__Platform__Semgrep c05d0b4). Sent to the conductor.
 - 07:31 UTC: Health-Check 6789cd4..54a90ce (round 6): pass, attested (Site__Platform__Semgrep b5c8abf). Sent to the conductor.
 - 08:32 UTC: Health-Check 54a90ce..bb006a4 (round 7): pass, attested (Site__Platform__Semgrep 209af35). The conductor recycled; sent to gen 4, session_018yvwtQGsLPzzFzLvMmsN8D.
+- 10:34 UTC: conductor gen 4: Health-Check bb006a4..89e7c9c (Google-mode save without a passphrase; key swap): pass, attested (Site__Platform__Semgrep 219470c). HC22-1 (low, conductor): rows carry no key id, so a tampered new row shows as older-locked. More landings expected.
