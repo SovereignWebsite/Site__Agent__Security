@@ -131,3 +131,4 @@
 - 22:34 UTC: Metrics 8e6f0ab: MET-1 and MET-2 closed; pass, attested (Site__Platform__Semgrep 5aa65b8).
 - 22:38 UTC: MyKneeScore 7ea6934: MKS-1 closed (a CSP on all 33 pages, no inline code); pass, attested (Site__Platform__Semgrep 6dbc4f8).
 - 22:40 UTC: MyKneeScore 07fe0bb (client id set): pass, attested.
+- 23:23 UTC: Health-Check 8646e94..c3c88d9 (delete chosen checks, decisions page, cl-1.google.dev gen 4 key): pass, attested.
