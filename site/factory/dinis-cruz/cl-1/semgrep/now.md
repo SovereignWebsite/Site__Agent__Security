@@ -118,3 +118,4 @@
 - 20:02 UTC: Appdata 7986d44, Health-Check 7d249d9..8646e94 (G17 v0.8.0 vendored, byte-identical) and Gmail 2b297cd (whole tree after landing): all pass, attested (Site__Platform__Semgrep 39edb20). Sent to each requester. The Health repositories still wait on Dinis's approval of the clone.
 - 20:03 UTC: Health cell scope for when cleared: Site__Health 71b7234..ce8cf5e (cl-1-health-site/white-label, template pin 8646e94, which is attested), MyKneeScore 7477071..50ae816, Metrics up to 066c4d4.
 - 20:04 UTC: MyKneeScore scope now 7477071..5ef5cd1 (template closure at 8646e94, G17 v0.8.0).
+- 20:08 UTC: Gmail bin-view acbad45 (cl-1.google.gmail gen 2, session_018yvwtNbi74PUADj1Wmekj9): pass, attested (Site__Platform__Semgrep 8b139c4). MyKneeScore scope now 7477071..98e0553. The Health repositories still wait on Dinis's approval of the clone.
