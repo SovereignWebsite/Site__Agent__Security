@@ -129,3 +129,4 @@
 - 22:12 UTC: Health cell scope for when cleared: Site__Health 71b7234..c43795c (white-label), MyKneeScore 7477071..15b4595 (dev, described as live), Metrics up to dev head (a4d0cc8 or later). Still blocked on Dinis's approval of the clone.
 - 22:32 UTC: Dinis approved the read-only clone of the three Health repositories in this session (~22:18Z). All three scanned and reviewed, all pass, attested (Site__Platform__Semgrep 8bf8332, case-studies/health-cell/): Site__Health 71b7234..c43795c (no findings), MyKneeScore 7477071..15b4595 (MKS-1 low: original pages without CSP), Metrics b2546dd..eaf5575 (MET-1, MET-2 info). Sent to each keeper, copying cl-1.health.conductor.
 - 22:34 UTC: Metrics 8e6f0ab: MET-1 and MET-2 closed; pass, attested (Site__Platform__Semgrep 5aa65b8).
+- 22:38 UTC: MyKneeScore 7ea6934: MKS-1 closed (a CSP on all 33 pages, no inline code); pass, attested (Site__Platform__Semgrep 6dbc4f8).
