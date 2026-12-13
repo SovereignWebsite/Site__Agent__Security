@@ -120,3 +120,4 @@
 - 20:04 UTC: MyKneeScore scope now 7477071..5ef5cd1 (template closure at 8646e94, G17 v0.8.0).
 - 20:08 UTC: Gmail bin-view acbad45 (cl-1.google.gmail gen 2, session_018yvwtNbi74PUADj1Wmekj9): pass, attested (Site__Platform__Semgrep 8b139c4). MyKneeScore scope now 7477071..98e0553. The Health repositories still wait on Dinis's approval of the clone.
 - 20:12 UTC: Gmail new-cc 070f36f (Cc on new mail; header injection checked): pass, attested (Site__Platform__Semgrep 78e0b88). Sent to cl-1.google.gmail gen 2.
+- 20:13 UTC: Gmail 302b586 (bin-view landed), whole tree: pass, attested (Site__Platform__Semgrep fad0b83).
