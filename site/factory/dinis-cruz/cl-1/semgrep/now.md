@@ -103,3 +103,4 @@
 - 11:49 UTC: my slip: several times I wrote this morning after 10:30 were estimated rather than taken from date -u (the 3933b8a..da85cdc report said 12:03 and 12:04; it was about 11:40). Corrected here and in the case study. Rule kept: date -u before every time.
 - 12:33 UTC: Health-Check 7bcdf9d..40f60a0 (round 9): pass, attested (Site__Platform__Semgrep 81c1934). Sent to the conductor gen 4.
 - 13:35 UTC: Health-Check 40f60a0..b6f4670 (presentations; all 21 screenshots checked by hand, synthetic data only): pass, attested (Site__Platform__Semgrep 6c787c5). Sent to the conductor gen 4.
+- 13:44 UTC: Health-Check b6f4670..6b9093a (articles): pass, attested (Site__Platform__Semgrep bf78b1c). Sent to the conductor gen 4.
