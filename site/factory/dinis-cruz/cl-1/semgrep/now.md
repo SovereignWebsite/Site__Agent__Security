@@ -149,3 +149,10 @@
   - Appdata G17 v0.10.0 b9ef2d7 (persist 'device').
   Found by hand: HC58-1 (low, further sheets accepted blank and enc2 cells; fixed 88ec889). Running: Health-Check 272de13..297da03. Every keeper's queue is otherwise empty.
 - 03:55 to 06:12 UTC: API v0.3 freeze checked (8fd6e02, manifest f7eeda17..., 38/38). All four health sites moved to v0.3, attested: Supplements a062389, Metrics 276a8e1, MyKneeScore 2a76579, Site__Health ba271fd then f3be380. Health-Check attested up to b411f32 (PRs #21 to #23, v0.4 timeline, B7 CSV import, HC61 fix). Found by hand: SH5-1 (info, innerHTML restore; fixed ba271fd), SH6-1 (info, override path; fixed f3be380). Missed by me, found by cl-1.google.dev: HC61-1 (medium, quadratic regex in the v0.4 CSV import, which I had attested in 3acbdd9); fixed in 6992e93, and the blind spot is now a rule, regex-overlapping-space-quantifiers (Site__Platform__Semgrep cf8d5fe). All queues empty.
+- 06:12 to 11:03 UTC (14 Dec): all attested, pass.
+  - Health-Check: B10 Your questions (95b9005), B2 key pairs and HC64/HC65, B6 agent access (231bc9e), v0.5 with agent access off by default and HC68 (e27c723), and the v0.6 demo switch (1d472c2).
+  - API freezes checked: v0.4 at ceae0f9 (manifest e02d3959..., 46/46) and v0.5 at 23cc418 (89a6e354..., 47/47).
+  - Metrics: v0.4 with CSV import, HM1 to HM10, and the measurement chart (6382b10). Site__Health: v0.5, live at 1b2bff9.
+  - Found by hand: HC73-1 (info, unsigned device list), closed in 3d2bfc8; HC73-2 (info, ECDSA malleability), documented.
+  - Missed by me, found by cl-1.google.dev: HC68-1 (grants hidden when agent access was off), fixed before the v0.5 freeze.
+  - All queues empty.
