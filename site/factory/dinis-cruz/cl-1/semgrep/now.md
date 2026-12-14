@@ -165,4 +165,5 @@
   - 13:29 Site__Health 1b2bff9..934ae52 (takes the v0.5.1 patch, hashes checked) and Appdata G17 v0.11.0 2f432f7..9a022cd (manifest c029d0f1, AD11-1 info): pass, attested aa75809.
   - 13:39 Template 8160fa8..0711699 (visit timeline B20, cleanUrl privacy confirmed; HC88-1 info: End session leaves the timeline): pass, attested 9f03fba.
   - 13:42 API v0.6 freeze check at 902f427: manifest 17d14ca8...dadf2, 48/48 match, 0e798b8. HC88-1 taken for v0.7.
-  - 13:55 Supplements open sign-in f237f00..942ec2d: pass, attested a2e22fa; dev chain from f26f1b4 attested with no gap. Queues empty.
+  - 13:55 Supplements open sign-in f237f00..942ec2d: pass, attested a2e22fa; dev chain from f26f1b4 attested with no gap.
+  - 14:57 Template 902f427..1e5a136 (v0.7 start, G17 v0.11.0 vendored, abortable resume, HC88-1 closed): pass, three attestations, 8a14dfd. My slip: signed one range before triaging a test hit; removed, triaged, rescanned. Queued: MyKneeScore 0a0d582..5b560cd (smooth-ux).
