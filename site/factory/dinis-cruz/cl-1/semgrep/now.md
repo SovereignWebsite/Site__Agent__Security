@@ -164,4 +164,5 @@
   - 13:07 Template 8350938..d0753a8 (resumeWithin v0.6, Checking your sign-in, v0.5.1 page patch): pass, attested f2df82e. The patch is attested by sha256 4b10005d... inside the signed file.
   - 13:29 Site__Health 1b2bff9..934ae52 (takes the v0.5.1 patch, hashes checked) and Appdata G17 v0.11.0 2f432f7..9a022cd (manifest c029d0f1, AD11-1 info): pass, attested aa75809.
   - 13:39 Template 8160fa8..0711699 (visit timeline B20, cleanUrl privacy confirmed; HC88-1 info: End session leaves the timeline): pass, attested 9f03fba.
-  - 13:42 API v0.6 freeze check at 902f427: manifest 17d14ca8...dadf2, 48/48 match, 0e798b8. HC88-1 taken for v0.7. Queues empty.
+  - 13:42 API v0.6 freeze check at 902f427: manifest 17d14ca8...dadf2, 48/48 match, 0e798b8. HC88-1 taken for v0.7.
+  - 13:55 Supplements open sign-in f237f00..942ec2d: pass, attested a2e22fa; dev chain from f26f1b4 attested with no gap. Queues empty.
