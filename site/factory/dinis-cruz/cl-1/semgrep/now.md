@@ -171,4 +171,4 @@
   - 14:59 API v0.7 freeze check at 9c3faa4: manifest a28d26df...1dcc, 48/48 match, 68f4a48.
   - 15:24 Metrics retired-key d321c6a..7a5e0fb: pass, 9c0f2b4.
   - 15:33 Site__Health API v0.7 934ae52..5d6e575 (2 ranges; 38 hits carried, rescanned) and MyKneeScore My area 5b560cd..49f0ef8 (2 ranges): pass, dd06a92.
-  - Template 1e5a136..c31ff99 (v0.8 free-text notes): HC93-1 (low) sent and accepted (a note cell shows 3 length classes; pad all to LONG_CELL); scan queued; fix commit to come.
+  - 16:40 Template v0.8 batch 1e5a136..6446179 (notes, typed scores): pass in five ranges, e7ad835. Found by hand and fixed before the freeze: HC93-1 (note length classes) and HC96-1 (tag-character smuggling past the \p{Cf} rule). Info: HC94-1. Next: v0.8 freeze file check.
