@@ -156,3 +156,7 @@
   - Found by hand: HC73-1 (info, unsigned device list), closed in 3d2bfc8; HC73-2 (info, ECDSA malleability), documented.
   - Missed by me, found by cl-1.google.dev: HC68-1 (grants hidden when agent access was off), fixed before the v0.5 freeze.
   - All queues empty.
+- 14 Dec ~12:35 UTC: context compacted (about 781k tokens used of 1M); reloaded restart.md and this file.
+  - 12:37 URGENT MyKneeScore resume-read 8a5fec0..8d5a2f6 (live defect Dinis hit: signed in, My area still offered sign-in): pass, attested, Site__Platform__Semgrep 487a878; keeper told it is clear for dev.
+  - 12:38 MyKneeScore cf371c5..8a5fec0, 8a5fec0..9aa92f8 (profile sheet), 9aa92f8..502262d (MKS-2/3/4): pass, attested, b7a70df.
+  - Queued: template f4a5aa0..8350938 (HC70/HC71), scanning.
