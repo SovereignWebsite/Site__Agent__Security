@@ -135,3 +135,4 @@
 - 23:31 UTC: Health-Check c3c88d9..096eea8: pass, attested; a wording note on delete_stopped sent.
 - 23:40 UTC: Health-Check 096eea8..d122b05: pass, attested (Site__Platform__Semgrep e97c353).
 - 00:01 UTC (14 Dec): Appdata G17 v0.9.0 2113e24 (tab-sealed token, opt-in), Health-Check d122b05..3bb2bb7 and MyKneeScore sign-in-first b14aabc: all pass, attested (Site__Platform__Semgrep 12f7f96, 8d49228). Site__Health__Supplements (new; keeper cl-1.health.supplements, session_018yvwtM24zpDLUJA5ZcCUL7): clone refused by the permission check; waits for Dinis.
+- 00:29 UTC: Health-Check 3bb2bb7..39a11fe and 39a11fe..75fd07e (G17 v0.9.0 adopted, stay signed in): pass, attested (Site__Platform__Semgrep 9e0739f, 10bf90f); HC49-1 info. Supplements (dev bf3d82a, v1 ccb0c0e = 73d37b2) still waits on the clone approval.
