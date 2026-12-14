@@ -167,4 +167,5 @@
   - 13:42 API v0.6 freeze check at 902f427: manifest 17d14ca8...dadf2, 48/48 match, 0e798b8. HC88-1 taken for v0.7.
   - 13:55 Supplements open sign-in f237f00..942ec2d: pass, attested a2e22fa; dev chain from f26f1b4 attested with no gap.
   - 14:57 Template 902f427..1e5a136 (v0.7 start, G17 v0.11.0 vendored, abortable resume, HC88-1 closed): pass, three attestations, 8a14dfd. My slip: signed one range before triaging a test hit; removed, triaged, rescanned.
-  - 14:58 MyKneeScore smooth-ux 0a0d582..5b560cd: pass, attested 4713130. Queues empty.
+  - 14:58 MyKneeScore smooth-ux 0a0d582..5b560cd: pass, attested 4713130.
+  - 14:59 API v0.7 freeze check at 9c3faa4: manifest a28d26df...1dcc, 48/48 match, 68f4a48. Queues empty.
