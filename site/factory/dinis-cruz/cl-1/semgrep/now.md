@@ -168,4 +168,7 @@
   - 13:55 Supplements open sign-in f237f00..942ec2d: pass, attested a2e22fa; dev chain from f26f1b4 attested with no gap.
   - 14:57 Template 902f427..1e5a136 (v0.7 start, G17 v0.11.0 vendored, abortable resume, HC88-1 closed): pass, three attestations, 8a14dfd. My slip: signed one range before triaging a test hit; removed, triaged, rescanned.
   - 14:58 MyKneeScore smooth-ux 0a0d582..5b560cd: pass, attested 4713130.
-  - 14:59 API v0.7 freeze check at 9c3faa4: manifest a28d26df...1dcc, 48/48 match, 68f4a48. Queues empty.
+  - 14:59 API v0.7 freeze check at 9c3faa4: manifest a28d26df...1dcc, 48/48 match, 68f4a48.
+  - 15:24 Metrics retired-key d321c6a..7a5e0fb: pass, 9c0f2b4.
+  - 15:33 Site__Health API v0.7 934ae52..5d6e575 (2 ranges; 38 hits carried, rescanned) and MyKneeScore My area 5b560cd..49f0ef8 (2 ranges): pass, dd06a92.
+  - Template 1e5a136..c31ff99 (v0.8 free-text notes): HC93-1 (low) sent and accepted (a note cell shows 3 length classes; pad all to LONG_CELL); scan queued; fix commit to come.
