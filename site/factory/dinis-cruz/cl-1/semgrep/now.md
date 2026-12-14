@@ -161,4 +161,6 @@
   - 12:38 MyKneeScore cf371c5..8a5fec0, 8a5fec0..9aa92f8 (profile sheet), 9aa92f8..502262d (MKS-2/3/4): pass, attested, b7a70df.
   - 12:47 MyKneeScore resume-read updated to 8a5fec0..0519be6 (gen 6 advice): pass, attested, f8bba0e. Template f4a5aa0..8350938 (HC70/HC71): pass, attested, 8b831c6.
   - Before 13:00 MyKneeScore resume-read rebased, 502262d..0a0d582: site lines byte-identical to the passed range; confirmed to the keeper at once, then attested, a324bf4.
-  - 13:07 Template 8350938..d0753a8 (resumeWithin v0.6, Checking your sign-in, v0.5.1 page patch): pass, attested f2df82e. The patch is attested by sha256 4b10005d... inside the signed file. Queues empty.
+  - 13:07 Template 8350938..d0753a8 (resumeWithin v0.6, Checking your sign-in, v0.5.1 page patch): pass, attested f2df82e. The patch is attested by sha256 4b10005d... inside the signed file.
+  - 13:29 Site__Health 1b2bff9..934ae52 (takes the v0.5.1 patch, hashes checked) and Appdata G17 v0.11.0 2f432f7..9a022cd (manifest c029d0f1, AD11-1 info): pass, attested aa75809.
+  - 13:39 Template 8160fa8..0711699 (visit timeline B20, cleanUrl privacy confirmed; HC88-1 info: End session leaves the timeline): pass, attested 9f03fba. Next: v0.6 freeze file check when the manifest comes.
