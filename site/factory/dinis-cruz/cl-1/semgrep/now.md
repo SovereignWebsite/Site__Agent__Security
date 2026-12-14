@@ -140,3 +140,11 @@
 - ~00:52 UTC: context compacted (about 704k tokens used of 1M); reloaded restart.md and now.md.
 - 01:06 to 01:27 UTC: health batch attested, all pass (Site__Platform__Semgrep 33ba44b, 5c2f08a, b74f6a0, dd0179c, 0a8f744, cd1b229): MyKneeScore my-scores, seed-menu-phone, api-v0.1, account+terms, verify-live; Health-Check 48b87d3 (API v0.1 frozen, manifest 7765e2d4...); Site__Health to 322fe59; Metrics to 17d29fd (public sign-in opened on this pass) and 9837018; Supplements api-v0.1 25adfcf and vault-demo 88cb8c9. Found by hand and fixed by keepers: MKS-2 (low, CSV formula injection), SUP-2 (info, formulas lost on edit; keeper's fix better than mine). Lesson: parallel gate runs collide on the rules cache lock; run scans one after another.
 - 01:27 UTC: Metrics keeper is now gen 2, session_018yvwtQXDHWTgbpaNmrMyYz (from cl-1.health.conductor). Running: Site__Health 322fe59..53d9b07 and 53d9b07..63df4a9 (API v0.2 pin), template v0.2 48b87d3..550a1a7 (frozen at 3172831, manifest 94edd546..., 37/37 checked).
+- 01:28 to 03:53 UTC: all pass, attested (Site__Platform__Semgrep 621beee to 196b9a7):
+  - MyKneeScore stamp-fix (both), edit-scores a5242e0 (ES-1 and ES-2 fixed);
+  - Site__Health 53d9b07 and API v0.2 pin 63df4a9;
+  - Health-Check API v0.2 (frozen 3172831, manifest 94edd546...), then 550a1a7 to 272de13 in six ranges; API v0.3 cleared to freeze at 272de13;
+  - Supplements a443c3a and vault-demo-2 9b0a439;
+  - Metrics API v0.2 4002777 and csp-note;
+  - Appdata G17 v0.10.0 b9ef2d7 (persist 'device').
+  Found by hand: HC58-1 (low, further sheets accepted blank and enc2 cells; fixed 88ec889). Running: Health-Check 272de13..297da03. Every keeper's queue is otherwise empty.
