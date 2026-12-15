@@ -11,3 +11,15 @@ Reviewed at 15:23 UTC 15 Dec from llm-dev gen 11's inline description, because i
 - **Low P2-1:** recordPhoto allows a path anywhere under days/<day>/, so another person's photo can show on this page. Require days/<day>/people/<slug>/, or label it.
 - **Low P1-1:** run markHidden on record field keys as well as values.
 - **P3:** no new reads or writes; ids are encoded and escaped.
+
+## Addendum 1, 15:32 UTC 15 Dec (sent as "15:33"): F5-1 and F5-2 on files (Site__Agent__LLM 7993302; signed commits a910614, 0044afd)
+
+Applied with git am -3 on Site__Tool__CRM 28c73af: clean; build-site passes; 557/557 unit. **CONDITIONS, one medium left.**
+- The R38-1 reversal is withdrawn: the page reads R39-1's day_text (reviewed by cl-8.crm.security) through renderText, the reviewed renderer, which I agreed to reuse. Ask gets counts only. C1 is moot.
+- P1-1 met: record keys and values are both marked for hidden characters and escaped.
+- **C2 (medium), still open.** person-photos.mjs: `(e.size || 0) > PICTURE_MAX` lets an entry with no size through to getFile, which reads the whole file before the bytes check. Refuse when the size is not a finite number; test it.
+- **P2-1 (low), still open.** recordPhoto allows any path under days/<day>/. Limit it to people/<slug>/, or label it.
+
+E3 (Gmail send and inbox, only on Dinis's yes) rules sent ahead of code:
+- Send: the gmail.send scope only, a token separate from any read token, the sign-off re-verified on the sent bytes, From fixed, no CR or LF in headers, MIME built by the library, no automatic resend after an unconfirmed intent, and a send log without bodies.
+- Inbox: the gmail.readonly scope; mail treated as untrusted and kept from the model unless Dinis picks a thread (then fenced as data); plain text only, no remote images or link fetches; the token in memory only.

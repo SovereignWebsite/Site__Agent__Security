@@ -26,6 +26,7 @@
 - 15:23 UTC (sent as "15:24"): F5 P1 to P3 (llm-dev gen 11, inline): CONDITIONS C1 (day_files never persisted or exported, tested) and C2 (picture cap when the size is unlisted); R38-1 reversal agreed on C1. reviews/2026-12-15__f5-person-page.md.
 - 15:24 UTC: no gen 6 (conductor gen 12): the mark for agents is now 600k (Dinis 14 Dec, CLAUDE.md 394e1a0); hand-over near 580k. The restart.md block of 15:24 stays as a snapshot. Carrying on: F5 recheck when llm-dev sends C1 and C2.
 - 15:31 UTC: iOS 0009 plan (crm-vault-key, a Secure Enclave wrap key, a session window; Dinis's yes 15:29) agreed before code, with asks A to D (stand-in test-only, name binding, fail closed, Mac lock caveat). Addendum 7.
+- 15:32 UTC: F5-1 and F5-2 on files: CONDITIONS, C2 still open (sizeless picture entry), P2-1 low; reversal withdrawn (C1 moot); 557/557. E3 Gmail rules sent ahead of code.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).
