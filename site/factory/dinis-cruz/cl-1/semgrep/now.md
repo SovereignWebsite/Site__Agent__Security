@@ -228,3 +228,4 @@
 - 22:43 Skeleton ChatGPT PRs #3 to #8 b06d00d..ecf1777 (conductor): pass; INFO SK-2 (offline artefact keeps data: in script-src).
 - 22:47 Skeleton b06d00d..7908ae4 (supersedes ..ecf1777) and Simulation h3-forearm 0fe42db..74a5736: pass.
 - 22:54 Skeleton ecf1777..3bde33d (whole branch now covered) pass, 7e509e3; Elbow v0.1 82a8897..60a5d75 pass after carrying the three.js triage, CSP nit closed.
+- 22:58 Elbow v0.1 fixes 60a5d75..f0b406d: pass (EL-1 read-only public vault key, accepted by the conductor by design).
