@@ -69,3 +69,7 @@ Applies cleanly on Tool dev 9ff3042; 546/546. **PASS, no note.**
 - UNREAD is a Symbol, so no file content can be mistaken for it. sortBack reads with hasOwnProperty, so an unread, missing or undefined path is unknown, never a removal, and a read-back that throws leaves every path unknown.
 - freshen throws on UNREAD, so the write stops (R32, and the R38-6-1 watch paths).
 - The page takes only confirmed values, or the vault's own differing ones; unknown paths keep what the page had, with Check again on those rows.
+
+## Addendum 8, 16:13 UTC 15 Dec: F5-4, Feedback route and leak-clean tests (Site__Agent__LLM 1afe072; signed commit 4765a81)
+
+Applies cleanly on the landing order at 9ff3042; 570/570. **PASS, one low.** safeRoute drops the query and masks #/person, #/thread and #/search ids (checked by running it). **Low F5-4-1:** #/debrief/<day>/person/<slug> still goes to Feedback with the slug. Mask that, and any other route with a person segment; company ids are optional. Test each. The test-only parts are fine.
