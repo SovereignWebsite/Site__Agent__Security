@@ -226,3 +226,4 @@
 - 22:36 Simulation h3-series dc049e7..2cc0f1a: pass.
 - 22:38 Ankle CSP 5c09e1d..a8c51e8: pass after triage (test FP); nit closed.
 - 22:43 Skeleton ChatGPT PRs #3 to #8 b06d00d..ecf1777 (conductor): pass; INFO SK-2 (offline artefact keeps data: in script-src).
+- 22:47 Skeleton b06d00d..7908ae4 (supersedes ..ecf1777) and Simulation h3-forearm 0fe42db..74a5736: pass.
