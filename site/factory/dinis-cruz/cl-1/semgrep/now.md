@@ -222,3 +222,4 @@
 - 22:30 sg-obs v1.4.0 by hash (b7c3053e, visitor id on Dinis's word in Site__Agent__Conductor 9e5adba), Site__Health 67e7ace..2edbbfc and Supplements seed CSP 51d0a19..c75a958 (nit closed): pass after triage, Site__Platform__Semgrep f26c018. Keepers told. Queues empty.
 - 22:32 MyKneeScore restore-credits 9a92af2..211e0ab and visitor-id 211e0ab..41847fd: pass after triage (line 79 carried), Site__Platform__Semgrep 8365470 (time fixed in the next commit; I had written 22:45). INFO to Dinis: PECR device-storage consent vs the recorded reason. Queues empty.
 - 22:34 New keeper cl-1.health.ankle (session_018yvwtMSJ2QcALRZwheCWGJ): Site__Health__Ankle family a4737e9..5c09e1d, hashes match, pass; nit: no CSP on its pages. First baseline.
+- 22:35 New keeper cl-1.health.elbow (session_018yvwtPdQZtsJ5GquaFuHzF): Site__Health__Elbow family 2a495df..82a8897 (landed before review), hashes match, pass; nit: no CSP. First baseline.
