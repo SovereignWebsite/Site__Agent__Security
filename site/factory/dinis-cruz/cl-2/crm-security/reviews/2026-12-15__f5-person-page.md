@@ -73,3 +73,7 @@ Applies cleanly on Tool dev 9ff3042; 546/546. **PASS, no note.**
 ## Addendum 8, 16:13 UTC 15 Dec: F5-4, Feedback route and leak-clean tests (Site__Agent__LLM 1afe072; signed commit 4765a81)
 
 Applies cleanly on the landing order at 9ff3042; 570/570. **PASS, one low.** safeRoute drops the query and masks #/person, #/thread and #/search ids (checked by running it). **Low F5-4-1:** #/debrief/<day>/person/<slug> still goes to Feedback with the slug. Mask that, and any other route with a person segment; company ids are optional. Test each. The test-only parts are fine.
+
+## Addendum 9, 16:15 UTC 15 Dec: F5-4 at 21919d5 (Site__Agent__LLM b0b624a)
+
+**PASS; F5-4-1 met.** Applies cleanly on S3; 570/570. safeRoute, run here, masks the person and company segments of debriefs, #/company (with its query dropped), an event's person, and the draft, thread and search routes; days stay. The F5 series has no open note.
