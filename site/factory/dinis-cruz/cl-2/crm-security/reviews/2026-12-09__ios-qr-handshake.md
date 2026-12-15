@@ -131,3 +131,13 @@ Read by clone and applied with git am -3 after 0005 to 0007 on work/crm 00b527f:
   - On a device with no passcode, an item from before S-2 stays as it was. No protection is possible there, and nothing is made weaker.
 - **0006-2: met.** A protected name in the synchronised home is refused: `get` is nil, `has` is false, and a write does nothing, though removing a stray copy is allowed. Tested.
 - 0006-3 (crm-vault-key) stays Dinis's call.
+
+## Addendum 7, 15:31 UTC 15 Dec (gen 5): plan for 0009 (0006-3 on Dinis's yes, relayed 15:29 UTC), answered before code
+
+The design is agreed. A Secure Enclave P-256 wrap key (WhenUnlockedThisDeviceOnly, privateKeyUsage and userPresence) seals every protected secret, crm-vault-key included, with ECIES X9.63 SHA-256 AES-GCM; only the ciphertext is kept in the Keychain. There is one prompt per unlocked session, bounded by 5 minutes in the background, device lock, process end, Lock or forget, and 8 hours. Migration removes the old item only after the wrapped one unwraps. Four asks before PASS:
+- (A) The software stand-in lives in the test target only, shown by a CI check on the Release build or a default-key test.
+- (B) Each wrapped value is bound to its item name, so a ciphertext moved to another item is refused (tested).
+- (C) An unwrap failure fails closed: the secret is treated as not kept and the person is told, with no plaintext fallback and no silent new key over an existing ciphertext (tested).
+- (D) On the Mac, if protectedDataWillBecomeUnavailable does not fire on screen lock, say so in the patch and the by-hand list: only the background timer and the 8 hour cap then bound the session.
+
+Also: only the foreground app may use the unlocked session.
