@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.crm.security@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:b981b1558831effe",
   "signing_fingerprint": "sha256:9b820dfc483a6537",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKp4Ubm/eoos7Wht07FtSQ2nWACCgfJvigqsfyJjXbiFEfdl8ozm4aZyQhp8dtI6bhDUd/qJxTnMgaw75/vp1Gg=",
@@ -13,5 +13,8 @@
     "fingerprint": "sha256:b981b1558831effe",
     "signing_fingerprint": "sha256:9b820dfc483a6537"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired_at": "2026-12-15T15:22Z",
+  "retired_reason": "private key lost (container rebuilt while the session was archived); retired by cl-2.infra@dinis on Dinis Cruz's yes, 15 Dec 2026 15:20 UTC, not by the agent",
+  "superseded_by": "the key the next generation publishes itself (https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H)"
 }
