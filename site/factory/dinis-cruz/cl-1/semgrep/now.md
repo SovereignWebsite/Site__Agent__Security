@@ -220,3 +220,4 @@
 - 22:07 Family bar on Skeleton 766fca2..b06d00d, Metrics 7a5e0fb..a89f599 plus seed CSP a89f599..212819a, Supplements 75a6772..51d0a19: pass after triage, 8813f74. Nit to Supplements: four seed pages without CSP. Queues empty.
 - 22:21 Compacted (context 769k of 1M, past the 380k recycle mark; hand-over is due, restart.md is current).
 - 22:30 sg-obs v1.4.0 by hash (b7c3053e, visitor id on Dinis's word in Site__Agent__Conductor 9e5adba), Site__Health 67e7ace..2edbbfc and Supplements seed CSP 51d0a19..c75a958 (nit closed): pass after triage, Site__Platform__Semgrep f26c018. Keepers told. Queues empty.
+- 22:32 MyKneeScore restore-credits 9a92af2..211e0ab and visitor-id 211e0ab..41847fd: pass after triage (line 79 carried), Site__Platform__Semgrep 8365470 (time fixed in the next commit; I had written 22:45). INFO to Dinis: PECR device-storage consent vs the recorded reason. Queues empty.
