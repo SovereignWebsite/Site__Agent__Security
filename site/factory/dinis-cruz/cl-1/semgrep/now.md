@@ -205,4 +205,5 @@
 - 20:15 Simulation (new repo, read-only clone; keeper cl-1.health.simulation, session_018yvwtLfC9K3Ht8zFUAApiQ) b298468..de47c66: pass. Nit: no CSP on its pages.
 - 20:19 Simulation b298468..6b25cd7 (review fixes, CSP added): pass, 817ce00.
 - 20:25 Simulation h2-tier-a e4d7591..16cf819: pass, 5dad3f9 (base tree equals the attested 6b25cd7).
-- 20:31 Simulation h1-tier-b e4d7591..0673a86 (first Python, offline OpenSim): pass. Queues empty.
+- 20:31 Simulation h1-tier-b e4d7591..0673a86 (first Python, offline OpenSim): pass.
+- 20:33 Simulation h2-tier-a e4d7591..a6a4a56 (review fixes): pass. Queues empty.
