@@ -37,3 +37,7 @@ F5-1, F5-2, E1 and E2 applied with git am -3 on Site__Tool__CRM 28c73af: clean; 
   - 64 KB per message;
   - never to Ask, the tools or the agent view unless Dinis picks the thread, and then fenced as untrusted, with a marker test;
   - never copied into the vault from that page.
+
+## Addendum 3, 15:44 UTC 15 Dec: W1 workshop frame landmark name (Site__Agent__LLM 080bd8f)
+
+**PASS.** Applies cleanly on 28c73af. One constant aria-label is set with setAttribute on the frame's own nav.sws-top, in both copies: no reads, no HTML, no vault data.
