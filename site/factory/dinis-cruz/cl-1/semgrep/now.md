@@ -193,4 +193,5 @@
 - 16:45 MyKneeScore sg-obs fddf6dd..a70da7f: pass after triage, cabb493. MKS-18 (low): privacy says the IP is never sent, but the store sees it. Owner point: first third-party data flow from a health site, to a dev. host; asked the keeper to record Dinis's yes. My slip: printed the public lane tokens in my session output; recorded.
 - 16:47 MyKneeScore debug-mode fddf6dd..a90baab: MKS-16 (medium, data key in the debug panel and Save file) and MKS-17 fixed in a90baab; pass, fd2be94.
 - 16:50 MyKneeScore sg-obs a70da7f..15260ce: MKS-18 fixed; Dinis's yes for the append-lane flow read in the keeper's session (16:05:31Z); pass, 3b738ba.
-- 16:55 MyKneeScore debug-followup 06b150a..dedea96 (MKS-22/23): pass. Queues empty.
+- 16:55 MyKneeScore debug-followup 06b150a..dedea96 (MKS-22/23): pass.
+- 17:20 sg-obs v1.2.0 (Site__Template__Observability d1a6863, read-only clone): pass, attested by hash 730d3667...7799, 808065f; first baseline for that repo. Info: sites turning country on must update privacy wording. Queues empty.
