@@ -224,3 +224,4 @@
 - 22:34 New keeper cl-1.health.ankle (session_018yvwtMSJ2QcALRZwheCWGJ): Site__Health__Ankle family a4737e9..5c09e1d, hashes match, pass; nit: no CSP on its pages. First baseline.
 - 22:35 New keeper cl-1.health.elbow (session_018yvwtPdQZtsJ5GquaFuHzF): Site__Health__Elbow family 2a495df..82a8897 (landed before review), hashes match, pass; nit: no CSP. First baseline.
 - 22:36 Simulation h3-series dc049e7..2cc0f1a: pass.
+- 22:38 Ankle CSP 5c09e1d..a8c51e8: pass after triage (test FP); nit closed.
