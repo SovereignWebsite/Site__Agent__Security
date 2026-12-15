@@ -225,3 +225,4 @@
 - 22:35 New keeper cl-1.health.elbow (session_018yvwtPdQZtsJ5GquaFuHzF): Site__Health__Elbow family 2a495df..82a8897 (landed before review), hashes match, pass; nit: no CSP. First baseline.
 - 22:36 Simulation h3-series dc049e7..2cc0f1a: pass.
 - 22:38 Ankle CSP 5c09e1d..a8c51e8: pass after triage (test FP); nit closed.
+- 22:43 Skeleton ChatGPT PRs #3 to #8 b06d00d..ecf1777 (conductor): pass; INFO SK-2 (offline artefact keeps data: in script-src).
