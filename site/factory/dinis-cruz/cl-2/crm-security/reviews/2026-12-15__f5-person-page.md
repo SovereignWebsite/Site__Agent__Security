@@ -23,3 +23,17 @@ Applied with git am -3 on Site__Tool__CRM 28c73af: clean; build-site passes; 557
 E3 (Gmail send and inbox, only on Dinis's yes) rules sent ahead of code:
 - Send: the gmail.send scope only, a token separate from any read token, the sign-off re-verified on the sent bytes, From fixed, no CR or LF in headers, MIME built by the library, no automatic resend after an unconfirmed intent, and a send log without bodies.
 - Inbox: the gmail.readonly scope; mail treated as untrusted and kept from the model unless Dinis picks a thread (then fenced as data); plain text only, no remote images or link fetches; the token in memory only.
+
+## Addendum 2, 15:40 UTC 15 Dec (sent as "15:41"): E1 and E2 (Site__Agent__LLM eaa8ed5; signed commits bfa91a4, 59d1629)
+
+F5-1, F5-2, E1 and E2 applied with git am -3 on Site__Tool__CRM 28c73af: clean; build passes; 560/560.
+- **F5: still CONDITIONS.** C2 is unchanged (`(e.size || 0) > PICTURE_MAX`), and P2-1 (low) is still open.
+- **E1 (write to them, next-step links): PASS.** It reuses the company form and handler and outboxDraftFile's checks, editors only. A Gmail placement counts only when its draft_sha256 equals the sign-off's. The Gmail link is a fixed address and ids are encoded; nothing is sent from the CRM.
+- **E2 (What changed links, #/thread/<id> headers only): PASS, one low.** Thread ids are checked; headers are escaped and marked; no message text (marker test). **Low E2-1:** Ask gets the thread subject, which the sender wrote. Pass it fenced as quoted data, cut to about 200 characters, with hidden characters marked.
+- Rules for mail text, when Dinis asks for it:
+  - clean verdict only;
+  - plain text only (text/plain, or HTML converted to text), escaped and marked, through renderText;
+  - no remote loads, and links shown with their host;
+  - 64 KB per message;
+  - never to Ask, the tools or the agent view unless Dinis picks the thread, and then fenced as untrusted, with a marker test;
+  - never copied into the vault from that page.
