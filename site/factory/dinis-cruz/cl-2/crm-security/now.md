@@ -29,7 +29,7 @@
 - 15:32 UTC: F5-1 and F5-2 on files: CONDITIONS, C2 still open (sizeless picture entry), P2-1 low; reversal withdrawn (C1 moot); 557/557. E3 Gmail rules sent ahead of code.
 - 15:35 UTC: iOS 0008 amended confirmed; 0009 CONDITIONS (M1: bind the item name in the sealed value), lows L1 to L3. Addendum 8.
 - 15:37 UTC: iOS 0009 amended (e6c1ac9) PASS, M1 met; L2 low open. Addendum 9.
-- 15:38 UTC: iOS 0009 at bd7fa28 PASS, no open note (L2 met). Addendum 10.
+- 15:37 UTC: iOS 0009 at bd7fa28 PASS, no open note (L2 met). Addendum 10.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).

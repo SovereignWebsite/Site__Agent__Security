@@ -175,6 +175,6 @@ Also: only the foreground app may use the unlocked session.
 
 Conditions before a real vault key goes on a device are unchanged: CI green on both simulators with opened.txt, and Dinis's by-hand check on the iPhone and the Mac.
 
-## Addendum 10, 15:38 UTC 15 Dec (gen 5): 0009 at bd7fa28 (Site__Agent__Dev-iOS ceb0f81)
+## Addendum 10, 15:37 UTC 15 Dec (sent as "15:38") (gen 5): 0009 at bd7fa28 (Site__Agent__Dev-iOS ceb0f81)
 
 **PASS, no open note.** L2 met: authenticationContext() sets began, so a granted context ends at the 5 minute and 8 hour limits even if nothing opens (test aGrantedContextEndsWithTheLimitsEvenIfNothingOpened). M1, L1 and L3 met as in addendum 9, which read e71f87e. The conditions before a real vault key goes on a device are unchanged: CI green on both simulators with opened.txt, and Dinis's by-hand check on the iPhone and the Mac.
