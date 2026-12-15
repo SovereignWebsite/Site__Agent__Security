@@ -163,3 +163,14 @@ Also: only the foreground app may use the unlocked session.
   - crm-commit-signer is still unprotected (a later choice for Dinis).
   - Mac screen lock is to be checked by hand.
   - A Lock button later.
+
+## Addendum 9, 15:37 UTC 15 Dec (gen 5): 0009 amended (local e6c1ac9; Site__Agent__Dev-iOS e71f87e)
+
+**PASS; M1 met.**
+- The seal is "crm.sealed/1\0" + name + "\0" + value, and open checks the whole prefix, so a seal moved to another name is refused (tested).
+- L1 met: no new Secure Enclave key while seals remain (keyLost), and the handshake and vault throw locked rather than make new ones.
+- L3 met: a default-key test.
+- D is stated, and foreground-only is tested.
+- Low L2 still open, not blocking: a context granted before any keep() is not bound by the 5 minute or 8 hour limits. Set began when the context is made.
+
+Conditions before a real vault key goes on a device are unchanged: CI green on both simulators with opened.txt, and Dinis's by-hand check on the iPhone and the Mac.
