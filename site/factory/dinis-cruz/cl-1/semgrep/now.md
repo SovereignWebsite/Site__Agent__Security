@@ -176,4 +176,5 @@
 
 ## 15 Dec 2026
 - 01:24 Template 839004d..8799e31 (PR #27, 3D figure): pass, e19a037.
-- 01:25 Supplements catalogue v1 942ec2d..2889fa0: pass after triage, b198d63; SUP-5 nit. Queues empty.
+- 01:25 Supplements catalogue v1 942ec2d..2889fa0: pass after triage, b198d63; SUP-5 nit.
+- 01:48 Template 8799e31..66c7e4b (B18, one rating per area, API v0.9): pass, 6c09580. Queues empty.
