@@ -202,4 +202,5 @@
 - 19:24 MyKneeScore change-control 16072fe..42d16f0: pass; the article statements are checked (one wording nit on "always masked").
 - 19:31 Site__Health__Skeleton a0aeb68..bd19550 (new repo, read-only clone; first baseline): pass after triage, f436544. SK-1 (low): the three-0.180.0.js bundle is not reproducible from npm. The conductor gen 2 is now session_018yvwtLnVvwo6gA9RyuDa4d; the skeleton keeper is session_018yvwtQHhBRE4edfVPGE2M1.
 - 19:42 to 19:51: Site__Health 884d4ce (rebase confirmed), MyKneeScore change-control to a10c284, Skeleton sk-fixes bd19550..bca9940 (SK-1 closed: official three r180 verified against npm): all pass.
-- 20:15 Simulation (new repo, read-only clone; keeper cl-1.health.simulation, session_018yvwtLfC9K3Ht8zFUAApiQ) b298468..de47c66: pass. Nit: no CSP on its pages. Queues empty.
+- 20:15 Simulation (new repo, read-only clone; keeper cl-1.health.simulation, session_018yvwtLfC9K3Ht8zFUAApiQ) b298468..de47c66: pass. Nit: no CSP on its pages.
+- 20:19 Simulation b298468..6b25cd7 (review fixes, CSP added): pass, 817ce00. Queues empty.
