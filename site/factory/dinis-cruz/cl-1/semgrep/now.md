@@ -188,4 +188,5 @@
 - 14:53 MyKneeScore trend-span 1012bad..2c67fe2: pass.
 - 14:58 MyKneeScore request-timings 1012bad..d2cb3bd: pass, 5c48966; MKS-12 (low, cleanPath by length only) and MKS-13 (info, not cleared at sign-out) sent.
 - 15:20 MyKneeScore timings-hardening 03f6d41..d227e5a: MKS-12 and MKS-13 fixed; pass after triage of two synthetic ya29 test strings.
-- MyKneeScore timings-hardening covered to 99cb092 (decode nit 374fad5, MKS-15 99cb092): pass, 7b36fbe. Queues empty.
+- MyKneeScore timings-hardening covered to 99cb092 (decode nit 374fad5, MKS-15 99cb092): pass, 7b36fbe.
+- MyKneeScore debug-mode 2464725: HELD. MKS-16 (medium): the clear data-key record (app data, "raw") shows in the debug panel and in the Save file; MKS-17 (low): ?debug=on persists from any link, sign-out keeps entries. Sent; waiting for the fix. Three synthetic ya29 test hits triaged.
