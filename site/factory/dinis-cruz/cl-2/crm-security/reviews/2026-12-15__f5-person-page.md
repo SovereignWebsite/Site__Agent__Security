@@ -50,3 +50,11 @@ Applies cleanly on 28c73af after F5-1, F5-2, E1 and E2; 563/563. **PASS; F5, E1,
 - E2-1 met: the subject goes to Ask as subject_as_the_sender_wrote_it, with hidden characters marked, cut to 200, inside the records fence (tested).
 
 Dinis (via crm.workflow, ~15:24 UTC): only he sends, and the CRM at most makes drafts, so E3(a) is off.
+
+## Addendum 5, 16:04 UTC 15 Dec: S1, S2, S3 (Site__Agent__LLM fafb2f7)
+
+Apply cleanly on 28c73af after F5-3; 569/569. **PASS, no open note.**
+- S1: search works from memory over names, roles, companies, addresses, domains and next steps, never notes or mail text (marker test). The combobox is built by DOM calls only, with hrefs encoded in code, and nothing is sent anywhere.
+- S2: counts and links only, escaped; Ask gets counts.
+- S3: links encoded and the status escaped.
+- Observation: the typed query is in the hash (#/search?q=), so it sits in browser history. Keep it out of Feedback and error reports.
