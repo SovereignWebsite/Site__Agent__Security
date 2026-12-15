@@ -187,4 +187,5 @@
 - 02:45 Site__Health API v0.9 5d6e575..6bf7662: pass after carry and rescan, 0d1e675.
 - 14:53 MyKneeScore trend-span 1012bad..2c67fe2: pass.
 - 14:58 MyKneeScore request-timings 1012bad..d2cb3bd: pass, 5c48966; MKS-12 (low, cleanPath by length only) and MKS-13 (info, not cleared at sign-out) sent.
-- 15:20 MyKneeScore timings-hardening 03f6d41..d227e5a: MKS-12 and MKS-13 fixed; pass after triage of two synthetic ya29 test strings. Queues empty.
+- 15:20 MyKneeScore timings-hardening 03f6d41..d227e5a: MKS-12 and MKS-13 fixed; pass after triage of two synthetic ya29 test strings.
+- MyKneeScore timings-hardening covered to 99cb092 (decode nit 374fad5, MKS-15 99cb092): pass, 7b36fbe. Queues empty.
