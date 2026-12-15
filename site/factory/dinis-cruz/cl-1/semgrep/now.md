@@ -216,4 +216,5 @@
 - 21:08 Skeleton top-bar bca9940..766fca2: pass, 3f670f7.
 - 21:25 Simulation h3-tier-b a516652..d81e211 (first baseline) and Site__Health family 884d4ce..65b0b65 (3 files by hash; nit on the home list URL filter): pass after triage, 7602245.
 - 21:36 to 21:54: Site__Health family final 65b0b65..67e7ace (final hashes daf623b0, 282ad692, 1cb54418; supersede 65b0b65's), MyKneeScore independent 33ec3f4..ec80d83 and Supplements increment 2 2889fa0..75a6772: pass, 0d022d4. My slip: I signed 48702b5..67e7ace before triaging three new build-tool hits; triaged, rescanned and re-signed. Note for restart: gate.sh sign hangs if the .sig exists; remove it first.
-- 22:00 Simulation family 6be924a..f500aa5 (family files match the final hashes): pass, b6fd71b. Queues empty.
+- 22:00 Simulation family 6be924a..f500aa5 (family files match the final hashes): pass, b6fd71b.
+- 22:07 Family bar on Skeleton 766fca2..b06d00d, Metrics 7a5e0fb..a89f599 plus seed CSP a89f599..212819a, Supplements 75a6772..51d0a19: pass after triage, 8813f74. Nit to Supplements: four seed pages without CSP. Queues empty.
