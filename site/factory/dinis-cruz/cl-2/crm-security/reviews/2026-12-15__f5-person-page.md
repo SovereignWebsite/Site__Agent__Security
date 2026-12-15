@@ -62,3 +62,10 @@ Apply cleanly on 28c73af after F5-3; 569/569. **PASS, no open note.**
 ## Addendum 6, 16:10 UTC 15 Dec: infra's tests-only fixup b3f76e0 (leak-scan on the 8)
 
 **PASS.** Read from the diff infra sent inline. The old base64 PNG decodes to exactly the new 70-byte array (checked here). Both marker tests keep their absence assertions with a fixed marker, which is as strong as a random one for an absence test. Nothing else changes.
+
+## Addendum 7, 16:11 UTC 15 Dec: RB1, read-back unknown is not removed (Site__Agent__LLM 9a9b616; signed commit 2daa5c9)
+
+Applies cleanly on Tool dev 9ff3042; 546/546. **PASS, no note.**
+- UNREAD is a Symbol, so no file content can be mistaken for it. sortBack reads with hasOwnProperty, so an unread, missing or undefined path is unknown, never a removal, and a read-back that throws leaves every path unknown.
+- freshen throws on UNREAD, so the write stops (R32, and the R38-6-1 watch paths).
+- The page takes only confirmed values, or the vault's own differing ones; unknown paths keep what the page had, with Check again on those rows.
