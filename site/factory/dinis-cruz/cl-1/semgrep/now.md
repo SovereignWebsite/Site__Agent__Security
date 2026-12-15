@@ -207,4 +207,5 @@
 - 20:25 Simulation h2-tier-a e4d7591..16cf819: pass, 5dad3f9 (base tree equals the attested 6b25cd7).
 - 20:31 Simulation h1-tier-b e4d7591..0673a86 (first Python, offline OpenSim): pass.
 - 20:33 Simulation h2-tier-a e4d7591..a6a4a56 (review fixes): pass.
-- 20:35 Simulation h1-tier-b rebased ac3d51a..cb3192c: pass. Queues empty.
+- 20:35 Simulation h1-tier-b rebased ac3d51a..cb3192c: pass.
+- 20:42 Simulation h1-tier-b v0.2 ac3d51a..e201966: pass; SIM-6 info (PyPI opensim provenance, pin by hash). Queues empty.
