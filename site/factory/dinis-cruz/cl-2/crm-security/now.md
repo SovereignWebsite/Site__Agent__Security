@@ -24,6 +24,7 @@
 - 15:22 UTC: new key 8846b81 (signing sha256:8fc638b1304aff16), after infra retired the lost one in b3f2122 on Dinis's 15:20 UTC yes. Reviews committed with it.
 - Next: P1 person page from llm-dev gen 11 (session_01Kw9UwDh8Vf4LAoXyJL4KhV), which reverses R38-1's notes rule.
 - 15:23 UTC (sent as "15:24"): F5 P1 to P3 (llm-dev gen 11, inline): CONDITIONS C1 (day_files never persisted or exported, tested) and C2 (picture cap when the size is unlisted); R38-1 reversal agreed on C1. reviews/2026-12-15__f5-person-page.md.
+- 15:24 UTC: no gen 6 (conductor gen 12): the mark for agents is now 600k (Dinis 14 Dec, CLAUDE.md 394e1a0); hand-over near 580k. The restart.md block of 15:24 stays as a snapshot. Carrying on: F5 recheck when llm-dev sends C1 and C2.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).
