@@ -183,4 +183,5 @@
 - 02:13 MyKneeScore 4d6d4e4..de1672b (MKS-7, MKS-8): pass, e8cc183.
 - 02:24 Template 0111757..67a8814 (HC77, comment and tests): pass.
 - MyKneeScore de1672b..92b4731 (MKS-11): pass.
-- 02:26 API v0.9 freeze check at 329ab10: manifest ab52506b...4bd6, 49/49 match. Queues empty.
+- 02:26 API v0.9 freeze check at 329ab10: manifest ab52506b...4bd6, 49/49 match.
+- 02:45 Site__Health API v0.9 5d6e575..6bf7662: pass after carry and rescan, 0d1e675. Queues empty.
