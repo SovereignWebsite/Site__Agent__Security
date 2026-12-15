@@ -181,4 +181,5 @@
 - 02:06 Template 66c7e4b..0111757 (HC76 fixes): pass, 0333bb8.
 - 02:09 MyKneeScore API v0.8, paper scores, profile note 49f0ef8..4d6d4e4: pass after carry and rescan, 00d9ee3.
 - 02:13 MyKneeScore 4d6d4e4..de1672b (MKS-7, MKS-8): pass, e8cc183.
-- 02:24 Template 0111757..67a8814 (HC77, comment and tests): pass. Queues empty.
+- 02:24 Template 0111757..67a8814 (HC77, comment and tests): pass.
+- MyKneeScore de1672b..92b4731 (MKS-11): pass. Queues empty.
