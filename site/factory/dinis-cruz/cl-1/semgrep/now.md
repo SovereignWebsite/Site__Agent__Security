@@ -185,4 +185,5 @@
 - MyKneeScore de1672b..92b4731 (MKS-11): pass.
 - 02:26 API v0.9 freeze check at 329ab10: manifest ab52506b...4bd6, 49/49 match.
 - 02:45 Site__Health API v0.9 5d6e575..6bf7662: pass after carry and rescan, 0d1e675.
-- 14:53 MyKneeScore trend-span 1012bad..2c67fe2: pass. Queues empty.
+- 14:53 MyKneeScore trend-span 1012bad..2c67fe2: pass.
+- 14:58 MyKneeScore request-timings 1012bad..d2cb3bd: pass, 5c48966; MKS-12 (low, cleanPath by length only) and MKS-13 (info, not cleared at sign-out) sent. Queues empty.
