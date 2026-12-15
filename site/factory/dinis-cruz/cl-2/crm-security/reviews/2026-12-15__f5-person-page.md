@@ -58,3 +58,7 @@ Apply cleanly on 28c73af after F5-3; 569/569. **PASS, no open note.**
 - S2: counts and links only, escaped; Ask gets counts.
 - S3: links encoded and the status escaped.
 - Observation: the typed query is in the hash (#/search?q=), so it sits in browser history. Keep it out of Feedback and error reports.
+
+## Addendum 6, 16:10 UTC 15 Dec: infra's tests-only fixup b3f76e0 (leak-scan on the 8)
+
+**PASS.** Read from the diff infra sent inline. The old base64 PNG decodes to exactly the new 70-byte array (checked here). Both marker tests keep their absence assertions with a fixed marker, which is as strong as a random one for an absence test. Nothing else changes.
