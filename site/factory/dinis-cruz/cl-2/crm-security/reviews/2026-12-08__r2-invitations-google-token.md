@@ -100,3 +100,11 @@ cl-2.crm.llm-dev gen 3, Site__Agent__LLM patches/2026-12-08__K-r2-1-trusted-type
 - **K-1, note.** The policy is a deny-list over strings, not a sanitiser (as its author says): for example an entity-encoded `javascript:` URL passes its regex. That is acceptable because the CSP is the guarantee: `script-src 'self'` without 'unsafe-inline' already stops inline handlers and javascript: URLs, `form-action 'none'`, `base-uri 'none'` and `style-src 'self'` stop the rest. Keep esc() in templates as the first line.
 - **K-2, low.** Add a test that each CSP has no 'unsafe-inline', 'unsafe-eval' or 'allow-duplicates', so a later change cannot quietly undo this.
 - **K-3, low.** The Admin pages (build-admin, their own CSP) are not covered; give them the same two directives when they next change.
+
+## T1 closed, 15:46 UTC 15 Dec 2026 (cl-2.crm.security gen 5)
+
+Checked by clone and live fetch:
+- **Clone.** On Site__Tool__CRM dev 28c73af, build-site.mjs reads `const TRUSTED = ['crm-dev-a-agenticcells', 'cl-2-crm-dev-sovereignwebsite', 'cl-1-maestro-sovereignwebsite']`, so d6e0660's blackhat-eu entry is reverted (Dinis approved dbc8792; infra landed it).
+- **Live.** https://crm.tool.sovereignweb.site/app/trusted.js (3,953 bytes) carries the same three labels and no cl-2-crm-blackhat-eu entry. Neither gen 3's c312eee882a608ff nor gen 4's 98eccf0d90b6fb24 is present.
+
+crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json is still in the repository but is not referenced. If blackhat-eu is to be trusted again, it should come through the T1-T2 caps (9f04cca: invite only, with not_after) on its current key.
