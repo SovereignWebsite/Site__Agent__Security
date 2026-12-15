@@ -195,4 +195,5 @@
 - 16:50 MyKneeScore sg-obs a70da7f..15260ce: MKS-18 fixed; Dinis's yes for the append-lane flow read in the keeper's session (16:05:31Z); pass, 3b738ba.
 - 16:55 MyKneeScore debug-followup 06b150a..dedea96 (MKS-22/23): pass.
 - 17:20 sg-obs v1.2.0 (Site__Template__Observability d1a6863, read-only clone): pass, attested by hash 730d3667...7799, 808065f; first baseline for that repo. Info: sites turning country on must update privacy wording.
-- 17:39 Site__Health sg-obs 6bf7662..b31ecd2: pass after triage, 9b33fad. Nit: four pages have no CSP (older). Queues empty.
+- 17:39 Site__Health sg-obs 6bf7662..b31ecd2: pass after triage, 9b33fad. Nit: four pages have no CSP (older).
+- 17:50 Site__Health b31ecd2..a5dee57, MyKneeScore sg-obs-country e8e2c4f..c4e6a50 and faster-my-area e8e2c4f..de76350: pass, c6cb5ed. Queues empty.
