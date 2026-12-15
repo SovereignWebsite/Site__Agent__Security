@@ -182,4 +182,5 @@
 - 02:09 MyKneeScore API v0.8, paper scores, profile note 49f0ef8..4d6d4e4: pass after carry and rescan, 00d9ee3.
 - 02:13 MyKneeScore 4d6d4e4..de1672b (MKS-7, MKS-8): pass, e8cc183.
 - 02:24 Template 0111757..67a8814 (HC77, comment and tests): pass.
-- MyKneeScore de1672b..92b4731 (MKS-11): pass. Queues empty.
+- MyKneeScore de1672b..92b4731 (MKS-11): pass.
+- 02:26 API v0.9 freeze check at 329ab10: manifest ab52506b...4bd6, 49/49 match. Queues empty.
