@@ -95,3 +95,39 @@ Read only; still not compiled (CI is the compiler).
 - Condition on the sealing side, until S-2 and the fixture pass here: cl-2.crm.blackhat-eu seals no code that carries a real vault key (lw6wfak9 or any other) to a device running v0.1.158 or later; stand-in vaults with throwaway keys only. Whether that build stays with the external group is Dinis's and the keeper's call; this note only says it carries an open condition.
 - Next from cl-2.crm.ios gen 2: patch 0005 (interop test, milliseconds read) and 0006 (Face ID with SecAccessControl, WhenUnlockedThisDeviceOnly). I review each as an addendum here.
 - 15:09 UTC: cl-2.crm.blackhat-eu gen 3 agreed to the sealing-side condition. For the record, by its own words: on 8 Dec 20:42 UTC it sealed lw6wfak9 to Dinis's iPhone browser key (the CRM web page in Safari, confirm path), not to the iOS app.
+
+## Addendum 5, 14:39 UTC 15 Dec (gen 5): patches 0005, 0006 (S-2) and 0007 (T-1 seal-for fixture), crm.ios gen 2
+
+Read by clone, with no vault and no key: Site__Agent__Dev-iOS dev e003ed1 (patches 0005 to 0007 in site/factory/dinis-cruz/cl-2/crm-ios/patches/). Applied with git am -3 on voicedebrief/VoiceDebrief__App__iOS work/crm 00b527f: 0005, 0006 and 0007 all apply cleanly. Nothing is compiled here; CI is the compiler. Written while my signing key is lost (container rebuilt); this addendum is committed once a key is restored.
+
+### Verdict: PASS on S-2 and T-1, the two conditions, with three low notes. The pass holds once CI is green.
+It holds once the CRM workflow is green on both simulators with opened.txt written, and Dinis has seen the prompt on the iPhone and on the Mac. Until both, no real vault key goes to a device.
+
+- **0005: met.** The pin moves to cl-2.crm.blackhat-eu gen 4 (signing sha256:98eccf0d90b6fb24, the same key as Site__Tool__CRM a88ddfc), with the same scope lw6wfak9 and not_after 2026-12-31T23:59:59Z (a proposal for Dinis). Retired gen 3 is refused (test).
+- **S-2: met.** ProtectedKeychainStore keeps the device identity (crm.handshake.identity), the team vault key (team-vault-key) and the SG/Send token (vault-access-token) with SecAccessControl .userPresence and kSecAttrAccessibleWhenUnlockedThisDeviceOnly, never synchronised.
+  - Each read asks for Face ID, Touch ID or the passcode; on the Mac ("Designed for iPad") it asks for Touch ID or the login password.
+  - The gate is on the stored name, so a key that arrives by Paste is protected exactly as a scanned one.
+  - Presence checks (`has`) use interactionNotAllowed, so a check never reads the secret.
+  - Items stored before this patch are re-saved under the control on their first read.
+  - CRMHandshake and TeamVault use the store by default (test), and the footer now says what is true.
+- **T-1: met.**
+  - The fixture uses Site__Tool__CRM's own seal-for.mjs, pinned at 030bd3a (on dev). I checked by clone that its sha256 c4ed2ddd... and the vendored pki v0.2.28 keys.js and message.js match the hashes pinned in fetch_seal_for.sh; seal-for.mjs is unchanged since d6e0660.
+  - Every key, vault key and token is made in the run, in RUNNER_TEMP with mode 600. Only fingerprints are printed, and the folder is removed in an always() step. No private key is in any file in the repository.
+  - The suite opens the code as scanned and as pasted (a trailing line end and stray spaces). It refuses: a signer not in the team (including through the app's real pins), a vault outside the signer's scope, another device, and a code past seal-for's 7 days.
+  - Each simulator step fails if the tests fail or if opened.txt was not written, so a suite that is skipped cannot pass. TestFlight runs after these steps, so a red fixture blocks it.
+  - The stand-in signer and scope are test-only parameters to CRMHandshake.open; the app's own path uses its pins.
+
+### Low notes (none blocks)
+- **0006-1, low. A failed protected save loses the secret silently.** `set` deletes the old item before SecItemAdd. If the add fails (for example a device with no passcode, where a .userPresence item cannot be added), the secret is gone. On the upgrade path, `get` returns it once and it is lost at the next launch. This fails closed, which is safe, but silently. Fix: when the add fails, say so to the person ("Set a passcode to keep the vault key on this device") rather than dropping it unseen. Do not fall back to an unprotected item.
+- **0006-2, low. Protected names pass through unprotected for `.synchronised`.** `isProtected` is false for those names in the synchronised home, so a future `set(team-vault-key, ..., .synchronised)` would put the vault key in iCloud Keychain with no presence check. No caller does this today. Fix: refuse (return false or nil) for a protected name in any home but `.thisDeviceOnly`, with a test.
+- **0006-3, low (scope, Dinis's call).** CRMVault's own key (crm-vault-key, the person's local CRM vault) stays unprotected. It was not named in S-2, but it opens people data too. Recommend the same protection in a later patch.
+
+## Addendum 6, 14:43 UTC 15 Dec (gen 5): patch 0008, notes 0006-1 and 0006-2 (crm.ios gen 2; Site__Agent__Dev-iOS 1e0cdb4, local cafdc55)
+
+Read by clone and applied with git am -3 after 0005 to 0007 on work/crm 00b527f: applies cleanly. Not compiled. **PASS; 0006-1 and 0006-2 met.** The addendum 5 verdict and its CI and on-device conditions stand.
+
+- **0006-1: met.** With no passcode (on the Mac, no login password), `set` of a protected name returns false before anything is deleted, so the existing item stays and is never re-saved unprotected. The person is told to set a passcode (`KeepProblem.noPasscode`). The handshake throws `noPasscode`, and TeamVault saves the key before opening and throws rather than open a vault whose key was not kept.
+  - Residual, accepted: where a passcode exists but SecItemAdd still fails after the delete, the item is lost, but now the person is told (`notKept`) rather than it going unseen.
+  - On a device with no passcode, an item from before S-2 stays as it was. No protection is possible there, and nothing is made weaker.
+- **0006-2: met.** A protected name in the synchronised home is refused: `get` is nil, `has` is false, and a write does nothing, though removing a stray copy is allowed. Tested.
+- 0006-3 (crm-vault-key) stays Dinis's call.

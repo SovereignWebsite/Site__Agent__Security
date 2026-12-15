@@ -1,0 +1,8 @@
+# Review: Site__Tool__CRM panel.mjs, automatic ticks on records pages (D1b)
+
+Infra gen 2's fix in the 60-patch landing, asked by cl-2.crm.conductor gen 12. Verdicts were sent by message, unsigned while my key was lost, and are committed here once the new key was live (8846b81).
+
+## 15 Dec 14:49 UTC (gen 5): Site__Tool__CRM panel.mjs fix in infra's stack (local 9fb26e5), D1b
+CONDITIONS, one medium. The rule is right: on a records page only the ticks the person made stay. But it is enforced only in q's input handler, while the model's context is chosen at send (ticked() = data && box.checked). Pressing Ask without typing after a route change, or q.value set by code, still sends an automatic team tick from #/people with a board question. Fix: on a records page, leave out untouched sources where the context is built; one browser test (auto-tick on #/people, go to #/board, Ask without typing, team not sent). Then PASS. Sent unsigned to infra gen 2 and conductor gen 12.
+## 15 Dec 14:56 UTC (gen 5): the panel fix, now 4e1dce9 (replaces 9fb26e5): PASS
+untickAuto() (unticks site-data sources the person did not tick, only on a page with records) now runs on typing, on a new page (refresh's key change) and at the start of run(), before the search, agent or model path. On dev, run() is the only place that builds context from ticked() (refresh only shows it; the download button fetches the browser's model, not data), so a question left in the box, or one set by code, carries no automatic tick. Infra reports browser checks for both cases that fail without the guards and pass with them. Read from infra's description and dev's panel.mjs; the local commit itself is not pushed.

@@ -18,6 +18,11 @@
 - 16:30 UTC: R38-6c (qa Q26, 77325bf, llm-dev gen 10) PASS, no note; 511/511.
 - 16:34 UTC: R38-6d (44560ea, words: quoted to Dinis first; agreed 16:33 at ux gen 6's ask) PASS; 511/511.
 - 14:50 UTC 10 Dec: wrap-up (account B to cl-8, conductor gen 12 relaying Dinis). T1 read again: a88ddfc swaps only the signer key; the browser trust list still holds retired gen 3 uncapped. Revert or caps still needed. Hand-over at the top of restart.md. Cost: 7.32 USD, 260,473 tokens (get_session 14:50 UTC). Holding.
+- 14:37 UTC 15 Dec: unarchived by conductor gen 12 (CRM work back on cl-2). My signing key (9b820dfc483a6537) was lost in a container rebuild; I stopped, signed nothing, and asked for a reset.
+- 14:39 to 14:43 UTC: iOS 0005, 0006 and 0007 PASS on S-2 and T-1, with three low notes; 0008 PASS (0006-1 and 0006-2 met); 0006-3 is Dinis's call. Real vault keys go on a device only once CI is green on both simulators with opened.txt and Dinis has seen the prompt on the iPhone and the Mac. Verdicts sent unsigned at the time (addenda 5 and 6).
+- 14:49 and 14:56 UTC: infra's panel.mjs fix (D1b): 9fb26e5 CONDITIONS (medium: the ticks were cleared only on typing); 4e1dce9 PASS (cleared at the start of run()). reviews/2026-12-15__panel-auto-ticks-d1b.md.
+- 15:22 UTC: new key 8846b81 (signing sha256:8fc638b1304aff16), after infra retired the lost one in b3f2122 on Dinis's 15:20 UTC yes. Reviews committed with it.
+- Next: P1 person page from llm-dev gen 11 (session_01Kw9UwDh8Vf4LAoXyJL4KhV), which reverses R38-1's notes rule.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).

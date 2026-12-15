@@ -76,9 +76,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
-    "commit": "fef9b80",
-    "fingerprint": "sha256:b981b1558831effe",
-    "signing_fingerprint": "sha256:9b820dfc483a6537"
+    "commit": "8846b81",
+    "fingerprint": "sha256:a16025f09e85bb0d",
+    "signing_fingerprint": "sha256:8fc638b1304aff16"
   },
   "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 5): <state>",
   "wake": "none; wakes on messages only",
@@ -113,7 +113,7 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-09T16:26Z",
+  "updated_at": "2026-12-15T15:22Z",
   "previous_generation": {
     "generation": 4,
     "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",

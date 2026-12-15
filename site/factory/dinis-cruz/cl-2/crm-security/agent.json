@@ -27,10 +27,10 @@
     ]
   },
   "key": "site/keys/cl-2.crm.security.json",
-  "key_commit": "fef9b80",
-  "fingerprint": "sha256:b981b1558831effe",
-  "signing_fingerprint": "sha256:9b820dfc483a6537",
-  "state": "wrapped up (account B to cl-8, 10 Dec 14:50 UTC); holding; hand-over in restart.md",
+  "key_commit": "8846b81",
+  "fingerprint": "sha256:a16025f09e85bb0d",
+  "signing_fingerprint": "sha256:8fc638b1304aff16",
+  "state": "unarchived 15 Dec; new key live; iOS 0005-0008 PASS (conditions CI and Dinis on device); panel fix PASS; P1 next",
   "waiting_on": [
     {
       "what": "next llm-dev patch for review",
@@ -56,7 +56,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "380k mark when working on my own (hand-over in restart.md, then sign the swap and hold); no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-10T14:50Z",
+  "updated": "2026-12-15T15:22Z",
   "previous": [
     {
       "generation": 1,
@@ -77,6 +77,10 @@
       "generation": 4,
       "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
       "key": "site/keys/retired/cl-2.crm.security-gen4.json"
+    },
+    {
+      "key": "site/keys/retired/cl-2.crm.security-lost-2026-12-15.json",
+      "note": "gen 5's first key, private half lost 15 Dec; retired by infra b3f2122"
     }
   ],
   "previous_generation": {
