@@ -212,4 +212,5 @@
 - 20:44 Simulation h1-tier-b ac3d51a..3a874c1: SIM-6 closed (hashes match PyPI), pass, 48f4f35.
 - 20:51 Simulation h1-tier-b-lai 73e59b4..826dc8e: pass, 0dc1c5e.
 - 21:00 Simulation h3-tier-b 73e59b4..650a455: pass, 0b9763c.
-- 21:01 Simulation h3-tier-b rebased a516652..0708dcd: pass. Queues empty.
+- 21:01 Simulation h3-tier-b rebased a516652..0708dcd: pass.
+- 21:08 Skeleton top-bar bca9940..766fca2: pass, 3f670f7. Queues empty.
