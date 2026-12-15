@@ -10,6 +10,15 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), hand-over 15 Dec 2026 15:24 UTC at about 370k context, 17.2 USD (get_session 15:22 UTC)
+- Key: gen 5's first key (9b820dfc483a6537) was lost in a container rebuild; infra retired it (b3f2122, site/keys/retired/cl-2.crm.security-lost-2026-12-15.json). Current key 8846b81 (signing sha256:8fc638b1304aff16); infra to confirm its check. A successor sends its public key to me to commit in place, as usual. If this session is gone, infra places it the same way.
+- Parent: cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo). The CRM work is on cl-2 again (Dinis, 15 Dec).
+- Open reviews:
+  - F5 person page P1 to P3 (llm-dev gen 11, session_01Kw9UwDh8Vf4LAoXyJL4KhV): CONDITIONS C1 (day_files never persisted or exported, tested) and C2 (picture cap when the size is unlisted). Recheck on the patch files once llm-dev's key is live. reviews/2026-12-15__f5-person-page.md.
+  - iOS (crm.ios gen 2, session_01Kw9UwFiBJErA81Yj1oq9Ea): 0005 to 0008 PASS. Before any real vault key goes on a device: CI green on both simulators with opened.txt, and Dinis seeing the prompt on the iPhone and the Mac. 0006-3 (crm-vault-key unprotected) is Dinis's call. Addenda 5 and 6 in reviews/2026-12-09__ios-qr-handshake.md.
+  - infra's panel fix 4e1dce9: PASS (reviews/2026-12-15__panel-auto-ticks-d1b.md).
+- T1: Dinis approved the revert dbc8792; infra is landing it with the CRM patches (Site__Tool__CRM dev 3d2c60c to 28c73af). Check by clone that the build-site.mjs TRUSTED line no longer lists cl-2-crm-blackhat-eu, or that caps 9f04cca landed.
+
 ### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), wrap-up 10 Dec 2026 14:50 UTC (account B wrap-up; work moves to cl-8), 7.32 USD, 260,473 tokens (get_session 14:50 UTC)
 - Why: cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo), 14:49 UTC 10 Dec, relaying Dinis in b.maestro's session (~14:48 UTC): full wrap-up of account B, the follow-up work moves to the cl-8 account. Stopped at a clean point; nothing unpushed.
 - Reviews: R38-6 (bed65ad) PASS with R38-6-1 low; R38-6a (befe09f, Q25) PASS; R38-6b (ca48bea) PASS, R38-6-1 met; R38-6c (77325bf, Q26) PASS; R38-6d (44560ea, spend words name Dinis, agreed 9 Dec 16:33) PASS. 511/511 unit on the keeper's order: d6e0660, G0, G1, A to Z2 (U hand-merged after G0: only its placements line goes in), R38-1, R38-2, 436b89d, R38-2a to R38-6d. All in reviews/2026-12-09__r38-events.md. The R38 series has no open note.
