@@ -209,4 +209,5 @@
 - 20:33 Simulation h2-tier-a e4d7591..a6a4a56 (review fixes): pass.
 - 20:35 Simulation h1-tier-b rebased ac3d51a..cb3192c: pass.
 - 20:42 Simulation h1-tier-b v0.2 ac3d51a..e201966: pass; SIM-6 info (PyPI opensim provenance, pin by hash).
-- 20:44 Simulation h1-tier-b ac3d51a..3a874c1: SIM-6 closed (hashes match PyPI), pass, 48f4f35. Queues empty.
+- 20:44 Simulation h1-tier-b ac3d51a..3a874c1: SIM-6 closed (hashes match PyPI), pass, 48f4f35.
+- 20:51 Simulation h1-tier-b-lai 73e59b4..826dc8e: pass, 0dc1c5e. Queues empty.
