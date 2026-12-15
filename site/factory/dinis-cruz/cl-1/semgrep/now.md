@@ -204,4 +204,5 @@
 - 19:42 to 19:51: Site__Health 884d4ce (rebase confirmed), MyKneeScore change-control to a10c284, Skeleton sk-fixes bd19550..bca9940 (SK-1 closed: official three r180 verified against npm): all pass.
 - 20:15 Simulation (new repo, read-only clone; keeper cl-1.health.simulation, session_018yvwtLfC9K3Ht8zFUAApiQ) b298468..de47c66: pass. Nit: no CSP on its pages.
 - 20:19 Simulation b298468..6b25cd7 (review fixes, CSP added): pass, 817ce00.
-- 20:25 Simulation h2-tier-a e4d7591..16cf819: pass, 5dad3f9 (base tree equals the attested 6b25cd7). Queues empty.
+- 20:25 Simulation h2-tier-a e4d7591..16cf819: pass, 5dad3f9 (base tree equals the attested 6b25cd7).
+- 20:31 Simulation h1-tier-b e4d7591..0673a86 (first Python, offline OpenSim): pass. Queues empty.
