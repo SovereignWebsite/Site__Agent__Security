@@ -179,4 +179,5 @@
 - 01:25 Supplements catalogue v1 942ec2d..2889fa0: pass after triage, b198d63; SUP-5 nit.
 - 01:48 Template 8799e31..66c7e4b (B18, one rating per area, API v0.9): pass, 6c09580.
 - 02:06 Template 66c7e4b..0111757 (HC76 fixes): pass, 0333bb8.
-- 02:09 MyKneeScore API v0.8, paper scores, profile note 49f0ef8..4d6d4e4: pass after carry and rescan, 00d9ee3. Queues empty.
+- 02:09 MyKneeScore API v0.8, paper scores, profile note 49f0ef8..4d6d4e4: pass after carry and rescan, 00d9ee3.
+- 02:13 MyKneeScore 4d6d4e4..de1672b (MKS-7, MKS-8): pass, e8cc183. Queues empty.
