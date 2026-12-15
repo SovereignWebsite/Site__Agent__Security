@@ -213,4 +213,5 @@
 - 20:51 Simulation h1-tier-b-lai 73e59b4..826dc8e: pass, 0dc1c5e.
 - 21:00 Simulation h3-tier-b 73e59b4..650a455: pass, 0b9763c.
 - 21:01 Simulation h3-tier-b rebased a516652..0708dcd: pass.
-- 21:08 Skeleton top-bar bca9940..766fca2: pass, 3f670f7. Queues empty.
+- 21:08 Skeleton top-bar bca9940..766fca2: pass, 3f670f7.
+- 21:25 Simulation h3-tier-b a516652..d81e211 (first baseline) and Site__Health family 884d4ce..65b0b65 (3 files by hash; nit on the home list URL filter): pass after triage, 7602245. Queues empty.
