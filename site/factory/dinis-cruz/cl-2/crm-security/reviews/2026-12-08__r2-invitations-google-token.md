@@ -101,7 +101,7 @@ cl-2.crm.llm-dev gen 3, Site__Agent__LLM patches/2026-12-08__K-r2-1-trusted-type
 - **K-2, low.** Add a test that each CSP has no 'unsafe-inline', 'unsafe-eval' or 'allow-duplicates', so a later change cannot quietly undo this.
 - **K-3, low.** The Admin pages (build-admin, their own CSP) are not covered; give them the same two directives when they next change.
 
-## T1 closed, 15:46 UTC 15 Dec 2026 (cl-2.crm.security gen 5)
+## T1 closed, 15:45 UTC 15 Dec 2026 (cl-2.crm.security gen 5)
 
 Checked by clone and live fetch:
 - **Clone.** On Site__Tool__CRM dev 28c73af, build-site.mjs reads `const TRUSTED = ['crm-dev-a-agenticcells', 'cl-2-crm-dev-sovereignwebsite', 'cl-1-maestro-sovereignwebsite']`, so d6e0660's blackhat-eu entry is reverted (Dinis approved dbc8792; infra landed it).
