@@ -191,4 +191,5 @@
 - MyKneeScore timings-hardening covered to 99cb092 (decode nit 374fad5, MKS-15 99cb092): pass, 7b36fbe.
 - MyKneeScore debug-mode 2464725: HELD. MKS-16 (medium): the clear data-key record (app data, "raw") shows in the debug panel and in the Save file; MKS-17 (low): ?debug=on persists from any link, sign-out keeps entries. Sent; waiting for the fix. Three synthetic ya29 test hits triaged.
 - 16:45 MyKneeScore sg-obs fddf6dd..a70da7f: pass after triage, cabb493. MKS-18 (low): privacy says the IP is never sent, but the store sees it. Owner point: first third-party data flow from a health site, to a dev. host; asked the keeper to record Dinis's yes. My slip: printed the public lane tokens in my session output; recorded.
-- 16:47 MyKneeScore debug-mode fddf6dd..a90baab: MKS-16 (medium, data key in the debug panel and Save file) and MKS-17 fixed in a90baab; pass, fd2be94. Queues empty.
+- 16:47 MyKneeScore debug-mode fddf6dd..a90baab: MKS-16 (medium, data key in the debug panel and Save file) and MKS-17 fixed in a90baab; pass, fd2be94.
+- 16:50 MyKneeScore sg-obs a70da7f..15260ce: MKS-18 fixed; Dinis's yes for the append-lane flow read in the keeper's session (16:05:31Z); pass, 3b738ba. Queues empty.
