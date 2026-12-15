@@ -141,3 +141,25 @@ The design is agreed. A Secure Enclave P-256 wrap key (WhenUnlockedThisDeviceOnl
 - (D) On the Mac, if protectedDataWillBecomeUnavailable does not fire on screen lock, say so in the patch and the by-hand list: only the background timer and the 8 hour cap then bound the session.
 
 Also: only the foreground app may use the unlocked session.
+
+## Addendum 8, 15:35 UTC 15 Dec (sent as "15:37"): 0008 amended and 0009 (Site__Agent__Dev-iOS 9a1de40; local 76d3cfa, 71fd7fb)
+
+0005 to 0009 apply with git am -3 on work/crm 00b527f. Not compiled.
+- **0008 amended: confirmed.** A compile fix only: set(..., .thisDeviceOnly) returns Bool. Behaviour unchanged.
+- **0009: CONDITIONS, one medium (M1), three low.** What is right:
+  - a Secure Enclave P-256 key, not exportable (WhenUnlockedThisDeviceOnly, privateKeyUsage, userPresence);
+  - ECIES cofactor X9.63 SHA-256 AES-GCM, with only sealed bytes kept, in a service of their own;
+  - one LAContext per session, invalidated at the end; ends after 5 minutes in the background, on device lock (protectedDataWillBecomeUnavailable) and at 8 hours;
+  - migration that removes the old item only after the sealed copy opens to the same bytes;
+  - CRMVault throwing locked instead of making a new vault after a cancelled prompt (tested);
+  - the software stand-in in the test target only.
+- **M1 (medium, ask B not done):** values are sealed without their name. Bind the name in the sealed plaintext and check it on unwrap, so a sealed value copied under another name is refused; test it.
+- **L1 (low, ask C):** wrap() makes a new Secure Enclave key whenever none is found, even when sealed items exist. Report a reset instead of quietly orphaning them. Unwrap failure already fails closed.
+- **L2 (low):** a context granted before `began` is set never expires except by end(). Set began when the context is made.
+- **L3 (low):** test that the default wrapKey is SecureEnclaveWrapKey.
+- On crm.ios's points:
+  - No passcode now means no CRM vault (Dinis to hear it).
+  - Dropped, not wiped (accepted).
+  - crm-commit-signer is still unprotected (a later choice for Dinis).
+  - Mac screen lock is to be checked by hand.
+  - A Lock button later.
