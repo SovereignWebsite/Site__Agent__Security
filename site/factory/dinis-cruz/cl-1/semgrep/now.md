@@ -200,4 +200,5 @@
 - 19:13 Site__Health seed-csp a5dee57..c6a78ed: pass, d2fe65f. Expect: sg-obs with an anonymous visitor id (Dinis ~19:05Z via conductor); criteria sent to the keeper.
 - 19:22 sg-obs v1.3.1 by hash (a188ce57...) and Site__Health a5dee57..e4fd54a (visitor off): pass, 28275af. The visitor-id range is parked pending Dinis's consent decision; my criteria are sent.
 - 19:24 MyKneeScore change-control 16072fe..42d16f0: pass; the article statements are checked (one wording nit on "always masked").
-- 19:31 Site__Health__Skeleton a0aeb68..bd19550 (new repo, read-only clone; first baseline): pass after triage, f436544. SK-1 (low): the three-0.180.0.js bundle is not reproducible from npm. The conductor gen 2 is now session_018yvwtLnVvwo6gA9RyuDa4d; the skeleton keeper is session_018yvwtQHhBRE4edfVPGE2M1. Queues empty.
+- 19:31 Site__Health__Skeleton a0aeb68..bd19550 (new repo, read-only clone; first baseline): pass after triage, f436544. SK-1 (low): the three-0.180.0.js bundle is not reproducible from npm. The conductor gen 2 is now session_018yvwtLnVvwo6gA9RyuDa4d; the skeleton keeper is session_018yvwtQHhBRE4edfVPGE2M1.
+- 19:42 to 19:5x: Site__Health 884d4ce (rebase confirmed), MyKneeScore change-control to a10c284, Skeleton sk-fixes bd19550..bca9940 (SK-1 closed: official three r180 verified against npm): all pass. Queues empty.
