@@ -32,6 +32,7 @@
 - 15:37 UTC: iOS 0009 at bd7fa28 PASS, no open note (L2 met). Addendum 10.
 - 15:40 UTC: E1 PASS; E2 PASS with low E2-1 (subject to Ask fenced); F5 C2 still open; mail-text rules sent. 560/560.
 - 15:45 UTC: W1 PASS sent to infra. T1 CLOSED: TRUSTED on Tool dev 28c73af and the live /app/trusted.js list only the three keepers; no blackhat-eu key.
+- 15:46 UTC: F5-3 PASS; F5, E1, E2 and W1 have no open notes. E3(a) send off (Dinis via crm.workflow).
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).

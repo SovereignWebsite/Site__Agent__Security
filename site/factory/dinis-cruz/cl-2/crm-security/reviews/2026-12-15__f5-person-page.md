@@ -41,3 +41,12 @@ F5-1, F5-2, E1 and E2 applied with git am -3 on Site__Tool__CRM 28c73af: clean; 
 ## Addendum 3, 15:44 UTC 15 Dec: W1 workshop frame landmark name (Site__Agent__LLM 080bd8f)
 
 **PASS.** Applies cleanly on 28c73af. One constant aria-label is set with setAttribute on the frame's own nav.sws-top, in both copies: no reads, no HTML, no vault data.
+
+## Addendum 4, 15:46 UTC 15 Dec: F5-3 (Site__Agent__LLM ca15326; signed commit 5f58288)
+
+Applies cleanly on 28c73af after F5-1, F5-2, E1 and E2; 563/563. **PASS; F5, E1, E2 and W1 now have no open notes.**
+- C2 met: a size that is not finite, or below 0, is refused before any read (tested).
+- P2-1 met: photos only from photos/ or people/<slug>/ (tested).
+- E2-1 met: the subject goes to Ask as subject_as_the_sender_wrote_it, with hidden characters marked, cut to 200, inside the records fence (tested).
+
+Dinis (via crm.workflow, ~15:24 UTC): only he sends, and the CRM at most makes drafts, so E3(a) is off.
