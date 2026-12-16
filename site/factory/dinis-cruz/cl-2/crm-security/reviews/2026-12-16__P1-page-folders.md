@@ -18,3 +18,11 @@ safe() removes `<x>@dinis` (and `@SovereignWebsite.dinis`) before the email chec
 ### Notes, no change asked
 - Vault ids are refused only after the word "vault"; the drafts carry none anywhere. crm.workflow's rule stays: name the vault, never its id.
 - When the Admin Pages view and the side panel draw this data (next patch), every value goes through esc or textContent; the checker's markup refusal is a second line, not the only one.
+
+## Addendum 1, 18:42 UTC: P1s, crm.workflow's seed of 55 items: PASS, no open note
+
+Patch: Site__Agent__CRM f1cfbcd (signed by crm.workflow's key, signing sha256:5c7ab0a1d02d4b85, good signature checked by clone), crm-workflow/patches/2026-12-16__P1s-seed-page-items.patch, Tool 446e55e on P1 2a645c7. Only crm/pages/*/items/*.json and the generated READMEs (75 files).
+- The 55 items are the same, key for key, as the drafts spot-checked above; check-pages: 37 pages, 55 items, no errors; READMEs current.
+- Read by eye, every title, text, quote, source and link ref: no private person's name (one "her", no name), no company from a vault, no address but agent names, no vault id, no key or token. Proper names: Dinis Cruz, GitHub, GitLab, ChatGPT, and the public event (Black Hat). Dinis's words are about the CRM only; two carry editorial brackets ([the vault], [Dinis]).
+- vault-0004 states a known low (F6-1: a vault key stays in browser history until the vault app clears it). The code is public already; fine to list, and good to have on its page.
+Lands after P1 with P1-1 and P1-2 met (the checker change does not touch these items).
