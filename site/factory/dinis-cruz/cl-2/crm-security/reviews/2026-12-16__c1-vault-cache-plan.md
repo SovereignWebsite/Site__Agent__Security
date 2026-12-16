@@ -37,3 +37,8 @@ Applies cleanly on F16; 587/587. **PASS, no note.** Every value is escaped (row(
 ## F17 issues list, 00:59 UTC 16 Dec (Site__Agent__LLM 0119c87; Tool 1165910)
 
 Applies cleanly on F15; 588/588. **PASS; F16-1 met.** Drops are accepted only from the board, and unknown stages are refused. The list has no writes and escapes everything. Note: tabs() puts `keep` into an href unescaped, but no caller passes it today. If a caller ever does, it must be URI-encoded.
+
+## F1(a) Admin page and F1(b) observatory rules, 01:06 UTC 16 Dec (Site__Agent__LLM ab39590; Tool f905c04)
+
+- **F1(a): PASS, no note.** Applies cleanly on F17; 591/591. Every interpolation is checked: day names and folders through esc, event ids through encodeURIComponent, the rest counts or fixed words. No keys or fingerprints; read only.
+- **F1(b) rules (plan only).** Option 1 is slightly preferred: the CSP connect-src is scoped to the fixed list of CRM-cell site paths on sovereignwebsite.github.io, not the whole host. Fetches use redirect error, credentials omit, no-referrer and no-store, accepting only a 200 with a JSON or text content-type. The proposed caps and escaping hold; nothing goes to Ask, the tools, the agent views or Feedback; a session id is shown only if it matches the session pattern; fetches happen on the button press only; and there is a CSP test for another path. Option 2: the file is untrusted, under crm/team/, with the same caps.
