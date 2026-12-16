@@ -79,3 +79,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## Rows 14 and 15, 03:41 UTC 16 Dec (Site__Agent__CRM e048c7d; Tool 4feb304, e467db1)
 
 **PASS; f19-1, f19-2, T2-1 and the agent-name nit met.** 626/626. Checked over the 10 live decision records: the three vault ids are scrubbed (bb737373 is an org id). Waits are scrubbed, with a build guard; an expired seal is refused; isAgentName is shared. crm.dev's rows 1 to 15 have no open note (the pages.yml lock is with infra).
+
+## L3, 03:47 UTC 16 Dec (Site__Agent__LLM 7fbda35; Tool 5cfdcb7, rebased 0011)
+
+**PASS; the agent-name nit met.** 627/627. Ask labels agents through crm.mjs isAgentName, and the fallback form equals AGENT_NAME (tested). The full staging order has no open note; the pages.yml lockfile is with infra.
