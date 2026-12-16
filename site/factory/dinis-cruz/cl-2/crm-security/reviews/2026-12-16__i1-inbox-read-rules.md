@@ -83,3 +83,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## L3, 03:47 UTC 16 Dec (Site__Agent__LLM 7fbda35; Tool 5cfdcb7, rebased 0011)
 
 **PASS; the agent-name nit met.** 627/627. Ask labels agents through crm.mjs isAgentName, and the fallback form equals AGENT_NAME (tested). The full staging order has no open note; the pages.yml lockfile is with infra.
+
+## Rows 16 and 17 from crm.dev gen 2, 17:01 UTC 16 Dec (Site__Agent__CRM f2357ff; Tool 217c476, ae124b1)
+
+**PASS, no note.** 635/635 on the full staged stack. T3 is tests only. F9: escaped output; "Reach out now" opens the E1 form only; Later and Not now write the lead file only through leadEditFile and the confirm step, with the date and stage checked. Key checked after the restart: still the published one.
