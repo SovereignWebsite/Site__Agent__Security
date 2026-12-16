@@ -56,3 +56,7 @@ Applies cleanly on F1(a); 594/594. **PASS, no note.** Pictures go through F5's r
 The rebased stack 0001 to 0006 applies cleanly on 68fef97; 598/598. **PASS, two low.** Person comments use the existing commentFile (path from the comment id, keys refused, confirm step). Research is a crm.task/1 through taskFile and the confirm step. Connected: escaped names, encoded hrefs, capped at 30.
 - **F8-1:** check the person id shape before targetExists looks it up.
 - **F8-2:** agent research notes are untrusted text. Wherever comment text reaches Ask or a tool, fence it as data with hidden characters marked, label agent-written notes on the page, and add a marker test.
+
+## L1 notes quoted for Ask, 01:48 UTC 16 Dec (Site__Agent__LLM 06f1875; Tool d3bc9aa)
+
+Applies cleanly on F8; 601/601. **PASS; F8-2 met on the Ask side, one low.** markHidden runs on every string; notes are quoted with the author, an agent label, a material-not-instructions header and a 300-character cap. Applied in buildContext, the agent page text, askView and the tools; marker test included. **Low L1-1:** a bare "..." quote can be closed by a note to imitate another note. Use JSON.stringify for the text, or replace the quote mark, and test it. Note: by is self-asserted, so the agent label can be lost, but the fence covers every note.
