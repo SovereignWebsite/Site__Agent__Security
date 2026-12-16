@@ -71,3 +71,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## T2, 03:30 UTC 16 Dec (Site__Agent__CRM 6eccdd8; Tool 4069c70)
 
 **PASS, one low.** Tests and CI only; design-fixes uses setHTML instead of innerHTML. **T2-1:** with relative dates, the expired-seal replay refusal is no longer tested; add a deliberate expired case.
+
+## CI2, 03:32 UTC 16 Dec (Site__Agent__CRM 5541e15; Tool 939da44)
+
+**PASS; CI1-1 met for crm-tests.** A lockfile with sha512 integrity for playwright and playwright-core 1.49.1, @axe-core/playwright 4.10.1 and axe-core 4.10.3, installed with npm ci; the leak-scan allow is scoped to the lockfile. pages.yml (the deploy job) has the same gap: passed to infra as a low.
