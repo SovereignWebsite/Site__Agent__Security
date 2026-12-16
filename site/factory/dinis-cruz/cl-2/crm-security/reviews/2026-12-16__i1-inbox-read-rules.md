@@ -36,3 +36,7 @@ Both apply cleanly on I1; 608/608.
 - **V1: PASS.** The vault menu shows names only, built with createElement and textContent; it opens through openKept, whose key comes from ME.vaultKey.
 - **CH1: PASS, one low.** Text only; commit links only for a github.com repository and a hex commit; same-origin fetch. **CH1-1:** add the strict CSP meta to /changes/ (no unsafe-inline).
 - I1-1 is still open: the I1 patch still carries the .pyc.
+
+## F8b, 02:54 UTC 16 Dec (Site__Agent__CRM 878817f; Tool 36553cb)
+
+Applies cleanly on CH1; 610/610. **PASS; F8-1 and F8-2 (the page half) met.** The person slug is checked before any lookup; agent-written comments are labelled on every comments section. Nit: isAgentAuthor and llm.mjs looksLikeAgent disagree; share one. I1-1 is still open.
