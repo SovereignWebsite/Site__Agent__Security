@@ -29,3 +29,7 @@ Applies cleanly on C1; 582/582. **PASS; C1-1 to C1-3 met, and C1 has no open not
 ## F16 Tasks board, 00:42 UTC 16 Dec (Site__Agent__LLM 8619870; Tool 983d84b)
 
 Applies cleanly on C1a; 585/585. **PASS, one low.** Markup through esc only. The one write is a stage change through editTaskFiles (live vault tasks only), then the confirm step, freshen and read-back. Nothing new goes to Ask, the tools or Feedback. **Low F16-1:** a drop falls back to text/plain from outside the board. Accept drops only from the board itself, and check the stage against TASK_STAGES in askMoveTask.
+
+## F15 Vault page, 00:51 UTC 16 Dec (Site__Agent__LLM a052f34; Tool 967bee8)
+
+Applies cleanly on F16; 587/587. **PASS, no note.** Every value is escaped (row() takes escaped values; each call checked). No key or fingerprint appears; holders show by name and kind; twin.vault is a vault id. The app button is F6's, so F6-1 still applies. Nothing new goes to Ask, the tools or Feedback.
