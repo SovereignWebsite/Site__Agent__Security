@@ -67,3 +67,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## CI1a, 03:20 UTC 16 Dec (Site__Agent__CRM dc3c7ab; Tool 23ce71b)
 
 **PASS, no note.** CI only: five more browser tests, on llm-dev's 0007 to 0010 over row 10; no new dependency.
+
+## T2, 03:30 UTC 16 Dec (Site__Agent__CRM 6eccdd8; Tool 4069c70)
+
+**PASS, one low.** Tests and CI only; design-fixes uses setHTML instead of innerHTML. **T2-1:** with relative dates, the expired-seal replay refusal is no longer tested; add a deliberate expired case.
