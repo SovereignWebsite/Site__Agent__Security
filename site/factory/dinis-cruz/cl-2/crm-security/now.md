@@ -35,6 +35,8 @@
 - 15:46 UTC: F5-3 PASS; F5, E1, E2 and W1 have no open notes. E3(a) send off (Dinis via crm.workflow).
 - 00:02 to 00:25 UTC 16 Dec: F6 and SF1 PASS (F6-1 low: key in browser history); C1 vault cache plan answered (00:05), C1 PASS with three lows, C1a PASS (no open note). Key survived the overnight restart (checked against the published key).
 - 00:25 UTC 16 Dec: standing yes relayed (Dinis 00:22 UTC, Site__Agent__Maestro 61bd8ed): account B agents may use SG_SEND_ACCESS_TOKEN for SG/Send vaults. Not needed for my reviews (R16); never printed, committed or passed on.
+- 00:43 to 03:21 UTC 16 Dec: reviewed F16, F15, F17, F1(a) (plus F1(b) rules), F17a, S2 fix (urgent, live), F8, L1, L2, L1a and 0010 (llm-dev gen 12); and from cl-2.crm.dev gen 1 (new CRM code agent, session_01Kw9UwDUn5kT5hBmpXxDN6o): F8-fix1, CI1, I1 (plan rules, then CONDITIONS for a committed .pyc, then PASS), V1, CH1, F8b, T1, F12, f19A (public boundary, checked over the 10 live decision records), f19B, CI1a. All PASS. Open lows: CI1-1 (lockfile), f19-1 and f19-2 (scrub vault ids and agents' waits), agent-name nit. L2 found the vault app's Ask told people "on this device" while sending to OpenRouter since S12: passed to the conductor for Dinis.
+- 03:21 UTC: one verdict list for rows 1 to 11 and 0006 to 0010 sent to infra and the conductor for Dinis's morning yes. The full 21-commit set gives 623/623 on Tool dev 68fef97 here.
 
 ## Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), up 15:04 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) at gen 3's hand-over; start prompt Site__Agent__Conductor 808d408 (cl-2.crm.security.gen4.md).
