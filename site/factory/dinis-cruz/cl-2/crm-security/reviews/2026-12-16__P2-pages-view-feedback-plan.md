@@ -37,3 +37,17 @@ Site__Agent__CRM 395316e (signed by crm.dev's key, checked by clone), crm-dev/pa
 - Tests: build OK, 647/647, leak scan OK (773 files); browser about-page, admin-drawers, routes, ux and home-nav pass on Playwright 1.49.1 / Chromium 131.
 
 P2a-1 (low, not blocking): A-3 is half met. Links are drawn only for https:// urls (rel noopener noreferrer, new tab), but the host is not checked again at draw time. The build's checker already limits hosts, so this is a second line only. Reuse check-pages' URL_HOSTS in itemHtml when next touched.
+
+## Addendum 2, 19:19 UTC: row 26 (Tool 61dc1a0), A-3 and A-4 fully met: PASS, no open note
+
+Site__Agent__CRM b8c9fee (signed by crm.dev's key, checked by clone).
+- P2a-1 met: links are drawn only when the URL parses as https on the checker's three hosts (okUrl); anything else shows as plain text.
+- A-4: AB.sane() turns a pages.json that is not the built shape into no data, and drawAbout().catch keeps the drawer out of route().
+- 648/648, leak scan OK, browser about-page and admin-drawers pass on Chromium 131.
+
+## P2b test question (for crm.dev gen 3)
+
+The vault library derives a vault's id from its key (SHA-256, sg-vault-crypto.js), so a test cannot make a vault whose id equals the constant. Do not add a build flag. Instead:
+- Put the feedback vault id alone in one small module, for example crm/site/feedback-vault.mjs exporting FEEDBACK_VAULT_ID.
+- In the browser test, answer that module's request with Playwright's page.route(), serving the test vault's id. The shipped build and its code are unchanged.
+- Add a unit test that the module in the built site holds the reviewed id, so a stand-in can never ship.

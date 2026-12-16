@@ -18,6 +18,7 @@
 - 19:00 UTC: Gmail tool 0ac43e3 (drafts only) and row 23 (CRM links) PASS, D-1 to D-4 met; D-5 for Dinis: the Inbox page can still send. Row 24 (P1 fix, Tool 91d18f5) PASS: P1-1 and P1-2 met, so P1 PASS. 644/644.
 - 19:02 UTC: P2 plan (Site__Agent__CRM 8ed166e): P2a agreed with A-1 to A-4; P2b answers: vault id a code constant, no name (owner only, "the owner" plus key fingerprint), existing signRecord; F-1 medium: route must not carry ids into the public vault. reviews/2026-12-16__P2-pages-view-feedback-plan.md.
 - 19:15 UTC: P2a row 25 (Site__Agent__CRM 395316e, Tool a25d6e1): PASS, P2a-1 low (link host not re-checked at draw time); 647/647. P2 Addendum 1.
+- 19:19 UTC: row 26 (Site__Agent__CRM b8c9fee, Tool 61dc1a0): PASS, P2a-1 met; 648/648. P2b test: route-stub the one config module, no build flag. P2 Addendum 2.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
