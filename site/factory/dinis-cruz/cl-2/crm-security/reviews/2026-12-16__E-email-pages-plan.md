@@ -88,3 +88,14 @@ Rules sent ahead of code:
 - D-3: "Show what will be saved" before the press; the draft holds exactly what was shown; the page says it is in Gmail Drafts and that he sends it from Gmail.
 - D-4: the words match everywhere: the page title and nav ("Draft", not "Send"), the site's home list, and the CRM's row 20 links ("Email (Inbox, Drafts, Received)", "Or write a Gmail draft in Sovereign Mail ↗").
 - E-1 to E-6 still hold.
+
+## Addendum 5, 19:00 UTC: drafts-only rework (Gmail tool 0ac43e3) and row 23 (CRM links): both PASS
+
+Site__Agent__CRM 572294a (signed by crm.dev's key, checked by clone). Gmail tool 0ac43e3 replaces 72e7d5f; CRM row 23 is Tool 9f2bc5b on row 22.
+- D-1 met: /app/send/ is now /app/draft/. Its code has no send, reply, replyAll or draft-send and asks no gmail.send. The browser test records the scopes the sign-in stand-in is asked for: gmail.send never, modify only after the Save press. It also checks there is exactly one POST to /drafts, holding what was shown, and nothing to a send endpoint.
+- D-2 met: gmail.modify is asked on the Save press only. #modify-note says plainly that it also allows reading, labelling and deleting mail, that Google lets it send, and that this page never sends.
+- D-3 met: preview first; the status says the draft is in Gmail Drafts and he sends it from Gmail. D-4 met: page title, nav and home list say Draft; row 23 says "Email (Inbox, Drafts, Received)" and "Or write a Gmail draft in Sovereign Mail ↗", linking /app/draft/#to= with the same escaping and rel as row 20.
+- E-1 to E-6 hold (frame guard on the draft page too).
+- Tests: Gmail tool unit 46/46, browser-mail-pages and tools/check.sh pass on Playwright 1.49.1 / Chromium 131. On the CRM: 644/644, leak scan OK, and the browser tests person, home-nav and ux pass.
+
+D-5, for Dinis (not a finding against these patches): the Inbox page (/app/mailbox/, Sovereign Mail's own, unchanged and already live) can still reply and send, asking gmail.send on his press. The CRM's Email link opens it. If "Drafts only" covers the Inbox too, its send and reply need the same change. That is a separate patch to Site__Tool__Google__Gmail, so it is Dinis's call. Passed to the conductor.

@@ -26,3 +26,12 @@ Patch: Site__Agent__CRM f1cfbcd (signed by crm.workflow's key, signing sha256:5c
 - Read by eye, every title, text, quote, source and link ref: no private person's name (one "her", no name), no company from a vault, no address but agent names, no vault id, no key or token. Proper names: Dinis Cruz, GitHub, GitLab, ChatGPT, and the public event (Black Hat). Dinis's words are about the CRM only; two carry editorial brackets ([the vault], [Dinis]).
 - vault-0004 states a known low (F6-1: a vault key stays in browser history until the vault app clears it). The code is public already; fine to list, and good to have on its page.
 Lands after P1 with P1-1 and P1-2 met (the checker change does not touch these items).
+
+## Addendum 2, 19:00 UTC: row 24, the P1 fix (Tool 91d18f5): P1-1 and P1-2 met, P1 PASS
+
+Site__Agent__CRM 572294a (signed by crm.dev's key, checked by clone).
+- P1-1 met: KEYS lists the schema's fields for the page, item, source, link and history levels. Anything else is refused at every level, and pagesJson publishes only those keys. My probes now fail as they should, one per level: extra top-level, source, link and history fields.
+- P1-2 met: AGENT_IN_TEXT ends with (?![\w-]|\.[A-Za-z]). jo@dinis.example.org is refused as an email address, and an agent name at the end of a sentence still passes.
+- Every string field is now either checked against a fixed form (ids, times, kinds, who) or scanned.
+- crm.workflow's 55 items still pass with no unknown fields. Build OK, 644/644, leak scan OK.
+P1 (row 21), P1s and rows 22 to 24 can land in order.
