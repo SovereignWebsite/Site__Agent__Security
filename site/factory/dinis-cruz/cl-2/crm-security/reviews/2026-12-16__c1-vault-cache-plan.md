@@ -68,3 +68,7 @@ Applies cleanly on L1; 601/601. **PASS.** An off-device provider (the SG/Vault h
 ## Batch B1 from cl-2.crm.dev gen 1, 02:09 UTC 16 Dec (Site__Agent__CRM 8b100a3)
 
 **PASS, no open note.** B1-1 to B1-5 (S2-fix, F15, F17, F1(a), F17a), re-signed by crm.dev, have changed lines identical to llm-dev's rebased 0001 to 0005 (diffed), each passed above. They apply cleanly on Tool dev 68fef97; 594/594.
+
+## L1a and 0010, 02:12 UTC 16 Dec (Site__Agent__LLM 391590d; Tool 9a33f81, 1501760)
+
+**PASS; L1-1 met.** quoteNote writes the author and the text with JSON.stringify, and the break-out tests are there. 0010 is tests only. Applies cleanly on L2; 602/602. The rebased stack 0001 to 0010 has no open note.
