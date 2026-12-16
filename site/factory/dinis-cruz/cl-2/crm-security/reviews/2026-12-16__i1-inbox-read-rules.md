@@ -96,3 +96,7 @@ The code is sound: strict CSP with connect-src none and trusted types; DOM via t
 3. Synthetic people's names are not marked as made up (CLAUDE.md): mark them, and confirm none is real.
 4. Two .webp screenshots committed: keep them only by choice.
 Optional: object-src none and img-src self in the CSP.
+
+## Row 18 H1, 17:24 UTC 16 Dec (Site__Agent__CRM 98bc9c4; Tool c7f871b)
+
+**PASS, no note.** 636/636. icon() is only called with fixed literals or ids gated by NAV_ICONS; the sprite is inline; names are escaped; no new data paths.
