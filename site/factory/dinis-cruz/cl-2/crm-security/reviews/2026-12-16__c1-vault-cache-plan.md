@@ -17,3 +17,11 @@ On the full stack (F5-1 to SF1, with RB1 and F5-4) on Tool dev 9ff3042: applies 
 - **C1-1 (rule 1):** the copy is not gated on unlock. Accepted as the same bar as the identity and the recalled vault key, but it should be said once to the person (on "remember" or the You page).
 - **C1-2 (rule 4):** clear the copies on log-out and identity change, and expire a copy after 30 days unused.
 - **C1-3 (rule 5):** run the marker leak tests once through readWithCopy (copy and changes).
+
+## C1a, 00:25 UTC 16 Dec (Site__Agent__LLM fb1ba6b; Tool d7f2d69)
+
+Applies cleanly on C1; 582/582. **PASS; C1-1 to C1-3 met, and C1 has no open note.**
+- The copy opens only after the unlock, and the footer states that it is protected like the browser profile.
+- AAD = version, vault id, head, key tag and identity tag. The tags are truncated SHA-256 with a domain prefix, recomputed and never stored.
+- Copies are cleared on Forget, log-out, Forget this vault, a changed key or identity, and after 30 days unused; there is an off switch.
+- A copy gives byte-identical files to a full read (tested), so nothing new reaches Ask, the tools, the agent view or Feedback.
