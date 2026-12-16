@@ -77,3 +77,9 @@ Applies cleanly on the landing order at 9ff3042; 570/570. **PASS, one low.** saf
 ## Addendum 9, 16:15 UTC 15 Dec: F5-4 at 21919d5 (Site__Agent__LLM b0b624a)
 
 **PASS; F5-4-1 met.** Applies cleanly on S3; 570/570. safeRoute, run here, masks the person and company segments of debriefs, #/company (with its query dropped), an event's person, and the draft, thread and search routes; days stay. The F5 series has no open note.
+
+## Addendum 10, 00:02 UTC 16 Dec: F6 (open in the vault app, header) and SF1 (seal-for carries its signer) (Site__Agent__LLM ceab080; signed commits fc72813, 7ce86b0)
+
+Both apply cleanly on Tool dev 9ff3042; 545/545.
+- **SF1: PASS.** The s1 line is the public signing key only. In me.js receive(), a carried signer opens a code only when sharing by confirm is allowed, its fingerprint equals the signer and the signatures check, and the person confirms. The code is then untrusted: it cannot replace a held vault key, and its token is not kept.
+- **F6: PASS, low F6-1.** The same mechanism as the You page: key after #, a new tab with noopener, vault mode with a kept key only. The key stays in that browser's history, and in synced history if sync is on. Ask the vault app to clear the fragment on load (history.replaceState), and tell Dinis meanwhile.
