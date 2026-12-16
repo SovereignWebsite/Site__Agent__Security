@@ -52,3 +52,10 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## F12 Today by event, 03:10 UTC 16 Dec (Site__Agent__CRM 404c036; Tool ce41477)
 
 **PASS, no note.** Applies cleanly on T1; 613/613. Everything not escaped or encoded is a count, a fixed word or the reviewed dueHtml; ids are encoded in links; read only.
+
+## f19 Slice A, public Admin decisions, 03:15 UTC 16 Dec (Site__Agent__CRM 236b190; Tool c42fd72)
+
+**PASS on the public boundary, two low.** decisionDetail was run over all 10 current public decision records: no private names, keys, tokens or sessions; two public fingerprints and four vault ids, all already in a public repository; escaped and capped at 600. It widens the audience, not what is public.
+- **f19-1:** scrub vault ids in prose to "[vault id]".
+- **f19-2:** run the waits from agents' files through the same scrub, plus a build check for @addresses and key-shaped text.
+- Rule for later slices: no private person named on Admin; agent names only.
