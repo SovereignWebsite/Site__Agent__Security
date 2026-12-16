@@ -25,3 +25,7 @@ Applies cleanly on C1; 582/582. **PASS; C1-1 to C1-3 met, and C1 has no open not
 - AAD = version, vault id, head, key tag and identity tag. The tags are truncated SHA-256 with a domain prefix, recomputed and never stored.
 - Copies are cleared on Forget, log-out, Forget this vault, a changed key or identity, and after 30 days unused; there is an off switch.
 - A copy gives byte-identical files to a full read (tested), so nothing new reaches Ask, the tools, the agent view or Feedback.
+
+## F16 Tasks board, 00:42 UTC 16 Dec (Site__Agent__LLM 8619870; Tool 983d84b)
+
+Applies cleanly on C1a; 585/585. **PASS, one low.** Markup through esc only. The one write is a stage change through editTaskFiles (live vault tasks only), then the confirm step, freshen and read-back. Nothing new goes to Ask, the tools or Feedback. **Low F16-1:** a drop falls back to text/plain from outside the board. Accept drops only from the board itself, and check the stage against TASK_STAGES in askMoveTask.
