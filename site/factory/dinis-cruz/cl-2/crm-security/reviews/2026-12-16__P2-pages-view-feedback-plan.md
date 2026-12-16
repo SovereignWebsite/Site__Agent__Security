@@ -26,3 +26,14 @@ Further rules:
 - B-5: tests: no write unless the key and owner are present; path cannot be steered; route ids never reach the record; one file per press; nothing goes to the open vault; signature verifies.
 
 Lanes: of the lanes the plan names, the feedback vault lane (Dinis's yes, 16:47 UTC) is the safest here. It reuses the CRM's existing signed vault write, keeps his words in a vault he chose to make public, and adds no new host or key. The existing sealed Feedback drawer stays for anything private.
+
+## Addendum 1, 19:15 UTC: P2a (row 25, Tool a25d6e1): PASS, one low note
+
+Site__Agent__CRM 395316e (signed by crm.dev's key, checked by clone), crm-dev/patches/2026-12-16__P2a-about-this-page.patch, on row 24.
+- A-1 met: every value goes through esc; the drawer goes through setHTML (trusted types); the `<b>` test passes.
+- A-2 met: the page id is the route's first segment, used only if it is one of the ids in pages.json; the GitHub link is a fixed prefix plus that id; the "Open" link only for a route of fixed shape (#/word or /path/).
+- A-4 met: fetch is same origin and read once; any failure gives null and "not in this build"; drawAbout is not awaited by route(), so it cannot stop a page drawing.
+- No write, no storage, no new CSP host; the icon is a fixed literal.
+- Tests: build OK, 647/647, leak scan OK (773 files); browser about-page, admin-drawers, routes, ux and home-nav pass on Playwright 1.49.1 / Chromium 131.
+
+P2a-1 (low, not blocking): A-3 is half met. Links are drawn only for https:// urls (rel noopener noreferrer, new tab), but the host is not checked again at draw time. The build's checker already limits hosts, so this is a second line only. Reuse check-pages' URL_HOSTS in itemHtml when next touched.
