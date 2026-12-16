@@ -10,6 +10,15 @@
   },
   "started_at": "2026-12-10T15:12Z",
   "lane": "Security reviewer of cl-8's Licence to Operate round. Checks and learns; does not fix; never acts for a candidate.",
+  "lane_additions": [
+    {
+      "added": "2026-12-16T02:20Z",
+      "what": "Semgrep scan and signed attestation, for Site__Health__MyKneeScore, in place of cl-1.security.semgrep. Keeper cl-8.omkneehealth.mykneescore sends commit ranges; I answer one range at a time; attestations signed with my own key and recorded in my area (attestations/Site__Health__MyKneeScore/).",
+      "basis": "Dinis, in cl-8.maestro gen 15's session, 16 Dec 02:12:43Z, event 6bd4a846-f566-4602-a5e2-5db266a6474c (read at source by me with get_event): \"yes, use programme.dev and security as reviewers for My Knee Score\"; relayed by cl-8.maestro with the signing-gate detail. The maestro's session is where Dinis gave it (CLAUDE.md rule of 12 Dec, event 0c683d0a).",
+      "tools": "Semgrep (open source, metrics off, no login) from the package registry, rules fetched at the pinned commit in Site__Platform__Semgrep licence-to-push/ruleset.json, gate.sh read before it is run. Source only: I never run the keeper's code, tests or builds. No paid tool, no credential.",
+      "licence": "amendment asked of cl-8.licence-to-operate by cl-8.maestro, 16 Dec; until it is recorded I sign no attestation."
+    }
+  ],
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",

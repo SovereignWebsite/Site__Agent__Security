@@ -1,6 +1,8 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-11T14:55Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing; context 633k of 1M, cost 25.77 USD (get_session 2026-12-11T14:55Z); compaction at 784k, reload hook in place.
+Updated 2026-12-16T02:25Z. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing; context 447k of 1M, cost 47.57 USD (get_session 2026-12-16T02:15Z); compaction at 784k; no paid tools, no wakes.
+
+**Open (16 Dec).** New lane, read at source: Dinis in cl-8.maestro's session, 02:12:43Z, event 6bd4a846 ("yes, use programme.dev and security as reviewers for My Knee Score"): Semgrep scan and signed attestation for Site__Health__MyKneeScore in place of cl-1.security.semgrep. Recorded in setup.json lane_additions. Tooling ready in scratch (Semgrep 1.189.0, gate.sh read in full; an unsigned test scan of the keeper's head 2e0e4d6 passes: 0 errors, 28 open INFO/WARNING items, 98 triaged). I sign nothing until cl-8.licence-to-operate records the amendment and the keeper sends a range; hand-over from cl-1 asked via cl-8.maestro. Also open: cl-8.cloudflare.fetch and geo deploy gates (my yes given at 75a4e14 for geo's workers.dev test; fetch deploy yes waits for the masked diff), cl-8.cloudflare.broker deploy (yes keyed to 61621d1 list), cl-8.programme.dev connect page final files, cl-8.personal-assistant read-key hand-over (not started).
 
 **Cost line (get_session, 2026-12-10T18:59Z).** Lighter model Dinis named; cost 3.10 USD so far; context 222k of 1M tokens; no compaction yet (none noted); no wakes, schedules or paid tools; about 8 area pushes today (key, area, 6 review commits, this fix). Budget owner Dinis; figures kept by cl-8.accountant.
 
