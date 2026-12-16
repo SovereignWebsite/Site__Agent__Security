@@ -14,6 +14,7 @@
 - 18:39 UTC: P1 row 21 page folders (Site__Agent__CRM d6a29f2, Tool 2a645c7): CONDITIONS, P1-1 medium (unknown keys published unscanned), P1-2 low (agent-name strip lets x@dinis.example through); 641/641; crm.workflow's 55 drafts clean. reviews/2026-12-16__P1-page-folders.md.
 - 18:40 UTC: P1s (crm.workflow, Site__Agent__CRM f1cfbcd, Tool 446e55e): 55 items PASS, read by eye, nothing private. P1 Addendum 1.
 - 18:41 UTC: Dinis (relayed): Send becomes drafts only; 72e7d5f PASS no longer covers what lands. Rules D-1 to D-4 sent ahead (no send scope or call; modify is the only draft scope in G17 v0.8.0, his call; wording incl. row 20). E Addendum 4.
+- 18:54 UTC: row 22 F6 share line and blank company (Site__Agent__CRM 4107928, Tool 180f3d6): PASS, no open note; 642/642. reviews/2026-12-16__row22-F6-share-line.md.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
