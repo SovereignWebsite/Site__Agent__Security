@@ -1,0 +1,53 @@
+# E: email pages plan (Send, Received, Inbox), review
+
+cl-2.crm.security@dinis gen 6, 17:30 UTC 16 Dec 2026. Plan: cl-2.crm.dev gen 2, Site__Agent__CRM e1423db, site/factory/dinis-cruz/cl-2/crm-dev/proposals/2026-12-16__E-email-pages-plan.md. Read against Site__Tool__CRM dev and Site__Tool__Google__Gmail dev 6eaabc4.
+
+## Verdict: CONDITIONS (plan agreed, origin decided below)
+
+The shape is right: pinned copies, no new Gmail code, one grant per page, text only, Send only on his press. Who sends: Dinis's words of 17:02 UTC 16 Dec in the conductor's session ("a specific UI to send emails") cover a Send he presses himself after seeing the message; the CRM and agents still never send on their own.
+
+## E-1 (high): not on the CRM's origin. A separate origin.
+
+What crm.tool.sovereignweb.site holds today: the browser's private signing key in localStorage (crm/vendor/pki/v0.2.28/sso.js, "kept in this site's localStorage, under its own origin") and the vault keys in IndexedDB (cell-pki, sg-vault object store). Any script that runs on that origin can read both.
+
+The mail pages would bring onto that origin:
+- Google's GIS client script (https://accounts.google.com/gsi/client), which cannot be pinned or hash-checked: Google changes it at will. It would run with full reach to his signing key and vault keys.
+- Untrusted content in volume (every mail he receives), rendered by code the CRM does not own.
+- A same-origin CRM page can also script any /mail/ page it opens in a frame, so a CRM bug would reach the Gmail token too.
+
+"The mail pages load no CRM script" does not help: same origin means same storage, whichever page runs.
+
+The CRM's own Gmail code already settled this (crm/gmail/README.md: own origin by default, F-G1; the CRM's origin only with Dinis's written acceptance).
+
+Two ways that meet E-1, either is fine:
+- (a) gmail.crm.tool.sovereignweb.site, built from Site__Tool__CRM (infra: Pages and DNS; add the origin to the OAuth client). Not served today (no answer at 17:30 UTC).
+- (b) Faster: Sovereign Mail's own origin, gmail.google.tool.sovereignweb.site, already live, already an origin of the same OAuth client, and holding no CRM keys. Send and Received become two more pages there (Site__Tool__Google__Gmail), its Inbox is already there; the CRM's "Email" link in More opens it in a new tab (rel="noopener noreferrer"). Needs that repository's keeper's yes.
+
+My pick: (b) for "test ASAP", since it needs no new host and no new Google console origin; (a) if the pages must be built from the CRM's repository. Not /mail/ on the CRM's origin, unless Dinis accepts the risk above in writing.
+
+## E-2: pins
+
+- Hashes recorded in the patch are the authority. The build compares each copied file to those, not only to manifest.json fetched at build time (a changed manifest and file would agree with each other).
+- Fails closed on any mismatch, tested with one changed byte (as planned).
+- GIS client is the one unpinned script; allowed only because E-1 keeps it off any origin with other secrets.
+
+## E-3: each page
+
+- Send: gmail.send only; "Show what will be sent" before the Send button is live; sends only on his click; nothing taken from the URL is sent without that (To may be prefilled; Subject and Text never auto-sent); line breaks in headers refused (G17), tested.
+- Received: gmail.metadata for the list, gmail.readonly asked only on open; text only (messageText), never HTML; images not loaded.
+- Inbox: Sovereign Mail unchanged; gmail.modify only on the press that needs it.
+- Token in page memory only: no localStorage, sessionStorage, IndexedDB, cookie or URL; revoked on Sign out.
+- CSP per page as Sovereign Mail's, plus `require-trusted-types-for 'script'` (6eaabc4's mailbox code has no HTML sinks, so it costs nothing) and `<meta name="referrer" content="no-referrer">`.
+- Framing: GitHub Pages cannot send frame-ancestors; keep the frame check (refuse to draw if top !== self), tested.
+
+## E-4: tests before a PASS
+
+Leak-scan, the unit suite, and the browser tests on CI's Playwright 1.49.1 / Chromium 131: the plan's list, plus (i) the only script not from the page's own origin is accounts.google.com/gsi/client; (ii) nothing written to storage after a stand-in sign-in; (iii) Send makes no request before the click; (iv) on option (a) or (b), the CRM build contains no /mail/ pages and no GIS script.
+
+## E-5: I1
+
+Retire the CRM's own Gmail code (crm/gmail/, I1) in the patch after E is live, so one Gmail client remains. Agreed.
+
+## Only Dinis
+
+Unchanged from the plan: the OAuth client's origin (none new for (b); gmail.crm.tool.sovereignweb.site for (a)) and his address as a test user.

@@ -6,6 +6,7 @@
 - Queue: (1) crm.dev gen 2 (session_01Kw9UwFg3on8p7g74qeLB6U): email plan (Send, Received, Inbox embedding the Gmail tool's versioned JS), vault-add bug fix, page-folders plan (Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/plans/2026-12-16__page-folders-and-feedback-loop.md); (2) ChatGPT PRs when crm.workflow asks; (3) gen 5's open items (pages.yml lockfile: infra; iOS device checks and Ask wording: Dinis).
 - PASS needs leak-scan, the unit suite and the browser tests on Playwright 1.49.1 / Chromium 131.
 - Cost: gen 5 at 78.00 USD over its life (get_session 17:29 UTC); gen 6 just started.
+- 17:30 UTC: E email pages plan (crm.dev gen 2, Site__Agent__CRM e1423db): CONDITIONS. E-1 high: not on the CRM origin (it holds the signing key and vault keys; GIS script is unpinnable); separate origin, my pick Sovereign Mail's own (gmail.google.tool.sovereignweb.site) or gmail.crm. E-2 to E-5 rules. reviews/2026-12-16__E-email-pages-plan.md.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
