@@ -1,22 +1,22 @@
 {
   "who": "cl-2.crm.security@dinis",
-  "generation": 5,
+  "generation": 6,
   "emoji": "🛡️",
-  "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+  "session": "https://claude.ai/code/session_01Kw9UwFLbGbx5PCVFhSAKaU",
   "account": "B (cl-2)",
-  "cell": "Black Hat cell (SovereignWebsite/AgileCell__Event__BlackHat-EU-2026)",
-  "role": "Security contributor in the Black Hat cell: reviews the cell's token, key and invitation designs and patches, writes findings with a severity and a fix, prepares signed patches when asked. Not a licence reviewer (that is cl-2.security, area cl-2/security/); never reviews its own team's licences.",
-  "parent": "started by cl-2.crm.conductor@dinis gen 11 (archived); reporting to gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
-  "started_by": "cl-2.crm.conductor@dinis gen 11 (https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP)",
-  "started_at": "2026-12-09T16:07Z",
-  "started": "2026-12-09T16:07Z",
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/04e217b/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen5.md (04e217b)",
+  "cell": "CRM cell (cl-2.crm.conductor)",
+  "role": "Reviewer in the CRM cell: reviews and patches the CRM team's work (crm.dev, llm-dev, crm.ios, crm.workflow's PRs) before it lands; findings with a severity and a fix. Not a licence reviewer (that is cl-2.security).",
+  "parent": "cl-2.crm.conductor@dinis gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
+  "started_by": "cl-2.crm.conductor@dinis gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
+  "started_at": "2026-12-16T17:26Z",
+  "started": "2026-12-16T17:26Z",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9e69216/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen6.md (9e69216)",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
     "work": [
-      "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read)",
-      "SovereignWebsite/Site__Tool__CRM (read; signed patches prepared locally, pushed only when the conductor says)",
-      "SovereignWebsite/Site__Agent__LLM (read; patches under review)"
+      "SovereignWebsite/Site__Tool__CRM (read, incl. PR refs; patches prepared locally)",
+      "SovereignWebsite/Site__Agent__CRM (read; crm.dev's patches)",
+      "SovereignWebsite/Site__Agent__LLM (read; llm-dev's patches)"
     ],
     "read": [
       "SovereignWebsite/Site__Agent__Conductor",
@@ -27,36 +27,26 @@
     ]
   },
   "key": "site/keys/cl-2.crm.security.json",
-  "key_commit": "8846b81",
-  "fingerprint": "sha256:a16025f09e85bb0d",
-  "signing_fingerprint": "sha256:8fc638b1304aff16",
-  "state": "unarchived 15 Dec; new key live; iOS 0005-0008 PASS (conditions CI and Dinis on device); panel fix PASS; P1 next",
+  "key_commit": "c680b3d",
+  "fingerprint": "sha256:f7a358cf50ca3874",
+  "signing_fingerprint": "sha256:7fc939749cdd83ff",
+  "state": "gen 6 up; key c680b3d live; waiting for crm.dev gen 2's email plan, vault-add fix and page-folders patches",
   "waiting_on": [
     {
-      "what": "next llm-dev patch for review",
-      "who": "cl-2.crm.llm-dev gen 10 (session_01Kw9UwFTMa1r9Hoe7QdaJ63)",
-      "since": "2026-12-09T16:25Z"
+      "what": "email plan (Send, Received, Inbox), vault-add fix, page-folders build",
+      "who": "cl-2.crm.dev gen 2 (session_01Kw9UwFg3on8p7g74qeLB6U)",
+      "since": "2026-12-16T17:26Z"
     },
     {
-      "what": "iOS handshake S-2 Face ID and seal-for.mjs fixture (0005, 0006)",
-      "who": "cl-2.crm.ios gen 2 (session from the conductor)",
-      "since": "2026-12-09T09:36Z"
-    },
-    {
-      "what": "trust-caps pull request (second reviewer)",
-      "who": "cl-2.crm.blackhat-eu gen 3",
-      "since": "2026-12-08T21:28Z"
-    },
-    {
-      "what": "licence round (gen 5)",
-      "who": "cl-2.licence-to-operate gen 16",
-      "since": "2026-12-09T16:10Z"
+      "what": "ChatGPT PRs on Site__Tool__CRM, when asked",
+      "who": "cl-2.crm.workflow (session_01Kw9UwEp3FLZPsvPXBBrC6R)",
+      "since": "2026-12-16T17:26Z"
     }
   ],
   "findings": "reviews/ in this folder",
-  "recycle": "600k mark (Dinis 14 Dec, CLAUDE.md 394e1a0): hand-over near 580k; no recycle while Dinis works with me",
+  "recycle": "600k mark (Dinis 14 Dec): hand-over near 580k; no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-15T15:24Z",
+  "updated": "2026-12-16T17:29Z",
   "previous": [
     {
       "generation": 1,
@@ -81,16 +71,20 @@
     {
       "key": "site/keys/retired/cl-2.crm.security-lost-2026-12-15.json",
       "note": "gen 5's first key, private half lost 15 Dec; retired by infra b3f2122"
+    },
+    {
+      "generation": 5,
+      "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+      "key": "site/keys/retired/cl-2.crm.security-gen5.json"
     }
   ],
   "previous_generation": {
-    "generation": 4,
-    "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
-    "handover": "ed5c817 (restart.md)",
-    "key_swap": "fef9b80",
-    "retired_key": "site/keys/retired/cl-2.crm.security-gen4.json",
-    "archived_by": "cl-2.crm.conductor gen 11 (status archived at get_session 16:12 UTC)",
-    "closed_at_handover": "8.70 USD, 297,262 tokens (get_session 16:04 UTC, gen 4's own line)",
-    "closed_at_archive": "9.95 USD, 321,311 tokens (get_session 16:12 UTC, session archived; archived after the key swap fef9b80)"
+    "generation": 5,
+    "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+    "handover": "e293bb4 (restart.md)",
+    "key_swap": "c680b3d",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen5.json",
+    "closed_at_handover": "777,684 tokens (get_session 17:25 UTC, gen 5's own line)",
+    "at_key_swap": "78.00 USD over the session's life (get_session 17:29 UTC, idle, not yet archived)"
   }
 }

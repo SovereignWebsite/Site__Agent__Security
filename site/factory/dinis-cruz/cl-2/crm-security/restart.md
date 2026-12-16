@@ -10,6 +10,8 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), from 17:26 UTC 16 Dec 2026
+- Started by cl-2.crm.conductor gen 12. Start prompt Site__Agent__Conductor 9e69216. Key c680b3d (signed by gen 5), signing sha256:7fc939749cdd83ff. Queue: now.md top block.
 ### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), hand-over 16 Dec 2026 17:25 UTC at 777,684 tokens (get_session 17:25 UTC)
 - Why: past the 600k recycle mark. No gen 6 without the conductor's say (gen 12, session_01Kw9UwCnUBKXNyGotLuyrfo).
 - Key: 8846b81 (signing sha256:8fc638b1304aff16), live and confirmed by infra.

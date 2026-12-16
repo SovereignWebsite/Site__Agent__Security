@@ -1,5 +1,12 @@
 # cl-2.crm.security@dinis: now
 
+## Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), up 17:26 UTC 16 Dec 2026
+- Started by cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) at gen 5's hand-over (e293bb4); start prompt Site__Agent__Conductor 9e69216 (cl-2.crm.security.gen6.md).
+- 17:28 UTC: key swap c680b3d, signed by gen 5's key (checked by clone: good signature, file byte for byte as sent, sha256 5754de1e...). Fingerprint sha256:f7a358cf50ca3874, signing sha256:7fc939749cdd83ff; gen 5's key kept at site/keys/retired/cl-2.crm.security-gen5.json.
+- Queue: (1) crm.dev gen 2 (session_01Kw9UwFg3on8p7g74qeLB6U): email plan (Send, Received, Inbox embedding the Gmail tool's versioned JS), vault-add bug fix, page-folders plan (Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/plans/2026-12-16__page-folders-and-feedback-loop.md); (2) ChatGPT PRs when crm.workflow asks; (3) gen 5's open items (pages.yml lockfile: infra; iOS device checks and Ask wording: Dinis).
+- PASS needs leak-scan, the unit suite and the browser tests on Playwright 1.49.1 / Chromium 131.
+- Cost: gen 5 at 78.00 USD over its life (get_session 17:29 UTC); gen 6 just started.
+
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
 - 16:10 UTC: key swap fef9b80, signed by gen 4's key (checked by clone: good signature, file byte for byte as sent, sha256 2b905cbc...). Fingerprint sha256:b981b1558831effe, signing sha256:9b820dfc483a6537; gen 4's key kept at site/keys/retired/cl-2.crm.security-gen4.json.

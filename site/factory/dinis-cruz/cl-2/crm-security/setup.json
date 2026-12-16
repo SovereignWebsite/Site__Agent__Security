@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.crm.security@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
-  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwFLbGbx5PCVFhSAKaU",
+  "generation": 6,
   "account": "B (cl-2)",
   "parent": {
-    "agent": "started by cl-2.crm.conductor@dinis gen 11 (archived); reporting to gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
+    "agent": "cl-2.crm.conductor@dinis gen 12",
     "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
-    "started_by_session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP"
+    "started_by_session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo"
   },
-  "started_at": "2026-12-09T16:07Z",
+  "started_at": "2026-12-16T17:26Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository; spend is not a constraint, efficiency is",
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
@@ -76,11 +76,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.crm.security.json",
-    "commit": "8846b81",
-    "fingerprint": "sha256:a16025f09e85bb0d",
-    "signing_fingerprint": "sha256:8fc638b1304aff16"
+    "commit": "c680b3d",
+    "fingerprint": "sha256:f7a358cf50ca3874",
+    "signing_fingerprint": "sha256:7fc939749cdd83ff"
   },
-  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 5): <state>",
+  "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 6): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -91,7 +91,7 @@
     "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178). Gen 5: cost line in now.md from get_session"
   },
   "recycle": {
-    "mark": 380000,
+    "mark": 600000,
     "handover_file": "restart.md",
     "successor_started_by": "cl-2.crm.conductor (parent)",
     "exception": "no recycle while Dinis actively works with me"
@@ -113,21 +113,20 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-15T15:22Z",
+  "updated_at": "2026-12-16T17:29Z",
   "previous_generation": {
-    "generation": 4,
-    "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
-    "handover": "ed5c817 (restart.md)",
-    "key_swap": "fef9b80",
-    "retired_key": "site/keys/retired/cl-2.crm.security-gen4.json",
-    "archived_by": "cl-2.crm.conductor gen 11 (status archived at get_session 16:12 UTC)",
-    "closed_at_handover": "8.70 USD, 297,262 tokens (get_session 16:04 UTC, gen 4's own line)",
-    "closed_at_archive": "9.95 USD, 321,311 tokens (get_session 16:12 UTC, session archived; archived after the key swap fef9b80)"
+    "generation": 5,
+    "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+    "handover": "e293bb4 (restart.md)",
+    "key_swap": "c680b3d",
+    "retired_key": "site/keys/retired/cl-2.crm.security-gen5.json",
+    "closed_at_handover": "777,684 tokens (get_session 17:25 UTC, gen 5's own line)",
+    "at_key_swap": "78.00 USD over the session's life (get_session 17:29 UTC, idle, not yet archived)"
   },
   "compact_hook": {
     "file": ".claude/settings.json (repository root)",
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
     "state": "present"
   },
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/04e217b/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen5.md (04e217b)"
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9e69216/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen6.md (9e69216)"
 }
