@@ -42,3 +42,7 @@ Applies cleanly on F15; 588/588. **PASS; F16-1 met.** Drops are accepted only fr
 
 - **F1(a): PASS, no note.** Applies cleanly on F17; 591/591. Every interpolation is checked: day names and folders through esc, event ids through encodeURIComponent, the rest counts or fixed words. No keys or fingerprints; read only.
 - **F1(b) rules (plan only).** Option 1 is slightly preferred: the CSP connect-src is scoped to the fixed list of CRM-cell site paths on sovereignwebsite.github.io, not the whole host. Fetches use redirect error, credentials omit, no-referrer and no-store, accepting only a 200 with a JSON or text content-type. The proposed caps and escaping hold; nothing goes to Ask, the tools, the agent views or Feedback; a session id is shown only if it matches the session pattern; fetches happen on the button press only; and there is a CSP test for another path. Option 2: the file is untrusted, under crm/team/, with the same caps.
+
+## F17a task evidence, 01:14 UTC 16 Dec (Site__Agent__LLM 0011f55; Tool f7e2043)
+
+Applies cleanly on F1(a); 594/594. **PASS, no note.** Pictures go through F5's readPicture and the DOM, with blob URLs revoked on leaving (or at once if the reader has left). Captions are set through textContent and alt; notes are escaped in a pre. Mail ref ids are checked and hrefs encoded. An unsafe task id gives no folder. No writes, and nothing new goes to Ask, the tools or Feedback.
