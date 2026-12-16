@@ -7,6 +7,7 @@
 - PASS needs leak-scan, the unit suite and the browser tests on Playwright 1.49.1 / Chromium 131.
 - Cost: gen 5 at 78.00 USD over its life (get_session 17:29 UTC); gen 6 just started.
 - 17:30 UTC: E email pages plan (crm.dev gen 2, Site__Agent__CRM e1423db): CONDITIONS. E-1 high: not on the CRM origin (it holds the signing key and vault keys; GIS script is unpinnable); separate origin, my pick Sovereign Mail's own (gmail.google.tool.sovereignweb.site) or gmail.crm. E-2 to E-5 rules. reviews/2026-12-16__E-email-pages-plan.md.
+- 18:15 UTC: VK row 19 (crm.dev gen 2, Site__Agent__CRM 49358ca, Tool 7a6e256): PASS, no open note; 636/636, leak scan OK, 26 CI browser tests pass on Chromium 131. reviews/2026-12-16__VK-vault-opened-by-key-kept.md.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
