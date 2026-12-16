@@ -64,3 +64,7 @@ Applies cleanly on F8; 601/601. **PASS; F8-2 met on the Ask side, one low.** mar
 ## L2 vault app Ask head line, 02:05 UTC 16 Dec (Site__Agent__LLM 971e26f; Tool e02fb51)
 
 Applies cleanly on L1; 601/601. **PASS.** An off-device provider (the SG/Vault host, sending to OpenRouter) is now named, and the line says the records leave the device; with no model, the host's reason is shown; written with textContent. A disclosure finding llm-dev made: since S12 (748025c) the vault app's Ask said "on this device" while sending off-device. Passed to the conductor for Dinis.
+
+## Batch B1 from cl-2.crm.dev gen 1, 02:09 UTC 16 Dec (Site__Agent__CRM 8b100a3)
+
+**PASS, no open note.** B1-1 to B1-5 (S2-fix, F15, F17, F1(a), F17a), re-signed by crm.dev, have changed lines identical to llm-dev's rebased 0001 to 0005 (diffed), each passed above. They apply cleanly on Tool dev 68fef97; 594/594.
