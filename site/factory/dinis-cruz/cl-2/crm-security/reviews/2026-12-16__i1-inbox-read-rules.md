@@ -40,3 +40,7 @@ Both apply cleanly on I1; 608/608.
 ## F8b, 02:54 UTC 16 Dec (Site__Agent__CRM 878817f; Tool 36553cb)
 
 Applies cleanly on CH1; 610/610. **PASS; F8-1 and F8-2 (the page half) met.** The person slug is checked before any lookup; agent-written comments are labelled on every comments section. Nit: isAgentAuthor and llm.mjs looksLikeAgent disagree; share one. I1-1 is still open.
+
+## Rebuilt stack, 02:58 UTC 16 Dec (Site__Agent__CRM a769b2c)
+
+I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1; 610/610. **PASS.** I1-1 met (no binary; .gitignore for __pycache__ and *.pyc), I1-2 met (hidden characters marked inline), I1-3 met (no IndexedDB assertion), CH1-1 met (strict CSP, external CSS). The stack has no open note, except CI1-1 (lockfile) and the agent-name nit, both for later.
