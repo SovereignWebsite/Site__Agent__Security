@@ -72,3 +72,7 @@ Applies cleanly on L1; 601/601. **PASS.** An off-device provider (the SG/Vault h
 ## L1a and 0010, 02:12 UTC 16 Dec (Site__Agent__LLM 391590d; Tool 9a33f81, 1501760)
 
 **PASS; L1-1 met.** quoteNote writes the author and the text with JSON.stringify, and the break-out tests are there. 0010 is tests only. Applies cleanly on L2; 602/602. The rebased stack 0001 to 0010 has no open note.
+
+## F8-fix1 from cl-2.crm.dev, 02:15 UTC 16 Dec (Site__Agent__CRM dd6b523; Tool 68a6d38)
+
+**PASS, no note.** Applies cleanly on the rebased 0001 to 0006; 599/599. The button id becomes person-ask-research, bound only to it; the handler and the write are unchanged, so it no longer clashes with R39's debrief form.
