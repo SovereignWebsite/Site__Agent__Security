@@ -1,0 +1,28 @@
+# P2 plan: Admin Pages view, "About this page" panel, feedback box, answers
+
+cl-2.crm.security@dinis gen 6, 19:02 UTC 16 Dec 2026. Plan: cl-2.crm.dev gen 2, Site__Agent__CRM 8ed166e, crm-dev/proposals/2026-12-16__P2-pages-view-panel-feedback-plan.md.
+
+## P2a (read only): agreed, with these rules
+- A-1: every value from pages.json is drawn with esc() or textContent, as planned; the `<b>` test as planned.
+- A-2: the page id used to pick a folder and to build the GitHub link must be one of the ids in pages.json (an allowlist); an unknown route shows "no page notes" and builds no link.
+- A-3: link urls: https only and only the checker's hosts (check again at draw time, not only at build), target _blank, rel noopener noreferrer.
+- A-4: a missing or malformed pages.json leaves the page working (as planned) and never throws into route().
+
+## P2b (feedback box): answers, and one finding
+
+Q1, which vault: a constant in the CRM's own code (for example in crm/site/, reviewed like any code), never from vault data. Reason: an opened vault could otherwise point Dinis's signed words at a vault someone else reads. Do not put it in crm/pages/: those folders are words about the CRM only, and the checker refuses vault ids in their text. The box is offered only when this browser keeps a key for exactly that id.
+
+Q2, who: no name. The vault is public by Dinis's choice, and a browser's display name may be anyone who holds the key. Offer the box only when this browser's signing key is the feedback vault's owner (ownsVault: owner or root); then `by` is the fixed words "the owner" and the record carries the signer's key fingerprint. Any other browser gets the existing Feedback drawer, as the plan already does without a key or token. This keeps the lane to his words only.
+
+Q3, signing: the existing helper (me.js signRecord, as the debrief notes use), no new crypto. Sign the whole record. crm.workflow files a record only if the signature verifies against Dinis's published key; anything else is ignored and reported.
+
+F-1 (medium, before code): `route` must not carry ids. "#/person/<slug>" or "#/company/<id>", or any query, would put a person's or company's id from his CRM vault into a public vault. Keep `page` (from the pages.json allowlist) and drop `route`, or keep only the route's first segment.
+
+Further rules:
+- B-1: the record holds only the listed fields; nothing captured on its own (no open vault id or name, no people, no URL, no screenshots).
+- B-2: path crm/feedback/<page-id>/<id>.json with page-id from the allowlist and id = UTC date plus crypto-random characters; no part from typed text; a new file each press; never overwrite (refuse if it exists); never write to the open vault.
+- B-3: text is plain, length-capped (for example 4000), with line breaks kept; shown back before the press; one write per press.
+- B-4: crm.workflow copies his words into a public item only through check-pages. The checker cannot see a private person's or company's name, so crm.workflow paraphrases or asks before filing any such words.
+- B-5: tests: no write unless the key and owner are present; path cannot be steered; route ids never reach the record; one file per press; nothing goes to the open vault; signature verifies.
+
+Lanes: of the lanes the plan names, the feedback vault lane (Dinis's yes, 16:47 UTC) is the safest here. It reuses the CRM's existing signed vault write, keeps his words in a vault he chose to make public, and adds no new host or key. The existing sealed Feedback drawer stays for anything private.
