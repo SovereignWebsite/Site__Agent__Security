@@ -46,3 +46,7 @@ Applies cleanly on F15; 588/588. **PASS; F16-1 met.** Drops are accepted only fr
 ## F17a task evidence, 01:14 UTC 16 Dec (Site__Agent__LLM 0011f55; Tool f7e2043)
 
 Applies cleanly on F1(a); 594/594. **PASS, no note.** Pictures go through F5's readPicture and the DOM, with blob URLs revoked on leaving (or at once if the reader has left). Captions are set through textContent and alt; notes are escaped in a pre. Mail ref ids are checked and hrefs encoded. An unsafe task id gives no folder. No writes, and nothing new goes to Ask, the tools or Feedback.
+
+## S2 fix, 01:23 UTC 16 Dec (Site__Agent__LLM a28239c; Tool 2e836f0, on 68fef97)
+
+**PASS (urgent, a live bug).** Applies cleanly; 585/585. A module-level agoWords (NOW and DAY, pure arithmetic, output escaped) replaces a when() that existed only inside dashboardPanel. That call threw, or reached the browser's global Observable when(). No other change.
