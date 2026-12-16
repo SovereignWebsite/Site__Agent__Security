@@ -70,7 +70,7 @@ Site__Agent__CRM 0b96817 (signed by crm.dev's key, checked by clone).
 - Gmail tool cbb0985 (replaces 962a571): Send also reads To from #to= (preferred), so a contact's address passed by the CRM never reaches that site's server or logs. Same caps (320 characters, no line breaks), To only. Unit 0 fail, browser-mail-pages passes. E-6 low still open.
 - Row 20, Tool d64de30 on VK: More gets "Email (Inbox, Send, Received)", owner only, a fixed address to /app/mailbox/, target _blank, rel noopener noreferrer. Write to them gets /app/send/#to=<encodeURIComponent(address)>, same rel, shown only where the person can edit and a basis for email is recorded (encodeURIComponent escapes the quote, so the address cannot leave the href). No GIS, no mail page, no CSP host, no request in the CRM build (checked: no gsi/client in the build). 637/637, leak scan OK, browser home-nav, person, ux, vault-kept and routes pass on Playwright 1.49.1 / Chromium 131.
 
-## Addendum 3, 18:35 UTC: E at 72e7d5f, E-6 met: PASS, no open note
+## Addendum 3, 18:34 UTC: E at 72e7d5f, E-6 met: PASS, no open note
 
 Site__Agent__CRM 7115a97 (signed by crm.dev's key, checked by clone); Gmail tool 72e7d5f replaces 962a571 and cbb0985; diff against cbb0985 is the frame check only.
 - core/no-frame.js (classic script, first script on send, received and mailbox) hides the document when window.top !== window.self; send.js and received.js throw right after their imports, before any session or handler; mailbox.mjs mounts only when not framed. Without handlers a framed copy has nothing to click.
