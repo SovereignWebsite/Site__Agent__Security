@@ -29,3 +29,10 @@ Applies cleanly on CI1 (after removing a local __pycache__); 608/608. **CONDITIO
 - What holds: an exact gmail.readonly scope in its own token; list and get only, with checked ids; textContent only (so regex stripping is acceptable); 64 KB cap; attachments by name only; a strict CSP; the CRM link with an encoded fragment and noopener; the Gmail page loads again.
 - **I1-2 (low):** mark hidden and bidi characters inline, not only with a flag.
 - **I1-3 (low):** vault-cache is inert on the Gmail origin; assert that no crm-vault-cache IndexedDB is opened there.
+
+## V1 and CH1, 02:48 UTC 16 Dec (Site__Agent__CRM 75e1fef; Tool 747ddf1, 598f9a9)
+
+Both apply cleanly on I1; 608/608.
+- **V1: PASS.** The vault menu shows names only, built with createElement and textContent; it opens through openKept, whose key comes from ME.vaultKey.
+- **CH1: PASS, one low.** Text only; commit links only for a github.com repository and a hex commit; same-origin fetch. **CH1-1:** add the strict CSP meta to /changes/ (no unsafe-inline).
+- I1-1 is still open: the I1 patch still carries the .pyc.
