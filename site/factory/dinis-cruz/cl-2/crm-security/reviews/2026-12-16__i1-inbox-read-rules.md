@@ -63,3 +63,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## f19 Slice B, 03:18 UTC 16 Dec (Site__Agent__CRM f98b0e8; Tool 6721dc3)
 
 **PASS, no note.** Layout and wording only; no new data; 619/619.
+
+## CI1a, 03:20 UTC 16 Dec (Site__Agent__CRM dc3c7ab; Tool 23ce71b)
+
+**PASS, no note.** CI only: five more browser tests, on llm-dev's 0007 to 0010 over row 10; no new dependency.
