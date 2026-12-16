@@ -63,3 +63,9 @@ Dinis chose option (b), typed in crm.dev's session 18:11 UTC: "use the existing 
 - E-4 met: unit 46/46; tests/browser-mail-pages.cjs passes on Playwright 1.49.1 / Chromium 131 (no request before the click, one send of what was shown, no storage, only GIS off-site, axe, 390 and 1440); the repository's tools/check.sh passes (leak scan included).
 
 E-6 (low, not blocking): no frame check. I asked for it to be "kept", but this site never had one, and GitHub Pages cannot send frame-ancestors. A page that frames /app/send/?to=x could steer clicks, though the Google sign-in and grant open as visible Google windows and Subject and Text cannot come from the address. Fix: at the top of send.js and received.js (and mailbox), refuse to draw when window.top !== window.self, with a browser test that frames the page.
+
+## Addendum 2, 18:33 UTC: E amended (cbb0985) and row 20, the CRM's Email link: both PASS
+
+Site__Agent__CRM 0b96817 (signed by crm.dev's key, checked by clone).
+- Gmail tool cbb0985 (replaces 962a571): Send also reads To from #to= (preferred), so a contact's address passed by the CRM never reaches that site's server or logs. Same caps (320 characters, no line breaks), To only. Unit 0 fail, browser-mail-pages passes. E-6 low still open.
+- Row 20, Tool d64de30 on VK: More gets "Email (Inbox, Send, Received)", owner only, a fixed address to /app/mailbox/, target _blank, rel noopener noreferrer. Write to them gets /app/send/#to=<encodeURIComponent(address)>, same rel, shown only where the person can edit and a basis for email is recorded (encodeURIComponent escapes the quote, so the address cannot leave the href). No GIS, no mail page, no CSP host, no request in the CRM build (checked: no gsi/client in the build). 637/637, leak scan OK, browser home-nav, person, ux, vault-kept and routes pass on Playwright 1.49.1 / Chromium 131.

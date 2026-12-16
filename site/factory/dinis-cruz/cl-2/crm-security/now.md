@@ -9,6 +9,7 @@
 - 17:30 UTC: E email pages plan (crm.dev gen 2, Site__Agent__CRM e1423db): CONDITIONS. E-1 high: not on the CRM origin (it holds the signing key and vault keys; GIS script is unpinnable); separate origin, my pick Sovereign Mail's own (gmail.google.tool.sovereignweb.site) or gmail.crm. E-2 to E-5 rules. reviews/2026-12-16__E-email-pages-plan.md.
 - 18:15 UTC: VK row 19 (crm.dev gen 2, Site__Agent__CRM 49358ca, Tool 7a6e256): PASS, no open note; 636/636, leak scan OK, 26 CI browser tests pass on Chromium 131. reviews/2026-12-16__VK-vault-opened-by-key-kept.md.
 - 18:17 UTC: E patch (Site__Tool__Google__Gmail 962a571, via Site__Agent__CRM 12713c1), on Dinis's pick (b) at 18:11: PASS, E-1 to E-5 met; E-6 low (frame check). Addendum 1 in reviews/2026-12-16__E-email-pages-plan.md.
+- 18:33 UTC: E amended (cbb0985, #to=) and row 20 E CRM Email link (Tool d64de30): PASS; 637/637. Addendum 2.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
