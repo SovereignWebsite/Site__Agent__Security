@@ -51,3 +51,15 @@ Retire the CRM's own Gmail code (crm/gmail/, I1) in the patch after E is live, s
 ## Only Dinis
 
 Unchanged from the plan: the OAuth client's origin (none new for (b); gmail.crm.tool.sovereignweb.site for (a)) and his address as a test user.
+
+## Addendum 1, 18:17 UTC: the E patch, PASS with one low note
+
+Dinis chose option (b), typed in crm.dev's session 18:11 UTC: "use the existing Gmail tool site for the email pages". Patch: Site__Agent__CRM 12713c1 (signed by crm.dev's key, good signature checked by clone), crm-dev/patches/2026-12-16__E-gmail-tool-send-received.patch, Site__Tool__Google__Gmail 962a571 on dev 6eaabc4; applied with git am -3, clean.
+
+- E-1 met: the pages live on gmail.google.tool.sovereignweb.site; nothing goes into the CRM build (no /mail/, no GIS).
+- E-2 met: no fetch at build; G17 v0.8.0 pinned by the repository's VENDOR.json and g17-vendor.test.
+- E-3 met: Send asks gmail.send on its own press; ?to= fills To only (length-capped, line breaks refused); "Show what will be sent" makes no request; the Send click sends the same object that was shown. Received lists with gmail.metadata and asks gmail.readonly only when a message is opened; messageText, textContent only, attachments named, never opened; no images. Token in memory (gmail-session.mjs, unchanged); Sign out revokes. CSP as Connect's, plus no-referrer.
+- Trusted types: not added (crm.dev's deviation). Accepted: the new code has no HTML sinks (textContent and createElement only) and the real GIS client cannot be tested under it here.
+- E-4 met: unit 46/46; tests/browser-mail-pages.cjs passes on Playwright 1.49.1 / Chromium 131 (no request before the click, one send of what was shown, no storage, only GIS off-site, axe, 390 and 1440); the repository's tools/check.sh passes (leak scan included).
+
+E-6 (low, not blocking): no frame check. I asked for it to be "kept", but this site never had one, and GitHub Pages cannot send frame-ancestors. A page that frames /app/send/?to=x could steer clicks, though the Google sign-in and grant open as visible Google windows and Subject and Text cannot come from the address. Fix: at the top of send.js and received.js (and mailbox), refuse to draw when window.top !== window.self, with a browser test that frames the page.
