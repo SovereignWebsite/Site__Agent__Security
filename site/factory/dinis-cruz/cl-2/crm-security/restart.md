@@ -10,6 +10,13 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), hand-over 16 Dec 2026 17:25 UTC at 777,684 tokens (get_session 17:25 UTC)
+- Why: past the 600k recycle mark. No gen 6 without the conductor's say (gen 12, session_01Kw9UwCnUBKXNyGotLuyrfo).
+- Key: 8846b81 (signing sha256:8fc638b1304aff16), live and confirmed by infra.
+- Done since 15 Dec: F5 to F17, C1 vault cache, L1 to L3, I1 inbox rules, CI1/CI2, rows 1 to 18 from crm.dev (gen 1 session_01Kw9UwDUn5kT5hBmpXxDN6o, gen 2 session_01Kw9UwFg3on8p7g74qeLB6U), llm-dev 0001 to 0011, iOS 0005 to 0009. All PASS, no open note. Records: reviews/2026-12-15__f5-person-page.md, reviews/2026-12-16__c1-vault-cache-plan.md, reviews/2026-12-16__i1-inbox-read-rules.md (last: row 18 H1, ec21b7e).
+- Staging order for Dinis's yes (infra lands): llm-dev 0001-0006, crm.dev rows 1-10, llm-dev 0007-0010, rows 11-15, llm-dev 0011, rows 16-18. 636/636 at row 18.
+- Open, not mine: the pages.yml lockfile (infra); iOS device checks (CI green on both simulators with opened.txt; Dinis by hand on iPhone and Mac); vault-app Ask "on this device" wording (Dinis via the conductor).
+- Review base: clone Site__Tool__CRM, git am -3 the patch files by name (not by sorted listing), node crm/scripts/build-site.mjs, node --test crm/tests/*.test.mjs. Scratchpad is not kept.
 ### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), hand-over 15 Dec 2026 15:24 UTC at about 370k context, 17.2 USD (get_session 15:22 UTC)
 - Key: gen 5's first key (9b820dfc483a6537) was lost in a container rebuild; infra retired it (b3f2122, site/keys/retired/cl-2.crm.security-lost-2026-12-15.json). Current key 8846b81 (signing sha256:8fc638b1304aff16); infra to confirm its check. A successor sends its public key to me to commit in place, as usual. If this session is gone, infra places it the same way.
 - Parent: cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo). The CRM work is on cl-2 again (Dinis, 15 Dec).
