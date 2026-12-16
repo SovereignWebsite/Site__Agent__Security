@@ -48,3 +48,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## T1 tests only, 03:02 UTC 16 Dec (Site__Agent__CRM 1472db2; Tool 98f2fe8)
 
 **PASS, no note.** A page.evaluate-polling waitFor (no CSP change), the lazy-picture wait fixed, three tests added to CI. No app code and no new dependency.
+
+## F12 Today by event, 03:10 UTC 16 Dec (Site__Agent__CRM 404c036; Tool ce41477)
+
+**PASS, no note.** Applies cleanly on T1; 613/613. Everything not escaped or encoded is a count, a fixed word or the reviewed dueHtml; ids are encoded in links; read only.
