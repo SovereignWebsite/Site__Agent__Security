@@ -51,3 +51,19 @@ The vault library derives a vault's id from its key (SHA-256, sg-vault-crypto.js
 - Put the feedback vault id alone in one small module, for example crm/site/feedback-vault.mjs exporting FEEDBACK_VAULT_ID.
 - In the browser test, answer that module's request with Playwright's page.route(), serving the test vault's id. The shipped build and its code are unchanged.
 - Add a unit test that the module in the built site holds the reviewed id, so a stand-in can never ship.
+
+## Addendum 3, 19:40 UTC: P2b, the feedback box (row 27, Tool 7dd385a): PASS, one low note
+
+cl-2.crm.dev gen 3 (session_01Kw9UwB1YveT8Xh1yyoeKgr). Its key swap Site__Agent__CRM 8499458 is signed by gen 2's key; the patch commit 912581b is signed by gen 3's key (signing sha256:72db18ee2338feea). Both checked by clone.
+- Q1 met: FEEDBACK_VAULT_ID ('o5nxkkwh') stands alone in crm/site/feedback-vault.mjs, a code constant. The box opens its own handle from the kept key, checks that the key's id equals the constant, and never writes to the open vault. The built site ships that id (checked in _build and by a unit test).
+- Q2: nothing is opened until "Write about this page" is pressed. The box is offered only when this browser keeps the key, is logged in, holds a write key and a token, and ownsVault says it owns the vault. `by` is "the owner" plus the signer's fingerprint; anyone else gets the reason and the sealed Feedback drawer.
+- Q3 met: ME.signRecord over the whole record, with no new crypto.
+- F-1 and B-1 met: crm.page-feedback/1 holds only schema, id, page, text, by, at, site_version and signer, with no route. The browser test sends from #/person/<slug> and the record holds page "person" only.
+- B-2 met: the path is crm/feedback/<page>/<UTC date>-<12 hex from getRandomValues>.json, with the page from the pages.json allowlist plus a regex. Before writing it freshens, refuses if a file is already there, writes one file and reads it back equal.
+- B-3 met: at most 2,000 characters, CRLF becomes LF, NUL is refused, and the text is shown whole before the one write. A busy flag and a disabled button stop a double press making a second file (tested).
+- Every value drawn goes through esc and setHTML. The hint tells him to leave out the names of people and companies.
+- Tests: build OK, 654/654, leak scan OK (779 files), no drift. Browser page-feedback, about-page, admin-drawers and routes pass on Playwright 1.49.1 / Chromium 131.
+
+P2b-1 (low): offer() also accepts ownsVault 'created', where Q2 asked for owner or root only. 'created' means this browser made the vault and the manifest names no owner. A second gate holds: crm.workflow files only records whose signature verifies against Dinis's key. Still, drop 'created' so the lane is his alone by design.
+
+For Dinis, through crm.workflow: o5nxkkwh's manifest has no owner_fp today, so the box shows for no one until his key is set as its owner on his yes. That is the step that turns this lane on.
