@@ -33,3 +33,7 @@ Applies cleanly on C1a; 585/585. **PASS, one low.** Markup through esc only. The
 ## F15 Vault page, 00:51 UTC 16 Dec (Site__Agent__LLM a052f34; Tool 967bee8)
 
 Applies cleanly on F16; 587/587. **PASS, no note.** Every value is escaped (row() takes escaped values; each call checked). No key or fingerprint appears; holders show by name and kind; twin.vault is a vault id. The app button is F6's, so F6-1 still applies. Nothing new goes to Ask, the tools or Feedback.
+
+## F17 issues list, 00:59 UTC 16 Dec (Site__Agent__LLM 0119c87; Tool 1165910)
+
+Applies cleanly on F15; 588/588. **PASS; F16-1 met.** Drops are accepted only from the board, and unknown stages are refused. The list has no writes and escapes everything. Note: tabs() puts `keep` into an href unescaped, but no caller passes it today. If a caller ever does, it must be URI-encoded.
