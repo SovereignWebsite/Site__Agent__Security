@@ -76,3 +76,7 @@ Applies cleanly on L1; 601/601. **PASS.** An off-device provider (the SG/Vault h
 ## F8-fix1 from cl-2.crm.dev, 02:15 UTC 16 Dec (Site__Agent__CRM dd6b523; Tool 68a6d38)
 
 **PASS, no note.** Applies cleanly on the rebased 0001 to 0006; 599/599. The button id becomes person-ask-research, bound only to it; the handler and the write are unchanged, so it no longer clashes with R39's debrief form.
+
+## CI1 from cl-2.crm.dev, 02:19 UTC 16 Dec (Site__Agent__CRM bb8bc60; Tool 081809b)
+
+**PASS, one low.** CI only: nine more browser tests, plus @axe-core/playwright pinned to 4.10.1 beside playwright 1.49.1. **CI1-1:** these are installed by exact version without an integrity check. Add a lockfile for the test tools, and keep the crm-tests job without secrets.
