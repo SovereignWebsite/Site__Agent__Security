@@ -77,3 +77,14 @@ Site__Agent__CRM 7115a97 (signed by crm.dev's key, checked by clone); Gmail tool
 - The script sits at the end of body, so a framed page may paint for a moment before it hides; with no handlers wired that is cosmetic only.
 - browser-mail-pages frames all three pages cross-origin and checks they stay hidden; it passes on Playwright 1.49.1 / Chromium 131; unit 46/46; tools/check.sh passes.
 The one to land is 72e7d5f.
+
+## Addendum 4: Dinis changes Send to drafts only; 72e7d5f's PASS does not cover what lands
+
+The conductor relays (18:41 UTC) Dinis in crm.workflow's session, about 18:42 UTC: "Drafts only": the Gmail tool's Send page makes Gmail drafts and never sends. crm.dev gen 2 reworks it. The PASS for 72e7d5f (Addendum 3) stands for that commit only; the reworked commit needs its own review.
+
+Rules sent ahead of code:
+- D-1: no gmail.send scope asked, and no call that sends (G17 send, reply, replyAll; no request to /messages/send or /drafts/send). Browser test: the only Gmail write is one POST to /drafts, made on the press, and nothing to any send endpoint.
+- D-2: Google has no drafts-only scope: gmail.compose and gmail.modify can both send. So "never sends" lives in the code (D-1). G17 v0.8.0 makes drafts only with gmail.modify, which can also read, label and trash all mail. Ask it only on the "Save as draft" press, and say on the page what it allows. The narrower gmail.compose needs a G17 change (Site__Tool__Google__Appdata), so it is a later release, not this patch. Using modify here is Dinis's call; the conductor to put it to him.
+- D-3: "Show what will be saved" before the press; the draft holds exactly what was shown; the page says it is in Gmail Drafts and that he sends it from Gmail.
+- D-4: the words match everywhere: the page title and nav ("Draft", not "Send"), the site's home list, and the CRM's row 20 links ("Email (Inbox, Drafts, Received)", "Or write a Gmail draft in Sovereign Mail ↗").
+- E-1 to E-6 still hold.
