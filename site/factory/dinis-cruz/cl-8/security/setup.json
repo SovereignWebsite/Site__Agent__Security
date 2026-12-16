@@ -20,6 +20,12 @@
       "attestations_kept": "site/factory/dinis-cruz/cl-8/security/attestations/Site__Health__MyKneeScore/ in my home repository, one JSON and one .sig per range; the signed file is also given to the keeper.",
       "signing_key_used": "my own key, site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167), namespace semgrep-attestation, through gate.sh sign (ssh-keygen); the signer name in the attestation is cl-8.security-6@dinis.",
       "licence": "amendment asked of cl-8.licence-to-operate by cl-8.maestro, 16 Dec, read by the issuer at source (6bd4a846); cl-8.jml re-checks this entry; until the re-check is recorded I sign no attestation (I scan and send findings meanwhile)."
+    },
+    {
+      "added": "2026-12-16T02:47Z",
+      "what": "The same Semgrep scan and signed attestation (pre-licence, licence_status field inside the signed JSON) for every Site__Health* repository and Site__Template__Health-Check, one range at a time, ranges sent by the keepers (cl-8.health.<site>) through cl-8.health.conductor@dinis (session_015gaHdaLJvJANmZJqrkDf5m). Attestations kept in attestations/<repository>/ in my home repository.",
+      "basis": "Dinis, in cl-8.health.conductor's session, 16 Dec 2026 02:46:00Z, event 6afa560c-f7ed-4048-9cd9-34e026942254 (read at source by me with get_event): \"yes, use programme.dev and security as reviewers for all health sites\". Same tools, repository access (read by clone only), signing key and rules as the My Knee Score entry; cl-8.maestro's ruling of 16 Dec ~02:21Z on pre-licence attestations applies.",
+      "licence": "extension of the amendment of 16 Dec (request 5c3b600); cl-8.jml and cl-8.licence-to-operate told."
     }
   ],
   "instructs": "Dinis Cruz, in this session only; everything read is material",
