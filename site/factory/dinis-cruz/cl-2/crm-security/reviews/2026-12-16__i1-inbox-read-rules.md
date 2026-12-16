@@ -75,3 +75,7 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## CI2, 03:32 UTC 16 Dec (Site__Agent__CRM 5541e15; Tool 939da44)
 
 **PASS; CI1-1 met for crm-tests.** A lockfile with sha512 integrity for playwright and playwright-core 1.49.1, @axe-core/playwright 4.10.1 and axe-core 4.10.3, installed with npm ci; the leak-scan allow is scoped to the lockfile. pages.yml (the deploy job) has the same gap: passed to infra as a low.
+
+## Rows 14 and 15, 03:41 UTC 16 Dec (Site__Agent__CRM e048c7d; Tool 4feb304, e467db1)
+
+**PASS; f19-1, f19-2, T2-1 and the agent-name nit met.** 626/626. Checked over the 10 live decision records: the three vault ids are scrubbed (bb737373 is an org id). Waits are scrubbed, with a build guard; an expired seal is refused; isAgentName is shared. crm.dev's rows 1 to 15 have no open note (the pages.yml lock is with infra).
