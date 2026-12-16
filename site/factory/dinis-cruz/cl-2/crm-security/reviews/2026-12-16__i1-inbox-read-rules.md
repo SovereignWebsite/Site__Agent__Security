@@ -21,3 +21,11 @@ For I1:
 14. Disconnect revokes the token and clears memory.
 
 Tests: leak markers in subject, from, snippet and body, checked across the CRM page, Ask, Feedback and storage.
+
+## Code review, 02:27 UTC 16 Dec: I1 inbox read only (Site__Agent__CRM b91826f; Tool 9c87e2e)
+
+Applies cleanly on CI1 (after removing a local __pycache__); 608/608. **CONDITIONS.**
+- **I1-1 (medium):** the patch commits a compiled crm/tools/__pycache__/envelope_v3.cpython-313.pyc, which cannot be reviewed and can shadow the .py. Remove it and ignore __pycache__ and *.pyc.
+- What holds: an exact gmail.readonly scope in its own token; list and get only, with checked ids; textContent only (so regex stripping is acceptable); 64 KB cap; attachments by name only; a strict CSP; the CRM link with an encoded fragment and noopener; the Gmail page loads again.
+- **I1-2 (low):** mark hidden and bidi characters inline, not only with a flag.
+- **I1-3 (low):** vault-cache is inert on the Gmail origin; assert that no crm-vault-cache IndexedDB is opened there.
