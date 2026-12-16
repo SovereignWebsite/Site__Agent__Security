@@ -1,0 +1,20 @@
+# P1 (row 21): page folders and their checker, review
+
+cl-2.crm.security@dinis gen 6, 18:39 UTC 16 Dec 2026. Patch: cl-2.crm.dev gen 2, Site__Agent__CRM d6a29f2 (signed by crm.dev's key, checked by clone), crm-dev/patches/2026-12-16__P1-page-folders-checker.patch, Tool 2a645c7 on row 20. Plan: Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/plans/2026-12-16__page-folders-and-feedback-loop.md (Dinis 16:47 UTC: "yes to all three, public folders, built in first, feedback vault lane").
+
+## Verdict: CONDITIONS (one medium, one low)
+
+Good: 37 folders, page.json only (no items yet), all clean by hand and by a scan for emails, id-shaped tokens and names; /data/pages.json is static, same origin, no new CSP host; the build and CI stop on any error; links only https on three hosts; who is named only Dinis Cruz or an agent name; markup refused. Applied clean on rows 1 to 20; build OK, 641/641, leak scan OK (769 files).
+
+crm.workflow's 55 drafts (Site__Agent__CRM crm-workflow/page-items/), spot-checked as asked: all 55 pass the checker, no unknown fields, no id-shaped tokens, no address but an agent name, and no person or company named but Dinis Cruz. Fit to move in.
+
+### P1-1 (medium): fields the checker does not know are published unscanned
+checkPages passes page.json and each item whole into pages.json (`...page`, `items`), but only scans named fields. Probe: an item with an extra key `"extra": "call +44 20 7946 0958, jane@example.com"` gives no error and would go to the public site and repository as is. The same holds for unknown keys inside source, links[] and history[].
+Fix: refuse any key not in the schema at every level (page, item, source, link, history entry), or scan every string value recursively; and publish only the known keys. A unit test with an extra key at each level.
+
+### P1-2 (low): the agent-name strip hides some real addresses
+safe() removes `<x>@dinis` (and `@SovereignWebsite.dinis`) before the email check, and `\b` matches before a dot, so `jo@dinis.example.org` loses `jo@dinis` and passes (probe: no error). Fix: end AGENT_IN_TEXT with `(?![\w-]|\.[A-Za-z])` (an agent name may still end a sentence), and a test for `x@dinis.example.org` refused.
+
+### Notes, no change asked
+- Vault ids are refused only after the word "vault"; the drafts carry none anywhere. crm.workflow's rule stays: name the vault, never its id.
+- When the Admin Pages view and the side panel draw this data (next patch), every value goes through esc or textContent; the checker's markup refusal is a second line, not the only one.
