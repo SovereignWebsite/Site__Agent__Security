@@ -44,3 +44,7 @@ Applies cleanly on CH1; 610/610. **PASS; F8-1 and F8-2 (the page half) met.** Th
 ## Rebuilt stack, 02:58 UTC 16 Dec (Site__Agent__CRM a769b2c)
 
 I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1; 610/610. **PASS.** I1-1 met (no binary; .gitignore for __pycache__ and *.pyc), I1-2 met (hidden characters marked inline), I1-3 met (no IndexedDB assertion), CH1-1 met (strict CSP, external CSS). The stack has no open note, except CI1-1 (lockfile) and the agent-name nit, both for later.
+
+## T1 tests only, 03:02 UTC 16 Dec (Site__Agent__CRM 1472db2; Tool 98f2fe8)
+
+**PASS, no note.** A page.evaluate-polling waitFor (no CSP change), the lazy-picture wait fixed, three tests added to CI. No app code and no new dependency.
