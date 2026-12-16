@@ -1,0 +1,160 @@
+{
+  "schema": "semgrep.attestation/1",
+  "repository": "SovereignWebsite/Site__Health__Metrics",
+  "commit": "e32c02cd6652eb8e842096d90b324743f26ae8df",
+  "tree": "4fb36f67e595ca13d06af6b37dce6c08fd2a1fc2",
+  "scanned_at": "2026-12-16T19:58:31Z",
+  "engine": "semgrep 1.189.0 (open source, metrics off, no login, rule timeout 120s)",
+  "ruleset": {
+    "file_sha256": "68880442d19994f699a3fbd5cf791f701ec0e2c2f3d2446e0824e5abffba7b6e",
+    "own_rules_sha256": {
+      "rules/agent-hygiene.yml": "a87cdc2dda6335d9cd3708c3d88aec9de40cb5ca6f71c925733544c1f2f09d3c",
+      "rules/google-oauth.yml": "543f7f7509d391ed7dc9161718a175203dc8d81b5772706c6e89f167b1d4e287",
+      "rules/webcrypto.yml": "e46306dd6a6b1847338222cff72817cab38c2b04f7df50fa2dac4106c248e1d3",
+      "rules/regex-redos.yml": "d7337bee97762182b25d34d881faefccaa9bd03ce39744632598502cd7ffd9c3"
+    },
+    "semgrep_rules_commit": "8eb1ac1eaf0926a8b0434a68552f74edcda40db4",
+    "baseline": "Site__Health__Metrics.json",
+    "baseline_sha256": "8ab45a691c3c416603c257cf4e481246a13594fbec22c8d89a3e98e84e69b05f",
+    "shared_baselines": {
+      "_iac-seed.json": "b4eb92a30a7f1799e466acc02241dbd71a572c78392ba66ae385376948331c09"
+    }
+  },
+  "counts": {
+    "rules_run": null,
+    "results": 92,
+    "dropped_by_tuning": 13,
+    "suppressed_by_baseline": 66,
+    "open": 13,
+    "errors": 0,
+    "partial_parsing": 1
+  },
+  "coverage_gaps": [
+    {
+      "path": "site/assets/person.mjs",
+      "line": 27,
+      "message": "Syntax error at line site/assets/person.mjs:27:"
+    }
+  ],
+  "scan_errors": [],
+  "open_findings": [
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/import-csv.mjs",
+      "line": 124,
+      "severity": "INFO",
+      "fingerprint": "c20eb53aa9b4984a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/import-csv.mjs",
+      "line": 124,
+      "severity": "INFO",
+      "fingerprint": "c20eb53aa9b4984a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/import-csv.mjs",
+      "line": 124,
+      "severity": "INFO",
+      "fingerprint": "c20eb53aa9b4984a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/import-csv.mjs",
+      "line": 124,
+      "severity": "INFO",
+      "fingerprint": "c20eb53aa9b4984a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/question-overrides.mjs",
+      "line": 185,
+      "severity": "INFO",
+      "fingerprint": "a343fcef1f0c18bb",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/question-overrides.mjs",
+      "line": 185,
+      "severity": "INFO",
+      "fingerprint": "a343fcef1f0c18bb",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/question-overrides.mjs",
+      "line": 193,
+      "severity": "INFO",
+      "fingerprint": "441f4e975ed1e45a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "missing-template-string-indicator",
+      "path": "site/api/v0/v0.4/question-overrides.mjs",
+      "line": 193,
+      "severity": "INFO",
+      "fingerprint": "441f4e975ed1e45a",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "useless-assignment",
+      "path": "site/assets/person.mjs",
+      "line": 261,
+      "severity": "INFO",
+      "fingerprint": "185447faadb340ad",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "js-lazy-any-regex-quadratic",
+      "path": "tests/guide.test.mjs",
+      "line": 12,
+      "severity": "WARNING",
+      "fingerprint": "de8447b72252ae7d",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "js-lazy-any-regex-quadratic",
+      "path": "tests/local-nav.test.mjs",
+      "line": 26,
+      "severity": "WARNING",
+      "fingerprint": "583ed4a2434a8eba",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": "tests/local-nav.test.mjs",
+      "line": 30,
+      "severity": "WARNING",
+      "fingerprint": "55d7b8c036390b55",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "js-lazy-any-regex-quadratic",
+      "path": "tests/local-nav.test.mjs",
+      "line": 40,
+      "severity": "WARNING",
+      "fingerprint": "b2e9ebb5d63affa1",
+      "new_in_this_change": true
+    }
+  ],
+  "base": {
+    "commit": "76a9e72f9a38be3738c476df308cca5fe4b0190b",
+    "new_open": 3
+  },
+  "verdict": "pass",
+  "verdict_rule": "change mode: pass when the change adds no open ERROR finding and the scan has no error; findings already at the base are listed, not counted against it",
+  "signer": "cl-8.security-6@dinis",
+  "change_commits": {
+    "total": 2,
+    "unsigned": 0,
+    "note": "information, not a finding: contributors' commits may be unsigned on their branches (Dinis Cruz, 12 Dec 2026, in cl-1.google.conductor's session); the keeper lands the change as one squash commit signed by the keeper"
+  },
+  "licence_status": "pre-licence: signed before the Licence to Operate amendment was recorded (cl-8.maestro's ruling, 16 Dec 2026); see attestations/README.md",
+  "reviewer_notes": "Read by hand: family.json sha256 85464596b2071920eb3ea8962386caaa471eb24322b1c1dd8c5cb764e01871a7 (byte copy of Site__Health 924e835, checked); tools/build_local.py read by hand and not run: reads the menu from family.json or local-menu.json, URLs regex-checked to local paths or the two health.sovereignweb.site hosts, writes local HTML only, no network or exec; local-nav.css has one same-origin url(brand.svg) and no import; no script, CSP or origin change in pages. The warnings are test-code regex and template-string notes. The one inline bar-chart mark is plain SVG shapes. Pre-licence."
+}
