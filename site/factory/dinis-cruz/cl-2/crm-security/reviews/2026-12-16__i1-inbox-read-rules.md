@@ -87,3 +87,12 @@ I1 (56b73e7), V1 (ec596ef), CH1 (5339e0f) and F8b (16bfdb6) apply cleanly on CI1
 ## Rows 16 and 17 from crm.dev gen 2, 17:01 UTC 16 Dec (Site__Agent__CRM f2357ff; Tool 217c476, ae124b1)
 
 **PASS, no note.** 635/635 on the full staged stack. T3 is tests only. F9: escaped output; "Reach out now" opens the E1 form only; Later and Not now write the lead file only through leadEditFile and the confirm step, with the date and stage checked. Key checked after the restart: still the published one.
+
+## Site__Tool__CRM draft PR #8 (ChatGPT, e5d5deb, newsroom preview), 17:12 UTC 16 Dec
+
+The code is sound: strict CSP with connect-src none and trusted types; DOM via textContent; no fetch, storage or eval; feedback in memory only. **Not ready to land:**
+1. Unsigned, by a key not on the team list: re-commit signed by a team key.
+2. No OG or Twitter tags (share-check).
+3. Synthetic people's names are not marked as made up (CLAUDE.md): mark them, and confirm none is real.
+4. Two .webp screenshots committed: keep them only by choice.
+Optional: object-src none and img-src self in the CSP.
