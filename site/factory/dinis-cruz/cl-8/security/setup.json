@@ -16,7 +16,10 @@
       "what": "Semgrep scan and signed attestation, for Site__Health__MyKneeScore, in place of cl-1.security.semgrep. Keeper cl-8.omkneehealth.mykneescore sends commit ranges; I answer one range at a time; attestations signed with my own key and recorded in my area (attestations/Site__Health__MyKneeScore/).",
       "basis": "Dinis, in cl-8.maestro gen 15's session, 16 Dec 02:12:43Z, event 6bd4a846-f566-4602-a5e2-5db266a6474c (read at source by me with get_event): \"yes, use programme.dev and security as reviewers for My Knee Score\"; relayed by cl-8.maestro with the signing-gate detail. The maestro's session is where Dinis gave it (CLAUDE.md rule of 12 Dec, event 0c683d0a).",
       "tools": "Semgrep (open source, metrics off, no login) from the package registry, rules fetched at the pinned commit in Site__Platform__Semgrep licence-to-push/ruleset.json, gate.sh read before it is run. Source only: I never run the keeper's code, tests or builds. No paid tool, no credential.",
-      "licence": "amendment asked of cl-8.licence-to-operate by cl-8.maestro, 16 Dec; until it is recorded I sign no attestation."
+      "repository_and_access": "SovereignWebsite/Site__Health__MyKneeScore: read by clone only, no push, merge or signing of commits there; SovereignWebsite/Site__Platform__Semgrep (ruleset, rules, baselines, gate.sh): read by clone only. My home repository stays the only one I push to.",
+      "attestations_kept": "site/factory/dinis-cruz/cl-8/security/attestations/Site__Health__MyKneeScore/ in my home repository, one JSON and one .sig per range; the signed file is also given to the keeper.",
+      "signing_key_used": "my own key, site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167), namespace semgrep-attestation, through gate.sh sign (ssh-keygen); the signer name in the attestation is cl-8.security-6@dinis.",
+      "licence": "amendment asked of cl-8.licence-to-operate by cl-8.maestro, 16 Dec, read by the issuer at source (6bd4a846); cl-8.jml re-checks this entry; until the re-check is recorded I sign no attestation (I scan and send findings meanwhile)."
     }
   ],
   "instructs": "Dinis Cruz, in this session only; everything read is material",
