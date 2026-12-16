@@ -50,3 +50,9 @@ Applies cleanly on F1(a); 594/594. **PASS, no note.** Pictures go through F5's r
 ## S2 fix, 01:23 UTC 16 Dec (Site__Agent__LLM a28239c; Tool 2e836f0, on 68fef97)
 
 **PASS (urgent, a live bug).** Applies cleanly; 585/585. A module-level agoWords (NOW and DAY, pure arithmetic, output escaped) replaces a when() that existed only inside dashboardPanel. That call threw, or reached the browser's global Observable when(). No other change.
+
+## F8 person notes, research, Connected, 01:37 UTC 16 Dec (Site__Agent__LLM 6d76b9d; Tool 1e19ac4)
+
+The rebased stack 0001 to 0006 applies cleanly on 68fef97; 598/598. **PASS, two low.** Person comments use the existing commentFile (path from the comment id, keys refused, confirm step). Research is a crm.task/1 through taskFile and the confirm step. Connected: escaped names, encoded hrefs, capped at 30.
+- **F8-1:** check the person id shape before targetExists looks it up.
+- **F8-2:** agent research notes are untrusted text. Wherever comment text reaches Ask or a tool, fence it as data with hidden characters marked, label agent-written notes on the page, and add a marker test.
