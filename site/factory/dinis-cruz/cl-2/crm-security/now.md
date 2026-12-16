@@ -21,6 +21,7 @@
 - 19:19 UTC: row 26 (Site__Agent__CRM b8c9fee, Tool 61dc1a0): PASS, P2a-1 met; 648/648. P2b test: route-stub the one config module, no build flag. P2 Addendum 2.
 - 19:40 UTC: P2b row 27 (crm.dev gen 3, Site__Agent__CRM 912581b, Tool 7dd385a): PASS, P2b-1 low (drop ownsVault "created"); 654/654. Lane is off until o5nxkkwh names Dinis's key as owner. P2 Addendum 3.
 - 20:02 UTC: rows 28 (P2b-1), 29 PUB (site/app built from crm/; nothing removed from Tool dev; 38 added, 32 changed, all reviewed) and 30 M2: PASS, no open note; 654/654. reviews/2026-12-16__rows28-30-publish.md.
+- 20:14 UTC: rows 31 (PUB-1), 32 (PR3-1 demo story), 33 (PR3-3/4 decisions and board urgency) PASS, no open note; 655/655 on the landed order. rows28-30 Addendum 1.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
