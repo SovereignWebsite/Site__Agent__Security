@@ -1,0 +1,104 @@
+{
+  "schema": "semgrep.attestation/1",
+  "repository": "SovereignWebsite/Site__Health__Supplements",
+  "commit": "860566118fb196ab6b551bc27524e967d0637d5e",
+  "tree": "682172c3d16783ad22f91777ad365a73987d2387",
+  "scanned_at": "2026-12-16T20:32:04Z",
+  "engine": "semgrep 1.189.0 (open source, metrics off, no login, rule timeout 120s)",
+  "ruleset": {
+    "file_sha256": "68880442d19994f699a3fbd5cf791f701ec0e2c2f3d2446e0824e5abffba7b6e",
+    "own_rules_sha256": {
+      "rules/agent-hygiene.yml": "a87cdc2dda6335d9cd3708c3d88aec9de40cb5ca6f71c925733544c1f2f09d3c",
+      "rules/google-oauth.yml": "543f7f7509d391ed7dc9161718a175203dc8d81b5772706c6e89f167b1d4e287",
+      "rules/webcrypto.yml": "e46306dd6a6b1847338222cff72817cab38c2b04f7df50fa2dac4106c248e1d3",
+      "rules/regex-redos.yml": "d7337bee97762182b25d34d881faefccaa9bd03ce39744632598502cd7ffd9c3"
+    },
+    "semgrep_rules_commit": "8eb1ac1eaf0926a8b0434a68552f74edcda40db4",
+    "baseline": "Site__Health__Supplements.json",
+    "baseline_sha256": "9e811e89337990c3c293eea0abe0e5decdd8119046c78f098fd425cc41c84de3",
+    "shared_baselines": {
+      "_iac-seed.json": "b4eb92a30a7f1799e466acc02241dbd71a572c78392ba66ae385376948331c09"
+    }
+  },
+  "counts": {
+    "rules_run": null,
+    "results": 119,
+    "dropped_by_tuning": 65,
+    "suppressed_by_baseline": 48,
+    "open": 6,
+    "errors": 0,
+    "partial_parsing": 1
+  },
+  "coverage_gaps": [
+    {
+      "path": "site/assets/person.mjs",
+      "line": 27,
+      "message": "Syntax error at line site/assets/person.mjs:27:"
+    }
+  ],
+  "scan_errors": [],
+  "open_findings": [
+    {
+      "rule": "useless-assignment",
+      "path": "site/assets/person.mjs",
+      "line": 261,
+      "severity": "INFO",
+      "fingerprint": "185447faadb340ad",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": "tests/family.test.mjs",
+      "line": 108,
+      "severity": "WARNING",
+      "fingerprint": "db87c78c4c2d44cc",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": "tests/family.test.mjs",
+      "line": 120,
+      "severity": "WARNING",
+      "fingerprint": "adfb39e5bbe583b0",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "detect-non-literal-regexp",
+      "path": "tools/catalogue.mjs",
+      "line": 98,
+      "severity": "WARNING",
+      "fingerprint": "44389523be8657ad",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": "tools/catalogue.mjs",
+      "line": 98,
+      "severity": "WARNING",
+      "fingerprint": "4cc7e9fcc11dcfd1",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": "tools/catalogue.mjs",
+      "line": 98,
+      "severity": "WARNING",
+      "fingerprint": "4cc7e9fcc11dcfd1",
+      "new_in_this_change": true
+    }
+  ],
+  "base": {
+    "commit": "164d0c5c837ed81676c7fea050abea32f66664af",
+    "new_open": 4
+  },
+  "verdict": "pass",
+  "verdict_rule": "change mode: pass when the change adds no open ERROR finding and the scan has no error; findings already at the base are listed, not counted against it",
+  "signer": "cl-8.security-6@dinis",
+  "change_commits": {
+    "total": 1,
+    "unsigned": 0,
+    "note": "information, not a finding: contributors' commits may be unsigned on their branches (Dinis Cruz, 12 Dec 2026, in cl-1.google.conductor's session); the keeper lands the change as one squash commit signed by the keeper"
+  },
+  "licence_status": "pre-licence: signed before the Licence to Operate amendment was recorded (cl-8.maestro's ruling, 16 Dec 2026); see attestations/README.md",
+  "reviewer_notes": "Read by hand: six files. tools/catalogue.mjs adds one line: a RegExp built from the variable path, which the same condition limits to the two literal values 'products/' and 'ingredients/', so the detect-non-literal-regexp warning is accepted (no outside input); the three template-string warnings are that line and a test line. Regenerated products and ingredients pages change an attribute only; local-nav.css one padding value; a test; a docs line. No script, sign-in, Drive or CSP change. Pre-licence."
+}
