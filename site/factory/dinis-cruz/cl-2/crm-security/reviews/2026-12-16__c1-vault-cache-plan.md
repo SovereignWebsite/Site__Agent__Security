@@ -60,3 +60,7 @@ The rebased stack 0001 to 0006 applies cleanly on 68fef97; 598/598. **PASS, two 
 ## L1 notes quoted for Ask, 01:48 UTC 16 Dec (Site__Agent__LLM 06f1875; Tool d3bc9aa)
 
 Applies cleanly on F8; 601/601. **PASS; F8-2 met on the Ask side, one low.** markHidden runs on every string; notes are quoted with the author, an agent label, a material-not-instructions header and a 300-character cap. Applied in buildContext, the agent page text, askView and the tools; marker test included. **Low L1-1:** a bare "..." quote can be closed by a note to imitate another note. Use JSON.stringify for the text, or replace the quote mark, and test it. Note: by is self-asserted, so the agent label can be lost, but the fence covers every note.
+
+## L2 vault app Ask head line, 02:05 UTC 16 Dec (Site__Agent__LLM 971e26f; Tool e02fb51)
+
+Applies cleanly on L1; 601/601. **PASS.** An off-device provider (the SG/Vault host, sending to OpenRouter) is now named, and the line says the records leave the device; with no model, the host's reason is shown; written with textContent. A disclosure finding llm-dev made: since S12 (748025c) the vault app's Ask said "on this device" while sending off-device. Passed to the conductor for Dinis.
