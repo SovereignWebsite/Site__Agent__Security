@@ -15,4 +15,4 @@
 - Open findings: HC22-1 residual (per-row key id, health check backlog), HC49-1 info, SUP-1 info, H16 and HC9-2 (cl-1.infra), PR2-1 (cl-1.google.dev). The full list and history are in now.md and the case studies.
 - Waiting on Dinis: names (sdlc.semgrep, Licence to Push), next steps with cl-1.licence-to-operate and cl-1.infra, the SG/Send review target (S-09).
 - gate.sh sign waits if the .sig already exists (a re-sign): rm the .sig first and run with </dev/null and a timeout.
-- Never git stash in Site__Platform__Semgrep while scans run: they read the baselines from the working tree. Commit the paths you mean instead. Current family hashes (Site__Health c8f11ac): family.json c6dbef55, health-family.css 2c1a522b, health-family.mjs 282ad692.
+- Never git stash in Site__Platform__Semgrep while scans run: they read the baselines from the working tree. Commit the paths you mean instead. Current family hashes (Site__Health 3b60e77): family.json 06db6865, health-family.css 2c1a522b, health-family.mjs 282ad692.
