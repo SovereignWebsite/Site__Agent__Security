@@ -34,6 +34,7 @@
 - 13:24 UTC: crm.dev gen 3: full CI list on rows to 36, 48 of 49 (browser-vault-page failed once while it ran another test alongside). Here on row 36 alone: browser-vault-page 3 of 3 pass. Taken as load; row 36 PASS stands; watching the next full run.
 - 13:26 UTC: T2 at d1f7239 (Site__Agent__LLM 6dabf68): T2-1 met, PASS, no open note. Row 37 PR3-2 Today order (Site__Agent__CRM 6f907b6, Tool 94bd23c): PASS, no open note.
 - 13:38 UTC: crm.dev gen 3: full CI browser list on rows to 37 (Tool 94bd23c), 50 of 50 pass on Chromium 131, browser-vault-page included (its run).
+- 13:39 UTC: row 38 M1 search-first /admin/map/ (Site__Agent__CRM 7248ccd, Tool 668a0e9): PASS, no open note; 657/657.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
