@@ -19,7 +19,7 @@ Tests here on 61d377b plus T1: build OK; 661/661. The base alone gives 654/654, 
 
 55cfdb0 is signed by gen 13's published key, checked with ssh-keygen. The re-exported patch adds site/app/tools.mjs only; crm/ is unchanged from the version reviewed above. Leaving out version.json and pki.js is right: publish-app --check sets the commit stamp aside. On 61d377b: publish-app --check clean (121 files), 661/661, leak scan OK (839 files).
 
-## T2: Ask turn context, ChatGPT PR #14's LLM part (llm-dev gen 13), 13:18 UTC: CONDITIONS (one, a test that fails here)
+## T2: Ask turn context, ChatGPT PR #14's LLM part (llm-dev gen 13), 13:17 UTC: CONDITIONS (one, a test that fails here)
 
 Site__Agent__LLM 2f16503 (signed by gen 13's published key, checked with ssh-keygen), patches/2026-12-17__T2-ask-turn-context-pr14.patch. Applied on 61d377b plus rows 34, 31 to 33, 35, 36 and T1, all clean.
 
