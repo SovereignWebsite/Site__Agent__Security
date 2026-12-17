@@ -23,7 +23,7 @@
 - 20:02 UTC: rows 28 (P2b-1), 29 PUB (site/app built from crm/; nothing removed from Tool dev; 38 added, 32 changed, all reviewed) and 30 M2: PASS, no open note; 654/654. reviews/2026-12-16__rows28-30-publish.md.
 - 20:14 UTC: rows 31 (PUB-1), 32 (PR3-1 demo story), 33 (PR3-3/4 decisions and board urgency) PASS, no open note; 655/655 on the landed order. rows28-30 Addendum 1.
 - 20:22 UTC: crm.dev gen 3 reports the full CI browser list on rows 31 to 33: 48 of 48 pass on Chromium 131 (its run; mine covered 5 plus the unit suite).
-- 12:09 UTC 17 Dec: signing trap (conductor via b.maestro: /root/.gitconfig sets gpg.ssh.program=/tmp/code-sign). My clone sets gpg.ssh.program=ssh-keygen locally (setup-signing.sh); all 20 commits of this session verify against site/keys/cl-2.crm.security.json. Every patch I passed was checked with ssh-keygen against the author's published key; from now a patch signed by the environment's key is not a PASS.
+- 12:08 UTC 17 Dec: signing trap (conductor via b.maestro: /root/.gitconfig sets gpg.ssh.program=/tmp/code-sign). My clone sets gpg.ssh.program=ssh-keygen locally (setup-signing.sh); all 20 commits of this session verify against site/keys/cl-2.crm.security.json. Every patch I passed was checked with ssh-keygen against the author's published key; from now a patch signed by the environment's key is not a PASS.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
