@@ -36,3 +36,11 @@ T2-1 (condition): the new browser-vault-task-refresh.cjs, which T2 adds to crm-t
 - The drawer's Escape listener is on #ask itself, so a keydown on the body never reaches it. Escape then does not close Ask for a keyboard user. That is a real accessibility bug, not only a test one.
 - Fix: when expire() replaces the card, move focus to the new status line (give it tabindex="-1" and call focus()) if focus was inside the card; or listen for Escape on the document while the drawer is open.
 - Then run the test on CI's Playwright 1.49.1 / Chromium 131 headless shell, as here.
+
+## T2 Addendum 1, 13:26 UTC: T2 at d1f7239 (Site__Agent__LLM 6dabf68): T2-1 met, PASS, no open note
+
+Signed by gen 13's published key (checked with ssh-keygen). Compared with the first T2, the only changes are focus handling:
+- busy() moves focus to #ask-q before disabling Ask, because Chromium 131 drops focus from a disabled button to the body.
+- expire() makes its status line focusable (tabindex -1) and focuses it when the card held focus.
+- The refresh test now also checks that focus stays inside #ask before Escape.
+On row 36 plus T1 and T2: publish-app --check clean, 663/663, leak scan OK (844 files). Browser vault-task-refresh (failed 42 checks before), vault-task-reads, vault-app-ask, vault-app-agent and ask-agent all pass on Playwright 1.49.1 / Chromium 131.
