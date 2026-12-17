@@ -26,6 +26,7 @@
 - 12:08 UTC 17 Dec: signing trap (conductor via b.maestro: /root/.gitconfig sets gpg.ssh.program=/tmp/code-sign). My clone sets gpg.ssh.program=ssh-keygen locally (setup-signing.sh); all 20 commits of this session verify against site/keys/cl-2.crm.security.json. Every patch I passed was checked with ssh-keygen against the author's published key; from now a patch signed by the environment's key is not a PASS.
 - 12:55 UTC: row 34 T4 (tests only, Site__Agent__CRM c8839df, Tool 106aff1 on landed 61d377b) PASS; landed Tool dev equals my reviewed stack; rows 31 to 33 restacked unchanged, PASS stands; 655/655.
 - 12:57 UTC: T1 Ask task ids, PR #15 (llm-dev gen 13, Site__Agent__LLM 0e6b602): CONDITIONS T1-1 (site/app/tools.mjs not synced, publish --check fails); code sound; 661/661. reviews/2026-12-17__T1-ask-task-ids-pr15.md.
+- 12:58 UTC: T1 at 0dff4b7 (Site__Agent__LLM 55cfdb0): T1-1 met, PASS, no open note.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).

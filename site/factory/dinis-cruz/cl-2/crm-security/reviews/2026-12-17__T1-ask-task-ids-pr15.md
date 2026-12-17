@@ -14,3 +14,7 @@ The code is sound:
 T1-1 (condition): crm-tests.yml runs `node crm/scripts/publish-app.mjs --check`, and on this patch it fails: "changed (1): tools.mjs". The patch changes crm/llm/tools.mjs but not site/app/tools.mjs, so CI would go red after landing. Fix: run `node crm/scripts/publish-app.mjs` and include site/app/tools.mjs in the patch.
 
 Tests here on 61d377b plus T1: build OK; 661/661. The base alone gives 654/654, so the "3 outbox pin failures" do not reproduce here; they are likely in llm-dev's own clone. Leak scan OK (837 files). Browser ask-agent and vault-app-agent pass on Playwright 1.49.1 / Chromium 131.
+
+## Addendum 1, 12:58 UTC: T1 at 0dff4b7 (Site__Agent__LLM 55cfdb0): T1-1 met, PASS, no open note
+
+55cfdb0 is signed by gen 13's published key, checked with ssh-keygen. The re-exported patch adds site/app/tools.mjs only; crm/ is unchanged from the version reviewed above. Leaving out version.json and pki.js is right: publish-app --check sets the commit stamp aside. On 61d377b: publish-app --check clean (121 files), 661/661, leak scan OK (839 files).
