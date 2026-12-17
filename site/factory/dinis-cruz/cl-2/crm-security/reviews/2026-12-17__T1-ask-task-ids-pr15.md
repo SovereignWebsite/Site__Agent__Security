@@ -18,3 +18,21 @@ Tests here on 61d377b plus T1: build OK; 661/661. The base alone gives 654/654, 
 ## Addendum 1, 12:58 UTC: T1 at 0dff4b7 (Site__Agent__LLM 55cfdb0): T1-1 met, PASS, no open note
 
 55cfdb0 is signed by gen 13's published key, checked with ssh-keygen. The re-exported patch adds site/app/tools.mjs only; crm/ is unchanged from the version reviewed above. Leaving out version.json and pki.js is right: publish-app --check sets the commit stamp aside. On 61d377b: publish-app --check clean (121 files), 661/661, leak scan OK (839 files).
+
+## T2: Ask turn context, ChatGPT PR #14's LLM part (llm-dev gen 13), 13:18 UTC: CONDITIONS (one, a test that fails here)
+
+Site__Agent__LLM 2f16503 (signed by gen 13's published key, checked with ssh-keygen), patches/2026-12-17__T2-ask-turn-context-pr14.patch. Applied on 61d377b plus rows 34, 31 to 33, 35, 36 and T1, all clean.
+
+The security side is right:
+- turnContext() rebuilds the tools each turn and keeps the session's log, stop, turns and spend.
+- Task tools exist only while taskLoad.signal is live, and they refuse if it aborts before or after a run.
+- proposalSources ties each proposal to its read. onConfirm refuses a task proposal from a stale read and otherwise offers only text to copy, so no write path is added.
+- An expired card is replaced with "Earlier proposal · Nothing was written" and its Confirm is disabled.
+- The confidential gate is unchanged. site/app is synced (publish-app --check clean).
+- 663/663, leak scan OK (844 files), no drift. Browser vault-task-reads, vault-app-ask, vault-app-agent and ask-agent pass on Playwright 1.49.1 / Chromium 131.
+
+T2-1 (condition): the new browser-vault-task-refresh.cjs, which T2 adds to crm-tests.yml, fails here with 42 checks. All of them are "Escape closes Ask and focus returns to its button" or "Enter on the button opens Ask at the question", at every width and in every case. Every other check passes.
+- Cause, found by logging focus: just before Escape, document.activeElement is BODY. When a proposal expires, its card's contents are replaced while its button holds focus, so focus falls to the body.
+- The drawer's Escape listener is on #ask itself, so a keydown on the body never reaches it. Escape then does not close Ask for a keyboard user. That is a real accessibility bug, not only a test one.
+- Fix: when expire() replaces the card, move focus to the new status line (give it tabindex="-1" and call focus()) if focus was inside the card; or listen for Escape on the document while the drawer is open.
+- Then run the test on CI's Playwright 1.49.1 / Chromium 131 headless shell, as here.
