@@ -31,6 +31,7 @@
 - 13:07 UTC: row 35 S4 (ChatGPT PR #13, Escape clears the queued search redraw; Site__Agent__CRM a917b89, Tool 45a6c14): PASS, no open note.
 - 13:13 UTC: row 36 VT (ChatGPT PR #14 vault app part, Site__Agent__CRM 182645d, Tool b03430d): PASS, no open note.
 - 13:17 UTC: T2 (llm-dev gen 13, PR #14 Ask part, Site__Agent__LLM 2f16503): CONDITIONS T2-1: new vault-task-refresh test fails 42 focus checks here (focus falls to the body when a card expires; Escape then does nothing). Security side sound; 663/663.
+- 13:24 UTC: crm.dev gen 3: full CI list on rows to 36, 48 of 49 (browser-vault-page failed once while it ran another test alongside). Here on row 36 alone: browser-vault-page 3 of 3 pass. Taken as load; row 36 PASS stands; watching the next full run.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
