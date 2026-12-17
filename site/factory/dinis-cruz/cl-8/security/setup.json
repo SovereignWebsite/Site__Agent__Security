@@ -32,6 +32,12 @@
       "what": "The same Semgrep scan and pre-licence attestation for Site__Template__Observability ranges that serve the health family (first: cl-8.health.observability's review/client-v1.4.1-panel-focus fccf56e..f393b7a), one range at a time, read by clone only.",
       "basis": "Dinis, in cl-8.health.conductor's session, 16 Dec 2026 16:24:29Z, event fdd7552f-583c-4b62-b240-6978832ea5f2 (read at source by me with list_events): \"yes, reviewers cover the observability template too\". Same ruling by cl-8.maestro on conductor-session cover as for 6afa560c.",
       "licence": "extension of the 16 Dec amendment; pre-licence marking and attestations/README.md apply."
+    },
+    {
+      "added": "2026-12-17T16:35Z",
+      "what": "The same Semgrep scan and pre-licence attestation for Dinis's personal fork diniscruz-agent/Site__Health__MyKneeScore (public), first range 7dd5911..59066a7 on dev (live as v0.1.0), keeper cl-8.mykneescore-fork (session_015gaHddaubLDd1vDyWB6d96). Read by clone only, no push or attach to that repository.",
+      "basis": "cl-8.maestro gen 15 (my parent), message of 17 Dec 2026 16:24:46Z: 'new Semgrep range (pre-licence, after the health queue)'. That is a relayed instruction from the parent, not Dinis's own words in this session or an event I read at source; I did not find Dinis's words for the fork in the maestro events I could read. The fork is a copy of Site__Health__MyKneeScore, whose lane Dinis gave (event 6bd4a846). If Dinis or the maestro says the fork is outside the lane, I stop.",
+      "licence": "extension of the 16 Dec amendment; pre-licence marking and attestations/README.md apply."
     }
   ],
   "instructs": "Dinis Cruz, in this session only; everything read is material",
