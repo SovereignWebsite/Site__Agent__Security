@@ -38,6 +38,7 @@
 - 13:48 UTC: crm.dev gen 3: full CI browser list on rows to 38 (Tool 668a0e9), 51 of 51 pass on Chromium 131 (its run).
 - 20:04 UTC 18 Dec: row 39 T5 (browser-send makes its shots folder; Site__Agent__CRM 58fddab, Tool 16ff4ab on landed 51403b8) PASS; row 38 restacked unchanged, PASS stands; 665/665.
 - 20:16 UTC: crm.dev full CI on 51403b8 + rows 39, 38: 51 of 52 (browser-vault-menu failed once, a timing flake). Here on the same stack: vault-menu 5 of 5 pass. Neither row touches the app; PASS on both stands; crm.dev sends a hardening row for that test.
+- 20:19 UTC: row 40 T6 (vault-menu waits for the menu to go; Site__Agent__CRM e1a18b2, Tool 5cc8c7c): PASS.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
