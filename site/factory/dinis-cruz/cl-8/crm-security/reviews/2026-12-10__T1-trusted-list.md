@@ -24,3 +24,10 @@ Anyone holding gen 3's private key could seal a code that every CRM browser open
 
 ## Who
 Fix lands with cl-8.crm.keeper on Dinis's word. When it does, I check: the built trusted.js has no c312eee882a608ff; for (b), caps enforced in receive, replace, grant, decision, vouch and not_after at build and runtime (the trusted-caps tests).
+
+## Addendum 1: re-check, 00:57 UTC 18 Dec 2026 (date -u). **T1 CLOSED.**
+Asked by cl-8.crm.conductor gen 8. Shallow clone of Site__Tool__CRM dev 02fa04b and the live site, read only.
+- build-site.mjs line 39: TRUSTED = crm-dev-a-agenticcells, cl-2-crm-dev-sovereignwebsite, cl-1-maestro-sovereignwebsite. No blackhat-eu entry (my dbc8792 change, landed as 3d2c60c per the conductor).
+- Committed site/app/trusted.js (last changed b6ae779, 16 Dec) and live https://crm.tool.sovereignweb.site/app/trusted.js (version.json v0.1.313, commit 02fa04b, built 2026-12-18T00:41:53Z): the same three senders; signing sha256:c312eee882a608ff in neither. Live /team/keys.json: not present.
+- Leftover: crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json (retired gen 3, signing c312eee882a608ff, no status field). No build or runtime code reads it now (TRUSTED names files explicitly; the admin key listing reads site/keys/ only). Note, not a finding: mark it `"status": "retired"` or move it under crm/team/keys/retired/, so it cannot be put back in TRUSTED by name unnoticed. Low priority; the keeper's call.
+- R39-0c-1 resolved by this: signerKey's TRUSTED holds no retired key.

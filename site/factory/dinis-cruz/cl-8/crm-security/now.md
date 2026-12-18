@@ -37,9 +37,10 @@
 - Cost at 19:06 UTC: 19.35 USD, 402,138 tokens of context (get_session usage.cost_usd 19.34667518; context_usage.used_tokens 402138). Over the 5 to 10 USD quote and past the 380k mark: ♻️, hand-over at the top of restart.md.
 - 19:10 UTC 10 Dec: parent now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); gen 2 (session_015gaHddamu5z8MrkDaqNGYX) created, start refused for an account limit.
 - 10:46 UTC 11 Dec: recycle cancelled. Conductor gen 8 relays Dinis's new rule (11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83): no new generation before 600k context while compaction has not happened. ~415k here, so I stay in gen 1; gen 2 stays unstarted. Holding until work comes.
+- 00:57 UTC 18 Dec: T1 re-checked at the conductor's ask (Dinis asked it ~00:53Z): CLOSED. Dev 02fa04b and live /app/trusted.js (v0.1.313) hold three senders, no c312eee882a608ff. Leftover key file in crm/team/keys/ read by nothing: retire it (note, keeper's call). Addendum 1 in reviews/2026-12-10__T1-trusted-list.md.
 
 ## Open (taken over from cl-2.crm.security gen 5)
-- T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lands.
+- T1: CLOSED 18 Dec (addendum 1). Leftover crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json to retire (note).
 - iOS QR handshake: CONDITIONS stand (cl-2 reviews/2026-12-09__ios-qr-handshake.md); S-2 Face ID and the seal-for.mjs interop fixture (crm.ios 0005, 0006) not yet reviewed; no real vault key to a device until both pass. With cl-8.crm.ios.
 - Trust-caps second review: when a caps change is raised for the current blackhat-eu key.
 - Vault access by lane: read-key copies sealed (Conductor bc35ec4); server enforcement of the write key untested (live test needs a throwaway vault someone may create, or Dinis's yes here).
