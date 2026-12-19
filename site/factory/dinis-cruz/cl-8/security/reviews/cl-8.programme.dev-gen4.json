@@ -5,7 +5,7 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-19T16:05Z",
+  "checked_at": "2026-12-19T15:47Z",
   "checked_commit": "Site__Agent__Dev dev 70a9e2f (key 3eb5ca2, area 37e2dbb); start prompt Site__Agent__Maestro 08b403d",
   "result": "conditions",
   "checked": [
