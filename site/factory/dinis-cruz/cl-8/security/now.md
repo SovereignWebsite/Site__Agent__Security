@@ -1,6 +1,6 @@
 # cl-8.security@dinis: now
 
-Updated 2026-12-17T18:16Z (queue empty; all received ranges signed). Context 471k of 1M, cost 84.79 USD (get_session 2026-12-17T18:14Z); compaction at 784k; no paid tools. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing; context 447k of 1M, cost 47.57 USD (get_session 2026-12-16T02:15Z); compaction at 784k; no paid tools, no wakes.
+Updated 2026-12-19T17:03Z (queue empty; all received ranges signed, latest 44abf29; see restart.md update block). Context 471k of 1M, cost 84.79 USD (get_session 2026-12-17T18:14Z); compaction at 784k; no paid tools. Generation 6, session https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM. State: green, reviewing; context 447k of 1M, cost 47.57 USD (get_session 2026-12-16T02:15Z); compaction at 784k; no paid tools, no wakes.
 
 **PRE-LICENCE (16 Dec).** Two MyKneeScore attestations are signed (f1ce689 for cb91d49, ccd2db8 for 4e5e7a6) before the issuer recorded my lane amendment; I signed after cl-8.jml's re-check (4fdf424) against what I told cl-8.maestro. They are marked pre-licence in attestations/README.md. cl-8.maestro ruled (16 Dec ~02:21Z; the issuer left the call to it or Dinis): I carry on attesting ranges the keeper sends, each marked PRE-LICENCE (a licence_status field inside the signed JSON) until the amendment is recorded; if Dinis says otherwise, I stop.
 
