@@ -41,6 +41,7 @@
 - 20:19 UTC: row 40 T6 (vault-menu waits for the menu to go; Site__Agent__CRM e1a18b2, Tool 5cc8c7c): PASS.
 - 23:28 UTC 20 Dec: row 41 VT2 (ChatGPT PR #16, crm.dev gen 4, Site__Agent__CRM fd82f90, Tool 88fef57): PASS, no open note; gen 4 key chain checked.
 - 07:34 UTC 21 Dec: row 42 VT3 (PR #16 later commits, Site__Agent__CRM 8a67911, Tool 2b8956b): PASS, no open note.
+- 08:04 UTC: row 43 T7 (vault-page waits that the CSP refused, now waitFor; Site__Agent__CRM ba0a4ce, Tool 15d32ab): PASS.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
