@@ -44,3 +44,11 @@ Signed by gen 13's published key (checked with ssh-keygen). Compared with the fi
 - expire() makes its status line focusable (tabindex -1) and focuses it when the card held focus.
 - The refresh test now also checks that focus stays inside #ask before Escape.
 On row 36 plus T1 and T2: publish-app --check clean, 663/663, leak scan OK (844 files). Browser vault-task-refresh (failed 42 checks before), vault-task-reads, vault-app-ask, vault-app-agent and ask-agent all pass on Playwright 1.49.1 / Chromium 131.
+
+## T3, 09:18 UTC 21 Dec: Ask Confirm focus, ChatGPT PR #17 (llm-dev gen 13): PASS, no open note
+
+Site__Agent__LLM 58f8c5b (signed by gen 13's published key, signing sha256:95a8e17dc12da496, checked with ssh-keygen), patches/2026-12-21__T3-ask-confirm-focus-pr17.patch, on the live Tool dev 51403b8.
+- Only crm/llm/panel.mjs changes (plus tests, and site/app synced). Confirm and Not now move focus to the card's result line (tabindex -1) before they disable themselves, for every proposal. This is the same disabled-button focus loss as T2-1, now fixed on the card's own buttons. A slow answer never takes focus back.
+- Text goes in through textContent and el(), which appends text nodes. The copy is a pre with role region, an aria-label and tabindex 0.
+- onConfirm, the confidential gate and the copy-only behaviour are unchanged. Nothing is saved or reserved, and the card says so.
+Tests: publish-app --check clean, 663/663, leak scan OK (845 files). Browser vault-task-refresh, vault-task-reads, vault-app-ask, vault-app-agent, ask-agent, ask-public and ask-notes pass on Playwright 1.49.1 / Chromium 131.
