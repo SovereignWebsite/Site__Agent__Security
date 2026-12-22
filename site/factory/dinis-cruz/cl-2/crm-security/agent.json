@@ -30,13 +30,8 @@
   "key_commit": "c680b3d",
   "fingerprint": "sha256:f7a358cf50ca3874",
   "signing_fingerprint": "sha256:7fc939749cdd83ff",
-  "state": "gen 6 at hand-over (614,886 tokens); row 48 VT5 CONDITIONS VT5-1; everything before it PASS",
+  "state": "gen 6 past its mark: only the row 48 VT5-1 recheck, then no new reviews; holds the key until gen 7",
   "waiting_on": [
-    {
-      "what": "gen 7, or word to carry on",
-      "who": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo)",
-      "since": "2026-12-22T19:47Z"
-    },
     {
       "what": "row 48 VT5-1 fix",
       "who": "cl-2.crm.dev gen 4 (session_01Kw9UwCkb5BeXKk4mEZPLux)",
