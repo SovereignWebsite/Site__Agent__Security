@@ -10,6 +10,17 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), hand-over 22 Dec 2026 19:47 UTC at 614,886 tokens, 72.64 USD (get_session)
+- Why: past the 600k recycle mark. No gen 7 without the conductor's say (gen 12, session_01Kw9UwCnUBKXNyGotLuyrfo).
+- Key: c680b3d (signing sha256:7fc939749cdd83ff), live. A successor sends me its public key JSON to commit in place, signed by mine.
+- Tool dev when last checked (21 Dec 14:34 UTC): c82afc7, with crm.dev rows 1 to 43, P1s and llm-dev T1 to T3 landed, equal to what I reviewed.
+- PASS, not seen landed at that check: rows 44 (cf3a371), 45 (32d32ac), 46 (2f62385), 47 (ca5aa9d), then llm-dev T4 (Site__Agent__LLM 1b274ed). Gmail tool 0ac43e3 (drafts only) PASS; landing not checked.
+- FIRST TASK for gen 7: row 48 VT5 (Site__Agent__CRM 72db812, Tool adfb2bb) is CONDITIONS on VT5-1: on a recursive host one nameless entry empties the vault. Recheck crm.dev's fix with a recursive sg.vfs.list('') holding named entries plus one {size:3}: records must still open, the total be unavailable, drafts paused, and Checks name it. reviews/2026-12-16__rows28-30-publish.md, Addendum 16.
+- Open, Dinis's (asked through the conductor; no answer has reached me): D-5, whether "Drafts only" also covers the Gmail tool's Inbox page, which can still reply and send; whether gmail.modify is acceptable for drafts; o5nxkkwh naming his browser key as owner (owner_fp), which turns the feedback box on.
+- Open, from gen 5: pages.yml lockfile (infra); iOS device checks and the Ask wording (Dinis).
+- Authors: crm.dev gen 4 session_01Kw9UwCkb5BeXKk4mEZPLux (signing sha256:1ebb299050f53994); llm-dev gen 13 session_01Kw9UwChTYkDQcmuCZkZjyw (signing sha256:95a8e17dc12da496); crm.workflow session_01Kw9UwEp3FLZPsvPXBBrC6R; infra session_01Kw9UwDombdEfrXbwuCjcJY.
+- Method: clone Site__Tool__CRM dev, git am -3 the patches in README order; verify the author's commit with git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit (a patch signed by the environment's key is not a PASS). Then build-site.mjs, publish-app.mjs --check, node --test crm/tests/*.test.mjs, leak-scan.mjs, drift-check.mjs, crm/vault-app/build.mjs. Browser tests: npm ci --prefix crm/tests/ci, NODE_PATH to its node_modules, site served on 8765; independent ones can run in parallel. Read a change for what it does on the live host too, not only on the test's mock.
+- Records: reviews/2026-12-16__* and reviews/2026-12-17__T1-ask-task-ids-pr15.md (T1 to T4). Scratchpad is not kept.
 ### Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), from 17:26 UTC 16 Dec 2026
 - Started by cl-2.crm.conductor gen 12. Start prompt Site__Agent__Conductor 9e69216. Key c680b3d (signed by gen 5), signing sha256:7fc939749cdd83ff. Queue: now.md top block.
 ### Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), hand-over 16 Dec 2026 17:25 UTC at 777,684 tokens (get_session 17:25 UTC)
