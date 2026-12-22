@@ -239,4 +239,4 @@
 - 16 Dec 02:34 Simulation H3 v0.2c 2d6751f..55522f1: pass after triage. Note: Wellness, Elbow and conductor sessions were inactive at 02:2x; their records are in the repository.
 
 ## 22 Dec 2026
-- 22:23 UTC Dinis in this session: "Yes keep a visitor id that is not identifiable to the user but allow us to understand traffic and detect any potential malicious use". The PECR question is closed. sg-obs v1.4.0 meets it (random id, 30 days, DNT/GPC/Pause delete). Gap: no privacy page names the misuse purpose; told the conductor. Recorded in Site__Platform__Semgrep case-studies/health-cell.
+- 22:23 UTC Dinis in this session: "Yes keep a visitor id that is not identifiable to the user but allow us to understand traffic and detect any potential malicious use". The PECR question is closed. sg-obs v1.4.0 meets it (random id, 30 days, DNT/GPC/Pause delete). Gap: no privacy page names the misuse purpose. The conductor session is inactive (message refused); the note waits in the case study and here for its next wake. Recorded in Site__Platform__Semgrep case-studies/health-cell.
