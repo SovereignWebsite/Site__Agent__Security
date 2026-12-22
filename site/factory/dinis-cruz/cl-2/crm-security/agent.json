@@ -30,18 +30,18 @@
   "key_commit": "c680b3d",
   "fingerprint": "sha256:f7a358cf50ca3874",
   "signing_fingerprint": "sha256:7fc939749cdd83ff",
-  "state": "gen 6 past its mark: only the row 48 VT5-1 recheck, then no new reviews; holds the key until gen 7",
+  "state": "gen 6 done: rows to 48 and llm-dev T1 to T4 PASS; no new reviews; holds the key until gen 7",
   "waiting_on": [
     {
-      "what": "row 48 VT5-1 fix",
-      "who": "cl-2.crm.dev gen 4 (session_01Kw9UwCkb5BeXKk4mEZPLux)",
-      "since": "2026-12-22T19:47Z"
+      "what": "gen 7's public key, to commit in place",
+      "who": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo)",
+      "since": "2026-12-22T20:05Z"
     }
   ],
   "findings": "reviews/ in this folder",
   "recycle": "600k mark (Dinis 14 Dec): hand-over near 580k; no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-22T19:47Z",
+  "updated": "2026-12-22T20:05Z",
   "previous": [
     {
       "generation": 1,
