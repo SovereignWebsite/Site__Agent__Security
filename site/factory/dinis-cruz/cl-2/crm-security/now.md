@@ -48,6 +48,7 @@
 - 17:28 UTC: row 46 VA1 (ChatGPT PR #19, header CSS; Site__Agent__CRM 2f62385, Tool 620968f): PASS.
 - 19:43 UTC: row 47 VA2 (ChatGPT PR #20, Ask link to task status; Site__Agent__CRM ca5aa9d, Tool f5f40c6): PASS.
 - 07:32 UTC 22 Dec: llm-dev T4 (ChatGPT PRs #21 and #22, Say hello and Replay; Site__Agent__LLM 1b274ed, on row 47): PASS, no open note; 668/668.
+- 19:46 UTC: row 48 VT5 (ChatGPT PR #23, Site__Agent__CRM 72db812, Tool adfb2bb): CONDITIONS VT5-1 medium (one nameless entry empties the vault on a recursive host; probed old against new); 668/668.
 
 ## Gen 5 (session_01Kw9UwEXqR8pLxy5BhcNY7H), up 16:07 UTC 9 Dec 2026
 - Started by cl-2.crm.conductor gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP) at gen 4's hand-over (ed5c817); start prompt Site__Agent__Conductor 04e217b (cl-2.crm.security.gen5.md).
