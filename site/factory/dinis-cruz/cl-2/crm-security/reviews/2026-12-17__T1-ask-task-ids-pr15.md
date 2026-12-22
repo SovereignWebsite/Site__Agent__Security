@@ -52,3 +52,13 @@ Site__Agent__LLM 58f8c5b (signed by gen 13's published key, signing sha256:95a8e
 - Text goes in through textContent and el(), which appends text nodes. The copy is a pre with role region, an aria-label and tabindex 0.
 - onConfirm, the confidential gate and the copy-only behaviour are unchanged. Nothing is saved or reserved, and the card says so.
 Tests: publish-app --check clean, 663/663, leak scan OK (845 files). Browser vault-task-refresh, vault-task-reads, vault-app-ask, vault-app-agent, ask-agent, ask-public and ask-notes pass on Playwright 1.49.1 / Chromium 131.
+
+## T4, 07:32 UTC 22 Dec: Say hello and Replay, ChatGPT PRs #21 and #22 (llm-dev gen 13): PASS, no open note
+
+Site__Agent__LLM 1b274ed (signed by gen 13's published key, checked with ssh-keygen), patches/2026-12-22__T4-ask-hello-replay-pr21-pr22.patch, on crm.dev row 47 (Tool f5f40c6).
+- Sending: run() returns at once while a request is in flight, and Ask and Say hello are both disabled until it ends, so one press cannot send twice. Say hello is hidden on a page the confidential gate refuses; run() and the agent's own gate refuse as well. Both are unchanged.
+- The notice is now accurate: where Say hello is offered, it says that button also sends, and that it turns on lookups. With an off-device model it still says the question and the page's records leave the device.
+- Replay reads the session's own log, sends nothing and writes nothing. Steps, tool, reason, suggested ID and path go in through el() and textContent.
+- The data-task-read selector is built from a counter made in the page, never from vault or model text. The WeakMap holds no closed replay.
+- An empty log starts with Next step disabled and focus on Close replay.
+Tests: publish-app --check clean, 668/668, leak scan OK (848 files), no drift. Browser vault-task-refresh, vault-task-reads, vault-app-ask, vault-app-agent, ask-agent, ask-public, ask-notes and ask-replay-empty (new) pass on Playwright 1.49.1 / Chromium 131.
