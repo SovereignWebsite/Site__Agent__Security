@@ -271,3 +271,4 @@
 - 23 Dec 21:31 UTC S-09 round 20, v0.1.29 the drawing is the message (d1204ed..e162cd6): browser reader bounded and sound; one Low (no time budget in the test-agent programs' drawn()); attested (Site__Platform__Semgrep 30fe3f9).
 - 23 Dec 22:19 UTC S-09 round 21, v0.1.31 (e162cd6..3db372f): round 20 Low repaired; access key as a picture sound, three Info words for the question; attested (Site__Platform__Semgrep 12e5b48).
 - 23 Dec 22:38 UTC 3db372f..83c27ce (agents count CPU work, 9 s): bounded, attested.
+- 23 Dec 22:55 UTC S-09 round 22, v0.1.32 (83c27ce..5687a28): designs pop-up sound (whitelisted choice, frame-src only on home and designs), my three access-key words in; attested.
