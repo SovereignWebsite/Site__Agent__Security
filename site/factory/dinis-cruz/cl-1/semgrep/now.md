@@ -250,3 +250,4 @@
 - 23 Dec 01:37 UTC S-09 round 4 re-check (b6d3bd0..562e5ea): SEND-14 repaired to Low, SEND-15 Low residual, SEND-16 resolved; nothing stops the release. Site__Platform__Semgrep 4da9765.
 - 23 Dec 02:46 UTC S-09 round 5 (v0.1.13 words, 562e5ea..f745363): pass; the offline promise and the footer's code sentence are true. The whole SG/Send release is read; it waits for Dinis. Site__Platform__Semgrep 83ab6a4.
 - 23 Dec 05:08 UTC S-09 round 6: release v0.1.14 (7ed8734, tree = 4babcaf) scanned whole as dev..7ed8734, attested; nothing stops it; the /send/ photo check is a best-effort safety net, acceptable. Site__Platform__Semgrep 4c042f0. Slip: triage added duplicate baseline entries; removed.
+- 23 Dec 10:15 UTC S-09 round 7: v0.1.15 (7ed8734..eb8af2b, incl. live b7a0c01): no finding, attested; Site__Platform__Semgrep d45a0a1.
