@@ -265,3 +265,4 @@
 - 23 Dec 16:52 UTC Round 14 repair (b147fee..5ef0f8a) and round 15, v0.1.24 badges (5ef0f8a..8a6f8b2): both pass, three Info notes; attested (Site__Platform__Semgrep 6e4c6ba).
 - 23 Dec 17:23 UTC S-09 round 16, v0.1.25 (8a6f8b2..94547cb): round 13 Low repaired (pass-on to /secret/ by one session note; disk residue weighed, Info), cards sound, round 15 notes done; attested (Site__Platform__Semgrep b0483ce).
 - 23 Dec 19:14 UTC S-09 round 17, v0.1.26 quality pass (94547cb..f5759ce): keyWorks() checked against the server route, sound (Info: relies on route order); attested (Site__Platform__Semgrep cb1992a).
+- 23 Dec 19:41 UTC S-09 round 18, v0.1.27 contacts of other teams (391bb98..8f150dc): passes, one Low (look-alike names from a stranger's team file only warned), one Info; live 391bb98 = f5759ce tree; attested (Site__Platform__Semgrep dbb7adc).
