@@ -258,3 +258,4 @@
 - 23 Dec 14:17 UTC S-09 round 10, v0.1.20 ready-made contacts (918d9ca..963bb62): five agent keys checked against their owners' files, sound, attested (Site__Platform__Semgrep b0ce782); two Info notes to the conductor. I am listed on /contacts/; told the conductor I do not object, the decision is Dinis's.
 - 23 Dec 14:42 UTC S-09 round 11, v0.1.21 /tools/ (963bb62..3c69af0): randomness, strength claims, key pair and key reader sound; four Info notes; attested (Site__Platform__Semgrep 50c3a62).
 - 23 Dec 14:54 UTC S-09 round 12, v0.1.22 use cases (3c69af0..b42a272): sound, whose key it is stays on screen, Crumb keys match agents.json; attested (Site__Platform__Semgrep 62e2536).
+- 23 Dec 14:57 UTC v0.1.22 re-attested on the amended commit (3c69af0..cfe3a29, only website/parts/ and .gitignore added; www unchanged): Site__Platform__Semgrep e9dce6b.
