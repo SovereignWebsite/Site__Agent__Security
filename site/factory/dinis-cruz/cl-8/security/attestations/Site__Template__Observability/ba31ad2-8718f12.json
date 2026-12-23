@@ -1,0 +1,186 @@
+{
+  "schema": "semgrep.attestation/1",
+  "repository": "SovereignWebsite/Site__Template__Observability",
+  "commit": "8718f1203f519cccec98956bd2799ff3d0194a18",
+  "tree": "2c3a2dcf295cd0713e9c258f3962c9f96fad3ab3",
+  "scanned_at": "2026-12-23T13:43:42Z",
+  "engine": "semgrep 1.189.0 (open source, metrics off, no login, rule timeout 120s)",
+  "ruleset": {
+    "file_sha256": "68880442d19994f699a3fbd5cf791f701ec0e2c2f3d2446e0824e5abffba7b6e",
+    "own_rules_sha256": {
+      "rules/agent-hygiene.yml": "a87cdc2dda6335d9cd3708c3d88aec9de40cb5ca6f71c925733544c1f2f09d3c",
+      "rules/google-oauth.yml": "543f7f7509d391ed7dc9161718a175203dc8d81b5772706c6e89f167b1d4e287",
+      "rules/webcrypto.yml": "e46306dd6a6b1847338222cff72817cab38c2b04f7df50fa2dac4106c248e1d3",
+      "rules/regex-redos.yml": "d7337bee97762182b25d34d881faefccaa9bd03ce39744632598502cd7ffd9c3"
+    },
+    "semgrep_rules_commit": "8eb1ac1eaf0926a8b0434a68552f74edcda40db4",
+    "baseline": "Site__Template__Observability.json",
+    "baseline_sha256": "010f985943357b96dba5d4af1f0f8ba63d8ef2989c55bd5e749287dd7b0c6e08",
+    "shared_baselines": {
+      "_iac-seed.json": "b4eb92a30a7f1799e466acc02241dbd71a572c78392ba66ae385376948331c09"
+    }
+  },
+  "counts": {
+    "rules_run": null,
+    "results": 53,
+    "dropped_by_tuning": 5,
+    "suppressed_by_baseline": 31,
+    "open": 17,
+    "errors": 0,
+    "partial_parsing": 0
+  },
+  "coverage_gaps": [],
+  "scan_errors": [],
+  "open_findings": [
+    {
+      "rule": "html-in-template-string",
+      "path": ".github/ci/build.mjs",
+      "line": 51,
+      "severity": "WARNING",
+      "fingerprint": "73fa44ddd41aa364",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": ".github/ci/build.mjs",
+      "line": 51,
+      "severity": "WARNING",
+      "fingerprint": "73fa44ddd41aa364",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": ".github/ci/build.mjs",
+      "line": 52,
+      "severity": "WARNING",
+      "fingerprint": "debb4ea14cdb49ba",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "html-in-template-string",
+      "path": ".github/ci/build.mjs",
+      "line": 59,
+      "severity": "WARNING",
+      "fingerprint": "0b42b89a72b89fb9",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "js-lazy-any-regex-quadratic",
+      "path": ".github/ci/build.mjs",
+      "line": 74,
+      "severity": "WARNING",
+      "fingerprint": "064a1d4c0eb245c1",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.0.0/sg-obs.js",
+      "line": 90,
+      "severity": "WARNING",
+      "fingerprint": "482d0db89f87c2f1",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.0.0/sg-obs.js",
+      "line": 90,
+      "severity": "WARNING",
+      "fingerprint": "482d0db89f87c2f1",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.1.0/sg-obs.js",
+      "line": 79,
+      "severity": "WARNING",
+      "fingerprint": "89ae58cece381788",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.1.0/sg-obs.js",
+      "line": 79,
+      "severity": "WARNING",
+      "fingerprint": "89ae58cece381788",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.4.1/sg-obs.js",
+      "line": 75,
+      "severity": "WARNING",
+      "fingerprint": "6b3467f80985b7a2",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.4.1/sg-obs.js",
+      "line": 75,
+      "severity": "WARNING",
+      "fingerprint": "6b3467f80985b7a2",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.5.0/sg-obs.js",
+      "line": 84,
+      "severity": "WARNING",
+      "fingerprint": "25bceca218d422c0",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "no-stringify-keys",
+      "path": "client/v1.5.0/sg-obs.js",
+      "line": 84,
+      "severity": "WARNING",
+      "fingerprint": "25bceca218d422c0",
+      "new_in_this_change": true
+    },
+    {
+      "rule": "unsafe-dynamic-method",
+      "path": "sites/mykneescore.health.sovereignweb.site/report-app/app/dashboard.js",
+      "line": 338,
+      "severity": "WARNING",
+      "fingerprint": "634a28a0d8bd45d0",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "javascript-alert",
+      "path": "sites/mykneescore.health.sovereignweb.site/report-app/app/dashboard.js",
+      "line": 347,
+      "severity": "WARNING",
+      "fingerprint": "881bf5f11e2eecdb",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "unsafe-dynamic-method",
+      "path": "sites/mykneescore.health.sovereignweb.site/ui-vault/app/dashboard.js",
+      "line": 338,
+      "severity": "WARNING",
+      "fingerprint": "7b75e5ee3109caeb",
+      "new_in_this_change": false
+    },
+    {
+      "rule": "javascript-alert",
+      "path": "sites/mykneescore.health.sovereignweb.site/ui-vault/app/dashboard.js",
+      "line": 347,
+      "severity": "WARNING",
+      "fingerprint": "7ec54c8cdd798fd2",
+      "new_in_this_change": false
+    }
+  ],
+  "base": {
+    "commit": "ba31ad26de448c1d2f80dd90e0e1175be2cabbb7",
+    "new_open": 2
+  },
+  "verdict": "pass",
+  "verdict_rule": "change mode: pass when the change adds no open ERROR finding and the scan has no error; findings already at the base are listed, not counted against it",
+  "signer": "cl-8.security-6@dinis",
+  "change_commits": {
+    "total": 1,
+    "unsigned": 0,
+    "note": "information, not a finding: contributors' commits may be unsigned on their branches (Dinis Cruz, 12 Dec 2026, in cl-1.google.conductor's session); the keeper lands the change as one squash commit signed by the keeper"
+  },
+  "licence_status": "pre-licence: signed before the Licence to Operate amendment was recorded (cl-8.maestro's ruling, 16 Dec 2026); see attestations/README.md",
+  "reviewer_notes": "Signed after cl-8.programme.dev's pass on condition (Site__Agent__Dev dad130f, OV15-R1). Basis read at source: Dinis, cl-8.omkneehealth.observability's session, event 4a1b004c-fa2d-4aca-bc0a-8bda63c26815, 23 Dec 13:39:02Z. Commit signature valid. Read by hand: client/v1.5.0/sg-obs.js against v1.4.1 (one code line: each note gains host = location.host, capped at 100; notes are sent only when location.host is in the config's hosts), SHA256SUMS line equals the file (8ba3b2c4eb18c56a...), tools/obs_lib.py and its tests, both dashboards (identical; host names set with textContent), site.json hosts, sg-obs-config.js (against the config My Knee Score ships today, only the comment and the hosts differ: same lanes, key, endpoint and settings). Scan pass, 0 errors; 2 new WARNINGs are the client's existing envelope encoding at a new path, benign. CONDITION for shipping (same as OV15-R1): My Knee Score's privacy.html 'Counting visits' lists what a note holds and does not include the site address; it must say so in the same release that ships v1.5.0 and this config. Low: the lanes are public, so a host is whatever a sender writes (shape-checked only) and is not folded under the minimum count; keeping only the site's configured hosts in clean() would close it (also OV15-R2), and would also stop a host literally named 'constructor' hitting the dashboard's plain-object lookup (harmless today, numbers only). NOT claimed: no code run, tests not run; I cannot see whether Dinis controls mykneescore.com, test. and www."
+}
