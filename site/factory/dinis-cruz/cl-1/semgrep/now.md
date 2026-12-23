@@ -268,3 +268,4 @@
 - 23 Dec 19:41 UTC S-09 round 18, v0.1.27 contacts of other teams (391bb98..8f150dc): passes, one Low (look-alike names from a stranger's team file only warned), one Info; live 391bb98 = f5759ce tree; attested (Site__Platform__Semgrep dbb7adc).
 - 23 Dec 19:45 UTC Round 18 Low repaired; v0.1.27 re-attested on 48f037b (391bb98..48f037b, Site__Platform__Semgrep 9f26db9).
 - 23 Dec 21:04 UTC S-09 round 19, v0.1.28 free file, off (63bc616..d1204ed): site side sound; attested (Site__Platform__Semgrep b897650). Private view to cl-1.send.conductor for Dinis: a public shared key needs server-side limits first (no vaults, server-set life and size, validate-token cannot spend it); a count and a kill switch alone are not enough.
+- 23 Dec 21:31 UTC S-09 round 20, v0.1.29 the drawing is the message (d1204ed..e162cd6): browser reader bounded and sound; one Low (no time budget in the test-agent programs' drawn()); attested (Site__Platform__Semgrep 30fe3f9).
