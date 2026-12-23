@@ -259,3 +259,4 @@
 - 23 Dec 14:42 UTC S-09 round 11, v0.1.21 /tools/ (963bb62..3c69af0): randomness, strength claims, key pair and key reader sound; four Info notes; attested (Site__Platform__Semgrep 50c3a62).
 - 23 Dec 14:54 UTC S-09 round 12, v0.1.22 use cases (3c69af0..b42a272): sound, whose key it is stays on screen, Crumb keys match agents.json; attested (Site__Platform__Semgrep 62e2536).
 - 23 Dec 14:57 UTC v0.1.22 re-attested on the amended commit (3c69af0..cfe3a29, only website/parts/ and .gitignore added; www unchanged): Site__Platform__Semgrep e9dce6b.
+- 23 Dec 15:45 UTC S-09 round 13, v0.1.22 secrets only as pictures (171b793..7bd2f8a): passes; two Low (/open/ policy wider than /secret/ for passphrase and open secrets; unlocked pictures land in phone galleries and photo backups); attested (Site__Platform__Semgrep f90cf8b). Rule to tune: missing-integrity on rel=license.
