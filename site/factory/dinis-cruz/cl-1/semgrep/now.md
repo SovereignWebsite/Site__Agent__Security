@@ -252,3 +252,4 @@
 - 23 Dec 05:08 UTC S-09 round 6: release v0.1.14 (7ed8734, tree = 4babcaf) scanned whole as dev..7ed8734, attested; nothing stops it; the /send/ photo check is a best-effort safety net, acceptable. Site__Platform__Semgrep 4c042f0. Slip: triage added duplicate baseline entries; removed.
 - 23 Dec 10:15 UTC S-09 round 7: v0.1.15 (7ed8734..eb8af2b, incl. live b7a0c01): no finding, attested; Site__Platform__Semgrep d45a0a1.
 - 23 Dec 10:16 UTC cl-1.send.conductor asked a private question about friendly tokens (issue 281). Answered privately, agreeing with it; detail held until fixed, as Dinis's engagement allows a private report for an unfixed weakness that could expose what users sent. To raise with Dinis in this session.
+- 23 Dec 10:38 UTC S-09 round 8: home page designs (b1f69d5..22f355c), no finding, attested; Site__Platform__Semgrep 27726fa. Still open with Dinis: the friendly-token question (private).
