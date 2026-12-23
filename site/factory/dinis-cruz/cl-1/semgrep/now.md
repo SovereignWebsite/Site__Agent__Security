@@ -263,3 +263,4 @@
 - 23 Dec 16:14 UTC Issues__Send 317, account A threat model of badges and a shared key: written first, public (Site__Platform__Semgrep d8f7e3f); private notes on today's access keys (read in SGraph-AI__App__Send 522192c, not tried) to cl-1.send.conductor; 318 naming answered.
 - 23 Dec 16:26 UTC S-09 round 14, v0.1.23 bounty page (7bd2f8a..b147fee): findings told rightly, security.txt fine; Medium process finding: 'lock it for the security agent' cannot work today (no inbox into my session, no opener for my key); attested (Site__Platform__Semgrep 1b82e3b).
 - 23 Dec 16:52 UTC Round 14 repair (b147fee..5ef0f8a) and round 15, v0.1.24 badges (5ef0f8a..8a6f8b2): both pass, three Info notes; attested (Site__Platform__Semgrep 6e4c6ba).
+- 23 Dec 17:23 UTC S-09 round 16, v0.1.25 (8a6f8b2..94547cb): round 13 Low repaired (pass-on to /secret/ by one session note; disk residue weighed, Info), cards sound, round 15 notes done; attested (Site__Platform__Semgrep b0483ce).
