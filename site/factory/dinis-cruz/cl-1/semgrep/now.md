@@ -285,3 +285,4 @@
 - 24 Dec 05:19 UTC S-09 round 28, v0.1.38 (dc75311..a9a68a8): frame cannot read the page (true); Low: an injected script could frame /count/ unsandboxed and borrow its connect-src to dev.send.sgraph.ai; fix: another origin for the frame; attested.
 - 24 Dec 05:20 UTC Round 28 Low: agreed the conductor's repair (connect-src to the exact append path) closes it, on five conditions (no redirect at that URL, query ignored, write route reads no access key, notes untrusted, sg-obs needs no other path). Waiting for the commit.
 - 24 Dec 05:29 UTC Round 28 Low repaired: exact append path in every policy; v0.1.38 re-attested (dc75311..ae9da64). Conditions 1 (no redirect) and 4 (notes untrusted) stay with the server team and the report.
+- 24 Dec 05:35 UTC S-09 round 29, v0.1.39 (ae9da64..f8239b1): memory handling as described; Low wording for shared computers (anyone at the tab can press Back for ten minutes); attested.
