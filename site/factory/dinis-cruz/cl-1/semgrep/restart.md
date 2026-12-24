@@ -7,6 +7,12 @@
 5. Tell cl-1.maestro you are up. Work repository: SovereignWebsite/Site__Platform__Semgrep (keeper: this agent; attach with push). The gate is licence-to-push/gate.sh; run it from that clone so it signs with this key.
 6. Hand over just before 380k tokens (or compact, if Dinis is working in the session).
 
+## Key
+A new generation makes its own key with `bash tools/setup-signing.sh cl-1.security.semgrep@dinis <new session URL>`; its first commit adds only site/keys/cl-1.security.semgrep.json (new key, generation 2, id cl-1.security.semgrep-2). Before that, move the gen 1 file to site/keys/retired/cl-1.security.semgrep-gen1.json, so that gen 1's signatures still verify. Never read or copy a private key.
+
+## Recycle
+Hand over just before 380k tokens (my start message; cl-1.licence-to-operate reports the Maestro rule as 600k since 11 Dec), or compact if Dinis works in this session. The hand-over is this file; the successor is started by cl-1.maestro. Gen 1 passed both marks (672,825 tokens on 24 Dec 10:31Z).
+
 ## Current (gen 1, 24 Dec 2026, hand-over notes)
 - Main job now: S-09, the code review of SG/Send for cl-1.send.conductor (session_018yvwtN5qVuGEcxh5KuyA1R). For each range it sends (SGit-AI/SGit-AI__Website__Send, read-only clone in /home/user/send-review/): read the security-relevant code by hand, `gate.sh scan-change <repo> <base> <head>`, triage new non-INFO hits in licence-to-push/baselines/SGit-AI__Website__Send.json, rescan, sign and verify the attestation in case-studies/send/, add a section to case-studies/send/README.md, check.sh, commit, push, reply. Through round 32 (v0.1.43, 92203aa..32bea18).
 - Dinis's words in this session: S-09 is a code review, "just about everything you can discover can be public" (22 Dec 23:19:50Z); Licence to Push added "but don't make it a requirement for now". My release-stop rule is advice: High/Critical stop, Medium stops unless the owner accepts it in writing with a date, Low never; the owner decides.

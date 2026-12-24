@@ -10,18 +10,17 @@
   },
   "started_at": "2026-12-09T16:49Z",
   "basis": {
-    "relayed": {
+    "words": "We need a Sam Grepp agent that is now the expert of Sam Grepp on every account.",
+    "where": "Dinis Cruz, by voice, in this session",
+    "when": "2026-12-10T15:37:36Z",
+    "event": "01f3511d-b32c-4dc5-afa3-b90305a8b430 in session_018yvwtM77ch1gVzgod24u6X (read at source with get_event on 2026-12-24; client ios, created 2026-12-10T15:37:36.328Z)",
+    "start": {
       "words": "can you start this semgrep agent here?",
       "where": "Dinis Cruz, in cl-1.maestro gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), relayed in my start message",
-      "when": "2026-12-09, no time given"
+      "when": "2026-12-09, no time given",
+      "event": "e8b7f37d-3c0e-42df-97a4-99d90de0f33a in session_018yvwtM77ch1gVzgod24u6X (my start message from cl-1.maestro gen 2, created 2026-12-09T16:49:51.607Z, read with get_event)"
     },
-    "confirmed": {
-      "words": "We need a Sam Grepp agent that is now the expert of Sam Grepp on every account.",
-      "where": "Dinis Cruz, by voice, in this session",
-      "when": "2026-12-10T15:37:36Z",
-      "note": "\"Sam Grepp\" is the voice transcription of Semgrep. The same message asks for Semgrep checks on agents that write code (Licence to Code / Licence to Push).",
-      "event": "01f3511d-b32c-4dc5-afa3-b90305a8b430 in session_018yvwtM77ch1gVzgod24u6X (read at source with get_event on 2026-12-24; client ios, created 2026-12-10T15:37:36.328Z)"
-    },
+    "note": "\"Sam Grepp\" is the voice transcription of Semgrep. The same message asks for Semgrep checks on agents that write code (Licence to Code / Licence to Push).",
     "later": [
       "2026-12-11T14:29Z, this session: \"yes, attach it with push and set it up\" (Site__Platform__Semgrep) and join the Google cell",
       "2026-12-22T23:19:50Z, this session: S-09 code review of SG/Send; Licence to Push added \"but don't make it a requirement for now\"; \"just about everything you can discover can be public\""
@@ -42,7 +41,9 @@
       "role": "work repository; keeper",
       "access": "push",
       "attached": "2026-12-11 on Dinis's yes in this session",
-      "key_commit": "60a1405"
+      "key_commit": "60a1405",
+      "push_needed": true,
+      "checked": "2026-12-24T10:36Z: signed pushes to dev work (last today)"
     }
   ],
   "key": {
@@ -51,7 +52,7 @@
     "fingerprint": "sha256:c456093bf2665bb5",
     "signing_fingerprint": "sha256:38b637fa67c2ce1f"
   },
-  "title": "<health> <activity> 🔍 cl-1.security.semgrep@dinis (gen N): <state>",
+  "title": "🟡 ⏸️ 🔍 cl-1.security.semgrep@dinis (gen 1): queues empty, hand-over due, waiting on Dinis",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -62,7 +63,11 @@
   },
   "recycle": {
     "mark": "380k",
-    "rule": "hand over just before 380k; if Dinis works with me in this session, compact instead"
+    "mark_tokens": 380000,
+    "recycle_by": 380000,
+    "rule": "hand over just before 380k (set in my start message); if Dinis works with me in this session, compact instead",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.maestro (my parent)"
   },
   "credentials_used": {
     "used": [
@@ -76,7 +81,7 @@
     ]
   },
   "role_file": "role.md",
-  "updated_at": "2026-12-24T10:31Z",
+  "updated_at": "2026-12-24T10:36Z",
   "scan_scope": {
     "rule": "Only repositories listed here, read-only, by clone. A new one is added only when its keeper sends a range within a cell or engagement that Dinis approved in this session. Never anything that is not ours.",
     "repositories": [
@@ -123,5 +128,11 @@
   "practice": {
     "times": "every time written is taken from date -u first",
     "status_commits": "a status line goes with the work commit when both are in the same repository; my work repository is another one, so one status commit follows each round"
-  }
+  },
+  "title_pattern": "<health> <activity> 🔍 cl-1.security.semgrep@dinis (gen N): <state>",
+  "licence": {
+    "generation": 1,
+    "state": "round opened 2026-12-24T10:26Z by cl-1.licence-to-operate gen 4; account C conditions answered in c84fd18 and verified; JML by cl-1.jml gen 9 at Site__Agent__JML 0e3672b: conditions SG1 to SG3, answered here; cl-1.maestro signs"
+  },
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories."
 }
