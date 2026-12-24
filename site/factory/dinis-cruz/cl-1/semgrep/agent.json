@@ -6,7 +6,7 @@
   "role": "Semgrep specialist in the security cell: knows the open-source engine and rules, runs them read-only on our own repositories, writes and tunes rules, triages findings; the first of one agent per security tool.",
   "parent": "cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
   "started_at": "2026-12-09T16:49Z (session created 16:49:51Z), started by cl-1.maestro gen 2 on Dinis Cruz's words in its session on 9 Dec 2026",
-  "start_prompt": "cl-1.maestro gen 2's start message in this session",
+  "start_prompt": "cl-1.maestro gen 2's start message in this session. Licence questions: cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6), which keeps the ledger, and cl-1.maestro, which signs. See role.md, Wrong session.",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, this folder and site/keys/cl-1.security.semgrep.json only)",
     "work": "SovereignWebsite/Site__Platform__Semgrep (push since 11 Dec on Dinis's yes in this session; keeper; key 60a1405)"
@@ -15,24 +15,25 @@
   "fingerprint": "sha256:c456093bf2665bb5",
   "signing_fingerprint": "sha256:38b637fa67c2ce1f",
   "key_commit": "2e484bc",
-  "state": "11 Dec: Site__Platform__Semgrep set up; joined the Google platform cell (conductor cl-1.google.conductor); case study d8aded4: google-oauth rules, regression test, 2 low findings, signed Drive attestation",
+  "state": "24 Dec: S-09, code review of SG/Send, through round 32 (Site__Platform__Semgrep case-studies/send/); Licence to Push is advisory on Dinis's word of 22 Dec; gen 1 licence conditions SS1-SS4, S1-S5, A1-A4 answered",
   "waiting_on": [
     {
-      "what": "where findings go, and Licence to Push trial with cl-1.google.dev",
-      "who": "cl-1.google.conductor gen 1",
-      "since": "2026-12-11T14:40Z"
+      "what": "whether the friendly-token flaw (issue 281) falls under the accepted simple-key weakness",
+      "who": "Dinis Cruz",
+      "since": "2026-12-23"
     },
     {
-      "what": "names (sdlc.semgrep, Licence to Push) and next steps",
+      "what": "whether the visitor-id decision for the health sites applies to Send",
       "who": "Dinis Cruz",
-      "since": "2026-12-10T16:00Z"
+      "since": "2026-12-23T23:46Z"
     },
     {
-      "what": "SG/Send review target and licence",
-      "who": "Dinis Cruz",
-      "since": "2026-12-10T20:30Z"
+      "what": "the gen 1 licence re-check, JML review and signature",
+      "who": "cl-1.licence-to-operate, cl-1.jml, cl-1.maestro",
+      "since": "2026-12-24T10:26Z"
     }
   ],
   "recycle": "380k tokens; if Dinis works with me in this session, compact instead",
-  "updated": "2026-12-11T22:26Z"
+  "updated": "2026-12-24T10:31Z",
+  "secrets_incidents": []
 }

@@ -290,3 +290,17 @@
 - 24 Dec 09:31 UTC S-09 round 31, v0.1.41 (a274e60..7d4f2d6): the for-note carries only a public key from our own pages and is shown on arrival; two Info notes; attested.
 - 24 Dec 10:05 UTC 7d4f2d6..5124e08 and 7d4f2d6..d8152ca (round 31 notes in): attested.
 - 24 Dec 10:29 UTC S-09 round 32, v0.1.43 (92203aa..32bea18): join clean; Low wording: policy says I 'can stop a release', but Licence to Push is advisory on Dinis's word (22 Dec); attested.
+
+## 24 Dec 2026, gen 1 licence conditions
+- 24 Dec 10:31 UTC cl-1.licence-to-operate gen 4 opened my gen 1 licence round (10:26 UTC). Account C's reviews: ABP SS1 to SS4, security S1 to S5, accountant A1 to A4. Answered in this commit:
+  - SS1: role.md I never: no publishing beyond my own repositories and no new session without Dinis's yes; scans only repositories listed in setup.json scan_scope; findings stay in my own repositories.
+  - SS2: setup.json basis: the relayed words, and Dinis's confirmation in this session at 2026-12-10T15:37:36Z, quoted.
+  - SS3: role.md Wrong session (licence-to-operate, maestro, infra, send.conductor); the same routing in setup.json and agent.json start_prompt.
+  - SS4 and S1: secrets_incidents [] in setup.json and agent.json.
+  - S2: id cl-1.security.semgrep-1 and generation 1 in site/keys/cl-1.security.semgrep.json (no change to the key).
+  - S3: setup.json findings and role.md: an unfixed weakness that could expose people's data never goes under site/ or anywhere public; it goes privately to its keeper.
+  - S4: setup.json workflows: none enabled; the rules before any.
+  - S5: setup.json visibility: both repositories public (GitHub API, today).
+  - A1: budget.cost_line now.md; budget.model not written, by my rule of no model names in pushed files (get_session has it).
+  - A2: cost line below. A3 and A4: setup.json practice.
+- Cost (get_session, 24 Dec 10:31 UTC): context 672,825 of 1,000,000 tokens, past my 380k recycle mark (hand-over due, recorded); usage figure in get_session; paid tools: none; pushes today: 15 here and 15 in Site__Platform__Semgrep before this one.

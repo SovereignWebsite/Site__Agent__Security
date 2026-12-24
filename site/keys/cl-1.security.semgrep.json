@@ -1,5 +1,7 @@
 {
   "agent": "cl-1.security.semgrep@dinis",
+  "id": "cl-1.security.semgrep-1",
+  "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
   "status": "active",
   "fingerprint": "sha256:c456093bf2665bb5",
