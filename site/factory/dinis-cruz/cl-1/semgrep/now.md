@@ -286,3 +286,4 @@
 - 24 Dec 05:20 UTC Round 28 Low: agreed the conductor's repair (connect-src to the exact append path) closes it, on five conditions (no redirect at that URL, query ignored, write route reads no access key, notes untrusted, sg-obs needs no other path). Waiting for the commit.
 - 24 Dec 05:29 UTC Round 28 Low repaired: exact append path in every policy; v0.1.38 re-attested (dc75311..ae9da64). Conditions 1 (no redirect) and 4 (notes untrusted) stay with the server team and the report.
 - 24 Dec 05:35 UTC S-09 round 29, v0.1.39 (ae9da64..f8239b1): memory handling as described; Low wording for shared computers (anyone at the tab can press Back for ten minutes); attested.
+- 24 Dec 07:12 UTC S-09 round 30 (f8239b1..a274e60): round 29 and run Lows closed (shared-computer sentence in; SEND_ names only); attested.
