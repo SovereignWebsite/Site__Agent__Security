@@ -275,3 +275,4 @@
 - 23 Dec 23:37 UTC S-09 round 23, v0.1.33 (5687a28..df7acb6): sound; test private keys pinned by the gate to three fingerprints; This device clears all; attested. Live 416975c = 5687a28 tree.
 - 23 Dec 23:42 UTC df7acb6..879f953 (This device stays removed): sound, attested. Next: v0.1.34 visit counting (#206), my read is the last step before it goes live tonight.
 - 23 Dec 23:46 UTC Correction: the 22 Dec visitor-id decision (f4b6941) was about the health cell's sites, not Send; I had cited it for Send #206. Told cl-1.send.conductor; whether it covers Send (#201) is Dinis's call. v0.1.34 is to send and store no visitor id or country.
+- 24 Dec 00:35 UTC S-09 round 24, v0.1.34 counting visits (879f953..3bfbe20): code fine to go live (sg-obs v1.4.0 byte for byte, no visitor id or country, secret pages closed); two Low wording points (/vaults/ counts; 'never see your internet address', 'no other company'); attested (Site__Platform__Semgrep 0784046).
