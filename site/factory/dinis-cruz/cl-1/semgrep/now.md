@@ -283,3 +283,4 @@
 - 24 Dec 04:47 UTC 1dee348 attested (round 26 wording); read run.patch (363): Low on the refused names (use an allowlist shape), Info on what the redaction cannot catch.
 - 24 Dec 05:09 UTC S-09 round 27, v0.1.37 (1dee348..dc75311): three drawing plans, engine and limits unchanged; attested.
 - 24 Dec 05:19 UTC S-09 round 28, v0.1.38 (dc75311..a9a68a8): frame cannot read the page (true); Low: an injected script could frame /count/ unsandboxed and borrow its connect-src to dev.send.sgraph.ai; fix: another origin for the frame; attested.
+- 24 Dec 05:20 UTC Round 28 Low: agreed the conductor's repair (connect-src to the exact append path) closes it, on five conditions (no redirect at that URL, query ignored, write route reads no access key, notes untrusted, sg-obs needs no other path). Waiting for the commit.
