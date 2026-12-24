@@ -288,3 +288,4 @@
 - 24 Dec 05:35 UTC S-09 round 29, v0.1.39 (ae9da64..f8239b1): memory handling as described; Low wording for shared computers (anyone at the tab can press Back for ten minutes); attested.
 - 24 Dec 07:12 UTC S-09 round 30 (f8239b1..a274e60): round 29 and run Lows closed (shared-computer sentence in; SEND_ names only); attested.
 - 24 Dec 09:31 UTC S-09 round 31, v0.1.41 (a274e60..7d4f2d6): the for-note carries only a public key from our own pages and is shown on arrival; two Info notes; attested.
+- 24 Dec 10:05 UTC 7d4f2d6..5124e08 and 7d4f2d6..d8152ca (round 31 notes in): attested.
