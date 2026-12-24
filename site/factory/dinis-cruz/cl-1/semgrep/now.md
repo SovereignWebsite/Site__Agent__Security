@@ -325,3 +325,4 @@
 - 24 Dec 20:17 UTC send-47-join head moved to d4ffc9ac (CSS and one test wait only); round 43 reading confirmed for d4ffc9ac; reply sent.
 - 24 Dec 20:23 UTC S-09 round 44, v0.1.46 repairs (d4ffc9a..ea9eddc): the round 43 Low is repaired; the parser gap was `...as ? [a] : [b]` (now in brackets), and every rule has run on open.js (two INFO); pass; attested (Site__Platform__Semgrep d2fea70); reply sent.
 - 24 Dec 20:50 UTC S-09 round 45, v0.1.47 (ea9eddc..807c0dc): askFirst, nothing stored; pass; attested (Site__Platform__Semgrep e18f593); reply sent.
+- 24 Dec 20:56 UTC S-09 round 46, file picture format #280 (ea9eddc..acf6ab7): pass; advice: no 'whoever has it' by default, made words preferred (offline guessing), lower the pixel limit (memory), what a page must not do; attested (Site__Platform__Semgrep a4e0a8a); reply sent.
