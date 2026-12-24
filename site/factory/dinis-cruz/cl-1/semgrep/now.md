@@ -322,3 +322,4 @@
 - 24 Dec 18:00 UTC S-09 round 41, v0.1.45 (3d99b9f..f73cc25): words and an account B repair; pass; release candidate f73cc25 has nothing open from me; attested (Site__Platform__Semgrep d099f32); reply sent.
 - 24 Dec 19:17 UTC S-09 round 42, the new logo #348 (43e7435..d4cf775): pass, no policy or crypto change; attested (Site__Platform__Semgrep 929b15c); reply sent. Next: #418.
 - 24 Dec 20:15 UTC S-09 round 43, v0.1.46 #418 (d4cf775..9198513): one Low (a g. address from a picture asks Google with no press); gate verdict fail for coverage only: Semgrep cannot parse the new open.js (read by hand); 5 false positives triaged; attestation signed, verify says fail as it should (Site__Platform__Semgrep 20223a2); reply sent. To do: find the construct in open.js that the parser rejects.
+- 24 Dec 20:18 UTC send-47-join head moved to d4ffc9ac (CSS and one test wait only); round 43 reading confirmed for d4ffc9ac; reply sent.
