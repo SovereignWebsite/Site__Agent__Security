@@ -279,3 +279,4 @@
 - 24 Dec 00:41 UTC 3bfbe20..84ce840: the round 24 points repaired, attested; v0.1.34 head 84ce840 fine to go live.
 - 24 Dec 00:43 UTC 3bfbe20..d8f45ea (the last step of v0.1.34): sound, attested; replaces 84ce840.
 - 24 Dec 03:24 UTC S-09 round 25, v0.1.35 (d8f45ea..397d70a): faster reader keeps every limit; designs 9 and 10 decoration only; attested.
+- 24 Dec 04:37 UTC S-09 round 26, v0.1.36 (397d70a..6e3ec63): address QR fixed and harmless; Low wording on lookalike codes; Info on iPhone home-screen storage; attested.
