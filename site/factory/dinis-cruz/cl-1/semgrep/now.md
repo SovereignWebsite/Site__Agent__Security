@@ -278,3 +278,4 @@
 - 24 Dec 00:35 UTC S-09 round 24, v0.1.34 counting visits (879f953..3bfbe20): code fine to go live (sg-obs v1.4.0 byte for byte, no visitor id or country, secret pages closed); two Low wording points (/vaults/ counts; 'never see your internet address', 'no other company'); attested (Site__Platform__Semgrep 0784046).
 - 24 Dec 00:41 UTC 3bfbe20..84ce840: the round 24 points repaired, attested; v0.1.34 head 84ce840 fine to go live.
 - 24 Dec 00:43 UTC 3bfbe20..d8f45ea (the last step of v0.1.34): sound, attested; replaces 84ce840.
+- 24 Dec 03:24 UTC S-09 round 25, v0.1.35 (d8f45ea..397d70a): faster reader keeps every limit; designs 9 and 10 decoration only; attested.
