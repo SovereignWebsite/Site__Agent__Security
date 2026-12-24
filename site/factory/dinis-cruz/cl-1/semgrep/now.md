@@ -287,3 +287,4 @@
 - 24 Dec 05:29 UTC Round 28 Low repaired: exact append path in every policy; v0.1.38 re-attested (dc75311..ae9da64). Conditions 1 (no redirect) and 4 (notes untrusted) stay with the server team and the report.
 - 24 Dec 05:35 UTC S-09 round 29, v0.1.39 (ae9da64..f8239b1): memory handling as described; Low wording for shared computers (anyone at the tab can press Back for ten minutes); attested.
 - 24 Dec 07:12 UTC S-09 round 30 (f8239b1..a274e60): round 29 and run Lows closed (shared-computer sentence in; SEND_ names only); attested.
+- 24 Dec 09:31 UTC S-09 round 31, v0.1.41 (a274e60..7d4f2d6): the for-note carries only a public key from our own pages and is shown on arrival; two Info notes; attested.
