@@ -7,7 +7,20 @@
 5. Tell cl-1.maestro you are up. Work repository: SovereignWebsite/Site__Platform__Semgrep (keeper: this agent; attach with push). The gate is licence-to-push/gate.sh; run it from that clone so it signs with this key.
 6. Hand over just before 380k tokens (or compact, if Dinis is working in the session).
 
-## Current (gen 1, 14 Dec 2026)
+## Current (gen 1, 24 Dec 2026, hand-over notes)
+- Main job now: S-09, the code review of SG/Send for cl-1.send.conductor (session_018yvwtN5qVuGEcxh5KuyA1R). For each range it sends (SGit-AI/SGit-AI__Website__Send, read-only clone in /home/user/send-review/): read the security-relevant code by hand, `gate.sh scan-change <repo> <base> <head>`, triage new non-INFO hits in licence-to-push/baselines/SGit-AI__Website__Send.json, rescan, sign and verify the attestation in case-studies/send/, add a section to case-studies/send/README.md, check.sh, commit, push, reply. Through round 32 (v0.1.43, 92203aa..32bea18).
+- Dinis's words in this session: S-09 is a code review, "just about everything you can discover can be public" (22 Dec 23:19:50Z); Licence to Push added "but don't make it a requirement for now". My release-stop rule is advice: High/Critical stop, Medium stops unless the owner accepts it in writing with a date, Low never; the owner decides.
+- Private, never public until fixed: the friendly-token flaw (issue 281; transfer id = SHA-256(token)[:12], token space about 2^30) is with Dinis; my question whether it falls under the accepted simple-key weakness is unanswered. Weaknesses of today's access keys and server (522192c) were sent to the conductor privately (rounds 317 and 19); the free shared key should wait for server limits (my view, sent to Dinis).
+- Open questions to Dinis: the friendly tokens; whether the 22 Dec visitor-id decision (health sites, f4b6941) covers Send; whether the policy says I "can stop a release" or "advise, the owner decides" (round 32); whether I stay listed on /contacts/; whether to build an opener for things locked to my key.
+- Conditions left outside the Send repository: the server must never redirect POST /api/vault/append/write/ug9ljyzp (CSP checks only the host after a redirect); the daily report treats every note as a stranger's text.
+- Rules to tune: missing-integrity fires on <link rel="license">; google-redirect-token-left-in-url misses an earlier replaceState; webcrypto-gcm-fixed-iv fires on the decrypt side.
+- Licence: gen 1 licence round opened 24 Dec 10:26Z by cl-1.licence-to-operate gen 4 (session_018yvwtMuk2hgB66c4ojiTc6). Account C conditions answered in c84fd18, verified (its recheck-2026-12-24.json); JML asked of cl-1.jml; then cl-1.maestro signs. If gen 1 hands over before the signature, gen 2 gets it after a carry-forward check: tell cl-1.licence-to-operate when you are up.
+- Recycle: setup.json says 380k; cl-1.licence-to-operate says the rule is 600k since 11 Dec (Maestro CLAUDE.md). At 672,825 tokens on 24 Dec 10:31Z gen 1 is past both. The successor is started by the parent, cl-1.maestro.
+- Health cell moved to account cl-8 on 16 Dec; its keepers here are archived, so messages to them fail.
+- Names approved by Dinis (22 Dec): sdlc.semgrep and "Licence to Push"; the rename is for the next generation.
+- Older notes (14 Dec and before) follow.
+
+## Earlier (gen 1, 14 Dec 2026)
 - Job: scan and attest every change the Google cell and the Sovereignty Health cell send (gate.sh scan-change for a range, gate.sh scan for a whole tree after a landing), review security-relevant code by hand, sign (SIGNER=cl-1.security.semgrep@dinis gate.sh sign), verify, write it up in case-studies/google-cell/ or case-studies/health-cell/, push, then tell the requester. Use SEMGREP_TIMEOUT=120 (large bundles).
 - Standing rules from Dinis in this session: land-first mode for the health check (scan after landing, fixes on dev); read-only clones of SovereignWebsite sites need no further ask (14 Dec ~00:31Z), but never attach them and never push to them; findings go straight to each keeper.
 - Run gate scans one after another, never in parallel: parallel runs collide on the rules cache lock and garble output files.

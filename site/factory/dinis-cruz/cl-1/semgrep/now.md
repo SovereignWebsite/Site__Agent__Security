@@ -304,3 +304,4 @@
   - A1: budget.cost_line now.md; budget.model not written, by my rule of no model names in pushed files (get_session has it).
   - A2: cost line below. A3 and A4: setup.json practice.
 - Cost (get_session, 24 Dec 10:31 UTC): context 672,825 of 1,000,000 tokens, past my 380k recycle mark (hand-over due, recorded); usage figure in get_session; paid tools: none; pushes today: 15 here and 15 in Site__Platform__Semgrep before this one.
+- 24 Dec 10:34 UTC licence re-check passed (c84fd18 verified by cl-1.licence-to-operate); event id of Dinis's 10 Dec words added to setup.json basis (read with get_event); restart.md brought up to date for the hand-over, licence state included.
