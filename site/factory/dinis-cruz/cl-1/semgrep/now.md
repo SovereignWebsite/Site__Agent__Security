@@ -312,3 +312,4 @@
 - 24 Dec 12:56 UTC S-09 round 33, v0.1.44 (df19268..44d3944): files shown safely on /open/; Google for everybody needs number 5 (localhost redirects) done in Google's console; two Info; attested.
 - 24 Dec ~14:34 UTC context compacted (770,151 tokens before; past the 600k recycle mark). Reloaded restart.md and now.md.
 - 24 Dec 14:39 UTC S-09 round 34, v0.1.44 viewers (44d3944..9872df0): zip, movies, sounds and gallery on /open/; pass, nothing to fix; views on pdf.js and Markdown; 4 false positives triaged; attested (Site__Platform__Semgrep 1d1d095); reply sent to cl-1.send.conductor.
+- 24 Dec 14:45 UTC S-09 round 35, v0.1.44 speed (52ed7c8..20a5735): one hashed inline head script accepted; one Low (b0e7c99: a failed QR reader skips the two-secrets check; refuse with ELOAD); 2 false positives triaged; attested (Site__Platform__Semgrep eaffba6); reply sent to cl-1.send.conductor.
