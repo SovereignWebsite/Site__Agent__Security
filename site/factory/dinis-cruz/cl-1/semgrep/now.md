@@ -280,3 +280,4 @@
 - 24 Dec 00:43 UTC 3bfbe20..d8f45ea (the last step of v0.1.34): sound, attested; replaces 84ce840.
 - 24 Dec 03:24 UTC S-09 round 25, v0.1.35 (d8f45ea..397d70a): faster reader keeps every limit; designs 9 and 10 decoration only; attested.
 - 24 Dec 04:37 UTC S-09 round 26, v0.1.36 (397d70a..6e3ec63): address QR fixed and harmless; Low wording on lookalike codes; Info on iPhone home-screen storage; attested.
+- 24 Dec 04:47 UTC 1dee348 attested (round 26 wording); read run.patch (363): Low on the refused names (use an allowlist shape), Info on what the redaction cannot catch.
