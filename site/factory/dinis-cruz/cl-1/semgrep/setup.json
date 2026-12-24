@@ -53,7 +53,7 @@
     "fingerprint": "sha256:c456093bf2665bb5",
     "signing_fingerprint": "sha256:38b637fa67c2ce1f"
   },
-  "title": "🟡 ⏸️ 🔍 cl-1.security.semgrep@dinis (gen 1): queues empty, hand-over due, waiting on Dinis",
+  "title": "🪪 🟡 ⏸️ 🔍 cl-1.security.semgrep@dinis (gen 1): licensed, hand-over due, waiting on Dinis",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
@@ -63,10 +63,10 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 380000,
-    "mark_tokens": 380000,
-    "recycle_by": 380000,
-    "rule": "hand over just before 380k (set in my start message); if Dinis works with me in this session, compact instead",
+    "mark": 600000,
+    "mark_tokens": 600000,
+    "recycle_by": 600000,
+    "rule": "hand over just before 600k (the account A rule since 11 Dec, as in my licence; my start message said 380k); if Dinis works with me in this session, compact instead",
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.maestro (my parent)"
   },
@@ -134,7 +134,7 @@
   "licence": {
     "file": "SovereignWebsite/Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.security.semgrep/gen1/",
     "commit": "6ba6ce5",
-    "state": "round opened 2026-12-24T10:26Z by cl-1.licence-to-operate gen 4; account C conditions answered in c84fd18 and verified; JML by cl-1.jml gen 9 at Site__Agent__JML 0e3672b: conditions SG1 to SG3, re-checked pass at Site__Agent__JML 5662b96; cl-1.maestro signs"
+    "state": "issued 2026-12-24T10:41Z, signed by cl-1.maestro (Site__Agent__Maestro__Claude__1 b90c03b, sha256 743f942e…163f); copy in licence/licence.json"
   },
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories."
 }
