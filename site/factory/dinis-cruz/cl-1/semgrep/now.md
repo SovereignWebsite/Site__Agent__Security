@@ -372,3 +372,4 @@
 - 25 Dec 17:07 UTC S-09 round 86, HEIC connected (79cb884..76915fe): no unchanged result called clean; 1 Info (preview note lost when nothing found, and in a zip); pass; may be joined; attested (Site__Platform__Semgrep cc90232); reply sent.
 - 25 Dec 17:29 UTC S-09 round 87, v0.1.69 slack (76915fe..2c64b99): hdlr, infe, iloc end exactly; 1 Info (iref entry and ipma slack); /learn/problems/ read; pass; attested (Site__Platform__Semgrep f848e36); thoughts on #461 (HEIC as JPEG) sent; reply sent.
 - 25 Dec 17:30 UTC v0.1.68 live (SG/Send dev 26efd30, repair present): round 84's /google/ revoke fault now told in the case study (Low, keeper-found; Site__Platform__Semgrep dbfea20); keeper told.
+- 25 Dec 17:33 UTC S-09 round 88, v0.1.69 preview note (2c64b99..e4a1263): round 86 Info closed; pass; nothing stops v0.1.69 from my side (Info only left); attested (Site__Platform__Semgrep b9d370d); reply sent.
