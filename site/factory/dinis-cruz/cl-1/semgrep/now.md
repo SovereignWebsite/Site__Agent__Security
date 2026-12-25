@@ -390,3 +390,4 @@
 - 25 Dec 21:06 UTC S-09 round 102, v0.1.79 final (30deaec..ea2021a): formula check over every cell; round 101 Info closed; pass; may go live; attested; reply sent.
 - 25 Dec 21:15 UTC Advice on SVG as a picture (467 step 7): yes with changes (never a document; DOMParser checks incl. filters and use amplification; size rules); hostile test list sent; written in the case study.
 - 25 Dec 21:26 UTC S-09 round 103, v0.1.80 placesOf (ea2021a..06d565e): timed 186 ms on 2000 same names x 1000 deep; 1 Info (very long place on a card); pass; attested; reply sent.
+- 25 Dec 21:44 UTC S-09 round 104, v0.1.80 final (ea2021a..cc53c0e): long folder cut, clip.js load failure said; pass; may go live; attested; reply sent.
