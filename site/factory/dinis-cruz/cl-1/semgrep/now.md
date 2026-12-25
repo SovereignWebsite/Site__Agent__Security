@@ -353,3 +353,4 @@
 - 25 Dec 10:38 UTC v0.1.56 live since ~10:27Z (per the keeper). S-09 round 70, v0.1.57 lists (9b7782c..21eb262): pass; one word (the free file); attested (Site__Platform__Semgrep 73c71a8); reply sent.
 - 25 Dec 10:41 UTC Correction: round 70 had one new hit (detect-redos in a test) that I first reported as none; triaged, rescanned, re-signed, section corrected (Site__Platform__Semgrep 6560615), keeper told.
 - 25 Dec 11:07 UTC S-09 round 71, v0.1.58 tools (5089e06..f07fe23) and docs (5089e06..a1dbd0b): pass; #450 design notes (keep-list rebuild, drop the trailer after EOI and the Exif thumbnail, fail to 'not changed, and said so', verify by reparse and decode, file names carry dates); attested (Site__Platform__Semgrep a013e14); reply sent.
+- 25 Dec 12:01 UTC S-09 round 72, v0.1.59 paste (43f8daf..36557b5): pass; links only to our /open/; Info (URL.canParse outside try); one test false positive triaged; attested (Site__Platform__Semgrep ce68016); reply sent.
