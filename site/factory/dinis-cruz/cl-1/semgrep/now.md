@@ -384,3 +384,4 @@
 - 25 Dec 20:09 UTC S-09 round 97, v0.1.76 gallery + sweep (93c7f46..f0ef92e): caps hold (unpack refuses, inflate stops at size); 2 Info (60 MP per card is heavy; sweep ignores age, cross-tab race costs a photo, no leak); 2 false positives baselined; pass; attested (Site__Platform__Semgrep e2f3cae); reply sent.
 - 25 Dec 20:12 UTC S-09 round 97 as joined, v0.1.76 (93c7f46..046daaa): wordsOf() Markdown patterns capped, measured 0.1 ms worst; pass; attested (Site__Platform__Semgrep 16739bb); reply sent.
 - 25 Dec 20:15 UTC S-09 round 98, v0.1.76 final (f0ef92e..35b42b8): sweep keeps a fresh entry; 25 MP per card; round 97 Infos closed; pass; may go live; attested (Site__Platform__Semgrep d85cd61); reply sent.
+- 25 Dec 20:31 UTC S-09 round 99, v0.1.77 CSV as a table (35b42b8..f123d7d): text only, limits hold, parser linear (timed on 1 MB hostile shapes); 2 Info (CSV injection after Save; surrogate cut); pass; attested (Site__Platform__Semgrep a240d0b); reply sent.
