@@ -348,3 +348,4 @@
 - 25 Dec 05:43 UTC S-09 round 65, v0.1.53 names (dba8fb7..d36285a): pass; v0.1.53 at d36285a has nothing open from me; attested (Site__Platform__Semgrep 19e18bf); reply sent.
 - 25 Dec 06:49 UTC S-09 round 66, v0.1.54 /learn/security/ words (d36285a..e4ebbf1): 'every change' is more than I can show (v0.1.6, 10, 17 and 30 not named); the swap paragraph mixes the round trip and the number; exact words sent; attested (Site__Platform__Semgrep 5ce8f86).
 - 25 Dec 07:24 UTC S-09 round 67, v0.1.54 joined (d36285a..c4db468): pass; showing the address with its key after a failed copy is acceptable, with one sentence that it holds the key; attested (Site__Platform__Semgrep 790d483); reply sent.
+- 25 Dec 08:28 UTC S-09 round 68, v0.1.55 reality list (80069a5..898d133): the hand-over row was read (rounds 43, 44, 51, 52, 62), words sent; signed row lacks the unsigned case; pass; attested (Site__Platform__Semgrep f813b82); reply sent.
