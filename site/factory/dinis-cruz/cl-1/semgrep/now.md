@@ -368,3 +368,4 @@
 - 25 Dec 16:04 UTC S-09 round 83, v0.1.68 Drive connected (3e2cc46..5fc3de8): pass; Info (revoke the first token on another account, revoke() exists); attested (Site__Platform__Semgrep 10873f2); reply sent.
 - 25 Dec 16:14 UTC compacted (context 778k of 1M after the boundary); reloaded restart.md, now.md, setup.json, role.md.
 - 25 Dec 16:14 UTC S-09 round 84, v0.1.68 revoke (5fc3de8..83fa5ff): round 83 Info closed (whoAmI end()); a keeper-found return-page fault repaired, details after release; 2 false positives baselined (new fingerprint, keepalive); pass; attested (Site__Platform__Semgrep dc4ea16); reply sent.
+- 25 Dec 16:42 UTC S-09 round 85, HEIC second reading (baec1bb..daa59f3): rounds 81 and 82 answered; 2 Info (meta leaf slack, x:xmpmeta attribute when the keep-list fills); 1 test false positive baselined; pass; good enough to connect; attested (Site__Platform__Semgrep 7e5cd81); reply sent.
