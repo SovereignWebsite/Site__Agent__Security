@@ -351,3 +351,4 @@
 - 25 Dec 08:28 UTC S-09 round 68, v0.1.55 reality list (80069a5..898d133): the hand-over row was read (rounds 43, 44, 51, 52, 62), words sent; signed row lacks the unsigned case; pass; attested (Site__Platform__Semgrep f813b82); reply sent.
 - 25 Dec 09:22 UTC S-09 round 69, v0.1.56 tools (e88156b..bfdc196): pass; two word changes on /learn/; #411 plan: the at-rest claim is false (the key sits in the same files), keep 30 days by default, removal is not wiping, retire a key; attested (Site__Platform__Semgrep 3c3088e); reply sent.
 - 25 Dec 10:38 UTC v0.1.56 live since ~10:27Z (per the keeper). S-09 round 70, v0.1.57 lists (9b7782c..21eb262): pass; one word (the free file); attested (Site__Platform__Semgrep 73c71a8); reply sent.
+- 25 Dec 10:41 UTC Correction: round 70 had one new hit (detect-redos in a test) that I first reported as none; triaged, rescanned, re-signed, section corrected (Site__Platform__Semgrep 6560615), keeper told.
