@@ -398,3 +398,4 @@
 - 25 Dec 22:17 UTC S-09 round 109, v0.1.81 repair of round 105 (b1cf612..0baddb4): round 105 Low closed for honest sizes; 2 Low (iloc loop 3.2 s at 80 KB, minutes near 4 MB; other tiles' ispe unread), 1 Info (SPS residual); pass by the rule, recommended the fixes first; attested; reply sent.
 - 25 Dec 22:22 UTC S-09 round 110, v0.1.81 repaired (b1cf612..e594732): both Lows of 109 closed, re-timed (3.2 s -> 3 ms); pass; v0.1.81 may go live; attested; reply sent.
 - 25 Dec 22:45 UTC S-09 round 111, SVG round 108 repaired (0baddb4..fef1a96): all round 108 cases refused; use chains impossible; Low measured: clipPath amplification (5000 x 4990 = 69 s in Chromium); 4 test false positives baselined; pass; attested; reply sent.
+- 25 Dec 22:54 UTC S-09 round 112, v0.2.0 (e8903f3..24bb79b): workflows, release.py and HEIC code byte for byte as read; two true sentences; pass; v0.2.0 may be released; attested; reply sent.
