@@ -399,3 +399,4 @@
 - 25 Dec 22:22 UTC S-09 round 110, v0.1.81 repaired (b1cf612..e594732): both Lows of 109 closed, re-timed (3.2 s -> 3 ms); pass; v0.1.81 may go live; attested; reply sent.
 - 25 Dec 22:45 UTC S-09 round 111, SVG round 108 repaired (0baddb4..fef1a96): all round 108 cases refused; use chains impossible; Low measured: clipPath amplification (5000 x 4990 = 69 s in Chromium); 4 test false positives baselined; pass; attested; reply sent.
 - 25 Dec 22:54 UTC S-09 round 112, v0.2.0 (e8903f3..24bb79b): workflows, release.py and HEIC code byte for byte as read; two true sentences; pass; v0.2.0 may be released; attested; reply sent.
+- 25 Dec 23:26 UTC S-09 round 113, v0.2.1 (f4b6e4b..2aa1c61): HEIC SPS reader right (3 Info residuals); SVG round 111 closed; 2 Low measured in Chromium (dasharray 0.01: 23.5 s for 10 paths; 4990 stops x 5000 rects: 49 s); pass by the rule, recommended holding SVG; attested; reply sent.
