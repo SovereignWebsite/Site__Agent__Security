@@ -387,3 +387,4 @@
 - 25 Dec 20:31 UTC S-09 round 99, v0.1.77 CSV as a table (35b42b8..f123d7d): text only, limits hold, parser linear (timed on 1 MB hostile shapes); 2 Info (CSV injection after Save; surrogate cut); pass; attested (Site__Platform__Semgrep a240d0b); reply sent.
 - 25 Dec 20:44 UTC S-09 round 100, v0.1.78 trial copy + zip tree (f123d7d..30deaec): one real reach (API modules from api.send.sgit.ai); five conditions before an own address (never the real origin, headers, made-up client id, look apart, vendored modules); 3 false positives baselined; pass; attested (Site__Platform__Semgrep 8e13342); reply sent.
 - 25 Dec 21:02 UTC S-09 round 101, v0.1.79 formula line (30deaec..68b49f6): round 99 Infos in; 1 Info (only shown cells checked); pass; attested (Site__Platform__Semgrep 5c4fef8); reply sent.
+- 25 Dec 21:06 UTC S-09 round 102, v0.1.79 final (30deaec..ea2021a): formula check over every cell; round 101 Info closed; pass; may go live; attested; reply sent.
