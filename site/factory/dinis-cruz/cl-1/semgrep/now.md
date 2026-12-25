@@ -366,3 +366,5 @@
 - 25 Dec 15:43 UTC S-09 round 81, v0.1.67 png text (1b68928..3e2cc46): pass; round 79 Info closed; Info (feed unpack in small pieces, as zip.js); attested (Site__Platform__Semgrep ec2f9de); reply sent.
 - 25 Dec 16:01 UTC v0.1.66 live (per the keeper). S-09 round 82, HEIC module (1b4edfa..baec1bb), not connected: pass; method reading confirmed; three fixes before connecting (orphan bytes in mdat/idat and free/skip boxes; ipco property keep-list; infe item names); attested (Site__Platform__Semgrep 47adcb5); reply sent.
 - 25 Dec 16:04 UTC S-09 round 83, v0.1.68 Drive connected (3e2cc46..5fc3de8): pass; Info (revoke the first token on another account, revoke() exists); attested (Site__Platform__Semgrep 10873f2); reply sent.
+- 25 Dec 16:14 UTC compacted (context 778k of 1M after the boundary); reloaded restart.md, now.md, setup.json, role.md.
+- 25 Dec 16:14 UTC S-09 round 84, v0.1.68 revoke (5fc3de8..83fa5ff): round 83 Info closed (whoAmI end()); a keeper-found return-page fault repaired, details after release; 2 false positives baselined (new fingerprint, keepalive); pass; attested (Site__Platform__Semgrep dc4ea16); reply sent.
