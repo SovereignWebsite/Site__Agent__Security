@@ -382,3 +382,4 @@
 - 25 Dec 19:10 UTC S-09 round 95 as joined, v0.1.75 (c1c4ac8..a8e29a2): whole-host compare, 100 pictures, styles right; the two Lows still open; pass; attested (Site__Platform__Semgrep 6813076); reply sent.
 - 25 Dec 19:17 UTC S-09 round 96, v0.1.75 final (a8e29a2..93c7f46): both Lows and all four Infos of round 95 closed; guarded pattern measured (0.5 ms a line) and baselined; pass; may go live; attested (Site__Platform__Semgrep 9705f47); reply sent.
 - 25 Dec 20:09 UTC S-09 round 97, v0.1.76 gallery + sweep (93c7f46..f0ef92e): caps hold (unpack refuses, inflate stops at size); 2 Info (60 MP per card is heavy; sweep ignores age, cross-tab race costs a photo, no leak); 2 false positives baselined; pass; attested (Site__Platform__Semgrep e2f3cae); reply sent.
+- 25 Dec 20:12 UTC S-09 round 97 as joined, v0.1.76 (93c7f46..046daaa): wordsOf() Markdown patterns capped, measured 0.1 ms worst; pass; attested (Site__Platform__Semgrep 16739bb); reply sent.
