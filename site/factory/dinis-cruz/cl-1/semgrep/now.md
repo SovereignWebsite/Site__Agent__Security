@@ -345,3 +345,4 @@
 - 25 Dec 04:11 UTC S-09 round 62, v0.1.52 (86f3270..48dca16): the round 61 Low closed; /keys/ img-src blob: acceptable; Info (old contacts and a gone key: say it); pass; attested (Site__Platform__Semgrep cd21e08); reply sent.
 - 25 Dec 04:37 UTC S-09 round 63, v0.1.52 final (8078fc4) and v0.1.53 inside (f06c09c): pass; one Low (inside.js patches createObjectURL and anchor click globally and keeps 20 blobs; use saveAs instead); Info (one press before making a key inside an app); round 62 Info closed; attested (Site__Platform__Semgrep e012ae1); reply sent.
 - 25 Dec 04:48 UTC S-09 round 64, v0.1.53 saved event (f06c09c..dba8fb7): the round 63 Low closed; pass; attested (Site__Platform__Semgrep f47085d); reply sent. Next: #437 for v0.1.53.
+- 25 Dec 05:43 UTC S-09 round 65, v0.1.53 names (dba8fb7..d36285a): pass; v0.1.53 at d36285a has nothing open from me; attested (Site__Platform__Semgrep 19e18bf); reply sent.
