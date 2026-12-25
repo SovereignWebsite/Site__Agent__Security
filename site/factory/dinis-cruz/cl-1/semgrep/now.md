@@ -392,3 +392,4 @@
 - 25 Dec 21:26 UTC S-09 round 103, v0.1.80 placesOf (ea2021a..06d565e): timed 186 ms on 2000 same names x 1000 deep; 1 Info (very long place on a card); pass; attested; reply sent.
 - 25 Dec 21:44 UTC S-09 round 104, v0.1.80 final (ea2021a..cc53c0e): long folder cut, clip.js load failure said; pass; may go live; attested; reply sent.
 - 25 Dec 21:49 UTC S-09 round 105, v0.1.81 HEIC shown (cc53c0e..b1cf612): Low (dot limit only after the decoder; pre-read ispe and grid size), 1 Info (PNG path at 100 MP); pass; attested (Site__Platform__Semgrep 44aa3c7). Trial copy in Issues__Send not read (may be private); asked for pasted text. Reply sent.
+- 25 Dec 21:53 UTC S-09 round 106, trial copy (cc53c0e..79a6c88, send-83-twin): the five points hold; 2 Info ([skip ci]; subdomain address); pass; attested (Site__Platform__Semgrep ac8b831); reply sent.
