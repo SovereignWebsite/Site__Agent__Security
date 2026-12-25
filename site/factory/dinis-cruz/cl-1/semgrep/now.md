@@ -369,3 +369,4 @@
 - 25 Dec 16:14 UTC compacted (context 778k of 1M after the boundary); reloaded restart.md, now.md, setup.json, role.md.
 - 25 Dec 16:14 UTC S-09 round 84, v0.1.68 revoke (5fc3de8..83fa5ff): round 83 Info closed (whoAmI end()); a keeper-found return-page fault repaired, details after release; 2 false positives baselined (new fingerprint, keepalive); pass; attested (Site__Platform__Semgrep dc4ea16); reply sent.
 - 25 Dec 16:42 UTC S-09 round 85, HEIC second reading (baec1bb..daa59f3): rounds 81 and 82 answered; 2 Info (meta leaf slack, x:xmpmeta attribute when the keep-list fills); 1 test false positive baselined; pass; good enough to connect; attested (Site__Platform__Semgrep 7e5cd81); reply sent.
+- 25 Dec 17:07 UTC S-09 round 86, HEIC connected (79cb884..76915fe): no unchanged result called clean; 1 Info (preview note lost when nothing found, and in a zip); pass; may be joined; attested (Site__Platform__Semgrep cc90232); reply sent.
