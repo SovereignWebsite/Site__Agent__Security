@@ -374,3 +374,4 @@
 - 25 Dec 17:30 UTC v0.1.68 live (SG/Send dev 26efd30, repair present): round 84's /google/ revoke fault now told in the case study (Low, keeper-found; Site__Platform__Semgrep dbfea20); keeper told.
 - 25 Dec 17:33 UTC S-09 round 88, v0.1.69 preview note (2c64b99..e4a1263): round 86 Info closed; pass; nothing stops v0.1.69 from my side (Info only left); attested (Site__Platform__Semgrep b9d370d); reply sent.
 - 25 Dec 17:41 UTC S-09 round 89, file picture designs #463 (e4a1263..579f92d): same ciphertext per design is fine (no re-encryption, linking tells nothing more); own photo dots only; URLs revoked; 1 Info (full-size decode); pass; attested (Site__Platform__Semgrep ccf4dc9); reply sent.
+- 25 Dec 17:59 UTC S-09 round 90, v0.1.70 + v0.1.71 rest.js #464 (579f92d..b0eedf0): pass; 2 Info (resizeWidth only: a tall narrow image decodes huge; import() without catch); attested (Site__Platform__Semgrep 7a8c9d3); reply sent.
