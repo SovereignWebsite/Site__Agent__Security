@@ -401,3 +401,6 @@
 - 25 Dec 22:54 UTC S-09 round 112, v0.2.0 (e8903f3..24bb79b): workflows, release.py and HEIC code byte for byte as read; two true sentences; pass; v0.2.0 may be released; attested; reply sent.
 - 25 Dec 23:26 UTC S-09 round 113, v0.2.1 (f4b6e4b..2aa1c61): HEIC SPS reader right (3 Info residuals); SVG round 111 closed; 2 Low measured in Chromium (dasharray 0.01: 23.5 s for 10 paths; 4990 stops x 5000 rects: 49 s); pass by the rule, recommended holding SVG; attested; reply sent.
 - 25 Dec 23:53 UTC S-09 round 114, v0.2.1 (2aa1c61..f3d2e56): SVG allow-lists for attributes and CSS, stops budget, opacity depth, every SPS; measured text and selectors cheap; Low: elements x canvas area (9000 full rects at 4096 = 23.5 s, 65 s with a wide stroke) -> SIDE 2048 and ~2000 elements; pass by the rule; attested; reply sent.
+
+## 26 Dec 2026
+- 00:00 UTC S-09 round 115, v0.2.1 (f3d2e56..53209ce): SVG work bounded by area (WORK = 1500 canvases, side 2048); re-measured 9000 full shapes at 836 px: 0.9 to 1.8 s (was 65 s); pass; v0.2.1 may go live; attested; reply sent.
