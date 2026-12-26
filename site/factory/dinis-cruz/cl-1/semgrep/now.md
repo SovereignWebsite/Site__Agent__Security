@@ -451,3 +451,4 @@
 - 15:14 UTC S-09 round 157 (send-214-join 0e5305ae..c53d7e32, own words refused on both pages): pass; v0.2.14 passes. Dinis has the words review (relayed) and decides on the list and generated-only words.
 - 15:15 UTC Dinis (15:11 UTC, relayed): no passphrase for sharing; two pictures, one person, or one picture with both. Advice sent: a type of its own (split, no KDF), a random pair mark bound in both, the key picture holds nothing else (Site__Platform__Semgrep a25b857). cl-1.send.dev's plan to come.
 - 15:40 UTC S-09 round 158 (send-214-join c53d7e32..af361f78, ofOurs: our /assets/ pictures from dragged HTML): pass; v0.2.14 passes. Info: route by the file taken.
+- 15:49 UTC S-09 round 159 (send-508-google 5567d457..b743914d: restore only into an empty account, removals travel) and round 160 (send-214-sign-in 4b961fcf..2ea1a4e5, Sign in link): both pass.
