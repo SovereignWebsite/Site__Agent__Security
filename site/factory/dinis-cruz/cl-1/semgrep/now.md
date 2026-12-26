@@ -467,3 +467,4 @@
 - 18:32 UTC S-09 round 166 (send-216-paste efbccd5c..c1dc6c7a, words): pass; v0.2.16 passes if CI is green.
 - 18:57 UTC S-09 round 167 (send-534-machines 1d3bb0c8..a65fff01, CI on ten machines): pass. measure-setup.yml (Site__Agent__Conductor, read-only clone): yes; actions/cache 0057852b = v4.3.0 (git ls-remote) and Playwright image digest = mcr's v1.56.1-noble, both verified.
 - 19:06 UTC S-09 round 168 (send-215-boot e74a1abe..d76f141d): pass. API copy byte for byte with the API repo v0.1.3 (checked myself), six conditions met; boot.js fine; Low: lean() copies need an AST-equality test in CI.
+- 19:09 UTC cl-1.send.dev: the live-manifest check now warns (not fails) when api.send.sgit.ai does not answer, on the conductor's word; accepted (repository comparison still fails on any difference), with the warning to go into the release steps. send-217-boot (rebase of round 168 on v0.2.16) to come.
