@@ -474,3 +474,4 @@
 - 21:10 UTC v0.2.17 passes without condition (GitHub green on 2b4f34f6, as relayed). S-09 round 172 (send-228-feedback 353c42ed..933c0060): der() Low closed; remove www/assets/feedback/ (old frozen copy) before the #228 release.
 - 21:17 UTC S-09 round 173 (send-219-letters 933c0060..e195e28b, v0.2.19 letters cards #555): pass if CI is green; my three #555 changes met; frozen feedback copy fixed (round 172 leftover closed).
 - 21:22 UTC S-09 round 174 (send-522-pairs 933c0060..bac32534, #522 two-picture secrets): pass; Low: /open/ decrypts a plain pair secret to check the mark (should be done on /secret/).
+- 21:30 UTC S-09 round 175 (send-219-letters e195e28b..8f08dad6: area.mjs moved into marks.mjs, same code; send-228-feedback 933c0060..29269b03: frozen /assets/ set back to v0.2.13's 169 files): both pass.
