@@ -430,3 +430,4 @@
 - 12:31 UTC S-09 round 136 (send-210-join 7143a9af..89e5fa43: media.js imports api.js after a press): pass; v0.2.10 passes for going live.
 - 12:33 UTC S-09 round 137 (send-508-places 6d84d681..453e9f58: need(ifVersion), no_pretend, fresh folder): pass; #508 part one passes. Info: no_pretend matches only the literal.
 - 12:46 UTC S-09 round 138 (send-508-places 453e9f58..4080f741, pretend === true) and round 139 (send-507-login 4080f741..ed4f338b, /login/ just this browser): both pass. Low on 139: the keyring outlives a tab/day account on somebody else's computer.
+- 12:57 UTC S-09 round 140 (send-507-login ed4f338b..581a80df: one account until removed; End removes all; Take it with you warned as plain): pass; round 139 Low closed. Step 2 plan is on Issues__Send #507, which I do not read: asked for it by message.
