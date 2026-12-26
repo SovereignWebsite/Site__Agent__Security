@@ -404,3 +404,4 @@
 
 ## 26 Dec 2026
 - 00:00 UTC S-09 round 115, v0.2.1 (f3d2e56..53209ce): SVG work bounded by area (WORK = 1500 canvases, side 2048); re-measured 9000 full shapes at 836 px: 0.9 to 1.8 s (was 65 s); pass; v0.2.1 may go live; attested; reply sent.
+- 00:48 UTC S-09 round 116, v0.2.2 (53209ce..c1a1ba6): Google retries only on 5xx, twice; no token or id in sentences; no second file or share; cancel holds; ways side by side UI only; pass; attested; reply sent.
