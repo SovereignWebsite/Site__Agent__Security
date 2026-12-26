@@ -445,3 +445,4 @@
 - 14:28 UTC advice on plan D (#507 account in Google Drive, by message): yes to code with six points (scope field, outer part holds no names, needsUnlock on gen rotation, lowest-id convergence, Drive copy at End, tests).
 - 14:32 UTC S-09 round 151 (send-507-accounts c4792fbf..a2bc0b27, replayed on dev c426798f): pass; round 150 Info closed.
 - 14:44 UTC S-09 round 152 (send-213-join c426798f..e39f3e84, v0.2.13 as a whole, first account): pass for going live; no-account path unchanged; old store changed only on a press. Round 153 (send-507-accounts a2bc0b27..bdefd9ae, places revisions): pass.
+- 14:53 UTC S-09 round 154 (send-508-google 4220fbc5..5029a841, plan D part two: scopes, forget not revoke, /google/ no fetch): pass after baselining two known FPs of google-redirect-token-left-in-url (rule tuning still owed) and one test hit.
