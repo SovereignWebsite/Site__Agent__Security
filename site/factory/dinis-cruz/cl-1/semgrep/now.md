@@ -441,3 +441,4 @@
 - 14:03 UTC S-09 round 147 (send-507-accounts 11955dbf..cf674494, plan C part one: sealed key with words): pass. Must 5 met for /keys/ in an account; recorder still waits (keys outside an account stay as before; swap/signed/device next; passkey part next).
 - 14:14 UTC S-09 round 148 (send-507-accounts cf674494..bd4448ff, plan C part two: passkey): pass; Info: passkey_calls is easy to step round (quoted name, other import paths).
 - 14:19 UTC S-09 round 149 (send-507-accounts bd4448ff..e56e7b3c, good.py passkey gate): pass; round 148 Info closed.
+- 14:27 UTC S-09 round 150 (send-507-accounts e56e7b3c..b578c2da, plan C part three: /open/ with the sealed key): pass. Must 5 holds inside an account. Info: errors after a good unlock are reported as wrong words.
