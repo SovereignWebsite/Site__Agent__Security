@@ -419,3 +419,4 @@
 - 11:06 UTC S-09 round 124, recorder #483 (a21c6f2..76b8140): discard dialog with textContent, Keep first; UI only; pass; attested; reply sent. Waiting for the joined #486 plan.
 - 11:08 UTC #486 joined plan (dab2a52): YES to code; three to carry (drive.appdata scope vs the round 84 wide check; synced passkeys; secrets to other pages only by the encrypted hand-off); sent to cl-1.send.dev and the keeper; written in the case study.
 - 11:30 UTC S-09 round 125, keyring.mjs (5d5bf8e..437904b): matches the plan; Low: hlc cap only in merge, open() and highest() uncapped; 2 Info; pass; attested; reply to cl-1.send.dev.
+- 11:44 UTC S-09 round 126 (keyring 437904b8..0c94c4e0): round 125 Low (hlc cap at open, highest, stamp, devices) and Infos (one words way, makeWords, new-way, buffers wiped) repaired; pass, attested (Site__Platform__Semgrep 783f0e6). New Info: mergeFiles can join two words ways. Compaction at ~11:40 UTC, 777,834 tokens. Waiting on CI for 0c94c4e0.
