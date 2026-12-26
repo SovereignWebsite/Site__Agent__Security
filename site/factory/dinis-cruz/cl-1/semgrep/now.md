@@ -447,3 +447,4 @@
 - 14:44 UTC S-09 round 152 (send-213-join c426798f..e39f3e84, v0.2.13 as a whole, first account): pass for going live; no-account path unchanged; old store changed only on a press. Round 153 (send-507-accounts a2bc0b27..bdefd9ae, places revisions): pass.
 - 14:53 UTC S-09 round 154 (send-508-google 4220fbc5..5029a841, plan D part two: scopes, forget not revoke, /google/ no fetch): pass after baselining two known FPs of google-redirect-token-left-in-url (rule tuning still owed) and one test hit.
 - 15:04 UTC S-09 round 155 (send-508-google 5029a841..5567d457, account-drive.mjs): pass; Low: restore() writes over an account's own key and list. Corrected my plan D advice: eight of 320 words are 66 bits, not 88. Passphrase review for Dinis (via the conductor) sent privately by message, not published.
+- 15:09 UTC S-09 round 156 (send-214-join e39f3e84..0e5305ae, v0.2.14, words and links): pass. v0.2.13 released on Dinis's word (dev 92da40f8), as relayed.
