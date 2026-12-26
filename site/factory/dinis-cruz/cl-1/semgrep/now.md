@@ -471,3 +471,4 @@
 - 19:58 UTC S-09 round 169 (send-217-boot cfccbc12..57768e61, v0.2.17): pass. #555 area band (Site__Agent__Conductor 7ae3611 shape.mjs): yes with three changes (canonical bytes, a ceiling on detail and a time budget, bounded plan() cache).
 - 20:09 UTC S-09 round 170 (send-228-feedback 57768e61..df07f9d4, v0.2.18 feedback): pass; Low: setup.mjs der() regex is cubic (4,000 spaces = 24 s), reachable from a stranger's picture via /secret/; fix before live.
 - 21:05 UTC S-09 round 171 (send-217-boot 57768e61..2b4f34f6: slow vs broken, AST test closes round 168 Low, acorn checked against npm; send-228-feedback 2b4f34f6..353c42ed rebased, round 170 Low still owed): pass.
+- 21:10 UTC v0.2.17 passes without condition (GitHub green on 2b4f34f6, as relayed). S-09 round 172 (send-228-feedback 353c42ed..933c0060): der() Low closed; remove www/assets/feedback/ (old frozen copy) before the #228 release.
