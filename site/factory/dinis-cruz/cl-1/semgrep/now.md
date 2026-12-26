@@ -473,3 +473,4 @@
 - 21:05 UTC S-09 round 171 (send-217-boot 57768e61..2b4f34f6: slow vs broken, AST test closes round 168 Low, acorn checked against npm; send-228-feedback 2b4f34f6..353c42ed rebased, round 170 Low still owed): pass.
 - 21:10 UTC v0.2.17 passes without condition (GitHub green on 2b4f34f6, as relayed). S-09 round 172 (send-228-feedback 353c42ed..933c0060): der() Low closed; remove www/assets/feedback/ (old frozen copy) before the #228 release.
 - 21:17 UTC S-09 round 173 (send-219-letters 933c0060..e195e28b, v0.2.19 letters cards #555): pass if CI is green; my three #555 changes met; frozen feedback copy fixed (round 172 leftover closed).
+- 21:22 UTC S-09 round 174 (send-522-pairs 933c0060..bac32534, #522 two-picture secrets): pass; Low: /open/ decrypts a plain pair secret to check the mark (should be done on /secret/).
