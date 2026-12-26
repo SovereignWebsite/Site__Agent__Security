@@ -466,3 +466,4 @@
 - 18:27 UTC S-09 round 165 (send-216-paste 1d3bb0c8..efbccd5c, v0.2.16: a pasted picture address answered): pass if CI is green.
 - 18:32 UTC S-09 round 166 (send-216-paste efbccd5c..c1dc6c7a, words): pass; v0.2.16 passes if CI is green.
 - 18:57 UTC S-09 round 167 (send-534-machines 1d3bb0c8..a65fff01, CI on ten machines): pass. measure-setup.yml (Site__Agent__Conductor, read-only clone): yes; actions/cache 0057852b = v4.3.0 (git ls-remote) and Playwright image digest = mcr's v1.56.1-noble, both verified.
+- 19:06 UTC S-09 round 168 (send-215-boot e74a1abe..d76f141d): pass. API copy byte for byte with the API repo v0.1.3 (checked myself), six conditions met; boot.js fine; Low: lean() copies need an AST-equality test in CI.
