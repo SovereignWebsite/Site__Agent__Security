@@ -406,3 +406,4 @@
 - 00:00 UTC S-09 round 115, v0.2.1 (f3d2e56..53209ce): SVG work bounded by area (WORK = 1500 canvases, side 2048); re-measured 9000 full shapes at 836 px: 0.9 to 1.8 s (was 65 s); pass; v0.2.1 may go live; attested; reply sent.
 - 00:48 UTC S-09 round 116, v0.2.2 (53209ce..c1a1ba6): Google retries only on 5xx, twice; no token or id in sentences; no second file or share; cancel holds; ways side by side UI only; pass; attested; reply sent.
 - 02:48 UTC S-09 round 117, v0.2.3 (c1a1ba6..e4f4355): wide.js tabindex only, not on /open/ or /secret/; escaped article title; no-contacts view; pass; attested; reply sent.
+- 04:49 UTC Advice on the Video Recorder (#416): templates allow-list or h()/textContent, not a block list; its own origin (permissions are per origin; keys live on send.sgit.ai); hand over by file or checked postMessage; capture, storage and vendored-files musts; written in the case study; reply sent.
