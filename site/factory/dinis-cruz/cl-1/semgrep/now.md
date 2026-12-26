@@ -462,3 +462,4 @@
 - 17:24 UTC Observability review/limits-followup 6d64da7: pass (received() bounded 2020-2100, ASCII digits). review/limits merged as 4c4654f (as relayed).
 - 17:37 UTC S-09 round 163 (send-215-preview 1a9329a3..692b40f7, v0.2.15 link previews): pass. Observability review/token-tidy ec01726: pass (token only around push, try/finally everywhere).
 - 17:47 UTC S-09 round 164 (send-215-preview 692b40f7..c6f25d14): pass; v0.2.15 passes if CI is green. #522 plan (pair of pictures, no passphrase): yes to code with four points. API-from-own-host build awaited as a range.
+- 17:49 UTC v0.2.15: GitHub green on c6f25d14 (run 51983581412, as relayed); my round 164 pass was already sent at 17:47, so v0.2.15 passes without condition.
