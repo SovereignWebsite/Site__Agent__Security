@@ -455,3 +455,4 @@
 - 16:06 UTC advice on serving API v0.1.3 from send.sgit.ai (cl-1.send.dev's plan for v0.2.15): acceptable, with six conditions (no circular hashes, outside comparison in CI, byte for byte outside the build, vault run-time loads pinned).
 - 16:42 UTC S-09 round 161 (send-214-join af361f78..ea6ef21a, versioned build r/<id>/assets): pass after baselining 34 copies of triaged hits and 4 test/licence FPs; v0.2.14 passes if CI is green. Tuning item: fingerprint www/r/<id>/assets as assets.
 - 16:55 UTC S-09 round 162 (send-214-join ea6ef21a..73e1b5c2, CSS and tests): pass; v0.2.14 passes if CI is green. Gate fix: www/r/<id>/ fingerprinted as www/r/<build>/ (Site__Platform__Semgrep).
+- 16:56 UTC v0.2.14 head to be released is e74a1abe; 73e1b5c2..e74a1abe checked: one regex in tests/test_photo.mjs, nothing served. No objection.
