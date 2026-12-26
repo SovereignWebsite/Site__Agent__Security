@@ -412,3 +412,4 @@
 - 06:01 UTC S-09 round 120, v0.2.4 REST API page (e4f4355..c680d2a): encryption matches ours (tests open in a browser); 0600 key files, key.txt under umask 077; nothing printed; openapi.json public only; 3 Info (chmod existing file, SEND_WORDS prompt, pin the API clone); pass; attested; reply sent.
 - 06:31 UTC S-09 round 121, recorder phone layout #478 (9723a61..3ceea6f): originals patched, replaced or left out all 404 (round 119 Info closed); layout only; pass; attested; reply sent.
 - 08:28 UTC S-09 round 122, v0.2.5 (c680d2a..e9bfa19): private files new and exclusive; key and words asked unseen; ourCode() pins the manifest hash (checked against the API repo) and every imported file before import; round 120 Infos closed; pass; attested; reply sent.
+- 08:52 UTC S-09 round 123, recorder after Stop #480 (3ceea6f..a21c6f2): UI only; beforeunload with pagehide still stopping tracks; pass; attested; reply sent.
