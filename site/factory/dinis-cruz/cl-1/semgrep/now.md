@@ -461,3 +461,4 @@
 - 17:22 UTC Observability review/secrets-followup ef83443: pass; two small points (try/finally in obs_people, obs_setup drops the token). secrets-off-argv merged to dev as d9ab9c9 (as relayed).
 - 17:24 UTC Observability review/limits-followup 6d64da7: pass (received() bounded 2020-2100, ASCII digits). review/limits merged as 4c4654f (as relayed).
 - 17:37 UTC S-09 round 163 (send-215-preview 1a9329a3..692b40f7, v0.2.15 link previews): pass. Observability review/token-tidy ec01726: pass (token only around push, try/finally everywhere).
+- 17:47 UTC S-09 round 164 (send-215-preview 692b40f7..c6f25d14): pass; v0.2.15 passes if CI is green. #522 plan (pair of pictures, no passphrase): yes to code with four points. API-from-own-host build awaited as a range.
