@@ -438,3 +438,4 @@
 - 13:42 UTC S-09 round 143 (send-511-signout 753afdbc..30dc843a: sign-out forgets only, revoke behind its own button): pass, may go live alone.
 - 13:47 UTC S-09 round 144 (send-507-accounts 7198ce9d..6379dc5b: round 142 Low closed) and round 145 (send-212-join 153c3b28..bb65aee3, v0.2.12): both pass.
 - 13:50 UTC S-09 round 146 (send-212-signout-words bb65aee3..6da28e01): pass. Advice on plan C (sealed key, must 5): yes to code; Low: the clear public copy can be swapped by any page of the origin, check it against the sealed one.
+- 14:03 UTC S-09 round 147 (send-507-accounts 11955dbf..cf674494, plan C part one: sealed key with words): pass. Must 5 met for /keys/ in an account; recorder still waits (keys outside an account stay as before; swap/signed/device next; passkey part next).
