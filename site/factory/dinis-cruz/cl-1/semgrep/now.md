@@ -427,3 +427,4 @@
 - 12:14 UTC S-09 round 132 (send-210-join 47ad3705..7143a9af, v0.2.10): pass. Round 133 (#508 send-508-places e204f63e..dcd2d04d, places.mjs): pass; Lows: nothing stops private bytes leaving the browser, vault read hides errors as not-found, many() writes blind (Site__Platform__Semgrep 4c429ee). Recorder: the sandboxed frame is refused in Chromium 158 (conductor's test), so it waits for keys encrypted at rest.
 - 12:20 UTC S-09 round 134 (send-508-places 7143a9af..5bca9ee6, rebased; names say nothing private): pass (Site__Platform__Semgrep 92c7b40); round 133's three Lows stand.
 - 12:24 UTC S-09 round 135 (send-508-places 5bca9ee6..6d84d681, cl-1.send.dev's fixes): round 133 Lows closed (EPLAIN, vault read, many() versions); pass (Site__Platform__Semgrep 364e506). #508 part one passes whole; three small Infos.
+- 12:31 UTC S-09 round 136 (send-210-join 7143a9af..89e5fa43: media.js imports api.js after a press): pass; v0.2.10 passes for going live.
