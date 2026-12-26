@@ -435,3 +435,4 @@
 - 12:58 UTC advice on cl-1.send.dev's two plans (by message): #507 step 2 and #416 points 1-4, yes to code with points; must 5 hinges on never keeping the unlocked key in IndexedDB; frame-ancestors is ignored in meta (Site__Platform__Semgrep 3755a29).
 - 13:10 UTC S-09 round 141 (send-211-join 89e5fa43..153c3b28, v0.2.11, words only: privacy page and debrief): pass.
 - 13:31 UTC S-09 round 142 (send-507-accounts 4b17df52..7198ce9d, #507 step 2): pass. Low: current() returns null on any error, so a pointer that fails falls back to common storage. Must 5 not met yet (sealed key next).
+- 13:42 UTC S-09 round 143 (send-511-signout 753afdbc..30dc843a: sign-out forgets only, revoke behind its own button): pass, may go live alone.
