@@ -443,3 +443,4 @@
 - 14:19 UTC S-09 round 149 (send-507-accounts bd4448ff..e56e7b3c, good.py passkey gate): pass; round 148 Info closed.
 - 14:27 UTC S-09 round 150 (send-507-accounts e56e7b3c..b578c2da, plan C part three: /open/ with the sealed key): pass. Must 5 holds inside an account. Info: errors after a good unlock are reported as wrong words.
 - 14:28 UTC advice on plan D (#507 account in Google Drive, by message): yes to code with six points (scope field, outer part holds no names, needsUnlock on gen rotation, lowest-id convergence, Drive copy at End, tests).
+- 14:32 UTC S-09 round 151 (send-507-accounts c4792fbf..a2bc0b27, replayed on dev c426798f): pass; round 150 Info closed.
