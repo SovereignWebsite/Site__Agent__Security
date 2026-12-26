@@ -433,3 +433,4 @@
 - 12:57 UTC S-09 round 140 (send-507-login ed4f338b..581a80df: one account until removed; End removes all; Take it with you warned as plain): pass; round 139 Low closed. Step 2 plan is on Issues__Send #507, which I do not read: asked for it by message.
 - 13:00 UTC #416 recorder plan (cl-1.send.dev, from its message): yes to code for musts 1-4, with five points (worker-src, import walk covers dynamic import/Worker/URLs, no-request test over a whole recording, hash check both ways, live waits for musts 5 and 6). #507 step 2 plan awaited by message.
 - 12:58 UTC advice on cl-1.send.dev's two plans (by message): #507 step 2 and #416 points 1-4, yes to code with points; must 5 hinges on never keeping the unlocked key in IndexedDB; frame-ancestors is ignored in meta (Site__Platform__Semgrep 3755a29).
+- 13:10 UTC S-09 round 141 (send-211-join 89e5fa43..153c3b28, v0.2.11, words only: privacy page and debrief): pass.
