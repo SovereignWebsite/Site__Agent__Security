@@ -476,3 +476,4 @@
 - 21:22 UTC S-09 round 174 (send-522-pairs 933c0060..bac32534, #522 two-picture secrets): pass; Low: /open/ decrypts a plain pair secret to check the mark (should be done on /secret/).
 - 21:30 UTC S-09 round 175 (send-219-letters e195e28b..8f08dad6: area.mjs moved into marks.mjs, same code; send-228-feedback 933c0060..29269b03: frozen /assets/ set back to v0.2.13's 169 files): both pass.
 - 21:42 UTC S-09 round 176 (send-522-pairs 8f08dad6..1dd38a3c, #522 rebased on v0.2.19): pass; round 174 Low stands.
+- 22:00 UTC S-09 round 177 (send-522-pairs 1dd38a3c..f24d530d): round 174 Low closed (text secret from a pair opened only on /secret/); pass.
