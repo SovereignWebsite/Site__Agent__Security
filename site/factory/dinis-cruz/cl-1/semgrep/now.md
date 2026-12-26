@@ -459,3 +459,4 @@
 - 17:17 UTC for cl-1.maestro: read of Site__Template__Observability review/secrets-off-argv 5715810 (vault keys and tokens off argv): pass, three Infos, answered by message to cl-1.observability; details kept unpublished until it lands.
 - 17:20 UTC Observability review/limits d1bf08a (drain limits): pass, Infos by message (received() can raise on an odd file id; bursts can relabel real visits); details unpublished until landed.
 - 17:22 UTC Observability review/secrets-followup ef83443: pass; two small points (try/finally in obs_people, obs_setup drops the token). secrets-off-argv merged to dev as d9ab9c9 (as relayed).
+- 17:24 UTC Observability review/limits-followup 6d64da7: pass (received() bounded 2020-2100, ASCII digits). review/limits merged as 4c4654f (as relayed).
