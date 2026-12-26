@@ -449,3 +449,4 @@
 - 15:04 UTC S-09 round 155 (send-508-google 5029a841..5567d457, account-drive.mjs): pass; Low: restore() writes over an account's own key and list. Corrected my plan D advice: eight of 320 words are 66 bits, not 88. Passphrase review for Dinis (via the conductor) sent privately by message, not published.
 - 15:09 UTC S-09 round 156 (send-214-join e39f3e84..0e5305ae, v0.2.14, words and links): pass. v0.2.13 released on Dinis's word (dev 92da40f8), as relayed.
 - 15:14 UTC S-09 round 157 (send-214-join 0e5305ae..c53d7e32, own words refused on both pages): pass; v0.2.14 passes. Dinis has the words review (relayed) and decides on the list and generated-only words.
+- 15:15 UTC Dinis (15:11 UTC, relayed): no passphrase for sharing; two pictures, one person, or one picture with both. Advice sent: a type of its own (split, no KDF), a random pair mark bound in both, the key picture holds nothing else (Site__Platform__Semgrep a25b857). cl-1.send.dev's plan to come.
