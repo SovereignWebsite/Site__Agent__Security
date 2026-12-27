@@ -574,3 +574,4 @@
 - 21:12 UTC S-09 round 250 (send-235-dev ebd9a14b..548b0224, piece E slices 1 and 2): pass with two Infos (compared taken from Drive, say why; a half-made Drive file blocks sync for ever). Site__Platform__Semgrep 32b9762.
 - 21:20 UTC S-09 round 251 (send-235-dev 548b0224..1cf50db1, round 250 answered): pass; nit: if the cleanup DELETE also fails, an empty file stays. Site__Platform__Semgrep d3c9702.
 - 21:45 UTC S-09 round 252 (send-235-dev 1cf50db1..1ce39c6d, piece E slice 3 behind a switch): code passes; no to widening /login/ from [] to [server, drive]: the page with the unencrypted file export would gain a way out to googleapis.com; put Drive parts on their own page when the switch goes on. Site__Platform__Semgrep effb510.
+- 22:08 UTC S-09 round 253 (send-235-dev 1ce39c6d..50cdf36a): pass; /login/ back at [], Drive parts on /login/drive/ with [server, drive] (acceptable; exact-host later is the conductor's call). Site__Platform__Semgrep 9fe783b.
