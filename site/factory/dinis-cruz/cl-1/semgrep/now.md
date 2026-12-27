@@ -506,3 +506,4 @@
 - 04:45 UTC S-09 round 196 (send-534-no-packages 7f47309e..8ec502e0, CI without --with-deps): pass; the 13 package updates come with GitHub's weekly runner image instead; test machine, fails closed. Yes.
 - 04:52 UTC S-09 round 197 (send-574-letters 066d7155..74d419c0, A3 key for one exchange): pass; Low: myKeys.get skips the until check, and unlock.js uses it, so an expired key still opens secrets locked to it until list() runs. Info: wording of when it is deleted.
 - 05:03 UTC S-09 round 198 (send-227-join 066d7155..88990901, v0.2.27): pass; round 188 Infos closed; /pt/ pages escaped; the hreflang redirect is same-origin, hash stays in the browser (Info: refuse a // pathname). Nothing stops v0.2.27. Two test FPs baselined.
+- 05:09 UTC S-09 round 199 (send-574-letters 74d419c0..2416e3c8): pass; the round 197 Low is closed (myKeys.get drops an expired key too; no other raw reader of my keys), and the wording Info is done.
