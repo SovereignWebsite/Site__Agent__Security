@@ -541,3 +541,4 @@
 - 15:46 UTC advice to cl-1.send.dev-ops on the pass-on note (Site__Agent__Conductor b46daf4, 0008): yes; only the time is kept, the endsWith test is exact, and a stopped page's note stays at most a minute in the tab, as designed.
 - 16:08 UTC S-09 round 226 (send-605-a 3434500d..31a3b737, rebased): pass; outside identities the key is made at once and the backup only offered, with the loss sentence still shown. Nit: drop the extractable pair sooner. Round 225 Info stands.
 - 16:26 UTC S-09 round 227 (send-605-a2 c4b9b77d..25a89a8c): pass; round 225 Info closed, a tab keeps its identity, the Google promise is gone. Not yet read: 670122d1 (#605 C) and c4b9b77d on send-233-join.
+- 16:32 UTC S-09 round 228 (send-605-a2 25a89a8c..1a050b89): pass; round 226 nit closed (the extractable pair dropped after five minutes).
