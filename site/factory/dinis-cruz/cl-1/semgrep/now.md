@@ -482,3 +482,4 @@
 
 ## 27 Dec 2026
 - 00:02 UTC advice to cl-1.send.dev: a 15 s reading limit for a picture the person chose is acceptable (hard cap per picture, Stop after 2 s, one read at a time, 4 s for anything that arrives by itself, other limits unchanged).
+- 00:09 UTC v0.2.20 live (bc540659, as relayed). S-09 round 180 (send-534-rebased bc540659..acded6a3, v0.2.21 ten machines): pass.
