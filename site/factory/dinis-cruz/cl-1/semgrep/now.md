@@ -504,3 +504,4 @@
 - 04:28 UTC S-09 round 194 (send-574-letters c9de694c..ba8fe6c1, write a letter right after a swap): pass; the round 193 Info 1 (say "not compared" in the write box) matters more now.
 - 04:34 UTC S-09 round 195 (send-574-letters ba8fe6c1..066d7155): pass; both round 193 Infos closed (not-compared line in the write box, their name in the switch note).
 - 04:45 UTC S-09 round 196 (send-534-no-packages 7f47309e..8ec502e0, CI without --with-deps): pass; the 13 package updates come with GitHub's weekly runner image instead; test machine, fails closed. Yes.
+- 04:52 UTC S-09 round 197 (send-574-letters 066d7155..74d419c0, A3 key for one exchange): pass; Low: myKeys.get skips the until check, and unlock.js uses it, so an expired key still opens secrets locked to it until list() runs. Info: wording of when it is deleted.
