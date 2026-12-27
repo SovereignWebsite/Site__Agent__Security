@@ -577,3 +577,4 @@
 - 22:08 UTC S-09 round 253 (send-235-dev 1ce39c6d..50cdf36a): pass; /login/ back at [], Drive parts on /login/drive/ with [server, drive] (acceptable; exact-host later is the conductor's call). Site__Platform__Semgrep 9fe783b.
 - 22:27 UTC S-09 round 254 (v0.2.35 begins, send-235-join ac8878e9..944287d1): yes with one Info (security page row: third column should name whoever has the identity file); Portuguese security strings read from website/lang/pt, faithful; sentences.md is in Issues__Send, not read. Site__Platform__Semgrep 663d5cf.
 - 22:33 UTC S-09 round 255 (send-236-dev 944287d1..98188212, choose on EKEYS): pass with one Info (overwrite leaves Drive's old keys in its version history; say so) and a nit (unlink after the take-in succeeds). Site__Platform__Semgrep 3c6416f.
+- 22:40 UTC S-09 round 256 (send-236-dev 98188212..e392c25a, round 255 answered): pass; piece E has nothing open. Site__Platform__Semgrep c369d5c.
