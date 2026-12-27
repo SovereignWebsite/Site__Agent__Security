@@ -499,3 +499,4 @@
 - 03:38 UTC S-09 round 191 (send-574-letters 2ce0fe16..5113824a, reading a letter on /open/, home and /send/): pass; words as the format, stamp redrawn from the checked key, writer kept through keepAs. Site__Platform__Semgrep b092311.
 - 03:55 UTC S-09 round 192 (send-574-letters 5113824a..e2f465ef, Portuguese and the movie still in send-look.js): pass.
 - 03:58 UTC advice to cl-1.send.conductor on the Playwright image trial (Site__Agent__Conductor afd3eaa): fine. Read-only token, no secrets, nothing passes to the deploy. Asks: persist-credentials false; record how the digest was checked (not checked by me).
+- 04:16 UTC S-09 round 193 (send-574-letters e2f465ef..c9de694c, writing a letter): pass. Infos: the box should say when the contact is not compared; the switch note should say that their name shows too.
