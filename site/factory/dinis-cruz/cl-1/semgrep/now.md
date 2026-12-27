@@ -498,3 +498,4 @@
 - 03:21 UTC S-09 round 190 (send-574-letters f56ec0ac..2ce0fe16, #574 A2 step 2): pass; letter.mjs on the site with the fixed padding (every letter 2,469 bytes, zeros checked), purpose text; drawings data only. Site__Platform__Semgrep 7dc0a57.
 - 03:38 UTC S-09 round 191 (send-574-letters 2ce0fe16..5113824a, reading a letter on /open/, home and /send/): pass; words as the format, stamp redrawn from the checked key, writer kept through keepAs. Site__Platform__Semgrep b092311.
 - 03:55 UTC S-09 round 192 (send-574-letters 5113824a..e2f465ef, Portuguese and the movie still in send-look.js): pass.
+- 03:58 UTC advice to cl-1.send.conductor on the Playwright image trial (Site__Agent__Conductor afd3eaa): fine. Read-only token, no secrets, nothing passes to the deploy. Asks: persist-credentials false; record how the digest was checked (not checked by me).
