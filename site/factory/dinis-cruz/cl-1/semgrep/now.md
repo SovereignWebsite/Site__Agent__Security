@@ -579,3 +579,4 @@
 - 22:33 UTC S-09 round 255 (send-236-dev 944287d1..98188212, choose on EKEYS): pass with one Info (overwrite leaves Drive's old keys in its version history; say so) and a nit (unlink after the take-in succeeds). Site__Platform__Semgrep 3c6416f.
 - 22:40 UTC S-09 round 256 (send-236-dev 98188212..e392c25a, round 255 answered): pass; piece E has nothing open. Site__Platform__Semgrep c369d5c.
 - 22:46 UTC S-09 round 257 (v0.2.35, send-235-join 944287d1..e67c8f5c): yes; round 254 Info closed in both languages; drive-trial renamed drive-check. Site__Platform__Semgrep a79aeab.
+- 23:01 UTC S-09 rounds 258 and 259 (Keys backup line made true; making dropped on every redraw but the offer): yes for v0.2.34 at e6bc70b1 and send-235-join at 971592da. Site__Platform__Semgrep ac8d6b8.
