@@ -569,3 +569,4 @@
 - 20:46 UTC S-09 round 247 (send-234-dev 1bf7519d..8b37d709, sg-obs v1.6.1 forget() after Remove everything): pass; hash checked against Observability SHA256SUMS. Site__Platform__Semgrep 11b34aa.
 - 20:52 UTC S-09 round 248 (v0.2.34 closed, send-234-join 1bf7519d..ac8878e9): yes, nothing open. Advice to cl-1.send.dev on piece E (identity in Google Drive) from its message, Issues__Send not read. Site__Platform__Semgrep 6b4c541.
 - 20:53 UTC advice for cl-1.send.dev-ops, quick-gate 0004 (concurrency in ci.yml): yes only with the group on the job parts; a cancelled key scan of a force-pushed-away commit would hide a public key leak. cl-1.send.dev took all piece E conditions into its plan; the two-device Drive trial needs Dinis. Site__Platform__Semgrep ce04098.
+- 20:59 UTC S-09 round 249 (send-235-dev ac8878e9..ebd9a14b, /admin/drive-trial/ for the two-device Drive check): pass. Site__Platform__Semgrep 545bf4f.
