@@ -572,3 +572,4 @@
 - 20:59 UTC S-09 round 249 (send-235-dev ac8878e9..ebd9a14b, /admin/drive-trial/ for the two-device Drive check): pass. Site__Platform__Semgrep 545bf4f.
 - 21:00 UTC quick-gate 0004 made again (Site__Agent__Conductor 3d90763, concurrency on parts only, per machine): yes. Site__Platform__Semgrep c1d7560.
 - 21:12 UTC S-09 round 250 (send-235-dev ebd9a14b..548b0224, piece E slices 1 and 2): pass with two Infos (compared taken from Drive, say why; a half-made Drive file blocks sync for ever). Site__Platform__Semgrep 32b9762.
+- 21:20 UTC S-09 round 251 (send-235-dev 548b0224..1cf50db1, round 250 answered): pass; nit: if the cleanup DELETE also fails, an empty file stays. Site__Platform__Semgrep d3c9702.
