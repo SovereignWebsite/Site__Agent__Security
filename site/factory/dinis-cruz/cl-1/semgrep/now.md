@@ -503,3 +503,4 @@
 - 04:19 UTC advice to cl-1.send.conductor on image step 2 and the no-network test (Site__Agent__Conductor b95f5e0c): fine. The font sha512 matches the npm registry integrity (checked). Infos: ld.so.conf.d puts the Python lib first for every program; an audit hook is not a sandbox.
 - 04:28 UTC S-09 round 194 (send-574-letters c9de694c..ba8fe6c1, write a letter right after a swap): pass; the round 193 Info 1 (say "not compared" in the write box) matters more now.
 - 04:34 UTC S-09 round 195 (send-574-letters ba8fe6c1..066d7155): pass; both round 193 Infos closed (not-compared line in the write box, their name in the switch note).
+- 04:45 UTC S-09 round 196 (send-534-no-packages 7f47309e..8ec502e0, CI without --with-deps): pass; the 13 package updates come with GitHub's weekly runner image instead; test machine, fails closed. Yes.
