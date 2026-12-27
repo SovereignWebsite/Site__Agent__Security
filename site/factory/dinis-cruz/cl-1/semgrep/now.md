@@ -567,3 +567,4 @@
 - 20:22 UTC S-09 round 245 (v0.2.34 whole, send-234-join d45b5b42..b6817e16): yes; 11267a8d and b6817e16 read now (letters/media text, HEIC sentence true, tab sentence corrected); CI commits match patches 0001 and 0003; 24b9aadc not in head, a follow-up. Site__Platform__Semgrep eb83613.
 - 20:29 UTC S-09 round 246 (send-234-join b6817e16..1bf7519d: no new key when a tab's database goes under an open page, seen hourly): yes for v0.2.34 at 1bf7519d. Site__Platform__Semgrep ffcc367.
 - 20:46 UTC S-09 round 247 (send-234-dev 1bf7519d..8b37d709, sg-obs v1.6.1 forget() after Remove everything): pass; hash checked against Observability SHA256SUMS. Site__Platform__Semgrep 11b34aa.
+- 20:52 UTC S-09 round 248 (v0.2.34 closed, send-234-join 1bf7519d..ac8878e9): yes, nothing open. Advice to cl-1.send.dev on piece E (identity in Google Drive) from its message, Issues__Send not read. Site__Platform__Semgrep 6b4c541.
