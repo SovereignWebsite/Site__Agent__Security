@@ -507,3 +507,4 @@
 - 04:52 UTC S-09 round 197 (send-574-letters 066d7155..74d419c0, A3 key for one exchange): pass; Low: myKeys.get skips the until check, and unlock.js uses it, so an expired key still opens secrets locked to it until list() runs. Info: wording of when it is deleted.
 - 05:03 UTC S-09 round 198 (send-227-join 066d7155..88990901, v0.2.27): pass; round 188 Infos closed; /pt/ pages escaped; the hreflang redirect is same-origin, hash stays in the browser (Info: refuse a // pathname). Nothing stops v0.2.27. Two test FPs baselined.
 - 05:09 UTC S-09 round 199 (send-574-letters 74d419c0..2416e3c8): pass; the round 197 Low is closed (myKeys.get drops an expired key too; no other raw reader of my keys), and the wording Info is done.
+- 05:14 UTC S-09 round 200 (send-574-letters 88990901..3e44dae7, A3 rebased onto v0.2.27, same patches): pass.
