@@ -497,3 +497,4 @@
 - 03:03 UTC S-09 round 189 (send-574-letters 7f47309e..f56ec0ac, #574 A2 step 1): pass; readRecord now requires the purpose and both callers name theirs (Advice: #574 question 3 done).
 - 03:21 UTC S-09 round 190 (send-574-letters f56ec0ac..2ce0fe16, #574 A2 step 2): pass; letter.mjs on the site with the fixed padding (every letter 2,469 bytes, zeros checked), purpose text; drawings data only. Site__Platform__Semgrep 7dc0a57.
 - 03:38 UTC S-09 round 191 (send-574-letters 2ce0fe16..5113824a, reading a letter on /open/, home and /send/): pass; words as the format, stamp redrawn from the checked key, writer kept through keepAs. Site__Platform__Semgrep b092311.
+- 03:55 UTC S-09 round 192 (send-574-letters 5113824a..e2f465ef, Portuguese and the movie still in send-look.js): pass.
