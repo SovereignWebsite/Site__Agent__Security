@@ -492,3 +492,4 @@
 - 01:53 UTC S-09 round 184 (send-574-letters 6d215318..9c184986, v0.2.25, replaces 8195984e: same code plus version notes): pass; the round 183 Low stands. Site__Platform__Semgrep 8ae80ea.
 - 02:10 UTC S-09 round 185 (send-574-letters f48211d9..a545122d, rebased onto dev, same trees): pass; the round 183 Low is closed (neutral words when neither is compared). Info: about() uses find(), so an uncompared namesake can hide a compared one. Site__Platform__Semgrep 17b6e1e.
 - 02:20 UTC S-09 round 186 (send-225-ready f48211d9..0bc0fc67, v0.2.25 for release): pass; round 183 Low closed, tests and a versions mark on top. Yes for v0.2.25 from my side. Site__Platform__Semgrep round 186 commit.
+- 02:25 UTC S-09 round 187 (send-574-letters a545122d..e6b78f59): pass; the round 185 Info is closed (every namesake checked, compared for its current card). Not on send-225-ready; next version.
