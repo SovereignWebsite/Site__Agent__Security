@@ -544,3 +544,4 @@
 - 16:32 UTC S-09 round 228 (send-605-a2 25a89a8c..1a050b89): pass; round 226 nit closed (the extractable pair dropped after five minutes).
 - 16:42 UTC S-09 round 229 (send-233-join 3434500d..08a0dc64, v0.2.33 so far): pass; examples made in the browser, identity name as text. The corrected pass-on note (dropNote, ba85953): yes. 1a050b89 (five-minute drop) not yet joined. Site__Platform__Semgrep 509e91b.
 - 16:47 UTC review for cl-1.observability (Site__Template__Observability review/retention-400 935bc1d, 400 days of raw rows): pass, by message; prune_days matches day files in one folder only, and no workflow overrides --retain.
+- 16:51 UTC advice for Dinis via the conductor on principle 7 (an identity leaves as one file) vs a key no page can copy: they cannot both hold with nothing to remember; (a) extractable is honest for now, (c) key rotation on export is the better aim, not (b); page and file wording given. 6fba3fe5 holds fc36005e, not yet read.
