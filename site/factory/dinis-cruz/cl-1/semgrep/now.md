@@ -510,3 +510,4 @@
 - 05:14 UTC S-09 round 200 (send-574-letters 88990901..3e44dae7, A3 rebased onto v0.2.27, same patches): pass.
 - 05:29 UTC S-09 round 201 (send-574-letters 3e44dae7..7973b5aa, A5 letters program for agents): pass; key file 0600, stranger framing, compared per card id. Info: write key.json atomically. Two DO[what] FPs baselined.
 - 05:39 UTC S-09 round 202 (send-227-join 88990901..651b8220, v0.2.27 green, tests only): pass, yes for v0.2.27 at 651b8220. Round 203 (send-574-letters 7973b5aa..a2fa045a): pass; only a CardError says changed, our own fault says broken, nothing shown either way.
+- 05:58 UTC S-09 round 204 (send-574-letters e4dba6eb..bca8c82a, rebased onto send-228-tests 5b52b1eb, all patches checked): pass; compared needs the typed number; key.json written whole (round 201 Info closed). Info: contacts pairNumber should use the contact mineCard key. Site__Platform__Semgrep d4fff93.
