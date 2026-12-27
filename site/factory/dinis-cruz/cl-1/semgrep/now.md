@@ -525,3 +525,4 @@
 - 12:06 UTC S-09 round 214 (send-576-letter-page 4bb3d81e..9423684b): pass; round 213 Infos closed (page text). Site__Platform__Semgrep fb07f62.
 - 12:23 UTC S-09 round 215 (send-230-join 086dd571..e02f46b2, v0.2.30 green): pass, yes for v0.2.30 at e02f46b2; the reviewed parts arrived unchanged (git diff). Site__Platform__Semgrep d02db10.
 - 12:37 UTC S-09 round 216 (send-576-use-case e02f46b2..17e0d7b5, Write to each other): pass; closed page, no new crypto. Infos: "check who wrote them" only after comparing; "nothing of your card or letters"; 800 bytes not letters. Site__Platform__Semgrep bf95f03.
+- 12:44 UTC S-09 round 217 (send-576-use-case-2 29f66944..ebb55943): pass; the new sentences hold (card and letters never reach us; only the browser with the card opens it). Two round 216 wording Infos still open. Two build-tool FPs baselined. Site__Platform__Semgrep d958050.
