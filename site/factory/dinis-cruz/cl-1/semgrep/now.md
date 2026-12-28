@@ -587,3 +587,4 @@
 - 03:17 UTC advice for cl-1.send.dev-ops, patch 0016 (Site__Agent__Conductor 7da9f52, agent.py/agent.mjs try all 240 guesses ordered by colour balance): yes; 9 s and 12 looks still bound a hostile picture, decode unchanged. Site__Platform__Semgrep d508503.
 - 03:26 UTC advice for cl-1.send.dev-ops, patch 0017 (Site__Agent__Conductor 594dc79, PLANS as text in agent.py, no eval): yes; numbers checked equal for all 10 drawings. Site__Platform__Semgrep f13fdc3.
 - 03:31 UTC S-09 round 262 (send-236-dev 885301d0, tools in Portuguese, hand-on.mjs): pass with one Info: the line repeating an already-taken picture's six words has no translate=no on them, so a browser translator could send them out. Site__Platform__Semgrep 3e2c8ae.
+- 04:32 UTC S-09 round 263 (send-236-dev 8f5f3ec0..46e27d8c): pass; round 262 Info closed; agent.py equals patches 0016+0017; one build-tool FP baselined. Site__Platform__Semgrep 3bcb053.
