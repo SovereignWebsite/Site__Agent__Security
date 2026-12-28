@@ -634,3 +634,4 @@
 - 16:04 UTC #660 part 1 (key page), Issues__Send PRs 679 and 680, read at the conductor's ask: build on 679; take R9 (time of receipt), R5, R1/R2 and scheduled looks from 680; both miss the bootstrap, denial of service and the reader's clock. By message.
 - 16:06 UTC read-our-pictures README (send.skill, Site__Agent__Dev 2b4de7a), by hand: nothing to hide; points on the words for each kind, the honest order of checks, and following no address. By message.
 - 16:26 UTC Account of v0.2.40's two private parts written (Site__Platform__Semgrep 68e368f). S-09 round 283 (v0.2.41 at eba687ab): yes, 2 Infos. Site__Platform__Semgrep 38cdcb7.
+- 16:27 UTC #665 step b (persona-paint.js, e55e166c): yes by hand. Observability flood-by-class d04f674: pass. A question from the conductor about what Google shows of a file's owner: answered by message, without a guess.
