@@ -616,3 +616,4 @@
 - 13:46 UTC #658 sentences, second form (658-c-b at b54058c): yes. By message; one real-account try of the revoke is advised.
 - 14:37 UTC #665 personas plan: yes to points 1-4, with the favicon colour-only by default, a one-module read for /secret/, and the list only at the press. By message to the conductor, send.dev and send.design.
 - 14:41 UTC Observability review/send-keep 8660dd2 (retain_kept_from 2026-12-29T00:00Z for send.sgit.ai): pass; live /about/privacy/ checked. By message.
+- 14:42 UTC Observability review/client-1.6.2 91978d3 (sg-obs v1.6.2, focus kept, #648): pass, 1 nit (class into querySelector). By message.
