@@ -612,3 +612,4 @@
 - 13:04 UTC S-09 rounds 280 (PR 5 778af6d and PR 6 1dc737d: pass, 2 nits) and 281 (PR 2 49173ad: pass, 1 Info). Site__Platform__Semgrep 29e3136.
 - 13:05 UTC #658 point a (658-b.patch, Site__Agent__Conductor c3d25f7): yes, 1 nit, by message. Goes into the v0.2.40 round.
 - 13:42 UTC #652 plan (one place for a dropped picture): yes to points 1-6, with conditions on the step names in the note, and a truer sentence than "Nothing left this browser". By message to send.design and the conductor.
+- 13:43 UTC #658 sentences for v0.2.40 (sealed, 658-c-b at 39f9799): yes to the shared-app words; two claims to soften or test (opens only its own; all sites at once). By message.
