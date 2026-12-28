@@ -659,3 +659,4 @@
 - 22:45 UTC #660 attack on 1.1.1 (cl-8, attack-v111): four holes real; hole 1 partly from my own 1.1 advice (fix: last_try from the reader's clock at every look). Fixes sent via the conductor.
 - 23:06 UTC dev-ops 0035 (the test agents know whole halves, cards and persona files, and refuse a persona file as a passphrase): yes by hand. #660 attack on 1.1.1, /agents/read/ section 8, send.design's words on lookalike cards: answered by message.
 - 23:33 UTC dev-ops 0038 (one list of page policies) and 0039 (send.mjs file pictures): yes, with points. send.design PR 17 (two file use cases) and its words on lookalike cards: yes. By message.
+- 23:36 UTC #522 commit b (send-244-dev c68e6f93..8c07cbb8, a file picture in two pictures): yes; key-<mark> after rejoin is no message (send.mjs safe via checked(); agents hardened in commit c). dev-ops 0039 at 4008e82: code read, yes; told send.skill of the private. form. By message.
