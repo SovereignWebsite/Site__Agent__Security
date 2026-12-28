@@ -615,3 +615,4 @@
 - 13:43 UTC #658 sentences for v0.2.40 (sealed, 658-c-b at 39f9799): yes to the shared-app words; two claims to soften or test (opens only its own; all sites at once). By message.
 - 13:46 UTC #658 sentences, second form (658-c-b at b54058c): yes. By message; one real-account try of the revoke is advised.
 - 14:37 UTC #665 personas plan: yes to points 1-4, with the favicon colour-only by default, a one-module read for /secret/, and the list only at the press. By message to the conductor, send.dev and send.design.
+- 14:41 UTC Observability review/send-keep 8660dd2 (retain_kept_from 2026-12-29T00:00Z for send.sgit.ai): pass; live /about/privacy/ checked. By message.
