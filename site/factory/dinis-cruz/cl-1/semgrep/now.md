@@ -622,3 +622,4 @@
 - 14:54 UTC PR 8 (card preview without flicker, 11cb3e15): yes for /tools/cards/; yes for /secret/share/ and /send/ if the sharp cover goes at once on clear. Scan in the v0.2.40 round. By message.
 - 14:55 UTC Read by hand cl-1.send.skill's send-as-picture draft (Site__Agent__Dev 45aff4c, not scanned: outside scan scope): no weakness; the trailing-bytes check is sound; the picture's front must never count as a check; the key filter guards against accidents only. By message to send.skill and maestro.
 - 14:58 UTC send-as-picture picture.mjs (Site__Agent__Dev 6bf67d9), by hand: fine to publish; 4 small points (contacts.json mode and atomic write, synced folders, Windows, worktree test). By message.
+- 14:58 UTC cl-1.send.design found that the coarse preview copy of two kinds of picture was still readable; low impact (own screen, a moment before). Its repair may go out with a neutral commit text; read in the v0.2.40 round. By message.
