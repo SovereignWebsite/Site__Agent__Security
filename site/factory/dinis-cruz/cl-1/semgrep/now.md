@@ -619,3 +619,4 @@
 - 14:42 UTC Observability review/client-1.6.2 91978d3 (sg-obs v1.6.2, focus kept, #648): pass, 1 nit (class into querySelector). By message.
 - 14:43 UTC sg-obs v1.6.2 ae92076 (nit folded in): pass. By message.
 - 14:49 UTC "pic." format of cl-1.send.skill (signed messages in pictures): no objection, with bounds on length and inflate, a full parse-and-verify before carry.mjs calls it pic., distinct labels, and a hello is never fresh. By message to the conductor and send.skill.
+- 14:54 UTC PR 8 (card preview without flicker, 11cb3e15): yes for /tools/cards/; yes for /secret/share/ and /send/ if the sharp cover goes at once on clear. Scan in the v0.2.40 round. By message.
