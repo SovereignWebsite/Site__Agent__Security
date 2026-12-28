@@ -658,3 +658,4 @@
 - 22:23 UTC dev-ops 0034 second form (489ea10, send.mjs signs with a persona and checks signatures): code read by hand, yes. By message.
 - 22:45 UTC #660 attack on 1.1.1 (cl-8, attack-v111): four holes real; hole 1 partly from my own 1.1 advice (fix: last_try from the reader's clock at every look). Fixes sent via the conductor.
 - 23:06 UTC dev-ops 0035 (the test agents know whole halves, cards and persona files, and refuse a persona file as a passphrase): yes by hand. #660 attack on 1.1.1, /agents/read/ section 8, send.design's words on lookalike cards: answered by message.
+- 23:33 UTC dev-ops 0038 (one list of page policies) and 0039 (send.mjs file pictures): yes, with points. send.design PR 17 (two file use cases) and its words on lookalike cards: yes. By message.
