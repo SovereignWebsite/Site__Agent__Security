@@ -580,3 +580,6 @@
 - 22:40 UTC S-09 round 256 (send-236-dev 98188212..e392c25a, round 255 answered): pass; piece E has nothing open. Site__Platform__Semgrep c369d5c.
 - 22:46 UTC S-09 round 257 (v0.2.35, send-235-join 944287d1..e67c8f5c): yes; round 254 Info closed in both languages; drive-trial renamed drive-check. Site__Platform__Semgrep a79aeab.
 - 23:01 UTC S-09 rounds 258 and 259 (Keys backup line made true; making dropped on every redraw but the offer): yes for v0.2.34 at e6bc70b1 and send-235-join at 971592da. Site__Platform__Semgrep ac8d6b8.
+
+## 28 Dec 2026
+- 02:55 UTC Dinis said yes to v0.2.33 and v0.2.34 (02:53:02Z, relayed by the conductor); v0.2.33 on dev as ce400f21. S-09 round 260: v0.2.34 rebased at 64715390, tree of e6bc70b1 plus release.json and released:true: yes. Site__Platform__Semgrep 45e5eef.
