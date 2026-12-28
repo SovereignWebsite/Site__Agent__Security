@@ -585,3 +585,4 @@
 - 02:55 UTC Dinis said yes to v0.2.33 and v0.2.34 (02:53:02Z, relayed by the conductor); v0.2.33 on dev as ce400f21. S-09 round 260: v0.2.34 rebased at 64715390, tree of e6bc70b1 plus release.json and released:true: yes. Site__Platform__Semgrep 45e5eef.
 - 03:06 UTC v0.2.33 live (ce400f21); v0.2.34 on dev as 2de89142. S-09 round 261: v0.2.35 at 941056b5 (source of 971592da plus release data): yes; waits for Dinis. Site__Platform__Semgrep 7143913.
 - 03:17 UTC advice for cl-1.send.dev-ops, patch 0016 (Site__Agent__Conductor 7da9f52, agent.py/agent.mjs try all 240 guesses ordered by colour balance): yes; 9 s and 12 looks still bound a hostile picture, decode unchanged. Site__Platform__Semgrep d508503.
+- 03:26 UTC advice for cl-1.send.dev-ops, patch 0017 (Site__Agent__Conductor 594dc79, PLANS as text in agent.py, no eval): yes; numbers checked equal for all 10 drawings. Site__Platform__Semgrep f13fdc3.
