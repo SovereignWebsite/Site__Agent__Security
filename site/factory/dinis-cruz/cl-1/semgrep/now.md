@@ -597,3 +597,4 @@
 - 10:39 UTC cl-1.observability 9ee3dd0: forever for raw rows only, the people vault keeps 400, unknown retain logged: pass, by message (rows hold no shared identity after obs_people.split).
 - 10:47 UTC cl-1.observability review/send-keep bf76d92 (send.sgit.ai retain forever, identities 400): pass, by message; merge waits for /about/privacy/ line 29 (400 days) to change, ask Send keepers for a test tying retain to the page. My first message misquoted that line; corrected by a second message.
 - 10:48 UTC cl-1.observability review/send-keep fae7905 (retain_kept_from: rows received before the change keep the 400-day promise): pass, by message; waiting for the site.json line when v0.2.39 is live.
+- 10:52 UTC Dinis said release v0.2.35 to v0.2.38 (10:48Z, relayed); v0.2.35 on dev as 588ce850. S-09 round 269: v0.2.36 at cedbaf85 (source of d91866bf plus release data): yes. Site__Platform__Semgrep 8c48d18.
