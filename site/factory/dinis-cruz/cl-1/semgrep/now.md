@@ -609,3 +609,4 @@
 - 12:25 UTC S-09 round 277 (PR 6, the drawer of Messages, 7351a8e): yes to /feedback/ beside /count/ where connect-src is already https:, yes to the frame check; 1 Info (the drawer takes the page's note). Site__Platform__Semgrep 54afa98.
 - 12:33 UTC S-09 round 278 (v0.2.39 at f9ac2d98, covers send-239-dev 44082bb7): yes, if it is live before 2026-12-29T00:00Z (retain_kept_from). Site__Platform__Semgrep 20700dd.
 - 12:47 UTC S-09 round 279 (#658, the Google sign-in kept, patch e456f3c on v0.2.39): yes for v0.2.40, with 1 Info. Site__Platform__Semgrep 4f62cf8.
+- 13:04 UTC S-09 rounds 280 (PR 5 778af6d and PR 6 1dc737d: pass, 2 nits) and 281 (PR 2 49173ad: pass, 1 Info). Site__Platform__Semgrep 29e3136.
