@@ -589,3 +589,4 @@
 - 03:31 UTC S-09 round 262 (send-236-dev 885301d0, tools in Portuguese, hand-on.mjs): pass with one Info: the line repeating an already-taken picture's six words has no translate=no on them, so a browser translator could send them out. Site__Platform__Semgrep 3e2c8ae.
 - 04:32 UTC S-09 round 263 (send-236-dev 8f5f3ec0..46e27d8c): pass; round 262 Info closed; agent.py equals patches 0016+0017; one build-tool FP baselined. Site__Platform__Semgrep 3bcb053.
 - 04:44 UTC S-09 round 264 (v0.2.36, send-236-join 941056b5..d91866bf): yes; five FPs baselined. Live translate gap (tools did-line) is the only place found showing secret words without translate=no; low; hold for v0.2.36. Site__Platform__Semgrep c05d89f.
+- 07:32 UTC S-09 round 265 (v0.2.37, send-237-dev d91866bf..de93d846, identity pages in Portuguese, groups 3 and 4 by message): pass with two nits (assinar por ti vs como tu; English reason in #134). Site__Platform__Semgrep b81cbb4.
