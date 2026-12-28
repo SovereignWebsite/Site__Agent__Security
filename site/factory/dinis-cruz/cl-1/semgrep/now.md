@@ -636,3 +636,4 @@
 - 16:26 UTC Account of v0.2.40's two private parts written (Site__Platform__Semgrep 68e368f). S-09 round 283 (v0.2.41 at eba687ab): yes, 2 Infos. Site__Platform__Semgrep 38cdcb7.
 - 16:27 UTC #665 step b (persona-paint.js, e55e166c): yes by hand. Observability flood-by-class d04f674: pass. A question from the conductor about what Google shows of a file's owner: answered by message, without a guess.
 - 16:36 UTC read.sh (#683 part 5, for v0.2.42), by hand: fine with points; new: clear NODE_OPTIONS before running node; publish read.sh's own hash. By message.
+- 17:16 UTC #665 step c parts (send-242-dev e1bb5d27, 557ab6fe, cb8fe0ff): yes by hand; one point: the new-tab action must open the page without its query and #fragment (keys). By message. dev-ops 0023 at 4102fa1: gap closed.
