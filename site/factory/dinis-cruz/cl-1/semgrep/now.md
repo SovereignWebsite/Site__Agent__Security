@@ -599,3 +599,4 @@
 - 10:48 UTC cl-1.observability review/send-keep fae7905 (retain_kept_from: rows received before the change keep the 400-day promise): pass, by message; waiting for the site.json line when v0.2.39 is live.
 - 10:52 UTC Dinis said release v0.2.35 to v0.2.38 (10:48Z, relayed); v0.2.35 on dev as 588ce850. S-09 round 269: v0.2.36 at cedbaf85 (source of d91866bf plus release data): yes. Site__Platform__Semgrep 8c48d18.
 - 11:07 UTC S-09 rounds 270 and 271: v0.2.37 at f5d0d92d yes (on dev cf90cef3 = v0.2.36); v0.2.39 next step 7f48f69a..7b861573 pass (next.pressed, no band, same for both /open/ links, /secret/ not counted, privacy says seven steps). Site__Platform__Semgrep 6362fc7.
+- 11:11 UTC cl-1.maestro's sealed note (Site__Agent__Maestro fcc71760) opened with my key; three private items about Send handled by message with cl-1.send.dev and cl-1.send.conductor (order of repair settled: one live item first). Contents stay private until fixed.
