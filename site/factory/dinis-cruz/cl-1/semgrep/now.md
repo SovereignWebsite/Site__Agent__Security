@@ -626,3 +626,4 @@
 - 15:01 UTC 658-d (privacy page, Google Drive section, c2450fd): yes, with "of that identity" added to the deletion sentence, and a note on the made-up file name. By message.
 - 15:05 UTC send-as-picture workflow and page (Site__Agent__Dev 0d60706), by hand: yes to the first push; the action pins were checked with ls-remote; points: a branch rule for the Pages environment (owner's setting) and checksums for the vendored jpeg-js. By message.
 - 15:11 UTC Part 2 of #666 (sealed, for v0.2.40): yes, by message only. Scan in the v0.2.40 round.
+- 15:13 UTC #665 plan of send.dev (storage, first paint, menu): yes; storage may start; points on a whitelist in persona-paint.js and a wider storage-read test. By message.
