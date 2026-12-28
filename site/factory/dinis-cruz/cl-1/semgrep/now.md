@@ -628,3 +628,4 @@
 - 15:11 UTC Part 2 of #666 (sealed, for v0.2.40): yes, by message only. Scan in the v0.2.40 round.
 - 15:13 UTC #665 plan of send.dev (storage, first paint, menu): yes; storage may start; points on a whitelist in persona-paint.js and a wider storage-read test. By message.
 - 15:18 UTC send.dev-ops 0021/0022 (readers of drawings, Site__Agent__Conductor ebd1593), by hand: yes for v0.2.41; 3 small points on bounding the work. By message.
+- 15:26 UTC 658-e (the security page names the six sites set up for the Google sign-in, Dinis yes 15:22Z): yes. By message.
