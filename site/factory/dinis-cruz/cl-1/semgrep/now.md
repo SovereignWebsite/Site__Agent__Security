@@ -591,3 +591,4 @@
 - 04:44 UTC S-09 round 264 (v0.2.36, send-236-join 941056b5..d91866bf): yes; five FPs baselined. Live translate gap (tools did-line) is the only place found showing secret words without translate=no; low; hold for v0.2.36. Site__Platform__Semgrep c05d89f.
 - 07:32 UTC S-09 round 265 (v0.2.37, send-237-dev d91866bf..de93d846, identity pages in Portuguese, groups 3 and 4 by message): pass with two nits (assinar por ti vs como tu; English reason in #134). Site__Platform__Semgrep b81cbb4.
 - 07:40 UTC S-09 round 266 (v0.2.37, send-237-join de93d846..74987bd7, words and version only): yes; round 265 nits closed. Site__Platform__Semgrep 123ee60.
+- 08:53 UTC S-09 round 267 (v0.2.37, send-237-join 74987bd7..cbd31ae0, a wbr before the identity name, CSS, tests): no reason not to release; yes. Site__Platform__Semgrep a8993ea.
