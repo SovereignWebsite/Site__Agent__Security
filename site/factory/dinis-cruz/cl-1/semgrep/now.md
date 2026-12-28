@@ -649,3 +649,4 @@
 - 20:37 UTC #522 step two plan (send.dev, a file in two halves, no passphrase choice): yes, on three answers (nothing in pair mode holds both halves; the keyring keeps the data half only; access keys the same). By message.
 - 20:46 UTC #660 attack on 1.1 (PR 719): four holes real; fixes sent via the conductor (last_look max; ended keys may leave only after an end the reader saw; a signer must be within its dates; money-only stops everyday).
 - 21:15 UTC send.design's swap-next e6ac7fc9 and swap-number 698fe4d7 (v0.2.43): yes; taking the printed number off card pictures removes a false assurance. Also since 20:4x: #660 1.1 attack answers, /agents/read/ v0.2.43 additions, persona-file link note. By message.
+- 21:16 UTC send.mjs (dev-ops 0027, #713): yes by hand with one fix (a stranger's name must stay out of say); my seven plan points are met. By message.
