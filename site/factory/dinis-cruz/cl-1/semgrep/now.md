@@ -592,3 +592,4 @@
 - 07:32 UTC S-09 round 265 (v0.2.37, send-237-dev d91866bf..de93d846, identity pages in Portuguese, groups 3 and 4 by message): pass with two nits (assinar por ti vs como tu; English reason in #134). Site__Platform__Semgrep b81cbb4.
 - 07:40 UTC S-09 round 266 (v0.2.37, send-237-join de93d846..74987bd7, words and version only): yes; round 265 nits closed. Site__Platform__Semgrep 123ee60.
 - 08:53 UTC S-09 round 267 (v0.2.37, send-237-join 74987bd7..cbd31ae0, a wbr before the identity name, CSS, tests): no reason not to release; yes. Site__Platform__Semgrep a8993ea.
+- 09:40 UTC S-09 round 268 (v0.2.38, send-238-join cbd31ae0..7f48f69a): yes; HERE_LANG is only /xx, lang.py escapes attributes with quote=True; one test FP baselined. Site__Platform__Semgrep 251632f.
