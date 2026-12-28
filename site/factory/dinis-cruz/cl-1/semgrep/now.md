@@ -654,3 +654,4 @@
 - 21:35 UTC send.mjs 0027 second form c7d97b3: yes; /agents/send/ 0029: yes (print the tag's commit id too). #660 1.1.1: cl-4's choice is right for readers, but the writer may drop only lines of keys that never stood in full. By message.
 - 21:49 UTC dev-ops 0029 third form: yes. 0030 (send.mjs persona new / open --persona): yes by hand, with one point: refuse --to inside a git repository. PR 16 (wifi-for-a-guest closed page): yes. send.dev #522 regression (SGFP default) found by them before release; fix to come. By message.
 - 22:10 UTC S-09 round 285 (v0.2.43 at 9507c2b5): yes. Site__Platform__Semgrep 912c0c8.
+- 22:11 UTC dev-ops 0031 (refuse --to in a repository), 0032 and 0033 (JPEG reader): yes by hand. send.dev's two tests for #522 (88422a2d): done. By message.
