@@ -624,3 +624,4 @@
 - 14:58 UTC send-as-picture picture.mjs (Site__Agent__Dev 6bf67d9), by hand: fine to publish; 4 small points (contacts.json mode and atomic write, synced folders, Windows, worktree test). By message.
 - 14:58 UTC cl-1.send.design found that the coarse preview copy of two kinds of picture was still readable; low impact (own screen, a moment before). Its repair may go out with a neutral commit text; read in the v0.2.40 round. By message.
 - 15:01 UTC 658-d (privacy page, Google Drive section, c2450fd): yes, with "of that identity" added to the deletion sentence, and a note on the made-up file name. By message.
+- 15:05 UTC send-as-picture workflow and page (Site__Agent__Dev 0d60706), by hand: yes to the first push; the action pins were checked with ls-remote; points: a branch rule for the Pages environment (owner's setting) and checksums for the vendored jpeg-js. By message.
