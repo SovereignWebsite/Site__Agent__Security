@@ -656,3 +656,4 @@
 - 22:10 UTC S-09 round 285 (v0.2.43 at 9507c2b5): yes. Site__Platform__Semgrep 912c0c8.
 - 22:11 UTC dev-ops 0031 (refuse --to in a repository), 0032 and 0033 (JPEG reader): yes by hand. send.dev's two tests for #522 (88422a2d): done. By message.
 - 22:23 UTC dev-ops 0034 second form (489ea10, send.mjs signs with a persona and checks signatures): code read by hand, yes. By message.
+- 22:45 UTC #660 attack on 1.1.1 (cl-8, attack-v111): four holes real; hole 1 partly from my own 1.1 advice (fix: last_try from the reader's clock at every look). Fixes sent via the conductor.
