@@ -586,3 +586,4 @@
 - 03:06 UTC v0.2.33 live (ce400f21); v0.2.34 on dev as 2de89142. S-09 round 261: v0.2.35 at 941056b5 (source of 971592da plus release data): yes; waits for Dinis. Site__Platform__Semgrep 7143913.
 - 03:17 UTC advice for cl-1.send.dev-ops, patch 0016 (Site__Agent__Conductor 7da9f52, agent.py/agent.mjs try all 240 guesses ordered by colour balance): yes; 9 s and 12 looks still bound a hostile picture, decode unchanged. Site__Platform__Semgrep d508503.
 - 03:26 UTC advice for cl-1.send.dev-ops, patch 0017 (Site__Agent__Conductor 594dc79, PLANS as text in agent.py, no eval): yes; numbers checked equal for all 10 drawings. Site__Platform__Semgrep f13fdc3.
+- 03:31 UTC S-09 round 262 (send-236-dev 885301d0, tools in Portuguese, hand-on.mjs): pass with one Info: the line repeating an already-taken picture's six words has no translate=no on them, so a browser translator could send them out. Site__Platform__Semgrep 3e2c8ae.
