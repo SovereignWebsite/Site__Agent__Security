@@ -630,3 +630,4 @@
 - 15:18 UTC send.dev-ops 0021/0022 (readers of drawings, Site__Agent__Conductor ebd1593), by hand: yes for v0.2.41; 3 small points on bounding the work. By message.
 - 15:26 UTC 658-e (the security page names the six sites set up for the Google sign-in, Dinis yes 15:22Z): yes. By message.
 - 15:42 UTC S-09 round 282 (v0.2.40 at 4bcdf8ee): yes, release exactly this head. Site__Platform__Semgrep 7a15d99.
+- 15:51 UTC #665 step a (send-241-user 6aecd2a4, a look per identity): yes by hand; scan in the v0.2.41 round. By message.
