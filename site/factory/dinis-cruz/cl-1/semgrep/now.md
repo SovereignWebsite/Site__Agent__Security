@@ -639,3 +639,4 @@
 - 17:16 UTC #665 step c parts (send-242-dev e1bb5d27, 557ab6fe, cb8fe0ff): yes by hand; one point: the new-tab action must open the page without its query and #fragment (keys). By message. dev-ops 0023 at 4102fa1: gap closed.
 - 17:27 UTC #660 key page v1 (Issues__Send PR 692): the start and the change are right; open: how the place travels on the card; one sentence too strong (Drive alone cannot end keys). By message.
 - 18:02 UTC PR 12 (persona chip, 8f358b87): yes; my rule changed on purpose: closed pages may open the persona menu at a press, never before. By message. v0.2.41 pushed 17:59Z (17c09104).
+- 18:37 UTC #660 attack on v1 (Issues__Send PR 699, cl-8): all eight holes real; fixes sent for v1.1. My own 17:27 line ("Drive alone cannot end her keys") was the intent, not what v1's code did: corrected by message.
