@@ -618,3 +618,4 @@
 - 14:41 UTC Observability review/send-keep 8660dd2 (retain_kept_from 2026-12-29T00:00Z for send.sgit.ai): pass; live /about/privacy/ checked. By message.
 - 14:42 UTC Observability review/client-1.6.2 91978d3 (sg-obs v1.6.2, focus kept, #648): pass, 1 nit (class into querySelector). By message.
 - 14:43 UTC sg-obs v1.6.2 ae92076 (nit folded in): pass. By message.
+- 14:49 UTC "pic." format of cl-1.send.skill (signed messages in pictures): no objection, with bounds on length and inflate, a full parse-and-verify before carry.mjs calls it pic., distinct labels, and a hello is never fresh. By message to the conductor and send.skill.
