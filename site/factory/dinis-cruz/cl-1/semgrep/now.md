@@ -653,3 +653,4 @@
 - 21:34 UTC #522 step two commit a (send-243-dev 28c29e61..b2afd3bf): yes by hand; asked for a test that the file key stands nowhere in the page or keyring in pair mode. PR 15 6a98ab3f: yes. send.mjs 0027: yes with one fix. By message.
 - 21:35 UTC send.mjs 0027 second form c7d97b3: yes; /agents/send/ 0029: yes (print the tag's commit id too). #660 1.1.1: cl-4's choice is right for readers, but the writer may drop only lines of keys that never stood in full. By message.
 - 21:49 UTC dev-ops 0029 third form: yes. 0030 (send.mjs persona new / open --persona): yes by hand, with one point: refuse --to inside a git repository. PR 16 (wifi-for-a-guest closed page): yes. send.dev #522 regression (SGFP default) found by them before release; fix to come. By message.
+- 22:10 UTC S-09 round 285 (v0.2.43 at 9507c2b5): yes. Site__Platform__Semgrep 912c0c8.
