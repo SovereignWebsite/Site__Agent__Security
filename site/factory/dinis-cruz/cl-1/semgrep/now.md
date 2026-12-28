@@ -644,3 +644,4 @@
 - 19:50 UTC v0.2.42 final head 0f9ee0e0 (the rename to persona): yes. A mechanical check found no name in storage, in a file or in a format changed. Round 284 condition met (send.dev: p11/p12 are made up), Site__Platform__Semgrep 91f726e.
 - 20:17 UTC #660 key page 1.1: A, B, C, E closed as meant; one corner left on B (a reader's first page can carry any number). By message. v0.2.42 pushed 20:14Z (08da1e3d).
 - 20:30 UTC send.mjs plan (#713, dev-ops): yes to build; points on Node's own error text, files never written over, keys never output, and stranger text (also names) under one marked field. By message.
+- 20:32 UTC v0.2.42 live since about 20:30Z (08da1e3d), as the conductor reports.
