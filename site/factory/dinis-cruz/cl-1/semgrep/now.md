@@ -594,3 +594,4 @@
 - 08:53 UTC S-09 round 267 (v0.2.37, send-237-join 74987bd7..cbd31ae0, a wbr before the identity name, CSS, tests): no reason not to release; yes. Site__Platform__Semgrep a8993ea.
 - 09:40 UTC S-09 round 268 (v0.2.38, send-238-join cbd31ae0..7f48f69a): yes; HERE_LANG is only /xx, lang.py escapes attributes with quote=True; one test FP baselined. Site__Platform__Semgrep 251632f.
 - 10:39 UTC review for cl-1.observability (Site__Template__Observability review/newsroom-keep b5ebac1, newsroom retain forever): code passes, by message; Info: forever also keeps the people vault (opt-in emails), so confirm the decision covers it and say retention on the site's counting page; nit: unknown retain values silently give 400.
+- 10:39 UTC cl-1.observability 9ee3dd0: forever for raw rows only, the people vault keeps 400, unknown retain logged: pass, by message (rows hold no shared identity after obs_people.split).
