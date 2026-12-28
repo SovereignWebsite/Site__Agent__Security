@@ -642,3 +642,4 @@
 - 18:37 UTC #660 attack on v1 (Issues__Send PR 699, cl-8): all eight holes real; fixes sent for v1.1. My own 17:27 line ("Drive alone cannot end her keys") was the intent, not what v1's code did: corrected by message.
 - 18:57 UTC S-09 round 284 (v0.2.42 at def0db35): yes, once send.dev confirms that the file key in p11 and the access key in p12 are made up. Site__Platform__Semgrep ce363a6.
 - 19:50 UTC v0.2.42 final head 0f9ee0e0 (the rename to persona): yes. A mechanical check found no name in storage, in a file or in a format changed. Round 284 condition met (send.dev: p11/p12 are made up), Site__Platform__Semgrep 91f726e.
+- 20:17 UTC #660 key page 1.1: A, B, C, E closed as meant; one corner left on B (a reader's first page can carry any number). By message. v0.2.42 pushed 20:14Z (08da1e3d).
