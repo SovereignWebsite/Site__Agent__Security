@@ -638,3 +638,4 @@
 - 16:36 UTC read.sh (#683 part 5, for v0.2.42), by hand: fine with points; new: clear NODE_OPTIONS before running node; publish read.sh's own hash. By message.
 - 17:16 UTC #665 step c parts (send-242-dev e1bb5d27, 557ab6fe, cb8fe0ff): yes by hand; one point: the new-tab action must open the page without its query and #fragment (keys). By message. dev-ops 0023 at 4102fa1: gap closed.
 - 17:27 UTC #660 key page v1 (Issues__Send PR 692): the start and the change are right; open: how the place travels on the card; one sentence too strong (Drive alone cannot end keys). By message.
+- 18:02 UTC PR 12 (persona chip, 8f358b87): yes; my rule changed on purpose: closed pages may open the persona menu at a press, never before. By message. v0.2.41 pushed 17:59Z (17c09104).
