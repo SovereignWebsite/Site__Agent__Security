@@ -753,3 +753,5 @@
 - 16:51 UTC round 300: v0.2.49 at 46edf8b8 (one test assertion that now runs) passes, yes; d069f82. design: record ids are refused unless 32 hex before any file name; a test to keep it.
 - 16:52 UTC send.crm /briefing/ (v0.2.51): five points answered; the frame should have an opaque origin (allow-scripts without allow-same-origin) and get bytes by postMessage. The newsroom's sandbox finding can be public now (debrief viewer and ambassador pages are on sandbox=""). v0.2.50 head awaited. By message.
 - 16:55 UTC design send-design-briefs 1f7c4f4b0 (#857 parts 3, 5, 6: briefs in Messages): yes; a pick must be checked against its own question's choices where replies are counted, with a test. By message.
+- 17:07 UTC compacted (context about 782k of 1M before the boundary); reloaded restart.md, now.md and setup.json.
+- 17:09 UTC drive send-250-drive 9dcdfe5c (after-send prefetch in send.js): yes; a fixed list on our own origin, checked by tools/check.py; a note that on Safari the ?ask=N preload does not warm import(). send-250-persona 903a64a0 equals 6278f8ca (same stable patch-id over 1968b8e3..6278f8ca). By message; the scan comes in the v0.2.50 round.
