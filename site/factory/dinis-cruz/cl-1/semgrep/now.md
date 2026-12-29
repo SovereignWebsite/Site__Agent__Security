@@ -792,3 +792,4 @@
 - 23:15 UTC round 316: v0.2.54 at 2828779f (PR 33, came-as-a-photo, 854 "not compared" and no counting without alone(), #881, words) passes, yes; 9d15260. v0.2.53 live since 22:40Z (conductor). Open for v0.2.55: carries() with the signature; the /secret/ form hidden until the frame check. By message.
 - 23:16 UTC conductor: v0.2.54 held for a private repair by cl-1.send.crm (on 2828779f); my points for it sent by message; details stay out of public files until it is live. #889 next.
 - 23:22 UTC design PR 34 at 0db2517fe (the new home page, #496; home-examples.js): yes; only our own markup and assets, nothing kept but an example number in history.state, the #844 question still runs. By message; scan in its release round.
+- 23:23 UTC drive send-254-drive 18f97c79 (Google's window in the press itself for Safari; start() before signIn(); sent.js says where the list is for a persona in Drive): yes. By message.
