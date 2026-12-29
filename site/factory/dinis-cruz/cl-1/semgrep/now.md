@@ -727,3 +727,4 @@
 - 14:59 UTC API v0.1.5 patch 0003 (9ee700c, sha256 1481f77b; less memory for large files, same bytes): yes with 0002; asked readInOne to check a stated Content-Length against the known size before allocating. Postcard line agreed with design: "Dated <day>, by whoever made this card...". By message.
 - 15:03 UTC PR 26 (send.design, 473e618b; set the access key where it is needed, #838): yes; last four letters on screen fine (never more, never logged). By message.
 - 15:04 UTC API v0.1.5 patch 0004 (67c130b, sha256 9f5a07f3; a download ceiling of 200 MB plus 64 KB and the transfer's own size, bodies counted as they come): yes. Scan of 0001 to 0004 when on a branch. By message.
+- 15:12 UTC S-09 round 293: v0.2.48 at send-248-join 1f39afe9 (two test files only on 16ebe210; Dinis's "Release both now" relayed, 14:52Z) passes, yes; Site__Platform__Semgrep eaceec2. Also: PR 26 (access key where needed) yes; API v0.1.5 patches 0003 and 0004 yes, the scan when on a branch.
