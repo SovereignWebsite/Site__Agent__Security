@@ -662,3 +662,7 @@
 - 23:36 UTC #522 commit b (send-244-dev c68e6f93..8c07cbb8, a file picture in two pictures): yes; key-<mark> after rejoin is no message (send.mjs safe via checked(); agents hardened in commit c). dev-ops 0039 at 4008e82: code read, yes; told send.skill of the private. form. By message.
 - 23:46 UTC dev-ops 0041 second form (0aa7761, send.mjs file picture in two pictures; a whole key-<mark> secret refused): yes. send.skill f5f73c2 (looksPrivate): yes to the first push holds. By message.
 - 23:58 UTC #522 commit c (send-244-dev 8c07cbb8..eb6b67d1, /open/ joins a file picture's halves): yes by hand. Found and closed there: /secret/ would have shown a sealed key or key-<mark> as text (not live-reachable). Dinis's decision on the default (open picture first) noted; words for it sent to the conductor.
+
+## 29 Dec 2026
+- 00:09 UTC compacted (781,807 tokens in context after it); reloaded from restart.md and now.md.
+- 00:25 UTC S-09 round 286: v0.2.44 (send-244-join b863947c on dev ec394718) passes, yes. send.mjs is byte for byte the approved 0030 to 0041 chain; #522 b and c as approved; the conductor's agent.py `(key|file)(-\w{4})?` refuses more (Info: agent.mjs keeps the exact alphabet). 17 FPs to baseline; rescan 624 open, 470 triaged, 0 errors. Site__Platform__Semgrep 77bfa6f.
