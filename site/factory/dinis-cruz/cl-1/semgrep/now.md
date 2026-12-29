@@ -763,3 +763,4 @@
 - 17:29 UTC observability 0a0db75 (my two notes folded in): fine; two small points for later (commit the mark_failed line at once; keep it as long as the counts). By message.
 - 17:30 UTC design PR 32 at cce45e4d9 (crm's 157854b plus design's four points): yes on two fixes (answers.mjs lets a given 'by' replace the debrief's own signer; Save it still uses the raw name). send-design-250-looks 05e7a0366: yes. By message.
 - 17:37 UTC round 302: v0.2.50 at a07fb15f (twin b08e3adc, looks 05e7a036, PR 27 words) passes, yes; 62865d8. observability 7b3de37: yes. PR 32 a8efc7636: Save it name fixed; the answers.mjs signer point is still open. By message.
+- 17:44 UTC round 303: v0.2.50 at bb21812c (844b f8e52a26, twin comment 87b52eaf) passes, yes; 3bc7a3f; a07fb15f set aside. PR 32 at 7282a6a07: yes (signer from signature and list alone). send.dev #852 notes taken. By message.
