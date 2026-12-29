@@ -768,3 +768,4 @@
 - 18:03 UTC observability 042f8a1: yes, merge. The file.size bands (twelve or five) are a gate on the Send release that first sends file.*: its privacy page must name the same bands, types and ways as DETACHED_VALUES. By message.
 - 18:15 UTC round 304: v0.2.50 at 1736fad3 (cf583e2a, dev-ops 0066; time-bound tests stopped two deploys) passes, yes; 477e4a0. By message.
 - 18:23 UTC round 305: v0.2.51 at c4ab36bc (v0.2.50 under the next number; version files and build only) passes, yes; ed85862. v0.2.52 (send-251-join: PR 32 5222a1250, send-250-853 a1709541, persona 903a64a0) next. By message.
+- 18:30 UTC round 306: v0.2.51 at 488a36d8 (c4ab36bc set aside: its gate failed on the weight of /open/; the 'again' rule moved to send-file.css) passes, yes; dc522df. By message.
