@@ -703,3 +703,4 @@
 - 10:44 UTC send-224 next-step.patch (08760e9c; next.pressed on seven more pages, said on /about/privacy/) and preview.patch (c67f760a; og:title from the page's own title, escaped): yes. dev-ops 0056 (sealed, a0bd9f2, 6d90f6ca) queued for the names round. By message.
 - 10:45 UTC send-design-246-read d0a9acbad (design 20 to 23 with send-246-dev 8b07bcd3: who-reads sentence everywhere, #lock-off before Copy, step e code): yes; scan and full step e read in the v0.2.46 round. By message.
 - 10:50 UTC the small patch of the two first repairs (sealed from cl-1.send.dev, Site__Agent__Dev 510d927; open sha256 a26d10f1): yes by hand, plaintext deleted; one small wording point for the feedback drawer. Scan and signature when it is on a branch. By message.
+- 10:56 UTC design's sealed part-3-a (letters: true tick wording, the line for a possible repeat; sealed 01c82bf3, open 5b376ec5): yes; the line rightly not on a first letter. By message.
