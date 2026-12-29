@@ -701,3 +701,4 @@
 - 08:53 UTC PR 22 (send.design, e461768a6; next.pressed counted on two pages, said on /about/privacy/): yes. By message.
 - 09:32 UTC PR 23 (send.design, who can read): yes with one correction (an end-to-end encrypted chat's service cannot read it; its backups can). Answered design's private wording questions (one set of words for every feedback set-up, no pinned key; repeats for strangers or changed cards; neutral commit names). By message.
 - 10:44 UTC send-224 next-step.patch (08760e9c; next.pressed on seven more pages, said on /about/privacy/) and preview.patch (c67f760a; og:title from the page's own title, escaped): yes. dev-ops 0056 (sealed, a0bd9f2, 6d90f6ca) queued for the names round. By message.
+- 10:45 UTC send-design-246-read d0a9acbad (design 20 to 23 with send-246-dev 8b07bcd3: who-reads sentence everywhere, #lock-off before Copy, step e code): yes; scan and full step e read in the v0.2.46 round. By message.
