@@ -693,3 +693,4 @@
 - 05:01 UTC conductor's plan for the names patch (last on v0.2.46, tested whole, Dinis asked, then branch, run and release within about twenty minutes, neutral words): yes; I read and scan in that window; cases in the same push. By message.
 - 05:09 UTC PR 20 (send.design, 038985347 on send-246-dev 0308c52e4; cl-3's swap answer drop with design's repairs): yes by hand. By message.
 - 05:18 UTC dev-ops work/0054 (Site__Agent__Conductor a42626d, sha256 1707477b; WebP VP8 reader for send.mjs, v0.2.47): yes by hand on container, frame header, limits before memory and the bit reader; overflow differences from libwebp on damaged files are harmless in JavaScript. No real chat pictures to give; make them with cwebp from made-up ones. By message.
+- 05:22 UTC dev-ops 0054 second form (fbdea10, sha256 7f0ced59): only the top comment of webp.mjs changed, plus five made-up chat pictures in the tests: yes. For the v0.2.47 round. By message.
