@@ -752,3 +752,4 @@
 - 16:44 UTC round 299: v0.2.49 at 5a91b944 (e73ad8a8 out; a /tools/ link to the recorder v0.2.0) passes, yes; e26656b. For v0.2.50: e73ad8a8 repaired, 2283094e, 1968b8e3, PR 29, dev-ops 0064 and 0065, #844.
 - 16:51 UTC round 300: v0.2.49 at 46edf8b8 (one test assertion that now runs) passes, yes; d069f82. design: record ids are refused unless 32 hex before any file name; a test to keep it.
 - 16:52 UTC send.crm /briefing/ (v0.2.51): five points answered; the frame should have an opaque origin (allow-scripts without allow-same-origin) and get bytes by postMessage. The newsroom's sandbox finding can be public now (debrief viewer and ambassador pages are on sandbox=""). v0.2.50 head awaited. By message.
+- 16:55 UTC design send-design-briefs 1f7c4f4b0 (#857 parts 3, 5, 6: briefs in Messages): yes; a pick must be checked against its own question's choices where replies are counted, with a test. By message.
