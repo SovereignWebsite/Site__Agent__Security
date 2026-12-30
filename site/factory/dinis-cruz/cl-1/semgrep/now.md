@@ -958,3 +958,4 @@
 - 16:08 UTC ask.send.sgit.ai at b2c275c (tree 76f89acb): yes. The model step may stand on Home, Send and Open with four conditions (a warning line, a key detector on each question, no field text to the panel, tools only through may()); Keys and Settings always out. By message.
 - 16:16 UTC S-09 round 357, v0.2.65 at 0e478eba (one link over round 356): yes, Site__Platform__Semgrep 23188b7. Dinis's yes to v0.2.65 was relayed by cl-1.send.conductor. By message.
 - 16:16 UTC send-design-one-reader with whole SHA-256 (hashes made myself, equal): yes to push for v0.2.66. OpenRouter at 80ce3d3 has the tree already read. #931 next. By message.
+- 16:35 UTC S-09 round 358, v0.2.66 so far at f772b10d (from 0e478eba): yes, Site__Platform__Semgrep 054bddb; 19 false positives; people.json keys checked against site/keys. v0.2.65 went out at 16:17Z. By message.
