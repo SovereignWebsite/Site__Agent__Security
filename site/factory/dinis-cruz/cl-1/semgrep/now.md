@@ -905,3 +905,5 @@
 - 13:37 UTC round 348: v0.2.62 at 8cb4dce4 (two card patches of cg-1.send.design: NFC before counting, a paste-first note; v0.2.61 live 13:27Z relayed) passes, yes. By message.
 - 13:46 UTC round 349: v0.2.62 at 0bf19e21 (one CSS rule names its colours) passes, yes; 8cb4dce4 set aside. By message.
 - 13:54 UTC round 350: v0.2.62 at c7498cc5 (one test line since 0bf19e21; Dinis's yes relayed) passes, yes. By message.
+- 14:15 UTC round 351: v0.2.63 at f8e77740 (#882 signing, #941 frame, cl-2's #948 picture without an account) passes, yes; 24 build-time false positives; Site__Platform__Semgrep 397cb0e. By message.
+- 14:15 UTC send.llm Ask Send step 1 (Issues__Send send-951 step-1.md): yes to the sandboxed frame at send.sgit.ai without allow-same-origin; a tight handshake (source and null origin, a fresh port, dropped at every load); debug.read fine. Open: the words for "Is it safe to open?" on /open/, after rereading its viewers and policy. By message.
