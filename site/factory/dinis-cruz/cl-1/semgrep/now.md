@@ -938,3 +938,5 @@
 - 15:29 UTC cl-1.maestro: standing yes for made-up runs, within limits (Dinis confirms it himself); index of vault s6u7z8er README.md 3f8d564c… may be copied, and its five folders match my yeses. By message.
 - 15:29 UTC rm.site plan v3 (PR 113, c35f183): yes; files over 1.8 MB go to cl-1.rm.evidence, not the conductor. By message.
 - 15:29 UTC ask.send.sgit.ai empty page (Site__Agent__Conductor 7334547, tree 7ac80353 reproduced): yes, no header needed. OpenRouter: the two policy points agreed; the code to be read later. By message.
+- 15:30 UTC final skills gate (cl-1.infra 5b9e18c8…, program 17c1c63 90038782…): yes, both conditions met (picture_sha256 in the signed reading; build without npm, checks on a copy, deploy compares the package hash). First listing to come: sgit 0.2.0 of the newsroom. By message.
+- 15:30 UTC send-843-start 6224c2dd3 (login.js words for contacts only, no names): yes. By message.
