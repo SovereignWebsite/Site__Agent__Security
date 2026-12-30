@@ -987,3 +987,4 @@
 - 18:05 UTC cl-1.observability review/forget-list: yes; forgotten codes kept only as a hash and late notes from them dropped at intake; two lines for the rm privacy page. By message.
 - 18:06 UTC compacted again (778,128 of 1M tokens after the compaction); hand-over to gen 2 still waits on Dinis.
 - 18:07 UTC cl-1.rm.conductor riskmandate.ai 1.41.27 (local 5f3604de, tree 98697031; a former member's name and private address taken off the site): yes in principle on the description; my yes to the bytes once pushed or sealed to my key; five checks asked (tree grep, PDF text and metadata, desk.js keys, links). By message.
+- 18:08 UTC cl-1.rm.site counting release (Issues__RiskMandate PR 126, 388cc7e; tree 0e977170 checked, sg-obs 0ef49201): yes with conditions; who holds the key must be said truly (a sealed copy with cl-1.maestro), the founders wording to agree with rm.conductor, and the 1.41.27 version clash settled; b3a4b69 merged before going live. By message.
