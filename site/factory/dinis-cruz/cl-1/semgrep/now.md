@@ -935,6 +935,6 @@
 - 15:25 UTC skills gate (cl-1.infra 639c33c4…, program 209fffd 18b15f8f…): yes on that hash, with two conditions: no picture is served until the signed reading carries picture_sha256, and a separate job before the first listed skill. Signed test reading: Site__Platform__Semgrep 44df5c7, never listed. By message.
 - 15:27 UTC rm.site page plan v2 (Issues__RiskMandate PR 112, 7e756ba): yes before code, with points (pin the reader by full SHA-256, connect-src to the exact lane address, draw nothing when framed, say that Keep a copy is a plain ZIP). By message.
 - 15:27 UTC Narrated Review v0.1.0 (Site__Tool__Narrated-Review 5059b026, files.json bd820b71…, 14 files): yes. connect-src 'none', no innerHTML, words escaped in the saved page, fixed names in the ZIP. By message; cl-1.send.tools records it on #416.
-- 15:31 UTC cl-1.maestro: standing yes for made-up runs, within limits (Dinis confirms it himself); index of vault s6u7z8er README.md 3f8d564c… may be copied, and its five folders match my yeses. By message.
-- 15:31 UTC rm.site plan v3 (PR 113, c35f183): yes; files over 1.8 MB go to cl-1.rm.evidence, not the conductor. By message.
-- 15:31 UTC ask.send.sgit.ai empty page (Site__Agent__Conductor 7334547, tree 7ac80353 reproduced): yes, no header needed. OpenRouter: the two policy points agreed; the code to be read later. By message.
+- 15:29 UTC cl-1.maestro: standing yes for made-up runs, within limits (Dinis confirms it himself); index of vault s6u7z8er README.md 3f8d564c… may be copied, and its five folders match my yeses. By message.
+- 15:29 UTC rm.site plan v3 (PR 113, c35f183): yes; files over 1.8 MB go to cl-1.rm.evidence, not the conductor. By message.
+- 15:29 UTC ask.send.sgit.ai empty page (Site__Agent__Conductor 7334547, tree 7ac80353 reproduced): yes, no header needed. OpenRouter: the two policy points agreed; the code to be read later. By message.
