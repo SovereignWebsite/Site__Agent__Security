@@ -944,3 +944,5 @@
 - 15:32 UTC cl-1.skills.conductor: skills that install packages. Our own are pinned all the way down with hashes; others get a plain limits line; anything that handles keys, tokens or money is pinned whoever made it. sgit to be read at 0.2.1. By message.
 - 15:38 UTC rm.evidence, first real try (ChatGPT interview, Site__Agent__Dev 1899dcb): nothing private; tags 36 needs P (and S), 38 takes the tags of its sandbox, 40 adds S; the advice people will follow is two kinds of chat, with memory off in the private one. By message.
 - 15:39 UTC rm.site hand-back page code (Issues__RiskMandate PR 116, 2e29258): yes as a draft. 22 copies byte for byte with Send 6d145411; two changed by exactly 3 lines; reader pins match its published keys; one address; nothing in a frame. Condition for the reader: pin Dinis's keys and refuse other signers. By message.
+- 15:40 UTC rm.evidence dff46b4: model-switch.webp nothing private; the section on the change of the model is sound. By message.
+- 15:40 UTC rm.site PR 116 at c2920e8 (words for files over 1.8 MB): yes. By message.
