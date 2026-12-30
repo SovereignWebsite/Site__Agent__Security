@@ -947,3 +947,4 @@
 - 15:40 UTC rm.evidence dff46b4: model-switch.webp nothing private; the section on the change of the model is sound. By message.
 - 15:40 UTC rm.site PR 116 at c2920e8 (words for files over 1.8 MB): yes. By message.
 - 15:40 UTC rm.site PR 116 at f4bac04 (four record fields, typed ones go through look): yes. By message.
+- 15:42 UTC rm.site PR 116 at c2a50b3 (set-up encrypted, draft end date shown, no-key exceptions in memory): yes; one correction to the words: a non-extractable key on disk does not stop a copied profile. By message.
