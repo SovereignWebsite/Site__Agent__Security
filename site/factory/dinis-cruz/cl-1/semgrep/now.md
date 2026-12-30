@@ -1026,3 +1026,4 @@
 - 19:23 UTC hand-back page at Site__Agent__Dev 269ce01 (tree 0b1b036c checked; one sentence, one test, the README line on reader.mjs): yes. By message.
 - 19:24 UTC cl-1.send.llm 0003 v0.1.1 for Ask (aeb8a64c…, zdr on every request, the trial words, a manual model check): yes at this hash, as the first release. By message.
 - 19:25 UTC cl-1.skills.conductor: the repair of the private matter on the skills page read line by line; yes to both recipes with one change (an atomic mkdir before the move) and the key fetched at a commit; the two files asked for to check their hashes. By message.
+- 19:26 UTC skills page repair, second form: two of my points still to take in; files asked for to tie the hashes; the take-off change to go first. By message.
