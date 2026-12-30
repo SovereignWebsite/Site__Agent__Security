@@ -954,3 +954,5 @@
 - 15:47 UTC rm.site hand-back page draft 2 (Issues__RiskMandate PR 120, 7412654): yes; words, choices, pictures; nothing in keys, lane, policy or copies. By message.
 - 15:48 UTC OpenRouter v0.1.0 (Site__Tool__LLM a851c4d5, openrouter.mjs, files.json 18d1914e…): yes. One host, key never kept or echoed, tool calls only from finished answers; four points for the caller. By message.
 - 15:49 UTC Narrated Review v0.1.1 (e41f7128, files.json 72b5cdfd…): yes; a small Picture-in-Picture window, same origin and policy, opened by a press only. By message.
+- 16:08 UTC S-09 round 356, v0.2.65 at 9042e2c4 (from 575e5673): yes, Site__Platform__Semgrep 0f66939; 5 false positives; my holds condition is in. By message.
+- 16:08 UTC ask.send.sgit.ai at b2c275c (tree 76f89acb): yes. The model step may stand on Home, Send and Open with four conditions (a warning line, a key detector on each question, no field text to the panel, tools only through may()); Keys and Settings always out. By message.
