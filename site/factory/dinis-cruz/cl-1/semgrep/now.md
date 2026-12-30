@@ -910,3 +910,4 @@
 - 14:16 UTC send.conductor: words for "Is it safe to open?" on /open/ written and sent, checked against v0.2.63 (viewers by first bytes, text as text, Markdown built, zip by the same rules, the rest name only; after Save it is the device's file; signed is not safe). By message.
 - 14:17 UTC send.conductor: step-1 plan already the newest when read; page.look's fixed list of done-words fine with a test that no file name or typed text reaches the frame; #882 and #935 meeting in picture-file.js (redraw keeps the signed key part and payload) fine; round 351 stands. By message.
 - 14:26 UTC round 352: v0.2.63 at dd9bcd48 (v0.2.62 time, link to the recorder v0.2.2; published files.json a7b7b3f7… matches) passes, yes. By message.
+- 14:40 UTC round 353: v0.2.64 at a71ca184 (cl-2's #954 line with a file, forPerson, the shortened safe-to-open text, frozen frame v0.2.63) passes, yes; one word to fix in the text (site name, not address); 15 false positives. By message.
