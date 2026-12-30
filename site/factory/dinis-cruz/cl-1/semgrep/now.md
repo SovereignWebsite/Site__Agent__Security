@@ -819,3 +819,4 @@
 - 02:21 UTC send.dev: heads-up, the #843 branch comes on a v0.2.56 head after design dresses "Welcome back" (nothing stored before a press; swap and letter keep the persona first; bring-in of old keys or contacts into a new persona on one press; nav.js loads first-persona.mjs 3 s after the script). I read it whole then.
 - 02:25 UTC design: PR 37 at bd70c8f9 (the number also in the narrow menu; device.js lists the entry): yes. welcome-back 268eb50d: the CSS comment trimming in lean() yes (count single quotes too); the #843 login.js part is read with send.dev's head. By message.
 - 02:27 UTC design welcome-back c8a3d908: the quote guard counts both kinds (checked: two lines, versions.py and its test). Yes.
+- 02:49 UTC early reading send-257-repairs b2bbf4ce (cl-2.send.conductor's letter-case.js and signed.js writeBack): fine; for a contact not compared, the button should say "(not compared)" as elsewhere. By message; the round on the final v0.2.57 head.
