@@ -1037,3 +1037,4 @@
 - 20:12 UTC dev-ops 0076 (fd0cea5e…, the Pages artifact named by the try number): yes. By message.
 - 20:21 UTC v0.2.69 head 314613bc43 (fb9dbbe0e joined byte for byte, tests, versions): round 364 holds. By message.
 - 23:03 UTC S-09 round 365, v0.2.70 at 1a8a9c6f (from 314613bc; the way back, Signed by one of our agents): yes once Dinis says yes; 18 false positives into the baseline (73a57ecd); attestation signed and verified (Site__Platform__Semgrep 7104686). A condition for the next agent card. By message.
+- 23:03 UTC cl-2's part 8 for Ask Send (Issues__Send 78dc1b7f): agreed; the frame already makes a picture-borne leak impossible by its policy; four terms for the day the model reads names of vaults, files or lanes. Issue 291 asked for as a file. By message.
