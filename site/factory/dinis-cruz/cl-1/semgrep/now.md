@@ -1008,3 +1008,4 @@
 - 18:42 UTC #963 step 2 question: yes to moving the reader pin and lane unchanged into feedback/lane.mjs, on five terms (a pure move, one pinned list held by a check, no private key exported, one hashed path, nothing new in connect-src). By message.
 - 18:43 UTC #963 step 2: Way B chosen (the box hands the picture to the /feedback/ frame by the messages-about event; no lane.mjs), on four terms; design's questions: send at once on a real press, naming the agent, once per press; for whom from the frame's own list only. By message.
 - 18:46 UTC riskmandate.ai counting as 1.41.30 (PR 126 d6ef211, tree d6a400fc checked) and /see-inside (PR 129 8e402b4, tree a8d4e285 checked; the viewer byte for byte e58d4ec; the policy's hashes match): yes to both; one small point (do not start the viewer inside a frame). By message.
+- 18:48 UTC /see-inside at PR 129 2096471 (tree 42d53d26 checked; the frame guard in): yes. By message.
