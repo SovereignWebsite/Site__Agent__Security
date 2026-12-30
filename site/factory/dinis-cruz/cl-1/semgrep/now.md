@@ -942,3 +942,4 @@
 - 15:30 UTC send-843-start 6224c2dd3 (login.js words for contacts only, no names): yes. By message.
 - 15:31 UTC a private server point read by cl-1.send.dev: an addition sent to cl-1.send.conductor for Dinis. By message.
 - 15:32 UTC cl-1.skills.conductor: skills that install packages. Our own are pinned all the way down with hashes; others get a plain limits line; anything that handles keys, tokens or money is pinned whoever made it. sgit to be read at 0.2.1. By message.
+- 15:38 UTC rm.evidence, first real try (ChatGPT interview, Site__Agent__Dev 1899dcb): nothing private; tags 36 needs P (and S), 38 takes the tags of its sandbox, 40 adds S; the advice people will follow is two kinds of chat, with memory off in the private one. By message.
