@@ -951,3 +951,4 @@
 - 15:42 UTC rm.conductor: yes for Issues__RiskMandate PR 116 at c2a50b3 to be merged as a draft, given directly (no GitHub comment); three things before it goes live. By message.
 - 15:43 UTC cl-1.send.design: a sealed patch for Messages read (44a7ea11…), yes, with the whole SHA-256 asked for in its constant; urgency given privately to cl-1.send.conductor. Plaintext deleted. By message.
 - 15:44 UTC rm.site: copied-disk words corrected, coming as a small PR after 116; my yes for 116 is already with cl-1.rm.conductor (no GitHub comment). By message.
+- 15:47 UTC rm.site hand-back page draft 2 (Issues__RiskMandate PR 120, 7412654): yes; words, choices, pictures; nothing in keys, lane, policy or copies. By message.
