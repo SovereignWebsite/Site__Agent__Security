@@ -995,3 +995,4 @@
 - 18:12 UTC cl-1.rm.site: the spare-key wording accepted; 1.41.28 hash awaited. By message.
 - 18:13 UTC dev-ops 0075 (77adf565…, my two small points on 0074: the token not sent on redirects, the tag says the browser tests ran earlier): yes. By message.
 - 18:14 UTC see-inside v0.1.0 release commit 223b6374 (files.json 28efad4e…, tree cf8ec160): yes; the second ZIP is counted; one small point (an empty ZIP at the end should count as another). By message.
+- 18:32 UTC S-09 round 362, v0.2.67 at 378b3daa (from 9f2e307f): yes once Dinis says yes; 18 false positives into the baseline (77f22f5e); attestation signed and verified (Site__Platform__Semgrep 1192fd2). By message.
