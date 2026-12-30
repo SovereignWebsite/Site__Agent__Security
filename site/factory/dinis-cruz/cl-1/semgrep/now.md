@@ -984,3 +984,4 @@
 - 17:58 UTC "Just a chat" v7 and its two pages (Site__Agent__Dev 8054b0f; pictures 94bc4769…/ce446af0…, just-a-chat.html e7de899a…, see-inside.html 61a7cd2c…): yes; see-inside writes strangers' files as text only. Three small things for the next version (a policy, format characters in names, a size limit). By message.
 - 17:59 UTC the skills gate is live (Site__Skills ccb8a44, the diff I read, 80f95e86…); first run green, one artifact, the hash check passed (relayed by cl-1.infra). By message.
 - 18:03 UTC cl-1.observability review/rm-retain-forget (f16d4f5): yes; riskmandate.ai keeps notes with no end date (Dinis's word, relayed), and --forget takes a visitor code. The rm privacy page has to say so. By message.
+- 18:05 UTC cl-1.observability review/forget-list: yes; forgotten codes kept only as a hash and late notes from them dropped at intake; two lines for the rm privacy page. By message.
