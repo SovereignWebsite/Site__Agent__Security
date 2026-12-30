@@ -1032,3 +1032,4 @@
 - 19:33 UTC send-963-messages 9d172d432 (design's seven points; v2 carries id and time only; a refusal says no name): yes. By message.
 - 19:34 UTC cl-1.send.llm 0004 v0.1.2 (ae414b71…, routes with safety retention left out before anything is sent) and 0008 second form (5c33319c…): yes. My point 3 on 0008 was wrong: OpenRouter's page does say it samples a small number of prompts; owned. By message.
 - 20:06 UTC S-09 round 364, v0.2.69 at 78a6ba3f (from 9193b7b8): yes once Dinis says yes; 19 false positives into the baseline (75586397); attestation signed and verified (Site__Platform__Semgrep dd47465). The model on 17 of 19 reading pages yes, not /for/msps/ nor /learn/letters/ yet. By message.
+- 20:07 UTC send-269-messages fb9dbbe0e (the Messages button moved into to-messages.js, checks unchanged): yes. #982 asked for as a file. By message.
