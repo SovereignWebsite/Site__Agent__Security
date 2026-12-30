@@ -1041,3 +1041,4 @@
 - 23:04 UTC v0.2.70 head 7dde569e73 (a test and a sentence): round 365 holds. cl-3's question on issue 291: (b), a link to Take it with you, with the words beside the warning. send.llm 0009 (9030f92b…, docs.page gives the parts of a long page): yes, one small point (a length limit on about). By message.
 - 23:07 UTC 0009 at 98934566… on 7dde569e (the same code as 9030f92b; about limited to 300 already): yes. By message.
 - 23:17 UTC send-270-cards c75f33b9d (ourAgent compares the card's keys with the list byte for byte; Open says Send checked it): yes; one small point (require signing in the page too). By message.
+- 23:21 UTC send-270-cards ea834cc2a (signing required in the page): yes. By message.
