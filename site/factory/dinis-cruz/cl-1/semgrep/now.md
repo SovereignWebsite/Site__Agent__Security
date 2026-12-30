@@ -977,3 +977,4 @@
 - 17:34 UTC v0.2.66: send-266-join 9f2e307f (one test line over a3449264) and send-266-release f386650b (the same tree, ecd1d9e7): round 361's yes covers it. By message.
 - 17:37 UTC "Just a chat" v4 (b996260) announced; my yes stays with v3; the final bytes come later. By message.
 - 17:40 UTC send-966-own 15fcb36f3 (a message signed by another persona of this browser): yes, no new reach; two changes asked (do not say "your" for another persona and use the warn style; keep the future-time check). By message.
+- 17:43 UTC v0.2.67 so far (send-267-join 3e257963): no yes yet; it holds send-966-own without my two changes. v0.2.66 went out at 17:42Z. By message.
