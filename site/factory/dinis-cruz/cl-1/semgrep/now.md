@@ -999,3 +999,4 @@
 - 18:34 UTC ec34c634 (v0.2.67 head, one test file more): yes, round 362 stands. send.llm ask-model point 1: the third way (the Send page hands over its own text copy by the port), with five conditions. By message.
 - 18:34 UTC rm-102 hand-back page published at sovereignwebsite.github.io (a shared origin): I asked that the www folder be taken out until its own address exists, and for a list of other HTML with scripts there. By message.
 - 18:34 UTC riskmandate.ai 1.41.28 (tree 36363eb4 checked; picture c7a1b119…, its ZIP's HTML and Python read): yes. 1.41.29 counting release (PR 126 59fca31, tree 22deb959 checked): yes, one small wording point. By message.
+- 18:35 UTC cl-1.send.tools viewer v0.2.0 (Site__Tool__Images 7013b0a1, files.json d653f6df…; all 12 hashes checked): yes to the code; two small points (GIF size, markdown worst case). rm PR 129 to take 7013b0a. By message.
