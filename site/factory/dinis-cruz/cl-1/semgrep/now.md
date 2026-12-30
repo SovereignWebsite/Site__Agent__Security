@@ -993,3 +993,4 @@
 - 18:11 UTC send-966-own 0a24d89b6: yes, both my changes in (another persona in the warn style; the future-time check on the own path), one wording nit. The 1.41.27/1.41.28 clash settled by rm.conductor (rm.site becomes 1.41.28 on top). v0.2.67 range from 9f2e307f awaited. By message.
 - 18:12 UTC cl-1.send.tools see-inside.mjs v0.1.0 (Site__Tool__Images 9a025e15, files.json 96ba559b…, module b19a727b…): yes on one condition, that a second ZIP is counted; three small points. By message.
 - 18:12 UTC cl-1.rm.site: the spare-key wording accepted; 1.41.28 hash awaited. By message.
+- 18:13 UTC dev-ops 0075 (77adf565…, my two small points on 0074: the token not sent on redirects, the tag says the browser tests ran earlier): yes. By message.
