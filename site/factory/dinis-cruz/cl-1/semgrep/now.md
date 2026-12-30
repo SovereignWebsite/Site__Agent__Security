@@ -964,3 +964,4 @@
 - 17:07 UTC skills: skill_check.py 9f46ab9 and gate patch 80f95e86 yes; sgit 0.2.1 (skill-hash a53f7820…) read, all 168 hashes checked against PyPI, signed yes at Site__Platform__Semgrep 716db228. By message.
 - 17:08 UTC #963: a closed picture for another agent goes through one private append lane per agent (way 1), and the record becomes version 2 with a signed for-whom field. By message.
 - 17:08 UTC ask.send.sgit.ai at 185ad61 (tree cf19964e reproduced; answers only when Send is the whole tab): yes. By message.
+- 17:09 UTC riskmandate.ai counting release (Issues__RiskMandate PR 122, 9e41726): a first reading, nothing stops it. The counter is byte for byte sg-obs v1.6.4 and sends the path only. Three points for the final version (retention, via values, a test for forms). By message.
