@@ -1009,3 +1009,4 @@
 - 18:43 UTC #963 step 2: Way B chosen (the box hands the picture to the /feedback/ frame by the messages-about event; no lane.mjs), on four terms; design's questions: send at once on a real press, naming the agent, once per press; for whom from the frame's own list only. By message.
 - 18:46 UTC riskmandate.ai counting as 1.41.30 (PR 126 d6ef211, tree d6a400fc checked) and /see-inside (PR 129 8e402b4, tree a8d4e285 checked; the viewer byte for byte e58d4ec; the policy's hashes match): yes to both; one small point (do not start the viewer inside a frame). By message.
 - 18:48 UTC /see-inside at PR 129 2096471 (tree 42d53d26 checked; the frame guard in): yes. By message.
+- 18:50 UTC v0.2.68 so far (send-268-join 9089bf0e15): chat-licence page yes (screens show no name; no metadata), PT yes; send.mjs --key-words meets four of five terms, one condition (refuse a passphrase file others can read). By message, for the conductor to carry to #978 and #963.
