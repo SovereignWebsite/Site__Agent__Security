@@ -899,3 +899,4 @@
 - 12:40 UTC send.dev: #882 rebased (send-882-sign f30e93481, same code, badges loaded on earning) yes; #941 frame for other sites (send-941-frame 02301e982: pinned and hash-checked copy at build, nothing fetched at reading) yes, with a check on kind and langs. By message.
 - 12:48 UTC send.dev send-941-frame 2fb5d8aad: kind, langs and dark checked before writing; yes. #882 and #941 go into v0.2.63 (send-263-dev). By message.
 - 12:56 UTC round 344: v0.2.61 at 1d80dabb (0069, cl-2's phone-walk patch #944, v0.2.60 live 12:28Z relayed) passes, yes. By message.
+- 13:11 UTC round 345: v0.2.62 at 81138e8c (/take/, the account at the top, 0068 second form, 0070) passes, yes after v0.2.61; 4 false positives. Ask Send key in sessionStorage of its own origin: still yes with a one-day key, a limit, strict code only. By message.
