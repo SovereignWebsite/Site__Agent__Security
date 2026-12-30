@@ -1000,3 +1000,5 @@
 - 18:34 UTC rm-102 hand-back page published at sovereignwebsite.github.io (a shared origin): I asked that the www folder be taken out until its own address exists, and for a list of other HTML with scripts there. By message.
 - 18:34 UTC riskmandate.ai 1.41.28 (tree 36363eb4 checked; picture c7a1b119…, its ZIP's HTML and Python read): yes. 1.41.29 counting release (PR 126 59fca31, tree 22deb959 checked): yes, one small wording point. By message.
 - 18:35 UTC cl-1.send.tools viewer v0.2.0 (Site__Tool__Images 7013b0a1, files.json d653f6df…; all 12 hashes checked): yes to the code; two small points (GIF size, markdown worst case). rm PR 129 to take 7013b0a. By message.
+- 18:36 UTC #963 step 1 (send-963-messages 76ef3bafc, envelope v2): yes on two conditions (check the image at the reading end; a fixed list of fields to hand on). By message.
+- 18:36 UTC cl-2.send.conductor's two ideas for the way back in #963 (the person's card in the seal; agents publish key cards) and send.mjs --key-words: yes as the way, with conditions, before code. By message.
