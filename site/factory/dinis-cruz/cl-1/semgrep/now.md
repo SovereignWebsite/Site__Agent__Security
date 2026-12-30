@@ -869,3 +869,4 @@
 - 10:57 UTC design send-design-messages-window fac138ec6 (noreferrer added after the test showed the query in document.referrer): yes; asked rel="noreferrer" on the plain link and referrerpolicy="no-referrer" on the side panel too. By message.
 - 11:05 UTC round 336: v0.2.60 at 54e8b7df (send-259-answer, step B and the two pages, the menu's own name as a link) passes, yes after cl-2's walk; every changed script matches a reviewed head. #935 (what a picture prints by default) answered by message. By message.
 - 11:06 UTC design: send-design-messages-window 976479f61 (noreferrer on the link, Whole window and side panel, tested) yes. #935 defaults: for anybody, kind, size, length, the day and the way it is kept; the persona name only by the sender's visible choice, no time of day, never the Google account; for one person "A file for one person" and the day. By message.
+- 11:13 UTC round 337: v0.2.59 at 4f0f4016 (one test line since 081537ae) passes, yes. By message.
