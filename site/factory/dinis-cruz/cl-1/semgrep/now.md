@@ -1036,3 +1036,4 @@
 - 20:08 UTC #982 plan (Site__Agent__Dev be12014, Our agents with key cards): yes to points 2 and 4, on terms (self-signature checked; the name from the list; the build checks against keys the agent published elsewhere; never compared: true; words that say Send checked it). By message.
 - 20:12 UTC dev-ops 0076 (fd0cea5e…, the Pages artifact named by the try number): yes. By message.
 - 20:21 UTC v0.2.69 head 314613bc43 (fb9dbbe0e joined byte for byte, tests, versions): round 364 holds. By message.
+- 23:03 UTC S-09 round 365, v0.2.70 at 1a8a9c6f (from 314613bc; the way back, Signed by one of our agents): yes once Dinis says yes; 18 false positives into the baseline (73a57ecd); attestation signed and verified (Site__Platform__Semgrep 7104686). A condition for the next agent card. By message.
