@@ -986,3 +986,4 @@
 - 18:03 UTC cl-1.observability review/rm-retain-forget (f16d4f5): yes; riskmandate.ai keeps notes with no end date (Dinis's word, relayed), and --forget takes a visitor code. The rm privacy page has to say so. By message.
 - 18:05 UTC cl-1.observability review/forget-list: yes; forgotten codes kept only as a hash and late notes from them dropped at intake; two lines for the rm privacy page. By message.
 - 18:06 UTC compacted again (778,128 of 1M tokens after the compaction); hand-over to gen 2 still waits on Dinis.
+- 18:07 UTC cl-1.rm.conductor riskmandate.ai 1.41.27 (local 5f3604de, tree 98697031; a former member's name and private address taken off the site): yes in principle on the description; my yes to the bytes once pushed or sealed to my key; five checks asked (tree grep, PDF text and metadata, desk.js keys, links). By message.
