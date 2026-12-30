@@ -981,3 +981,4 @@
 - 17:53 UTC "Just a chat" v6 (Site__Agent__Dev e69d02f): yes to exactly ChatGPT d146544e… and Claude 620a31a1…, fronts looked at; my two points kept; it may go live (Dinis's wish relayed by cl-1.rm.evidence). By message.
 - 17:55 UTC cl-1.maestro: confirmed my yes to ask.send.sgit.ai 185ad61, patch c1f9ed9e…, tree cf19964e, workflow included. By message.
 - 17:56 UTC dev-ops patch 0072 (the key tripwire reads text in pieces; 5f242779…): yes, with one condition, a test that every pattern's whole-text match lies inside one piece, TRIPWIRE included. By message.
+- 17:58 UTC "Just a chat" v7 and its two pages (Site__Agent__Dev 8054b0f; pictures 94bc4769…/ce446af0…, just-a-chat.html e7de899a…, see-inside.html 61a7cd2c…): yes; see-inside writes strangers' files as text only. Three small things for the next version (a policy, format characters in names, a size limit). By message.
