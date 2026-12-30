@@ -1002,3 +1002,4 @@
 - 18:35 UTC cl-1.send.tools viewer v0.2.0 (Site__Tool__Images 7013b0a1, files.json d653f6df…; all 12 hashes checked): yes to the code; two small points (GIF size, markdown worst case). rm PR 129 to take 7013b0a. By message.
 - 18:36 UTC #963 step 1 (send-963-messages 76ef3bafc, envelope v2): yes on two conditions (check the image at the reading end; a fixed list of fields to hand on). By message.
 - 18:36 UTC cl-2.send.conductor's two ideas for the way back in #963 (the person's card in the seal; agents publish key cards) and send.mjs --key-words: yes as the way, with conditions, before code. By message.
+- 18:37 UTC viewer v0.2.0 at e58d4ec6 (files.json ef1f67e5…; both small points in): yes, the commit for rm PR 129. rm-102 www out of the shared origin (d534f4d); the other 20 pages with scripts there may stay. By message.
