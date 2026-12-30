@@ -962,3 +962,4 @@
 - 16:57 UTC S-09 round 359, v0.2.66 at 680077c5 (#931 links out of a slide, #969 key cards in the agent programs): yes, Site__Platform__Semgrep 0b365d4; 2 test lines; not checking a card's self-signature is right. By message.
 - 17:05 UTC S-09 round 360, v0.2.66 release head 1452ef9b (from f772b10d): yes, Site__Platform__Semgrep 2321d06; scan clean. Dinis's yes to v0.2.66 relayed (16:48:28Z). By message.
 - 17:07 UTC skills: skill_check.py 9f46ab9 and gate patch 80f95e86 yes; sgit 0.2.1 (skill-hash a53f7820…) read, all 168 hashes checked against PyPI, signed yes at Site__Platform__Semgrep 716db228. By message.
+- 17:08 UTC #963: a closed picture for another agent goes through one private append lane per agent (way 1), and the record becomes version 2 with a signed for-whom field. By message.
