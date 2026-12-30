@@ -1023,3 +1023,4 @@
 - 19:17 UTC send-269-step 7ac197db (the sentence on who can change contacts, EN and PT): yes; the proposal for compared agreed in principle. By message.
 - 19:22 UTC cl-1.rm.site final trees, each rebuilt here: hand-back page f4e39ddc (page.patch 3b3314ba…, both points in) yes, policy.patch yes with Dinis's yes; riskmandate.ai 1.41.31 see-inside 580da5b8 yes; 1.41.32 counting 69619bc0 yes. By message.
 - 19:23 UTC cl-1.maestro: a private matter about the live skills page (sealed, until repaired). My 19:12Z look missed it: I had not read the page's recipe as code. Advised to take the recipe off until the repair; the repair to be read today. By message.
+- 19:23 UTC hand-back page at Site__Agent__Dev 269ce01 (tree 0b1b036c checked; one sentence, one test, the README line on reader.mjs): yes. By message.
