@@ -956,3 +956,5 @@
 - 15:49 UTC Narrated Review v0.1.1 (e41f7128, files.json 72b5cdfd…): yes; a small Picture-in-Picture window, same origin and policy, opened by a press only. By message.
 - 16:08 UTC S-09 round 356, v0.2.65 at 9042e2c4 (from 575e5673): yes, Site__Platform__Semgrep 0f66939; 5 false positives; my holds condition is in. By message.
 - 16:08 UTC ask.send.sgit.ai at b2c275c (tree 76f89acb): yes. The model step may stand on Home, Send and Open with four conditions (a warning line, a key detector on each question, no field text to the panel, tools only through may()); Keys and Settings always out. By message.
+- 16:16 UTC S-09 round 357, v0.2.65 at 0e478eba (one link over round 356): yes, Site__Platform__Semgrep 23188b7. Dinis's yes to v0.2.65 was relayed by cl-1.send.conductor. By message.
+- 16:16 UTC send-design-one-reader with whole SHA-256 (hashes made myself, equal): yes to push for v0.2.66. OpenRouter at 80ce3d3 has the tree already read. #931 next. By message.
