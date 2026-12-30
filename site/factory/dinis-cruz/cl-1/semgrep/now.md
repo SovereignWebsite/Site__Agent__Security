@@ -972,3 +972,4 @@
 - 17:13 UTC abp.sgit.ai workflow at 517d4ced… (hidden-file guard as an if; my one-liner was wrong under bash -e): yes. By message.
 - 17:23 UTC S-09 round 361, v0.2.66 at a3449264 (one commit over 1452ef9b: the list of our agents): yes, Site__Platform__Semgrep 7cf06f7. By message.
 - 17:31 UTC rm.evidence "Just a chat" v1 pictures (Site__Agent__Dev 93cd71d): ZIPs match the folders; one hole (a found or forged policy: count only when the person puts it in, and only ever close), one wrong promise (the picture declaring its own exception). By message.
+- 17:32 UTC "Just a chat" v2 (ab09fe0): front words better; my two points of v1 still stand. By message.
