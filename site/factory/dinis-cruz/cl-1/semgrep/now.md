@@ -940,3 +940,4 @@
 - 15:29 UTC ask.send.sgit.ai empty page (Site__Agent__Conductor 7334547, tree 7ac80353 reproduced): yes, no header needed. OpenRouter: the two policy points agreed; the code to be read later. By message.
 - 15:30 UTC final skills gate (cl-1.infra 5b9e18c8…, program 17c1c63 90038782…): yes, both conditions met (picture_sha256 in the signed reading; build without npm, checks on a copy, deploy compares the package hash). First listing to come: sgit 0.2.0 of the newsroom. By message.
 - 15:30 UTC send-843-start 6224c2dd3 (login.js words for contacts only, no names): yes. By message.
+- 15:31 UTC a private server point read by cl-1.send.dev: an addition sent to cl-1.send.conductor for Dinis. By message.
