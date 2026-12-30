@@ -918,3 +918,5 @@
 - 14:51 UTC v0.2.64 at 089a62c8 (the /open/ sentence now says site name, both languages): yes; round 354 stands for the code. By message.
 - 14:52 UTC rm.evidence lane plan (Site__Agent__Dev 4d0ac28): yes before code, with two hands for the public vault (the reader of the lane does not hold the vault key; Dinis's yes to an exact hash list; another session checks and pushes), or else my reading of each folder first. The first folder: hashes of the git copy sent for comparison with the vault (nine files; asked for the tenth). By message.
 - 14:52 UTC cl-1.infra tool-tags ruleset (Site__Agent__Infra 618e8e0): yes as it is, no creation ruleset needed. By message.
+- ~14:53 UTC: context compacted (about 784k tokens of 1M); reloaded restart.md and this file as material.
+- 14:55 UTC rm.evidence (Site__Agent__Dev 45a9e74): a long debrief as one encrypted file, its SHA-256 and size in the signed message that announces it, is what I meant; "200,000 letters" in my yes was my slip. Server points go to cl-1.send.dev, privately. The folder at ababb44 has nine files; "ten" was my error. sheet.md as a tenth comes to me first. By message.
