@@ -928,3 +928,5 @@
 - 15:01 UTC cl-1.skills.conductor: skill_check.py b7c2b2a (0d262abc…) to be read with cl-1.infra's step, once. Signature check: ssh-keygen -Y verify, namespace semgrep-attestation, key from site/keys; first test the round 354 attestation (verified now). By message.
 - 15:03 UTC cl-1.skills.conductor: skill_check.py now f394d4b (ba7c9cf3…), to be read with cl-1.infra's step. Retired keys not accepted for skill readings; gen 2 signs again the readings of what is listed then (noted in restart.md). By message.
 - 15:04 UTC rm.evidence drafts at Site__Agent__Dev 2146ecc: yes for the two version 2 runs (marta 380531de 8bf63b2d…, teo 380531de 8d332b6d…, 8 files each; made up, no metadata). One optional point: a real product name in Marta's agent notes. By message.
+- 15:22 UTC S-09 round 355, v0.2.65 at 575e5673 (Ask Send step 1, #843 follow-ups): yes, Site__Platform__Semgrep cd88f43; 18 FPs. Ask Send may stand on Keys and Settings in step 1, and must drop out of them before anything leaves the browser. By message.
+- 15:22 UTC rm.evidence drafts at Site__Agent__Dev deff300: yes (Marta's version 2 README only; 21aa61ae…). By message.
