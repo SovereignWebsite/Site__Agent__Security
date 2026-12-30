@@ -875,3 +875,4 @@
 - 11:20 UTC round 338: v0.2.60 at 06def42c (one Prices line since 54e8b7df, on v0.2.59 4f0f4016) passes, yes after cl-2's walk. By message.
 - 11:24 UTC send.tools, Video Recorder v0.2.1 (Site__Agent__Conductor 882b4d3): yes; rebuilt from the live v0.2.0 (Site__Tool__Video-Recorder, cloned read-only) with the diff, files.json 7a81a6c6… and all 34 hashes match; policy and Trusted Types unchanged; known.js colours only; menu.js writes no markup. v0.2.2 points named. By message.
 - 11:24 UTC send.dev #882 plan (Site__Agent__Dev be975e6): yes; one wording everywhere with the short fingerprint on the unknown-key line; tests for a v1 picture and a wrong "to". By message.
+- 11:24 UTC send.drive #937 at send-260-drive d839dd141: yes (state, single-use note, token in page memory until a persona, masked account only, removed on disconnect); no extra press after Google is fine if the words beside "Continue with Google" say a new persona is made in Drive. By message.
