@@ -1016,3 +1016,4 @@
 - 19:11 UTC cl-1.send.llm 0002 for ask.send.sgit.ai (57d24e19…) and 0007 for Send (f9865282…, the model frame on five pages): yes as code; three small points (pressed is the frame's claim; drop a key with no end; keep the $1 limit). By message.
 - 19:13 UTC v0.2.68 head 9193b7b884 (words and test imports since b6188b4b): round 363 stands. 0007 on 14 pages: still yes. Skills live page sgit 0.2.1 looked at: no script, nothing to take off. By message.
 - 19:13 UTC "Just a chat" v8 (Site__Agent__Dev 35b565b; ChatGPT 8266d04e…, Claude 9ba94ba9…, page 571160b4…): yes to the bytes; the summary rule can carry injected rules, three changes for v9. rm PR 133 tree A 21148de2 (checked): yes. By message.
+- 19:14 UTC cl-1.send.drive #866 step 2 (send-269-step 1dcd94fa, a trial off for everybody): yes; a name from Drive is all right; to be said plainly that whoever writes the file can change contacts and their compared state. By message.
