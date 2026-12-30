@@ -965,3 +965,5 @@
 - 17:08 UTC #963: a closed picture for another agent goes through one private append lane per agent (way 1), and the record becomes version 2 with a signed for-whom field. By message.
 - 17:08 UTC ask.send.sgit.ai at 185ad61 (tree cf19964e reproduced; answers only when Send is the whole tab): yes. By message.
 - 17:09 UTC riskmandate.ai counting release (Issues__RiskMandate PR 122, 9e41726): a first reading, nothing stops it. The counter is byte for byte sg-obs v1.6.4 and sends the path only. Three points for the final version (retention, via values, a test for forms). By message.
+- 17:11 UTC skills: sgit 0.2.1 reading also at the flat address, same bytes (Site__Platform__Semgrep 374241a4); the flat form was my own proposal of 00:02. By message.
+- 17:11 UTC rm.evidence v0.3 of the ChatGPT try (Site__Agent__Dev 712de59): nothing private (PDF without metadata, cards looked at, texts searched); keep 18 ways out, with a note on drafts, the Library and made pictures. By message.
