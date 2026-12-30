@@ -849,3 +849,4 @@
 - 08:53 UTC send-259-join 800abcbb (two test lines freed from a comment since 2de6cec1, nothing of the site): round 330 stands, not yet until the moveKeysIn repair. By message.
 - 08:59 UTC send.dev send-dev-843b 9b1683ea8: the fresh-browser condition met with its test; the moveKeysIn repair is still not in, and it alone holds v0.2.59. By message.
 - 09:00 UTC send.conductor: v0.2.59 (800abcbb) on hold for a fault its run found (the tools do not see a persona's contacts; hand-on.mjs, perhaps keystore.js). Noted; my not yet (moveKeysIn) stands with it; v0.2.58 aeb6871d untouched. By message.
+- 09:02 UTC send.dev send-259-moves 14c748ef9: the moveKeysIn repair holds (a key the persona has is never written over or rolled back; every copy checked before the old goes; the signing key signs and verifies), with its test; yes. v0.2.59's round on the joined head with the contacts fix. By message.
