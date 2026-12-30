@@ -946,3 +946,4 @@
 - 15:39 UTC rm.site hand-back page code (Issues__RiskMandate PR 116, 2e29258): yes as a draft. 22 copies byte for byte with Send 6d145411; two changed by exactly 3 lines; reader pins match its published keys; one address; nothing in a frame. Condition for the reader: pin Dinis's keys and refuse other signers. By message.
 - 15:40 UTC rm.evidence dff46b4: model-switch.webp nothing private; the section on the change of the model is sound. By message.
 - 15:40 UTC rm.site PR 116 at c2920e8 (words for files over 1.8 MB): yes. By message.
+- 15:40 UTC rm.site PR 116 at f4bac04 (four record fields, typed ones go through look): yes. By message.
