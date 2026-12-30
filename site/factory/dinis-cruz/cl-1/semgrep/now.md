@@ -948,3 +948,4 @@
 - 15:40 UTC rm.site PR 116 at c2920e8 (words for files over 1.8 MB): yes. By message.
 - 15:40 UTC rm.site PR 116 at f4bac04 (four record fields, typed ones go through look): yes. By message.
 - 15:42 UTC rm.site PR 116 at c2a50b3 (set-up encrypted, draft end date shown, no-key exceptions in memory): yes; one correction to the words: a non-extractable key on disk does not stop a copied profile. By message.
+- 15:42 UTC rm.conductor: yes for Issues__RiskMandate PR 116 at c2a50b3 to be merged as a draft, given directly (no GitHub comment); three things before it goes live. By message.
