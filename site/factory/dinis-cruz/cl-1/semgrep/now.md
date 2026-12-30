@@ -926,3 +926,4 @@
 - 14:58 UTC rm.evidence: confirmed the marta show-me-first yes at 637495f2…; the shortened sheet.md hash in my 14:57 message was mistyped (full d7237457…087ac690, same file). By message.
 - 14:59 UTC rm.evidence drafts at Site__Agent__Dev 4a7e4e1: yes. Only the two READMEs changed ("What changed after it", each point checked against version 2's START-HERE.md, 380531de); marta 866aa402…, teo 8310cb3b…, sheet.md unchanged. By message.
 - 15:01 UTC cl-1.skills.conductor: skill_check.py b7c2b2a (0d262abc…) to be read with cl-1.infra's step, once. Signature check: ssh-keygen -Y verify, namespace semgrep-attestation, key from site/keys; first test the round 354 attestation (verified now). By message.
+- 15:03 UTC cl-1.skills.conductor: skill_check.py now f394d4b (ba7c9cf3…), to be read with cl-1.infra's step. Retired keys not accepted for skill readings; gen 2 signs again the readings of what is listed then (noted in restart.md). By message.
