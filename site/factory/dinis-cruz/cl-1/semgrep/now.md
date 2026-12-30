@@ -1035,3 +1035,4 @@
 - 20:07 UTC send-269-messages fb9dbbe0e (the Messages button moved into to-messages.js, checks unchanged): yes. #982 asked for as a file. By message.
 - 20:08 UTC #982 plan (Site__Agent__Dev be12014, Our agents with key cards): yes to points 2 and 4, on terms (self-signature checked; the name from the list; the build checks against keys the agent published elsewhere; never compared: true; words that say Send checked it). By message.
 - 20:12 UTC dev-ops 0076 (fd0cea5e…, the Pages artifact named by the try number): yes. By message.
+- 20:21 UTC v0.2.69 head 314613bc43 (fb9dbbe0e joined byte for byte, tests, versions): round 364 holds. By message.
