@@ -1042,3 +1042,4 @@
 - 23:07 UTC 0009 at 98934566… on 7dde569e (the same code as 9030f92b; about limited to 300 already): yes. By message.
 - 23:17 UTC send-270-cards c75f33b9d (ourAgent compares the card's keys with the list byte for byte; Open says Send checked it): yes; one small point (require signing in the page too). By message.
 - 23:21 UTC send-270-cards ea834cc2a (signing required in the page): yes. By message.
+- 23:29 UTC v0.2.71 so far (send-271-join a629dc7ed7): my condition for a second agent card met (--published compares both keys with the agent's own key file; the whole SHA-256 on Open); one small point (pin the repository too; --published on the release checklist). By message.
