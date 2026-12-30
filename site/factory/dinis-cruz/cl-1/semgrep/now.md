@@ -1020,3 +1020,4 @@
 - 19:14 UTC 0002 for Ask at b13bf69d (a key with no end dropped too): yes. Confirmed to the conductor: v0.2.68 yes holds for 9193b7b8; 0007 yes includes the nine pages to read. By message.
 - 19:15 UTC #963 step 2 way B (send-963-messages 790c3d45a): yes, all terms met; REACHABLE empty; the first entry to come to me. By message.
 - 19:16 UTC cl-1.rm.site hand-back page for Site__Tool__RiskMandate-Try (Site__Agent__Dev ed7e635, page.patch 5ff78dfe…): yes to the code; tools/reader.mjs read closely; the picture paths asked for to check tree 4790c0dd; two small points (do not trim passphrase files; refuse files others can read). By message.
+- 19:17 UTC send-269-step 7ac197db (the sentence on who can change contacts, EN and PT): yes; the proposal for compared agreed in principle. By message.
