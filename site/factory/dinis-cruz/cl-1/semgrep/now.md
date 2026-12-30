@@ -907,3 +907,4 @@
 - 13:54 UTC round 350: v0.2.62 at c7498cc5 (one test line since 0bf19e21; Dinis's yes relayed) passes, yes. By message.
 - 14:15 UTC round 351: v0.2.63 at f8e77740 (#882 signing, #941 frame, cl-2's #948 picture without an account) passes, yes; 24 build-time false positives; Site__Platform__Semgrep 397cb0e. By message.
 - 14:15 UTC send.llm Ask Send step 1 (Issues__Send send-951 step-1.md): yes to the sandboxed frame at send.sgit.ai without allow-same-origin; a tight handshake (source and null origin, a fresh port, dropped at every load); debug.read fine. Open: the words for "Is it safe to open?" on /open/, after rereading its viewers and policy. By message.
+- 14:16 UTC send.conductor: words for "Is it safe to open?" on /open/ written and sent, checked against v0.2.63 (viewers by first bytes, text as text, Markdown built, zip by the same rules, the rest name only; after Save it is the device's file; signed is not safe). By message.
