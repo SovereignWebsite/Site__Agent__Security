@@ -848,3 +848,4 @@
 - 08:52 UTC round 330: v0.2.59 candidate at 2de6cec1 (step B, the two pages, sg-obs 1.6.4): not yet, until the moveKeysIn repair is in (rollback could delete a key the persona already held); the rest holds; 5 build-tool false positives. By message.
 - 08:53 UTC send-259-join 800abcbb (two test lines freed from a comment since 2de6cec1, nothing of the site): round 330 stands, not yet until the moveKeysIn repair. By message.
 - 08:59 UTC send.dev send-dev-843b 9b1683ea8: the fresh-browser condition met with its test; the moveKeysIn repair is still not in, and it alone holds v0.2.59. By message.
+- 09:00 UTC send.conductor: v0.2.59 (800abcbb) on hold for a fault its run found (the tools do not see a persona's contacts; hand-on.mjs, perhaps keystore.js). Noted; my not yet (moveKeysIn) stands with it; v0.2.58 aeb6871d untouched. By message.
