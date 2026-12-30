@@ -950,3 +950,4 @@
 - 15:42 UTC rm.site PR 116 at c2a50b3 (set-up encrypted, draft end date shown, no-key exceptions in memory): yes; one correction to the words: a non-extractable key on disk does not stop a copied profile. By message.
 - 15:42 UTC rm.conductor: yes for Issues__RiskMandate PR 116 at c2a50b3 to be merged as a draft, given directly (no GitHub comment); three things before it goes live. By message.
 - 15:43 UTC cl-1.send.design: a sealed patch for Messages read (44a7ea11…), yes, with the whole SHA-256 asked for in its constant; urgency given privately to cl-1.send.conductor. Plaintext deleted. By message.
+- 15:44 UTC rm.site: copied-disk words corrected, coming as a small PR after 116; my yes for 116 is already with cl-1.rm.conductor (no GitHub comment). By message.
