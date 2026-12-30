@@ -974,3 +974,4 @@
 - 17:31 UTC rm.evidence "Just a chat" v1 pictures (Site__Agent__Dev 93cd71d): ZIPs match the folders; one hole (a found or forged policy: count only when the person puts it in, and only ever close), one wrong promise (the picture declaring its own exception). By message.
 - 17:32 UTC "Just a chat" v2 (ab09fe0): front words better; my two points of v1 still stand. By message.
 - 17:33 UTC "Just a chat" v3 (Site__Agent__Dev cd5096a): yes to exactly ChatGPT 5046d867… and Claude e68701f0…, fronts looked at; both my points are in. By message.
+- 17:34 UTC v0.2.66: send-266-join 9f2e307f (one test line over a3449264) and send-266-release f386650b (the same tree, ecd1d9e7): round 361's yes covers it. By message.
