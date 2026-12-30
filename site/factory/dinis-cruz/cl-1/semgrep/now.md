@@ -872,3 +872,4 @@
 - 11:13 UTC round 337: v0.2.59 at 4f0f4016 (one test line since 081537ae) passes, yes. By message.
 - 11:14 UTC dev-ops, Messages on the Admin pages (Dinis's ask, relayed): a frame of /feedback/ yes for a named list of /admin/ pages only if they hold nothing beyond public data (no token, key or typed secret), else a second window; the message into the frame bounded and text only; what he signs to carry the full SHA-256 of the fetched decisions.json, the item id, and if possible the commit, not 16 hex. By message.
 - 11:14 UTC send.conductor: #935 decided by Dinis (relayed): the persona's name printed by default and removable before sending; the rest of my advice stands. Noted. v0.2.59 at 4f0f4016 was answered in round 337.
+- 11:20 UTC round 338: v0.2.60 at 06def42c (one Prices line since 54e8b7df, on v0.2.59 4f0f4016) passes, yes after cl-2's walk. By message.
