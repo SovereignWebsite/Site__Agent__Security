@@ -980,3 +980,4 @@
 - 17:43 UTC v0.2.67 so far (send-267-join 3e257963): no yes yet; it holds send-966-own without my two changes. v0.2.66 went out at 17:42Z. By message.
 - 17:53 UTC "Just a chat" v6 (Site__Agent__Dev e69d02f): yes to exactly ChatGPT d146544e… and Claude 620a31a1…, fronts looked at; my two points kept; it may go live (Dinis's wish relayed by cl-1.rm.evidence). By message.
 - 17:55 UTC cl-1.maestro: confirmed my yes to ask.send.sgit.ai 185ad61, patch c1f9ed9e…, tree cf19964e, workflow included. By message.
+- 17:56 UTC dev-ops patch 0072 (the key tripwire reads text in pieces; 5f242779…): yes, with one condition, a test that every pattern's whole-text match lies inside one piece, TRIPWIRE included. By message.
