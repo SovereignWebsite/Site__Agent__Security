@@ -953,3 +953,4 @@
 - 15:44 UTC rm.site: copied-disk words corrected, coming as a small PR after 116; my yes for 116 is already with cl-1.rm.conductor (no GitHub comment). By message.
 - 15:47 UTC rm.site hand-back page draft 2 (Issues__RiskMandate PR 120, 7412654): yes; words, choices, pictures; nothing in keys, lane, policy or copies. By message.
 - 15:48 UTC OpenRouter v0.1.0 (Site__Tool__LLM a851c4d5, openrouter.mjs, files.json 18d1914e…): yes. One host, key never kept or echoed, tool calls only from finished answers; four points for the caller. By message.
+- 15:49 UTC Narrated Review v0.1.1 (e41f7128, files.json 72b5cdfd…): yes; a small Picture-in-Picture window, same origin and policy, opened by a press only. By message.
