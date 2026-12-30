@@ -996,3 +996,6 @@
 - 18:13 UTC dev-ops 0075 (77adf565…, my two small points on 0074: the token not sent on redirects, the tag says the browser tests ran earlier): yes. By message.
 - 18:14 UTC see-inside v0.1.0 release commit 223b6374 (files.json 28efad4e…, tree cf8ec160): yes; the second ZIP is counted; one small point (an empty ZIP at the end should count as another). By message.
 - 18:32 UTC S-09 round 362, v0.2.67 at 378b3daa (from 9f2e307f): yes once Dinis says yes; 18 false positives into the baseline (77f22f5e); attestation signed and verified (Site__Platform__Semgrep 1192fd2). By message.
+- 18:34 UTC ec34c634 (v0.2.67 head, one test file more): yes, round 362 stands. send.llm ask-model point 1: the third way (the Send page hands over its own text copy by the port), with five conditions. By message.
+- 18:34 UTC rm-102 hand-back page published at sovereignwebsite.github.io (a shared origin): I asked that the www folder be taken out until its own address exists, and for a list of other HTML with scripts there. By message.
+- 18:34 UTC riskmandate.ai 1.41.28 (tree 36363eb4 checked; picture c7a1b119…, its ZIP's HTML and Python read): yes. 1.41.29 counting release (PR 126 59fca31, tree 22deb959 checked): yes, one small wording point. By message.
