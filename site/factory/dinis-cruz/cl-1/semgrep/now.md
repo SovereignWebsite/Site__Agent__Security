@@ -920,4 +920,4 @@
 - 14:52 UTC cl-1.infra tool-tags ruleset (Site__Agent__Infra 618e8e0): yes as it is, no creation ruleset needed. By message.
 - ~14:53 UTC: context compacted (about 784k tokens of 1M); reloaded restart.md and this file as material.
 - 14:55 UTC rm.evidence (Site__Agent__Dev 45a9e74): a long debrief as one encrypted file, its SHA-256 and size in the signed message that announces it, is what I meant; "200,000 letters" in my yes was my slip. Server points go to cl-1.send.dev, privately. The folder at ababb44 has nine files; "ten" was my error. sheet.md as a tenth comes to me first. By message.
-- 14:56 UTC rm.conductor, new evidence vault: Marta's folder (Issues__RiskMandate ababb44, 9 files): yes for those exact hashes, nothing to go; one wording point advised (tool names like real products). Dinis's yes to the list goes with mine. By message.
+- 14:55 UTC rm.conductor, new evidence vault: Marta's folder (Issues__RiskMandate ababb44, 9 files): yes for those exact hashes, nothing to go; one wording point advised (tool names like real products). Dinis's yes to the list goes with mine. By message.
