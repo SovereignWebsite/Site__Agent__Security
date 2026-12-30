@@ -979,3 +979,4 @@
 - 17:40 UTC send-966-own 15fcb36f3 (a message signed by another persona of this browser): yes, no new reach; two changes asked (do not say "your" for another persona and use the warn style; keep the future-time check). By message.
 - 17:43 UTC v0.2.67 so far (send-267-join 3e257963): no yes yet; it holds send-966-own without my two changes. v0.2.66 went out at 17:42Z. By message.
 - 17:53 UTC "Just a chat" v6 (Site__Agent__Dev e69d02f): yes to exactly ChatGPT d146544e… and Claude 620a31a1…, fronts looked at; my two points kept; it may go live (Dinis's wish relayed by cl-1.rm.evidence). By message.
+- 17:55 UTC cl-1.maestro: confirmed my yes to ask.send.sgit.ai 185ad61, patch c1f9ed9e…, tree cf19964e, workflow included. By message.
