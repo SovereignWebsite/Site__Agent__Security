@@ -1006,3 +1006,4 @@
 - 18:39 UTC cl-1.rm.site riskmandate.ai /claude and /chatgpt (PR 131 f1763ef, tree c4e31198 checked; PNGs the v7 pair): yes; one small point (check the colour values). By message.
 - 18:40 UTC #963 step 1 at send-963-messages f71cc299d: yes; both conditions met (the picture checked where it is read; a fixed list of fields to hand on). By message.
 - 18:42 UTC #963 step 2 question: yes to moving the reader pin and lane unchanged into feedback/lane.mjs, on five terms (a pure move, one pinned list held by a check, no private key exported, one hashed path, nothing new in connect-src). By message.
+- 18:43 UTC #963 step 2: Way B chosen (the box hands the picture to the /feedback/ frame by the messages-about event; no lane.mjs), on four terms; design's questions: send at once on a real press, naming the agent, once per press; for whom from the frame's own list only. By message.
