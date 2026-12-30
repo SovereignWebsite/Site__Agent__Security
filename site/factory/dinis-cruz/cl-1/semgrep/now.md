@@ -1029,3 +1029,4 @@
 - 19:26 UTC skills page repair, second form: two of my points still to take in; files asked for to tie the hashes; the take-off change to go first. By message.
 - 19:28 UTC the private matter on the skills page: the take-off change (index.html b426005e…) and the repair (index.html ba75b2d8…, llms.txt 416e86ed…) checked from their patches on Site__Skills 4e936b4: yes to both; the take-off first, on Dinis's yes. By message.
 - 19:30 UTC cl-1.send.llm 0008 (/about/privacy/, Ask Send; 8d5cd44b…) checked against OpenRouter's data-collection and zdr pages: four changes for it to be true (Safety Retention is the default for self-serve accounts; metadata in their words; categorisation not sampling; not open yet). By message.
+- 19:33 UTC send-963-messages 9d172d432 (design's seven points; v2 carries id and time only; a refusal says no name): yes. By message.
