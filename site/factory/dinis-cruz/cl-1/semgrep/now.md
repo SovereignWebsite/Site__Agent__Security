@@ -975,3 +975,4 @@
 - 17:32 UTC "Just a chat" v2 (ab09fe0): front words better; my two points of v1 still stand. By message.
 - 17:33 UTC "Just a chat" v3 (Site__Agent__Dev cd5096a): yes to exactly ChatGPT 5046d867… and Claude e68701f0…, fronts looked at; both my points are in. By message.
 - 17:34 UTC v0.2.66: send-266-join 9f2e307f (one test line over a3449264) and send-266-release f386650b (the same tree, ecd1d9e7): round 361's yes covers it. By message.
+- 17:37 UTC "Just a chat" v4 (b996260) announced; my yes stays with v3; the final bytes come later. By message.
