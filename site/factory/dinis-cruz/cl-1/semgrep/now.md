@@ -968,3 +968,4 @@
 - 17:11 UTC skills: sgit 0.2.1 reading also at the flat address, same bytes (Site__Platform__Semgrep 374241a4); the flat form was my own proposal of 00:02. By message.
 - 17:11 UTC rm.evidence v0.3 of the ChatGPT try (Site__Agent__Dev 712de59): nothing private (PDF without metadata, cards looked at, texts searched); keep 18 ways out, with a note on drafts, the Library and made pictures. By message.
 - 17:12 UTC cl-1.infra abp.sgit.ai workflow (6cc7952d…): yes, with a check for hidden files that upload-pages-artifact v4 drops. A private pinning point agreed for the held patch. By message.
+- 17:12 UTC rm.site counting: the three points built; via is at most 40 characters (my 100 was the referrer's), and the form test found one page. Final hash after Dinis. By message.
