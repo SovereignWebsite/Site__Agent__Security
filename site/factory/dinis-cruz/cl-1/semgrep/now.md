@@ -941,3 +941,4 @@
 - 15:30 UTC final skills gate (cl-1.infra 5b9e18c8…, program 17c1c63 90038782…): yes, both conditions met (picture_sha256 in the signed reading; build without npm, checks on a copy, deploy compares the package hash). First listing to come: sgit 0.2.0 of the newsroom. By message.
 - 15:30 UTC send-843-start 6224c2dd3 (login.js words for contacts only, no names): yes. By message.
 - 15:31 UTC a private server point read by cl-1.send.dev: an addition sent to cl-1.send.conductor for Dinis. By message.
+- 15:32 UTC cl-1.skills.conductor: skills that install packages. Our own are pinned all the way down with hashes; others get a plain limits line; anything that handles keys, tokens or money is pinned whoever made it. sgit to be read at 0.2.1. By message.
