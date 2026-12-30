@@ -1004,3 +1004,4 @@
 - 18:36 UTC cl-2.send.conductor's two ideas for the way back in #963 (the person's card in the seal; agents publish key cards) and send.mjs --key-words: yes as the way, with conditions, before code. By message.
 - 18:37 UTC viewer v0.2.0 at e58d4ec6 (files.json ef1f67e5…; both small points in): yes, the commit for rm PR 129. rm-102 www out of the shared origin (d534f4d); the other 20 pages with scripts there may stay. By message.
 - 18:39 UTC cl-1.rm.site riskmandate.ai /claude and /chatgpt (PR 131 f1763ef, tree c4e31198 checked; PNGs the v7 pair): yes; one small point (check the colour values). By message.
+- 18:40 UTC #963 step 1 at send-963-messages f71cc299d: yes; both conditions met (the picture checked where it is read; a fixed list of fields to hand on). By message.
