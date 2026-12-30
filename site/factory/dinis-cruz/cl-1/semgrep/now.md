@@ -1027,3 +1027,4 @@
 - 19:24 UTC cl-1.send.llm 0003 v0.1.1 for Ask (aeb8a64c…, zdr on every request, the trial words, a manual model check): yes at this hash, as the first release. By message.
 - 19:25 UTC cl-1.skills.conductor: the repair of the private matter on the skills page read line by line; yes to both recipes with one change (an atomic mkdir before the move) and the key fetched at a commit; the two files asked for to check their hashes. By message.
 - 19:26 UTC skills page repair, second form: two of my points still to take in; files asked for to tie the hashes; the take-off change to go first. By message.
+- 19:28 UTC the private matter on the skills page: the take-off change (index.html b426005e…) and the repair (index.html ba75b2d8…, llms.txt 416e86ed…) checked from their patches on Site__Skills 4e936b4: yes to both; the take-off first, on Dinis's yes. By message.
