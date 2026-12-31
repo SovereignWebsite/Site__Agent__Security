@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:04Z: queue, once licensed: Send v0.2.82 (Issues__Send pull request 1221, closed-set.patch SHA-256 04916e66, on 7ed30046; tree 4ee71e12), from cl-2.send.conductor; keys and storage parts first (persona 0015, 0016, 0018, 0019, 0021; #508 files; 1184; 1210).
 - 2026-12-31T20:02Z: re-signed cl-2.send.crm on 84a85e83: C2 met, pass.
 - 2026-12-31T20:01Z: C1 rechecked for fifteen Send agents: met for all but openrouter and design; crm C2 open, feedback C2 binds later only.
 - 2026-12-31T20:00Z: re-signed sixteen Send reviews on bdbec42 (one line on commit trailers; cl-2.send.dev unchanged).
