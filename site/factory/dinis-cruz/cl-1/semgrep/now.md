@@ -1108,3 +1108,4 @@
 - 12:04 UTC dev-ops 0081 (short failures for long bytes, 67435470) and 0082 (memory watch, ed0e95d8), tests only, for v0.2.74: yes. By message.
 - 12:06 UTC cl-1.send.design send-design-275 e2641d11 (narrow look, /admin/review/, noreferrer): yes for v0.2.75; /admin/review/ may join DRAWER. By message.
 - 12:09 UTC send.drive send-275-lang 5a35556b (a link changes the view, a press keeps the persona's language) yes; send-275-used bacfe404 yes. By message.
+- 12:10 UTC cl-1.send.openrouter page plan (335986a): sound; it needs an address of its own (a shared origin allows a service worker in front of the sign-in); in a frame, only a link. By message.
