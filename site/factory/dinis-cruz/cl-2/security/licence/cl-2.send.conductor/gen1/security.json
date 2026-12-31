@@ -5,28 +5,29 @@
   "reviewer": "cl-2.security@dinis (gen 13)",
   "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
-  "checked_at": "2026-12-31T19:51Z",
+  "checked_at": "2026-12-31T19:52Z",
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "d748ea4",
+    "commit": "009d91a",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-    "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563"
+    "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
   },
   "result": "conditions",
   "checked": [
-    "The draft's sha256 matches at d748ea4. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
+    "The draft's sha256 matches at 009d91a. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
     "Key site/keys/cl-2.send.conductor.json (signing sha256:4cfaf44bab5554fe, this session, active). All 186 commits of Site__Agent__Conductor that name the session verify G and name the agent; outside its area only its key file (first) and site/factory/index.json (second).",
     "No private key or token pattern in their added lines; the only long encoded blocks are four sealed envelopes of vault write keys, three of them sealed to the maestro.",
     "Starting the Send agents stands on Dinis's words of 31 Dec 17:32 UTC (event 057cbe42, read at source), which say the listed sessions need to start here.",
     "Re-signed on the new text: the only changes are the three vaults (scope and a condition) and the wake condition. C2 and C3 are met in the text.",
-    "Read at source: events dfc49e3a (run every two hours; drafts in vaults with a public read key), d3117947 (hourly wake when idle) and fe38cd10 (no need to ask again for the tokens; the question before it not read)."
+    "Read at source: events dfc49e3a (run every two hours; drafts in vaults with a public read key), d3117947 (hourly wake when idle) and fe38cd10 (no need to ask again for the tokens; the question before it not read).",
+    "Re-signed on 009d91a: the only change is the wake condition, which now allows the two-hourly wake only. That is narrower, and I agree."
   ],
   "conditions": [
-    "C1 (S7, before issue), partly met (Site__Agent__Conductor 802daa5f): setup.json now has the lane, credentials_used, budget, vaults and secrets_incidents; key, licence, recycle and compact_hook are still null."
+    "C1 (S7, before issue), partly met: setup.json has the lane, credentials_used, budget, vaults and secrets_incidents; key, licence, recycle and compact_hook are still null, and its wake entry still shows the faster pace, which the text now stops."
   ],
   "guidance": [
-    "G1 the text states the agent's own cost figures for the wake, about 128 to 143 USD a day, and that they were put to Dinis after his words with no answer recorded: the accountant's matter, but get his answer soon.",
+    "G1 the text states the agent's own cost figures, about 128 USD a day at twelve wakes, put to Dinis after his word with no answer recorded: the accountant's matter, but get his answer soon. The hourly wake the text stops had a yes of 30 December (event d3117947, read at source); if Dinis wants it, a new yes naming it.",
     "G2 credentials_used names an ElevenLabs connector use on Dinis's words; the draft names no connector. Any further use needs his grant (R3, R16)."
   ],
   "not_checked": [
@@ -35,10 +36,18 @@
     "The vaults and their contents.",
     "The other three reviews."
   ],
-  "earlier": {
-    "commit_signed": "a252fbe",
-    "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
-    "result": "conditions",
-    "see": "Site__Agent__Security 7b2537e"
-  }
+  "earlier": [
+    {
+      "commit_signed": "a252fbe",
+      "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
+      "result": "conditions",
+      "see": "Site__Agent__Security 7b2537e"
+    },
+    {
+      "commit_signed": "d748ea4",
+      "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563",
+      "result": "conditions",
+      "see": "Site__Agent__Security 5126355"
+    }
+  ]
 }
