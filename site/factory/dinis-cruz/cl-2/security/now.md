@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:33Z: cost 45.76 USD, 422,898 tokens of context (get_session, 20:19 UTC 31 Dec; an estimate, not a bill); paid tools: none; pushes today: more than 40, this one included.
 - 2026-12-31T20:32Z: read Send v0.2.82's closed set (848220a7): no finding that stops; not yet a yes (no release commit, sealed notes, second reader). readings/send/v0.2.82-848220a7.md.
 - 2026-12-31T20:19Z: Video Recorder v0.2.4 is now 8f213835 (files.json 42c5c4eb), in place of 502036d9. Same place in the queue.
 - 2026-12-31T20:18Z: S5 baseline of the live Send v0.2.79 written (readings/send/v0.2.79.md): no difference from cl-1's pass, parts not read listed. S5 still waits for the sealed notes resealed to my key.
