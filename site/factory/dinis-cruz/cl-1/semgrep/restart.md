@@ -49,5 +49,5 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - cl-1.send.drive send-275-lang b66a99039 (#74, look.lang): read the code; my design word: ?lang= must not write the stored persona language, only a press.
 - Yes given, with hashes (sha256 prefixes of patches, or commit/tree ids):
   v0.2.74: send-274-join c71979c9..83606e75 by hand (round 368 base); 0010 755c23ea; 0011 ee8a43d2; 0012 1ab8456c; 0078 second form 8795905c; 0081 67435470; 0082 ed0e95d8; Tools menu b047425f; #1038 in 7f5b1746. 0077 (weekly later.yml): yes on 30 Dec, hash in now.md of that day.
-  v0.2.75: send-design-275 e2641d11; 0079 7facc90e (no condition); 0080 a942a9e9; #848 answers in one press 9a6168bc; send-275-used bacfe404; send-275-lang 5a35556b; lane plan v2 a9161d5 (way B), v3 eef9b28 first version.
+  v0.2.75: send-design-275 e2641d11; send-design-303 2d95372a; 0079 7facc90e (no condition); 0080 a942a9e9; #848 answers in one press 9a6168bc; send-275-used bacfe404; send-275-lang 5a35556b; lane plan v2 a9161d5 (way B), v3 eef9b28 first version.
   ask.send.sgit.ai: v0.1.3 tree 36c1937a (0005 490b3d5d); test fix 26592015 only if just tests/test_panel.mjs changed.
