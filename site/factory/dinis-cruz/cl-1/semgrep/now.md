@@ -1057,3 +1057,4 @@
 - 07:56 UTC the private matter on the skills page: V6 with the one sentence added (index.html 89e7b8a1…, checked): yes. By message.
 - 09:01 UTC S-09 round 368, v0.2.73 at c71979c9 (from 88f238c8; two personas in one browser): yes once Dinis says yes; 23 false positives into the baseline (164217df); attestation signed and verified (Site__Platform__Semgrep 0a61ea9). By message.
 - 09:03 UTC dev-ops 0077 (b4636511…, a weekly read-only workflow, tests with the date 45 days ahead; faketime pinned from Ubuntu's signed archive): yes; no second hash needed. By message.
+- 10:24 UTC account C's note 24 (read, plaintext deleted): a false alarm on a key card's number; yes to both repairs, the key-only number shown beside the card's; v0.2.72 need not wait. By message through cl-1.maestro, and to cl-1.send.conductor.
