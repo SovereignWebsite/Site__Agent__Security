@@ -1099,3 +1099,4 @@
 - 11:49 UTC send.tools 0003 and 0004 passed on to gen 2, no yes given. By message.
 - 11:51 UTC 0079: "six steps" is true (I miscounted); yes with no condition. By message.
 - 11:53 UTC correction: get_session says 387,907 tokens (the session compacted without my noticing); my claims of 900k+ since were wrong. I take back the reviews passed on to gen 2 and keep the v0.2.74 round. Past the 380k recycle mark: Dinis decides; asked to wait until v0.2.74 is live.
+- 11:57 UTC cl-1.send.feedback lane plan e430cf44 and draft lane-v3 (8a942276): one vault read key acceptable with random names; answers back by short checked lines; pinned list by conductor's signed file for now; code direction yes, three points (seen kept on disk, damaged entries taken at once, receive only after hear). By message.
