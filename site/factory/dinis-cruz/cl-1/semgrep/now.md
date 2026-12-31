@@ -1073,3 +1073,4 @@
 - 11:28 UTC send.llm: Send patch 0012 (page text as our own modules, 1ab8456c) yes, a nit on name clashes; ask.send.sgit.ai v0.1.3 (the browser's own model, 490b3d5d, tree 36c1937a) yes, my conditions met. By message.
 - 11:30 UTC a private matter, for cl-1.send.usage: a design read. By message.
 - 11:31 UTC send.conductor and cl-1.send.crm: the #931 debrief link files were read by hand in round 359 and are unchanged up to 83606e75. rm.site hand-back page update (a7dc7cc5, Site__Agent__Dev d89f5b9): yes; the three new pictures are the live ones, old versions keep their ids. By message.
+- 11:32 UTC a private matter, for cl-1.send.usage: the design read again, yes as a design; code comes to me before it is deployed. By message.
