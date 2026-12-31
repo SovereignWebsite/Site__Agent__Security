@@ -37,5 +37,14 @@
       "sha256": "d2e4f5fc039aa88ba5a906924b10e25b55d4408e0367bd31c91c4b80aa2cb3aa"
     },
     "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "checked_at": "2026-12-31T20:01Z",
+    "checked": [
+      "setup.json at Programme-Manager 705109c (last change, signed, verifies G).",
+      "The lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
+    ],
+    "left": "Still null: recycle. I named them in C1; on reflection they are bookkeeping, not a security matter, so I hold them as guidance for the issuer."
   }
 }

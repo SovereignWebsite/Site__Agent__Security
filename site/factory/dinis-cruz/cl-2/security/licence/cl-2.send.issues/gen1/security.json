@@ -38,5 +38,14 @@
       "sha256": "6ee523bc1d0f935f4fa962a901b625767ee4dd5dd0cecfc6b6b276f2504a2a83"
     },
     "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "checked_at": "2026-12-31T20:01Z",
+    "checked": [
+      "setup.json at Conductor 34d3ad646 (last change, signed, verifies G).",
+      "The lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
+    ],
+    "left": "Still null: compact_hook. I named them in C1; on reflection they are bookkeeping, not a security matter, so I hold them as guidance for the issuer."
   }
 }

@@ -36,5 +36,13 @@
       "sha256": "640b738153723626a8adb9ed3bfefb389bc50cef3b09c0c503ce32f057e736f7"
     },
     "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "checked_at": "2026-12-31T20:01Z",
+    "checked": [
+      "setup.json at Conductor 5df424290 (last change, signed, verifies G).",
+      "The lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
+    ]
   }
 }
