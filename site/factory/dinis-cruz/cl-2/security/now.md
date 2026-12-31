@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T21:11Z: cl-2.infra amendment 1 re-signed on a15876fb; skills readings go in site/factory/dinis-cruz/cl-2/security/readings/skills (withdrawn list: withdrawn.json there).
 - 2026-12-31T21:11Z: cl-2.infra amendment 1 (3a1d8d77): pass.
 - 2026-12-31T21:10Z: account C's sealed notes (17d13a5, SHA-256 33b7d55e...) open; none of their points is made or changed by v0.2.82 as far as I read. The sealed files that point 7 of account A's list names are not among them and are still missing.
 - 2026-12-31T21:10Z: Skills gate release one (63e43e8d): yes; release two is not mine to read (readings/skills/).

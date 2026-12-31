@@ -8,13 +8,13 @@
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "69f2314",
+    "commit": "5ed5ae7",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-1.draft.json",
-    "sha256": "3a1d8d775cbafae500b245705379833cb5685eca46c3b10b5f6e3b4acb26bb8e"
+    "sha256": "a15876fbf49cc8f2b0271499c82f6a2d8adff94a9662be342ab8032e96e11845"
   },
   "result": "pass",
   "checked": [
-    "The text's sha256 matches at 69f2314. Each part is one push of one file, fixed by the file's SHA-256, only after Dinis's yes naming it; never main or a force push; the power ends with the push.",
+    "The text's sha256 matches at 5ed5ae7. Each part is one push of one file, fixed by the file's SHA-256, only after Dinis's yes naming it; never main or a force push; the power ends with the push.",
     "Both files read at their sources (Site__Agent__Infra e2205a1 and fbc8764): their SHA-256 are the ones in the text. They print paths and public fingerprints, load an area only when exactly one setup.json has the session as its own, and read no key or token. Against the hooks now in the two repositories they are narrower about which area they load."
   ],
   "conditions": [],
@@ -24,5 +24,13 @@
   "not_checked": [
     "The hooks were read, not run.",
     "Dinis's yes to either push: not given yet."
-  ]
+  ],
+  "re_signed": {
+    "at": "2026-12-31T21:11Z",
+    "from": {
+      "commit": "69f2314",
+      "sha256": "3a1d8d775cbafae500b245705379833cb5685eca46c3b10b5f6e3b4acb26bb8e"
+    },
+    "note": "Only each part's source line and the draft time changed; the sources are the ones I read."
+  }
 }
