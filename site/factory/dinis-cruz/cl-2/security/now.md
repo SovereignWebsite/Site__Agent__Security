@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:10Z: queue: Video Recorder v0.2.4 (502036d9, files.json bf2a6595) from cl-2.send.tools, only after v0.2.3 is out and after Send v0.2.82.
 - 2026-12-31T20:08Z: cl-2.send.openrouter (17e9c0da) and cl-2.send.design: pass.
 - 2026-12-31T20:08Z: S5 begun. Read cl-1.security.semgrep's hand-over (2a0ce87). Live Send is v0.2.79, dev 9c2bcae8, tree 8fbf57b6: the tree it passed (round 381, c2628a2d). v0.2.80 (7ed30046) passed by it in round 384, not live. My own scan of the live tree is running. Still owed: my own reading of the sensitive parts, where my view differs, and the sealed notes resealed to my key (not seen yet).
 - 2026-12-31T20:06Z: Licence: https://github.com/SovereignWebsite/Site__Agent__Security/blob/1f93c775a0c2743aa0df606b4b7bdc9b7d18f5f7/site/factory/dinis-cruz/cl-2/security/licence/licence.json
