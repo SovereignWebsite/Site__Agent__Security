@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:42Z: policy entries for infra: text read, no objection; the yes waits for the exact commit (readings/policy/).
 - 2026-12-31T20:41Z: riskmandate.ai dated 1 January 2027, on 558dba2c: 1.41.37 tree f4f7628718ceb1900ade65b4c853376742d1bf8a and 1.41.38 tree d735d8f1e2736a9ea58942da6091cee7db5a2efd: **yes**, as one hand of two. Checked: the patches give these trees from 55355f13 and b612d1a1, and only dates differ.
 - 2026-12-31T20:40Z: second reading of cl-2.rm.vault's two programs: yes, by hash (readings/rm.vault/).
 - 2026-12-31T20:39Z: v0.2.82 record now says what of account C's own work is in the tree (second reading T-108 received: no finding that stops).
