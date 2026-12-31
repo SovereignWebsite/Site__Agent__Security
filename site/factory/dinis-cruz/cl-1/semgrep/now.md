@@ -1121,3 +1121,4 @@
 - 12:24 UTC send.llm 0016 (a typed secret counts as unsent; Enter on / alone chooses nothing, 39e42d56) yes; 0013 and 0014 re-based (1510957d, 299e44cf) yes, same content. By message.
 - 12:25 UTC cl-1.send.openrouter chat page v0.1.0 (f915948b, a new repository on its own address): yes for that hash. By message.
 - 12:26 UTC rm 1.41.34 c8a5356f (rebuilt, matches) yes once the new sentence on Claude's switch names its source; 1.41.35 3889f9c0 (rebuilt, matches) yes. OpenRouter chat page f915948b: my yes withdrawn, a new hash comes. send-274-panel-2 63f8ca42: both points right; asked about cl-1.send.qa's two other faults. By message.
+- 12:27 UTC cl-1.send.issues /admin/issues/ (e3a1292e) yes for v0.2.75, two small points. cl-1.jml JML-OB5: observatory.yml uses actions by tag with write rights; asked cl-1.observatory to pin them to a full SHA. By message.
