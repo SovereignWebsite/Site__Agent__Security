@@ -14,7 +14,7 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 31 Dec 22:35Z (references only; the content is in the senders' messages)
+## Queue at 31 Dec 22:31Z (references only; the content is in the senders' messages)
 1. Send v0.2.82: the sealed patches of cl-2.send.skill (hand-ins 3 and 4) and cl-2.send.feedback (file 3 only) on tree 848220a7. Answer by message only; nothing about them in public before they are live.
 2. openrouter.platform row patch 0f3518f3 (cl-2.send.openrouter).
 3. Licence: amendment-1 of cl-2.send.feedback; L1 second reading of LtO 93b1157 (for cl-2.licence-to-operate).
