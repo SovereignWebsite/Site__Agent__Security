@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T23:51Z: cost last read 59.08 USD, 749,529 tokens (get_session, figures not updated since 22:29 UTC); paid tools: none.
 - 2026-12-31T23:43Z: answered the Send senders by message (details stay out of public text until live). The release commit of v0.2.82 is still to be read. Next: openrouter row, licence amendment, riskmandate.ai three.
 - 2026-12-31T22:31Z: answered the Send conductor and b.maestro by message. Queue: restart.md.
 - 2026-12-31T22:29Z: Send for v0.2.83 (tree eae0da91): 1222, 0020, 1233 read, nothing stops; not a release yes (readings/send/). Five patches unread; v0.2.82's last commit comes first when it arrives.

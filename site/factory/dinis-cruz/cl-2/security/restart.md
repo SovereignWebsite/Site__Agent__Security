@@ -14,12 +14,15 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 31 Dec 22:31Z (references only; the content is in the senders' messages)
-1. Send v0.2.82: the sealed patches of cl-2.send.skill (hand-ins 3 and 4) and cl-2.send.feedback (file 3 only) on tree 848220a7. Answer by message only; nothing about them in public before they are live.
-2. openrouter.platform row patch 0f3518f3 (cl-2.send.openrouter).
-3. Licence: amendment-1 of cl-2.send.feedback; L1 second reading of LtO 93b1157 (for cl-2.licence-to-operate).
-4. riskmandate.ai 1.41.39, 40, 41 (cl-2.rm.conductor).
-5. Send v0.2.83 and later, and the questions from senders, as listed in their messages (list_events / transcript).
+## Queue at 31 Dec 23:51Z (references only; content is in the senders' messages, and in the session transcript)
+Done: Send v0.2.80 answered; v0.2.82's sealed patches answered (final commit still to read); LtO hook check d5297dc; amendment 1 of cl-2.send.feedback.
+1. Send v0.2.82's release commit, whenever cl-2.send.dev names it: compare with what was read; the four numbers and zip of the skill; the privacy page note.
+2. openrouter.platform row (cl-2.send.openrouter, Site__Agent__Conductor b7cb1965): differences only.
+3. riskmandate.ai 1.41.39 to 41 (cl-2.rm.conductor, Site__Agent__Dev 18dc8f6).
+4. Skills (cl-2.skills.conductor); b.maestro says: shallow clone of the two public sources into scratchpad first, read, run nothing; if refused, tell it the exact refusal. Note: auto mode refused add_repo for them, so do not get the same thing another way without Dinis's yes.
+5. Send v0.2.83 as one set (Issues__Send PR 1269), then sealed file 5 of cl-2.send.feedback.
+
+Method: tests need loopback up (no `ip` here: a small ioctl wrapper), env -i, unshare -n, SEND_API=a clone of SGit-AI__Website__Send__API; compare failures with the untouched base. Semgrep gate takes about 15 minutes on Send: run in the background.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
