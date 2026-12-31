@@ -1201,3 +1201,4 @@
 - 14:19 UTC v0.2.75 live (send.conductor). v0.2.76: send-design-276b 07307e2e yes; status sent to cl-1.send.conductor. By message.
 - 14:20 UTC send.feedback switch-on.md (d059d0073, 54337b72): yes to the nine steps and two agents first; rotate keys rather than rely on deletion (steps 4, 8); AGENTS as program plus committed output, both read; the 3 MB debrief as an encrypted file on Send's server (a), not a public repository; receipts fine; two lines added to the way back. By message.
 - 14:21 UTC cl-1.send.persona 0004 (cbd1141, 2d97f9d9; the persona file holds the whole key, made before the save): yes for v0.2.76. By message.
+- 14:24 UTC AD5 met: /drive/ yes at send-276-drive 5931ca967ccaf386e160e32b9e62436485c5eea3 (connect-src only www.googleapis.com and the counting box; no frames; tested); told cl-1.send.drive and cl-1.send.conductor. By message.
