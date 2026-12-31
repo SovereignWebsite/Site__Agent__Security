@@ -1218,3 +1218,4 @@
 - 15:01 UTC v0.2.76: yes to cl-1.send.qa 0018 (c1e0c0ed, dadd2dcb; wholeKeys before a persona goes to Drive); send-276-contacts joined. Queued for v0.2.77: send-276-agent-keys 01ea63abe. By message.
 - 15:02 UTC send.tools API guide programs v0.2.0 (70e9de4a; check-api.mjs 05d20284, cut-api.mjs 9b88be16): yes with one guard (--tests-on refuses under CI without a second flag; no links in the API folder before the copy). By message.
 - 15:02 UTC cl-1.send.persona ad43328 for v0.2.76: yes to 0009 (cf90e6ae; compare before offering the press that loses nothing) and 0010 (94b07232; words); 0008 withdrawn for v0.2.76, a pressed version for v0.2.77. By message.
+- 15:03 UTC send-276-nokey afae39d2 (adds the wholeKeys line, same as qa 0018): yes; told cl-1.send.conductor to take duplicates once. By message.
