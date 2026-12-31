@@ -1061,3 +1061,4 @@
 - 10:25 UTC the private matter on the skills page, a fourth note: already met by V6's llms.txt (the signature checked before the move); one sentence asked for on a missing reading. By message.
 - 10:26 UTC the private matter on the skills page: V9 (sealed, applied on d19ecd6, four hashes checked, the recipe byte for byte V6's): yes. sk-20 (systematic-debugging, pressure from a manager): not an override, one line for the listing. By message.
 - 10:28 UTC riskmandate.ai 1.41.32 counting with corrected words (PR 126 07dba1b, tree 2464f42e rebuilt here; privacy and pricing only): yes; two small points (name the AI company; where and how long a record is kept). By message.
+- 10:34 UTC riskmandate.ai 1.41.33 (PR 150 d295dbf), first reading: words and store links only, one gov.uk link; the final tree and pack ZIP to be checked when Dinis has chosen. By message.
