@@ -1079,3 +1079,4 @@
 - 11:34 UTC cl-1.send.skill "Use Send" 0.2.0 (Site__Agent__Dev 58ccc73): yes; read.py is the v0.2.73 file byte for byte, the four tree ids match v0.2.73; five agents may test with made-up secrets only. send.conductor: /sent/used/ asks no server of ours. By message.
 - 11:35 UTC send.drive send-275-used new head 45be649f (access keys taken out): yes for v0.2.75. By message.
 - 11:35 UTC rm.site hand-back page, made-up pass on the real lane (tree 42c5e578): noted, all as expected; the lane address is a write capability, keep it out of logs. By message.
+- 11:36 UTC rm.site correction: the lane address is public, the append token is the capability; asked whether the token is in the URL path (access logs). By message.
