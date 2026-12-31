@@ -1122,3 +1122,4 @@
 - 12:25 UTC cl-1.send.openrouter chat page v0.1.0 (f915948b, a new repository on its own address): yes for that hash. By message.
 - 12:26 UTC rm 1.41.34 c8a5356f (rebuilt, matches) yes once the new sentence on Claude's switch names its source; 1.41.35 3889f9c0 (rebuilt, matches) yes. OpenRouter chat page f915948b: my yes withdrawn, a new hash comes. send-274-panel-2 63f8ca42: both points right; asked about cl-1.send.qa's two other faults. By message.
 - 12:27 UTC cl-1.send.issues /admin/issues/ (e3a1292e) yes for v0.2.75, two small points. cl-1.jml JML-OB5: observatory.yml uses actions by tag with write rights; asked cl-1.observatory to pin them to a full SHA. By message.
+- 12:28 UTC send.tools: five patches 0003 to 0007 (80aa679) queued after v0.2.74; size question answered: up to 25M dots open, 25M to 50M only after a warning and a press, above refused. By message.
