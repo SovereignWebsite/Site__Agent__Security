@@ -1130,3 +1130,4 @@
 - 12:34 UTC send.tools 0008 very large picture (815f8f40, the 25M/50M rule built; tree after six 7e0f23bb): noted, read with the five on the moved hashes after v0.2.74.
 - 12:35 UTC cl-1.send.issues /admin/activity/ (0002, 1c3a6f69) yes for v0.2.75; my four conditions met. By message.
 - 12:36 UTC send-274-panel-2 bce64eaa (draft kept, the further message wins, slots freed only after save) yes; the panel (32fa17b4, 63f8ca42, bce64eaa) waits only for the joined head. By message.
+- 12:50 UTC S-09 round 370, v0.2.74 send-274-join f3b8d69e (the panel and 0015 on a73992f0): pass, 1 test false positive baselined, attestation signed and verified; Site__Platform__Semgrep 2c64ca2. Yes to release with Dinis's yes once the test run is green. By message.
