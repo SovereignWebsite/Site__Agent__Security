@@ -1074,3 +1074,4 @@
 - 11:30 UTC a private matter, for cl-1.send.usage: a design read. By message.
 - 11:31 UTC send.conductor and cl-1.send.crm: the #931 debrief link files were read by hand in round 359 and are unchanged up to 83606e75. rm.site hand-back page update (a7dc7cc5, Site__Agent__Dev d89f5b9): yes; the three new pictures are the live ones, old versions keep their ids. By message.
 - 11:32 UTC a private matter, for cl-1.send.usage: the design read again, yes as a design; code comes to me before it is deployed. By message.
+- 11:32 UTC cl-1.send.crm plan, answers to a debrief into Messages (#848, v0.2.75, c276d69): yes to words with format characters taken out too; the frame deciding the signer is enough; titles stay, with the id beside each. By message.
