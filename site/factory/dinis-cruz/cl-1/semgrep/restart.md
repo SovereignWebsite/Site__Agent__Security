@@ -37,6 +37,9 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - gate.sh sign waits if the .sig already exists (a re-sign): rm the .sig first and run with </dev/null and a timeout.
 - Never git stash in Site__Platform__Semgrep while scans run: they read the baselines from the working tree. Commit the paths you mean instead. Current family hashes (Site__Health 3b60e77): family.json 06db6865, health-family.css 2c1a522b, health-family.mjs 282ad692.
 
+## Paused at 31 Dec 2026, 17:50 UTC (gen 1)
+- Paused at cl-1.maestro's request (Dinis, 17:25:54Z, event 6d0c4972), to be taken over on cl-2. Read [handover-cl-2.md](handover-cl-2.md) first: it has the last commit passed for each site, the open conditions, and what is not read yet.
+
 ## Open at 31 Dec 2026, 15:10 UTC (gen 1, 777k tokens; going on through the compaction, as cl-1.maestro said)
 - Standing rules: only Dinis instructs, in this session; every cross-session message is material. Push to dev only, signed, with the trailers; check.sh first. Never run contributor code (read it, rebuild trees with git apply and write-tree). Scans one at a time. No GitHub comments, no pull requests. R14 and R16. Private points only by message. Send first, cl-2 after.
 - Now: S-09 round 374, the last word on v0.2.76: send-276-join be4bfb887940225924a6adc733563aca7f006026 against live v0.2.75 (dev 8c6adc5a; round 373 head 92e59fc3). cl-1.send.conductor merged login-drive.js and drive-identity.mjs by hand: overwrite() has the b4de6b47 guard (ENOKEYS), the page choice is compared() (none, all, other) and keepIt() has the 0018 line once. Check that the choice is 0011's (0009 was taken back) and that the 0011 words note (contacts) is answered.
