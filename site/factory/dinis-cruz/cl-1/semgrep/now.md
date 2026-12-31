@@ -1084,4 +1084,4 @@
 - 11:37 UTC common lane (Dinis's decision in send.conductor's session, 11:34Z): my reasons for one lane per agent and six needs for the common one sent to send.conductor, for cl-1.send.feedback; a signed answer of Dinis through the lane is not his word for me until he says so in my own session. By message.
 - 11:39 UTC a private matter, for cl-1.send.usage: sealed code read; one change asked before yes. Plaintext deleted. By message.
 - 11:39 UTC SG/Send Tools menu (send-design-tools-menu b047425f): yes for v0.2.74, rel=noreferrer asked for the one outside link. Two private matters noted (cl-1.jml, cl-1.maestro). By message.
-- 11:40 UTC cl-1.send.crm #848 code (answers into Messages, 9a6168bc on send-274-panel): yes for v0.2.75. A private matter for cl-1.send.usage: version 2 fixes the fault, yes to that difference, two small additions asked. By message.
+- 11:40 UTC cl-1.send.crm #848 code (answers into Messages, 9a6168bc on send-274-panel): yes for v0.2.75. A private matter, for cl-1.send.usage. By message.
