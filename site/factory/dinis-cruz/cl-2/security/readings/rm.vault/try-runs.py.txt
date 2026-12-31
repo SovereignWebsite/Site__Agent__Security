@@ -1,0 +1,41 @@
+import subprocess,json,os,hashlib,sys,shutil
+G='/tmp/claude-0/s/430637328580/scratchpad/gate/'; T=G+'t/'
+sys.dont_write_bytecode=True
+def run(*a): 
+    r=subprocess.run(['env','-i','PATH=/usr/bin:/bin','unshare','-n','python3','-I',G+'prog/runs.py',*a],capture_output=True,text=True,cwd=T); return r.returncode,(r.stdout+r.stderr).strip()
+json.dump({"people":["Ana"],"words":["The","A","README","Runs","Date","Who","Tried","Hash","R","Z"],"looked_at":[]},open(T+'known.json','w'))
+def scan(name,content,fn='a.md'):
+    d=T+'s_'+name; os.makedirs(os.path.dirname(d+'/'+fn),exist_ok=True); open(d+'/'+fn,'wb').write(content if isinstance(content,bytes) else content.encode()); c,o=run('scan',d,T+'known.json'); print(f'{name:22s}', 'STOP' if c else 'pass', '|', o.split('\n')[0][:90])
+zw=chr(0x200b)
+scan('clean','The made-up Ana tried it.\n')
+scan('mail','write to a.b@somewhere.io\n'); scan('mail_entity','a.b&#64;somewhere.io\n'); scan('mail_percent','a.b%40somewhere.io\n'); scan('mail_fullwidth','a.b＠somewhere.io\n')
+scan('vaultkey','abcdefghij0123456789:ab12cd34\n'); scan('token','gh'+'p_'+'a1'*18+'\n'); scan('secret_zw','sec'+zw+'ret = hunter2\n'); scan('name','met Zorblat today\n'); scan('name_lower_file','x\n','zorblat.md')
+scan('ip','host 10.1.2.3\n'); scan('card','4111 1111 1111 1111\n'); scan('utf16','a.b@somewhere.io'.encode('utf-16')); scan('binary',b'\x00\x01abc'); scan('pdf_ascii','%PDF-1.4\n(a.b) Tj <612E6240736F6D65776865726512E696F> Tj\n','x.pdf')
+scan('mail_split','a.b@\nsomewhere.io\n'); scan('phone_words','call +351 912 345 678\n'); scan('hidden_dot','x\n','.env')
+# symlink
+d=T+'s_link'; os.makedirs(d); os.symlink('/etc/hostname',d+'/l.md'); c,o=run('scan',d,T+'known.json'); print('symlink', 'STOP' if c else 'pass', o[:80])
+# in / index / check on a git clone
+repo=T+'clones/R'; os.makedirs(repo+'/runs/one'); open(repo+'/runs/one/README.md','w').write('The made-up Ana tried it.\n')
+g=lambda *a:subprocess.run(['git','-C',repo,'-c','user.name=t','-c','user.email=t@example.com','-c','commit.gpgsign=false',*a],capture_output=True,text=True,check=True).stdout.strip()
+g('init','-q'); g('add','.'); g('commit','-qm','x'); sha=g('rev-parse','HEAD'); h=run('hash',repo+'/runs/one')[1]
+y=lambda w:{"who":w,"when":"2026-12-31T10:00Z","where":"a page"}
+led={"top":"# Runs","bottom":"end","runs":[{"path":"ana/2026-12-31__one","hash":h,"who":"Ana","tried":"it","line":"ok","made_up":"all","played_by":"agent","version":"v","not_tried":"rest","source":{"repo":"o/R","commit":sha,"path":"runs/one"},"read_by":y("security"),"second_yes":y("account c")}],
+ "groups":[{"runs":[h],"yes":{"who":"owner","words":"yes","when":"2026-12-31T10:00Z","event":"12345678-1234-1234-1234-123456789012","where":"a session"}}]}
+def put(n,l): json.dump(l,open(T+n,'w'),indent=1); return T+n
+V=T+'vault'; os.makedirs(V)
+import copy
+def tryin(label,l,vault=V):
+    c,o=run('in',put('l.json',l),vault,T+'clones',T+'known.json',T+'rec.json'); print(f'{label:22s}','STOP' if c else 'pass','|',o.replace('\n',' / ')[:110])
+b=copy.deepcopy(led); b['runs'][0]['hash']='0'*64; b['groups'][0]['runs']=['0'*64]; tryin('in_wrong_hash',b)
+b=copy.deepcopy(led); b['groups']=[]; tryin('in_no_yes',b)
+b=copy.deepcopy(led); b['runs'][0]['second_yes']=y('Security '); tryin('in_one_reader',b)
+b=copy.deepcopy(led); b['runs'][0]['path']='../2026-12-31__x'; tryin('in_bad_path',b)
+tryin('in_good',led)
+c,o=run('index',put('l.json',led),V,T+'known.json',T+'rec.json'); print('index_good', 'STOP' if c else 'pass','|',o.replace('\n',' / ')[:120])
+page=o.split()[-1]
+c,o=run('check',V,page); print('check_good','STOP' if c else 'pass')
+open(V+'/extra.md','w').write('x'); c,o=run('check',V,page); print('check_extra','STOP' if c else 'pass'); os.remove(V+'/extra.md')
+os.makedirs(V+'/ana/2026-12-31__one/.sg_vault'); open(V+'/ana/2026-12-31__one/.sg_vault/k','w').write('x'); c,o=run('check',V,page); print('check_hidden_inside','STOP' if c else 'pass'); shutil.rmtree(V+'/ana/2026-12-31__one/.sg_vault')
+open(V+'/ana/2026-12-31__one/README.md','a').write('a.b@somewhere.io\n'); c,o=run('check',V,page); print('check_changed','STOP' if c else 'pass')
+open(V+'/README.md','a').write('x'); c,o=run('check',V,page); print('check_front','STOP' if c else 'pass')
+b=copy.deepcopy(led); b['runs'][0]['line']='see a.b@somewhere.io'; c,o=run('index',put('l.json',b),V,T+'known.json',T+'rec.json'); print('index_mail_in_list','STOP' if c else 'pass')
