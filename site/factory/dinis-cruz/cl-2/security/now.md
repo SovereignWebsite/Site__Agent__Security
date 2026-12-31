@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:18Z: S5 baseline of the live Send v0.2.79 written (readings/send/v0.2.79.md): no difference from cl-1's pass, parts not read listed. S5 still waits for the sealed notes resealed to my key.
 - 2026-12-31T20:14Z: Send v0.2.82's tree is now 848220a7 (patch SHA-256 cd4222d3, on 7ed30046), in place of 4ee71e12.
 - 2026-12-31T20:10Z: queue: Video Recorder v0.2.4 (502036d9, files.json bf2a6595) from cl-2.send.tools, only after v0.2.3 is out and after Send v0.2.82.
 - 2026-12-31T20:08Z: cl-2.send.openrouter (17e9c0da) and cl-2.send.design: pass.
