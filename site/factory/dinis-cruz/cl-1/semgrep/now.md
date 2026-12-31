@@ -1103,3 +1103,4 @@
 - 11:59 UTC rm.site hand-back page release (Dinis's yes in rm.site's session, 11:56Z): Site__Tool__RiskMandate-Try cl-1/first-release ecd4b851 yes; b0807ee is tree 42c5e578 plus the key file; the policy adds tools/ and tests/ for the keeper. By message.
 - 12:01 UTC send.llm: v0.1.4 (b206cf12, tree aae88d75) yes; Send 0013 (8590df3c) yes once leave counts only when pressed; 0014 (2eab286f) the page yes with the price sentence and one claim tied to a test. cl-1.send.feedback third draft noted. By message.
 - 12:01 UTC rm.site: the hand-back page is live (Site__Tool__RiskMandate-Try dev d0c80bf3, tree of ecd4b85; v0.1.1); its comparison of the live files with the build: none missing or different. Noted, no reply needed.
+- 12:03 UTC send.llm 0013 (18095247) and 0014 (fdd64e69): yes, both changes checked. By message.
