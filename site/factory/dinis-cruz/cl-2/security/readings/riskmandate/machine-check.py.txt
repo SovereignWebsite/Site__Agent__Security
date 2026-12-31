@@ -1,0 +1,10 @@
+import subprocess,re,sys,collections
+base,t=sys.argv[1:3]
+def lines(sign):
+    d=subprocess.check_output(['git','-C','rm','diff','-U0',base,t],text=True,errors='replace')
+    return '\n'.join(l[1:] for l in d.split('\n') if l.startswith(sign) and not l.startswith(sign*3))
+pats={'url':r'https?://[^\s"\'<>)\]]+','mail':r'[\w.+-]+@[\w-]+\.[\w.]+','script':r'<script\b[^>]*>','handler':r'\bon(click|load|error|mouseover|focus)\s*=','js-url':r'javascript:','iframe/form':r'<(iframe|form|object|embed)\b','secret':r'BEGIN [A-Z ]*PRIVATE KEY|ghp_[A-Za-z0-9]{20}|AKIA[A-Z0-9]{12}|\bsk-[A-Za-z0-9_-]{20}|\b[a-z0-9]{24}:[a-z0-9]{8}\b','session':r'claude\.ai/code/|session_\w{10,}','href':r'href="[^"]*"','phone':r'(?<![\w.])\+\d[\d ()-]{7,}\d'}
+a,r=lines('+'),lines('-')
+for n,p in pats.items():
+    new=collections.Counter(m.group(0) for m in re.finditer(p,a,re.I)) - collections.Counter(m.group(0) for m in re.finditer(p,r,re.I))
+    print(n,len(new),sorted(new)[:14])

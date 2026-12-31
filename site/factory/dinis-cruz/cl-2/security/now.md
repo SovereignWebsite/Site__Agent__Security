@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:37Z: riskmandate.ai 1.41.37 (55355f13) and 1.41.38 (b612d1a1): yes, one hand of two (readings/riskmandate/).
 - 2026-12-31T20:35Z: rm.vault gate runs.py 3e9f773a tried: yes (readings/rm.vault/).
 - 2026-12-31T20:34Z: Observatory d2c4d2ea and df40d4ee: yes (readings/observatory/).
 - 2026-12-31T20:33Z: cost 45.76 USD, 422,898 tokens of context (get_session, 20:19 UTC 31 Dec; an estimate, not a bill); paid tools: none; pushes today: more than 40, this one included.
