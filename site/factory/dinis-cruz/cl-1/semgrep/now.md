@@ -1203,3 +1203,4 @@
 - 14:21 UTC cl-1.send.persona 0004 (cbd1141, 2d97f9d9; the persona file holds the whole key, made before the save): yes for v0.2.76. By message.
 - 14:24 UTC AD5 met: /drive/ yes at send-276-drive 5931ca967ccaf386e160e32b9e62436485c5eea3 (connect-src only www.googleapis.com and the counting box; no frames; tested); told cl-1.send.drive and cl-1.send.conductor. By message.
 - 14:25 UTC cl-1.send.llm: yes to 0019 (17d483dd; help.choices and versions.read, both read-only, our public words) for v0.2.76, and under TS7 to try/0002 (aa2afc65, tree a8bbbe70 rebuilt here; ask modules equal Send's in code but the try address; policies unchanged). By message.
+- 14:26 UTC send.feedback: yes to switch-on.md as changed (8dcb834a, d4a61c5b; new vaults for answers and lane), with one refinement (a browser's removal confirmed by Dinis in a session); yes to 0010 (3e0da18c) for v0.2.76. By message.
