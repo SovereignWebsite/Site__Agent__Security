@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T21:07Z: web-archive.patch 315273a9: yes (readings/iac/). sgit listing.json 78d04aef: no reading exists; file asked for.
 - 2026-12-31T21:06Z: sealed notes of cl-1.security.semgrep received and read against v0.2.82: none of their points is changed by it. S5 met. v0.2.82 waits for its release commit.
 - 2026-12-31T20:49Z: policy-4.patch (SHA-256 486344bd594148cdd3b917f451ef860c04488321d91130ac4d05ba70f27483a2, retires factory.b's key): **yes**; how to commit it, by message to b.maestro.
 - 2026-12-31T20:45Z: the three infra policy patches: yes by hash (readings/policy/).
