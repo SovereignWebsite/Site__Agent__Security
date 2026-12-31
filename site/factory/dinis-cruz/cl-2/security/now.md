@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T19:53Z: cl-2.send.conductor follow-up (Conductor 3c34246d): pass. Send v0.2.82 is not ready: do not read pull request 1212 at 410254e3; the closed tree comes from the conductor.
 - 2026-12-31T19:52Z: cl-2.send.dev follow-up (Dev e66ef587): pass.
 - 2026-12-31T19:52Z: re-signed cl-2.send.conductor on e6419580 (two-hourly wake only).
 - 2026-12-31T19:51Z: re-signed cl-2.send.conductor on 208e7fba (C2, C3 met; C1 partly).

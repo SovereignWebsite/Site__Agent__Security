@@ -49,5 +49,12 @@
       "result": "conditions",
       "see": "Site__Agent__Security 5126355"
     }
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-31T19:53Z",
+    "checked": [
+      "Site__Agent__Conductor 3c34246d (signed, verifies G, on dev): setup.json has the draft's lane word for word, key, licence (draft 009d91a), recycle and compact_hook, and a wake entry of two hours only. The draft is unchanged (e6419580)."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
