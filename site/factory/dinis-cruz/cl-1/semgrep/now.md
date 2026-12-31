@@ -1197,3 +1197,4 @@
 - 14:13 UTC send.feedback 0009 (07e52f49, a8edf2bf; Send again goes on where the other tab stopped): yes for v0.2.76. By message.
 - 14:14 UTC S-09 round 373, v0.2.75 at 92e59fc3 (from 8b672556): yes to release with Dinis's yes once run 52977376188 is green; coverage-only fail as round 372; one test false positive baselined; rescan 0 new; Site__Platform__Semgrep 354418e. By message.
 - 14:15 UTC send-276-patches 90775c3c7 (1039 own key and persona file on Keys, 1043 a picture): yes for v0.2.76. By message.
+- 14:19 UTC AD5 reading of /drive/ at send-276-drive 4400834a8 (drive.appdata page): yes on one condition, connect-src narrowed from https: to Google's hosts (drop the unused 'server' talk) with a test. send-276-patches 90775c3c7 yes. By message.
