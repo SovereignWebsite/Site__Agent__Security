@@ -1062,3 +1062,4 @@
 - 10:26 UTC the private matter on the skills page: V9 (sealed, applied on d19ecd6, four hashes checked, the recipe byte for byte V6's): yes. sk-20 (systematic-debugging, pressure from a manager): not an override, one line for the listing. By message.
 - 10:28 UTC riskmandate.ai 1.41.32 counting with corrected words (PR 126 07dba1b, tree 2464f42e rebuilt here; privacy and pricing only): yes; two small points (name the AI company; where and how long a record is kept). By message.
 - 10:34 UTC riskmandate.ai 1.41.33 (PR 150 d295dbf), first reading: words and store links only, one gov.uk link; the final tree and pack ZIP to be checked when Dinis has chosen. By message.
+- 10:41 UTC riskmandate.ai 1.41.33 (tree 5126f464, pack ZIP d7590baf…, rebuilt here) yes; 1.41.34 (tree def5f69a, home page choice, step 1 the real switch) yes with one change of words (say what the switch covers). By message.
