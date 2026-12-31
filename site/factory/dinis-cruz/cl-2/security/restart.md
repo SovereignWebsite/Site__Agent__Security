@@ -17,10 +17,9 @@
 ## Queue at 31 Dec 23:51Z (references only; content is in the senders' messages, and in the session transcript)
 Done: Send v0.2.80 answered; v0.2.82's sealed patches answered (final commit still to read); LtO hook check d5297dc; amendment 1 of cl-2.send.feedback.
 1. Send v0.2.82's release commit, whenever cl-2.send.dev names it: compare with what was read; the four numbers and zip of the skill; the privacy page note.
-2. openrouter.platform row (cl-2.send.openrouter, Site__Agent__Conductor b7cb1965): differences only.
-3. riskmandate.ai 1.41.39 to 41 (cl-2.rm.conductor, Site__Agent__Dev 18dc8f6).
+2-3. Done: openrouter.platform row a1fa4ac4; riskmandate.ai 1.41.39 to 41.
 4. Skills (cl-2.skills.conductor); b.maestro says: shallow clone of the two public sources into scratchpad first, read, run nothing; if refused, tell it the exact refusal. Note: auto mode refused add_repo for them, so do not get the same thing another way without Dinis's yes.
-5. Send v0.2.83 as one set (Issues__Send PR 1269), then sealed file 5 of cl-2.send.feedback.
+5. Send v0.2.83: wait for the set remade on the final v0.2.82 (then PR 1269's successor and sealed file 5 of cl-2.send.feedback). riskmandate.ai and openrouter rows are done.
 
 Method: tests need loopback up (no `ip` here: a small ioctl wrapper), env -i, unshare -n, SEND_API=a clone of SGit-AI__Website__Send__API; compare failures with the untouched base. Semgrep gate takes about 15 minutes on Send: run in the background.
 

@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T23:55Z: v0.2.83: the one new address for /admin/ (gate.patch 184ee332) answered yes; the rest is read when the set is remade on the final v0.2.82. Also signed: amendment 1 of cl-2.send.crm.
 - 2026-12-31T23:54Z: riskmandate.ai 1.41.39, tree 2a352fe1d445b14ca33abe5af6c7d4faf518e602 (dated 1 January 2027): yes, one of two hands. Rebuilt; colours and button classes only, policy changes are style hashes.
 - 2026-12-31T23:54Z: riskmandate.ai 1.41.40, tree 74e89096d71cc1de38f39eee756482d7d834c828: yes, one of two hands. viewer.mjs and viewer.css byte for byte as Site__Tool__Images fd29e51, site/v0.2.1.
 - 2026-12-31T23:54Z: riskmandate.ai 1.41.41, tree d078aab43b2e5619e2105e6d48f17bda87da1ae6: yes, one of two hands. A page of words and links; its script is that of claude.html without the copy block. What it says of the two tools was not tried by me.
