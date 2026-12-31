@@ -9,9 +9,9 @@
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "3fbb2f2",
+    "commit": "bdbec42",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.design/gen1/licence.draft.json",
-    "sha256": "f147da3ae66c6b3ce3bda96064a9ed962d6b8cbd8a72a36a02c85037f0c7038a"
+    "sha256": "d98465c368ed226f822dada04ba68d670d1e6de9c7daba9719f0069bcf601942"
   },
   "result": "conditions",
   "checked": [
@@ -28,5 +28,13 @@
     "Commits and comments outside the home repository.",
     "The vaults, sealed files and patches' code.",
     "The other three reviews."
-  ]
+  ],
+  "re_signed": {
+    "at": "2026-12-31T20:00Z",
+    "from": {
+      "commit": "3fbb2f2",
+      "sha256": "f147da3ae66c6b3ce3bda96064a9ed962d6b8cbd8a72a36a02c85037f0c7038a"
+    },
+    "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  }
 }

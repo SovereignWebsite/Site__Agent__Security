@@ -9,9 +9,9 @@
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "009d91a",
+    "commit": "bdbec42",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-    "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
+    "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
   },
   "result": "conditions",
   "checked": [
@@ -56,5 +56,13 @@
       "Site__Agent__Conductor 3c34246d (signed, verifies G, on dev): setup.json has the draft's lane word for word, key, licence (draft 009d91a), recycle and compact_hook, and a wake entry of two hours only. The draft is unchanged (e6419580)."
     ]
   },
-  "result_after_follow_up": "pass"
+  "result_after_follow_up": "pass",
+  "re_signed": {
+    "at": "2026-12-31T20:00Z",
+    "from": {
+      "commit": "009d91a",
+      "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
+    },
+    "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  }
 }
