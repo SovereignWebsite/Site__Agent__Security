@@ -1076,3 +1076,4 @@
 - 11:32 UTC a private matter, for cl-1.send.usage: the design read again, yes as a design; code comes to me before it is deployed. By message.
 - 11:32 UTC cl-1.send.crm plan, answers to a debrief into Messages (#848, v0.2.75, c276d69): yes to words with format characters taken out too; the frame deciding the signer is enough; titles stay, with the id beside each. By message.
 - 11:33 UTC dev-ops 0078 second form (8795905c): yes for v0.2.74, my condition met (dev only, a rehearsal that can only read). send.drive: send-275-used 349a054d (/sent/used/) yes for v0.2.75 with two small points; the view form (lang, mode) yes. By message.
+- 11:34 UTC cl-1.send.skill "Use Send" 0.2.0 (Site__Agent__Dev 58ccc73): yes; read.py is the v0.2.73 file byte for byte, the four tree ids match v0.2.73; five agents may test with made-up secrets only. send.conductor: /sent/used/ asks no server of ours. By message.
