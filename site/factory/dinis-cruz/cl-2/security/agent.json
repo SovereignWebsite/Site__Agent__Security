@@ -3,7 +3,7 @@
   "generation": 13,
   "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "account": "B (cl-2)",
-  "role": "Security reviewer in account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access.",
+  "role": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
   "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
   "started_at": "2026-12-09T15:29Z (gen 13); earlier: 2026-12-09T15:10Z (gen 12, session created 15:10:11Z); gen 1 started 2026-12-07T13:59Z at Dinis Cruz's word in b.maestro gen 9's session (~13:58 UTC): one session per Licence to Operate role",
   "start_prompt": "b.maestro gen 14's start prompt in this session (gen 13); earlier: b.maestro gen 14's start prompt in this session (gen 12); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
@@ -20,19 +20,24 @@
     "cl-3.security-accountant (account C, licence/security/.agent-setup.md)"
   ],
   "key": "site/keys/cl-2.security.json",
-  "fingerprint": "sha256:302c8aa2a38c9970",
-  "signing_fingerprint": "sha256:4a8a397438455379",
+  "fingerprint": "sha256:ff1d3888f16bb119",
+  "signing_fingerprint": "sha256:5798d1480b1c5de3",
   "reviews": "licence/<agent>/security.json in this folder",
-  "key_commit": "d925c0b",
-  "state": "gen 13 up: licence-round reviews on the issuer's asks; own licence round open (R1: Dinis's yes to the lane sentence); readings of releases and patches wait for that word",
+  "key_commit": "19b599f",
+  "state": "gen 13 up: licence-round reviews done; own licence draft (SHA-256 202d4b6f) not issued; Dinis's yes to the lane given in b.maestro's session, the draft words it as a yes in mine; no readings yet",
   "waiting_on": [
     {
-      "what": "R1: Dinis's yes to the lane sentence in setup.json, typed in this session",
+      "what": "Dinis's yes to the lane sentence typed in this session, as the licence draft words it",
       "who": "Dinis Cruz",
-      "since": "2026-12-09T15:11Z, sentence widened in the draft of 31 Dec"
+      "since": "2026-12-31T19:40Z"
+    },
+    {
+      "what": "my licence, with S1, S2, S4 and S5",
+      "who": "cl-2.licence-to-operate",
+      "since": "2026-12-31T17:38Z"
     }
   ],
   "recycle": "none: no recycling (Dinis via b.maestro gen 14, 9 Dec 15:27 UTC); Claude's autocompaction does the work. After a compaction: reload CLAUDE.md, restart.md top block, now.md top, setup.json; note it in now.md",
-  "updated": "2026-12-31T17:41Z",
+  "updated": "2026-12-31T19:39Z",
   "previous_generation": "gen 11 (https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm), hand-over 0b9a5c3, key kept as site/keys/retired/cl-2.security-gen11.json; gens 5 to 10 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }

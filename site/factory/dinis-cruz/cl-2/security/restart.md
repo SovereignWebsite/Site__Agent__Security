@@ -4,12 +4,14 @@
 2. Read Site__Agent__Maestro: CLAUDE.md, site/factory/dinis-cruz/account-c/license-to-operate.md, account-c/licence/security/.agent-setup.md and licence/learnings/security.md.
 3. Key: run `bash tools/setup-signing.sh cl-2.security@dinis <new session URL>`. Keep this generation's key on record (copy to site/keys/cl-2.security-<gen>.json, or a supersedes entry) before replacing site/keys/cl-2.security.json, and let the old generation sign the swap if signers.mjs needs it.
 4. Every commit signed, with `Agent: cl-2.security@dinis` and `Claude-Session: <URL>` in one block. Dev only; `bash tools/check.sh` before every push.
-5. Title: `<health> <activity> 🛡️ cl-2.security@dinis (gen N): <what>`.
+5. Title: `<health> <activity> 🔐 cl-2.security@dinis (gen N): <what>`.
 6. Tell b.maestro (parent) and cl-2.licence-to-operate you are up.
 7. In now.md, at take-over and at each update, a cost line: "Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC by date -u); paid tools: none; pushes today: N." (cl-2.accountant and cl-2.jml asked for it at gen 3 and gen 4.) Start the hand-over just before 380k.
 
-## Current (gen 13, 15:32 UTC 9 Dec, no recycling)
-- Up since 15:30; key swap 19b599f verified. Queue and open items: see now.md top (llm-dev gen 8 review once routed; own licence round; ABP R1 needs Dinis's yes in this session).
+## Current (gen 13, 2026-12-31T19:39Z, no recycling)
+- Licence-round reviews done. Own licence: draft SHA-256 202d4b6f, not issued. setup.json matches it (lane, limits).
+- Dinis's yes to the lane is in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14); asked for in this session too, as the draft words it. No readings before the licence.
+- Queue: top of now.md.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
 ## Hand-over notes

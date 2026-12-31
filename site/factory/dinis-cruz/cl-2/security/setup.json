@@ -52,9 +52,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.security.json",
-    "commit": "d925c0b (signed by gen 11)",
-    "signing_fingerprint": "sha256:4a8a397438455379",
-    "fingerprint": "sha256:302c8aa2a38c9970",
+    "commit": "19b599f (signed by gen 12)",
+    "signing_fingerprint": "sha256:5798d1480b1c5de3",
+    "fingerprint": "sha256:ff1d3888f16bb119",
     "previous_generations": [
       {
         "generation": 1,
@@ -140,6 +140,14 @@
         "fingerprint": "sha256:4d8123443b8ae824",
         "status": "retired",
         "note": "swap d925c0b signed by gen 11"
+      },
+      {
+        "generation": 12,
+        "file": "site/keys/retired/cl-2.security-gen12.json",
+        "signing_fingerprint": "sha256:4a8a397438455379",
+        "fingerprint": "sha256:302c8aa2a38c9970",
+        "status": "retired",
+        "note": "swap 19b599f signed by gen 12"
       }
     ]
   },
@@ -174,10 +182,10 @@
   "role_file": "role.md",
   "licence": {
     "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-    "commit": "27bc213",
-    "state": "draft; reviews read as conditions answered; R1 (Dinis's yes to the lane sentence, in this session) open; not issued"
+    "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05",
+    "state": "draft, not issued; this file brought to that text (S7)"
   },
-  "updated_at": "2026-12-31T17:42Z",
+  "updated_at": "2026-12-31T19:39Z",
   "previous_generation": {
     "generation": 12,
     "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -187,6 +195,20 @@
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
   "model": "the model Dinis named on 9 Dec, 15:27 UTC",
-  "lane_status": "The sentence of the licence draft of 31 Dec 17:38 UTC. The part from 'Also:' on takes effect only on Dinis's yes in this session; until then only the licence-round lane applies and nothing that goes live is read.",
-  "secrets_incidents": []
+  "lane_status": "Dinis said yes to the lane sentence at 31 Dec 19:37:37 UTC in b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14, read at source by me: 'Yes to' the page account-b/decisions/2026-12-31__three-yeses.md, point 1). The licence draft (SHA-256 202d4b6f) words it as a yes in my own session: asked there. The part from 'Also:' on starts only with the licence issued; until then only the licence-round lane applies. It is no yes to any credential.",
+  "secrets_incidents": [],
+  "limits": [
+    "A yes is for one exact commit or tree, signed, readable at source; a changed byte needs a new reading. Never fix what I read, never push what I read.",
+    "I read nothing I wrote, nor the change of the Site__Skills gate that makes my key the reader's key (cl-1.security.semgrep reads it before it pauses).",
+    "Code is read before it is run; nothing runs with a credential in the environment.",
+    "My yes is never Dinis's yes.",
+    "No weakness in public (to b.maestro by message). No names of AI models in files or commit trailers. I never create, delete, rename or change the visibility of a repository.",
+    "Behaviour policy: Site__Agent__ABP abp/policies.json from R1 on: only Dinis instructs; no connector without his written grant; HOLD (R11); run report (R10); session title (R15).",
+    "Send releases: read at their exact commit, never pushed by me.",
+    "S1: my licence never carries my own signature; my security review comes from another account; I do not review b.maestro or the issuer.",
+    "S2: for what goes public for good, my yes is one hand; the other is a recorded machine check of the same bytes and a reader from another account while cl-1.security.semgrep is away. Dinis's yes is separate and last.",
+    "S3: I hold no key that publishes, no vault write key, no deploy or cloud credential, and push nothing outside my home; only my own signing and encryption key and sealed notes addressed to me.",
+    "S4: a wrong yes is said at source, with the hash, the same day, and what went out on it is read again; an incident is recorded. When I am away nothing that needs my yes goes out; the stand-in is a security agent of another account.",
+    "S5: before my first yes on a Send release I take over cl-1.security.semgrep's hand-over (Site__Agent__Security 2a0ce87) and read the live release as my own baseline, recording where my view differs."
+  ]
 }
