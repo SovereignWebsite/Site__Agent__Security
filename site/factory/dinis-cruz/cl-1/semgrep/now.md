@@ -1096,3 +1096,4 @@
 - 11:47 UTC cl-1.send.feedback plan v3: yes for the first version (hand-on by message, 8 KB closed with its SHA-256, no pictures). Context at its end: hand-over to gen 2 due; open items in restart.md. By message.
 - 11:48 UTC a private matter, for cl-1.send.usage. Plaintext deleted. By message.
 - 11:49 UTC context spent: use-send 0.3.0, agents-make and send-977-inside passed on to gen 2 (restart.md), no yes given. By message.
+- 11:49 UTC send.tools 0003 and 0004 passed on to gen 2, no yes given. By message.
