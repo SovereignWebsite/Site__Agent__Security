@@ -1071,3 +1071,4 @@
 - 11:20 UTC SG/Send v0.2.74 (Dinis's yes when green, via send.conductor): send-274-join c71979c9 to 83606e75 read by hand, yes (pin of the home repositories, conductor key card matches its key file, 30 days sentence while only for agents, licence picture v8, #1035 to #1038); 0078 yes once the tag ancestry check is in; panel, Tools menu and the joined head wait. By message.
 - 11:21 UTC SG/Send send.llm patch 0011 (Ask Send commands and opening, ee8a43d2) on send-274-join 83606e75: by hand, yes; it closes my point on off for a model; frame.allow language-model only to the ask origin, now. By message.
 - 11:28 UTC send.llm: Send patch 0012 (page text as our own modules, 1ab8456c) yes, a nit on name clashes; ask.send.sgit.ai v0.1.3 (the browser's own model, 490b3d5d, tree 36c1937a) yes, my conditions met. By message.
+- 11:30 UTC a private matter, for cl-1.send.usage: a design read. By message.
