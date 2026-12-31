@@ -1106,3 +1106,4 @@
 - 12:03 UTC send.llm 0013 (18095247) and 0014 (fdd64e69): yes, both changes checked. By message.
 - 12:03 UTC licence: my yes to RiskMandate-Try ecd4b851 confirmed to cl-1.licence-to-operate and cl-1.maestro; from now on I name a release hash to cl-1.maestro myself before the merge. By message.
 - 12:04 UTC dev-ops 0081 (short failures for long bytes, 67435470) and 0082 (memory watch, ed0e95d8), tests only, for v0.2.74: yes. By message.
+- 12:06 UTC cl-1.send.design send-design-275 e2641d11 (narrow look, /admin/review/, noreferrer): yes for v0.2.75; /admin/review/ may join DRAWER. By message.
