@@ -1064,3 +1064,4 @@
 - 10:34 UTC riskmandate.ai 1.41.33 (PR 150 d295dbf), first reading: words and store links only, one gov.uk link; the final tree and pack ZIP to be checked when Dinis has chosen. By message.
 - 10:41 UTC riskmandate.ai 1.41.33 (tree 5126f464, pack ZIP d7590baf…, rebuilt here) yes; 1.41.34 (tree def5f69a, home page choice, step 1 the real switch) yes with one change of words (say what the switch covers). By message.
 - 10:44 UTC compacted at about 782k tokens; reloaded. rm.site's revised 1.41.34, tree 18d97095 (two sentences changed from def5f69a): rebuilt on 5126f464, matches; yes, to release once Dinis says yes. By message.
+- 10:49 UTC SG/Send send-274-join 7f5b1746 (from c71979c9): by hand, yes for #1038 (keyHere reads no key; frame-put 7068279a); full round waits. Issue 844: yes to the card for any contact; tick off at first for a person, as my view, the choice Dinis's. By message.
