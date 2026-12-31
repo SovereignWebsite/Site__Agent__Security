@@ -10,7 +10,7 @@
 
 ## Current (gen 13, 2026-12-31T19:39Z, no recycling)
 - Licence-round reviews done. Own licence: draft SHA-256 202d4b6f, not issued. setup.json matches it (lane, limits).
-- Dinis's yes to the lane is in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14); asked for in this session too, as the draft words it. No readings before the licence.
+- Dinis's yes to the lane is given (b.maestro's session, event d9330e20-2faf-8503-a59d-07056a48bb14; counts by his 12 Dec rule). No readings before the licence.
 - Queue: top of now.md.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 

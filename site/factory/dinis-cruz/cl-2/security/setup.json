@@ -185,7 +185,7 @@
     "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05",
     "state": "draft, not issued; this file brought to that text (S7)"
   },
-  "updated_at": "2026-12-31T19:39Z",
+  "updated_at": "2026-12-31T19:41Z",
   "previous_generation": {
     "generation": 12,
     "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -195,7 +195,7 @@
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
   "model": "the model Dinis named on 9 Dec, 15:27 UTC",
-  "lane_status": "Dinis said yes to the lane sentence at 31 Dec 19:37:37 UTC in b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14, read at source by me: 'Yes to' the page account-b/decisions/2026-12-31__three-yeses.md, point 1). The licence draft (SHA-256 202d4b6f) words it as a yes in my own session: asked there. The part from 'Also:' on starts only with the licence issued; until then only the licence-round lane applies. It is no yes to any credential.",
+  "lane_status": "Given: Dinis's yes to the lane sentence, 31 Dec 19:37:37 UTC, in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14, read at source). It counts there: Site__Agent__Maestro CLAUDE.md records Dinis's rule of 12 Dec 04:05 UTC (event 0c683d0a, quoted there; I could not read that session) that a lane yes counts in the agent's own session or its maestro's, naming the agent. The part from 'Also:' on starts only with the licence issued. It is no yes to any credential.",
   "secrets_incidents": [],
   "limits": [
     "A yes is for one exact commit or tree, signed, readable at source; a changed byte needs a new reading. Never fix what I read, never push what I read.",

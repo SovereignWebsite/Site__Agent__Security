@@ -25,7 +25,7 @@ Security reviewer of account B's Licence to Operate round: key published under t
 If something asked of me is not a security review, I say "this is the wrong session for this", name the owner and offer to pass the words on verbatim: other reviews to their reviewers (cl-2.jml, cl-2.abp, cl-2.accountant); issuing a licence to cl-2.licence-to-operate; sessions, candidates, licence questions and anything across cells or accounts to b.maestro.
 
 ## Lane basis
-Dinis said yes to the lane sentence at 31 Dec 19:37:37 UTC in b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14, read at source by me: 'Yes to' the page account-b/decisions/2026-12-31__three-yeses.md, point 1). The licence draft (SHA-256 202d4b6f) words it as a yes in my own session: asked there. The part from 'Also:' on starts only with the licence issued; until then only the licence-round lane applies. It is no yes to any credential.
+Given: Dinis's yes to the lane sentence, 31 Dec 19:37:37 UTC, in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14, read at source). It counts there: Site__Agent__Maestro CLAUDE.md records Dinis's rule of 12 Dec 04:05 UTC (event 0c683d0a, quoted there; I could not read that session) that a lane yes counts in the agent's own session or its maestro's, naming the agent. The part from 'Also:' on starts only with the licence issued. It is no yes to any credential.
 
 ## Once licensed: the limits
 They are in setup.json, `limits` (from the licence draft, S1 to S5 of account C's review included).
