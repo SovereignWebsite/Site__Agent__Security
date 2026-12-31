@@ -1066,3 +1066,4 @@
 - 10:44 UTC compacted at about 782k tokens; reloaded. rm.site's revised 1.41.34, tree 18d97095 (two sentences changed from def5f69a): rebuilt on 5126f464, matches; yes, to release once Dinis says yes. By message.
 - 10:49 UTC SG/Send send-274-join 7f5b1746 (from c71979c9): by hand, yes for #1038 (keyHere reads no key; frame-put 7068279a); full round waits. Issue 844: yes to the card for any contact; tick off at first for a person, as my view, the choice Dinis's. By message.
 - 11:09 UTC SG/Send v0.2.74, send.llm patch 0010 (Ask Send Try, 755c23ea) on send-274-join a1295fb6: by hand, yes; an off tool cannot run, no question is skipped, results stay text. One small point from before: a model's docs.search does not check off. By message.
+- 11:16 UTC SG/Send dev-ops patch 0078 (open tabs keep their code, 0cf4a7b8) on send-274-panel 0210056e: by hand, yes once a tag counts only when its commit is in the history of HEAD; a drop needs a deploy at once. By message.
