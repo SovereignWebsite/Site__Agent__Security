@@ -1115,3 +1115,4 @@
 - 12:17 UTC riskmandate.ai 1.41.35 (pictures.html, Issues__RiskMandate 607264d1): tree eb1b16d6 rebuilt and matched (the two PNGs taken from the try page by hash; README path to fix); yes. By message.
 - 12:18 UTC send.conductor: the panel yes waits for the last head (two more faults found by cl-1.send.qa); my v0.2.75 row noted. #1051 rules for model tools sent to cl-1.send.ambassador (issue text not readable here). A private matter (cl-1.maestro) noted. By message.
 - 12:18 UTC cl-1.licence-to-operate: cl-1.send.openrouter's licence lets its page hold a person's OpenRouter key in memory only; keys design comes to me by amendment. Noted.
+- 12:19 UTC send.llm 0015 (Ask Send words on what goes out, ee41d8c2) for v0.2.74: yes. By message.
