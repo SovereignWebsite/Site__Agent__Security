@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T17:58Z: signed, at Licence-to-Operate 72de85d: cl-2.rm.vault, rm.evidence, rm.picture, all pass. That is the security review of all nine.
 - 2026-12-31T17:53Z: cl-2.skills.conductor follow-up (Conductor 06a02805): pass; one open item from its secrets_incidents, advice by message.
 - 2026-12-31T17:50Z: cl-2.observatory follow-up: C1 met (Maestro 5f9fa83), pass.
 - 2026-12-31T17:48Z: signed, at Licence-to-Operate 7194a2d: cl-2.rm.site pass, cl-2.skills.conductor pass, cl-2.observatory conditions (C1: setup.json credentials_used, lane).
