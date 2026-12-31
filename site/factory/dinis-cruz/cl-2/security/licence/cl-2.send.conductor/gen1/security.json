@@ -1,0 +1,38 @@
+{
+  "agent": "cl-2.send.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:45Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "a252fbe",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
+    "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at a252fbe. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
+    "Key site/keys/cl-2.send.conductor.json (signing sha256:4cfaf44bab5554fe, this session, active). All 186 commits of Site__Agent__Conductor that name the session verify G and name the agent; outside its area only its key file (first) and site/factory/index.json (second).",
+    "No private key or token pattern in their added lines; the only long encoded blocks are four sealed envelopes of vault write keys, three of them sealed to the maestro.",
+    "Starting the Send agents stands on Dinis's words of 31 Dec 17:32 UTC (event 057cbe42, read at source), which say the listed sessions need to start here."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): setup.json still states the old QA lane ('No building') and has no key, credentials_used, licence, budget, recycle, compact_hook or secrets_incidents. Bring it, and role.md, to the draft's text.",
+    "C2: the draft says no schedule of its own, but agent.json records a wake every two hours by cl-2.router (on Dinis's words of 22 Dec as recorded, not read by me). The text names that wake with tokens and USD per wake and per day, or it stops.",
+    "C3: the draft names no vault. The records name vaults eot59wqj, 3yf4c6df and ab03xw0i, and it holds a sealed write key of eot59wqj for itself. The text (or setup.json, named by the text) says which vaults it writes and which write keys it holds, each sealed to the maestro; no private person's data in a public vault."
+  ],
+  "guidance": [
+    "G1 put the key it uses on send.sgit.ai (send-key.json) in credentials_used by name.",
+    "G2 a change of the draft's text changes its sha256: ask me again."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults and their contents.",
+    "The other three reviews."
+  ]
+}

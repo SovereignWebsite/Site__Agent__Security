@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.send.dev@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:45Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "a252fbe",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/licence.draft.json",
+    "sha256": "8b43fa52346a39f637fbb9854d8e40ef1c89cee591ac9bb41c6925406c0ec008"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at a252fbe. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
+    "Key site/keys/cl-2.send.dev.json (signing sha256:18e8c12d40b3c0e0, active). The seven commits of Site__Agent__Dev that name the session verify G and name the agent; outside its area only its key file (first).",
+    "No private key, token or long encoded pattern in their added lines. It holds no vault key and no access key (its records say so).",
+    "setup.json is agent.setup/1 with credentials_used by name and secrets_incidents empty. scripts/t.sh runs tests with a cleared environment and no network."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): setup.json's lane is narrower than the draft's and its licence field says the draft is cl-1.send.dev's. Bring lane, licence and lane_status to the draft's text."
+  ],
+  "guidance": [
+    "G1 its context is close to its compaction threshold: after it, reload the release rule and the conditions on testing before anything near a release."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults and their contents.",
+    "The other three reviews."
+  ]
+}
