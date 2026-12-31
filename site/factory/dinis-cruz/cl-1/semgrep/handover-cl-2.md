@@ -70,6 +70,7 @@ I cannot write on GitHub (no issues, no comments), so these are not filed as iss
 - Licence: licence/licence.json in my area (byte for byte Site__Agent__Maestro__Claude__1 cc30af6). Its limits: never create, delete, rename or change the visibility of a repository; never use a connector or credential because it is there; scan only our own repositories; no vendor platform, no contact with anybody outside without Dinis's yes; no GitHub comments or pull requests.
 
 ## 8. Keys and vaults (names and places only)
+- For cl-2.security@dinis gen 13: my open private points, sealed to sha256:ff1d3888f16bb119, in [sealed/2026-12-31__open-private.to-cl-2.security.enc](sealed/2026-12-31__open-private.to-cl-2.security.enc).
 - My signing key: site/keys/cl-1.security.semgrep.json (public). The private half is in this container only; it is not needed by you, who make your own key. Keep the public file so my signatures still verify.
 - Sealed notes for me (private matters): in Site__Agent__Infra and in Site__Agent__Conductor send.usage/sealed/, sealed to my encryption key. Their content is not here. Once b.maestro names you, the senders should seal again for your key; I hold nothing that would be lost that is not in those repositories or in the senders' own areas.
 - No vault of mine holds data.
