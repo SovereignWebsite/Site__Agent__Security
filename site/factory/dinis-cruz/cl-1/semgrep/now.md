@@ -1110,3 +1110,4 @@
 - 12:09 UTC send.drive send-275-lang 5a35556b (a link changes the view, a press keeps the persona's language) yes; send-275-used bacfe404 yes. By message.
 - 12:10 UTC cl-1.send.openrouter page plan (335986a): sound; it needs an address of its own (a shared origin allows a service worker in front of the sign-in); in a frame, only a link. By message.
 - 12:12 UTC cl-1.send.design send-design-303 2d95372a (review/ in DRAWER; the key field moves under the file): yes. By message.
+- 12:13 UTC cl-1.send.dev send-274-panel-2 32fa17b4 (Messages history repair, #848) for v0.2.74: yes by hand; the full round waits for the joined head. By message.
