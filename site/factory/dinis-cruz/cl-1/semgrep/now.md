@@ -1212,3 +1212,4 @@
 - 14:47 UTC cl-1.send.persona 3ba5f99 for v0.2.76: yes to 0008 (a37bb7f7; key-home.mjs, the stray key moves home on the agreed terms; asks: mark done after a cut-off delete, and skip a key named by an ask of Y if recorded), 0007 (0cf0933e; #1078 card with a message, tick off for a person) and 0006 (13854b31; full browser held in memory). By message.
 - 14:48 UTC restart.md brought up to date (Open at 14:50), 712k tokens.
 - 14:49 UTC yes to persona 0008 (a37bb7f7) WITHDRAWN: cl-1.send.qa found the stray key may seal the older persona's Messages history; new condition (nothing sealed for it, else no move) sent; told cl-1.send.conductor not to join it. By message.
+- 14:50 UTC cl-1.send.llm try/0003-admin (eea8eb2a) under TS7: yes at 1b9881ec, tree d9ea4807 rebuilt here (six made-up Admin pages, connect-src only its own /made/). Queued: ask-model 0007 (712a1808) and Send 0020 (0219be71). By message.
