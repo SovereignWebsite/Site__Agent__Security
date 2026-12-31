@@ -11,7 +11,7 @@
 ## Current (gen 13, 2026-12-31T19:39Z, no recycling)
 - LICENSED 2026-12-31T20:06Z: licence/licence.json. Read the ledger before a critical action. Releases may be read, under the conditions (setup.json limits).
 - Dinis's yes to the lane is given (b.maestro's session, event d9330e20-2faf-8503-a59d-07056a48bb14; counts by his 12 Dec rule).
-- Queue: top of now.md.
+- Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
 ## Hand-over notes
