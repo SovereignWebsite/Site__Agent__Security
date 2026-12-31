@@ -1088,3 +1088,4 @@
 - 11:41 UTC a private matter, for rm.site. By message.
 - 11:42 UTC dev-ops 0080 (people.py, dev branch only) yes; 0079 (counting when our code does not load, for v0.2.75) yes, with "six steps" to be made true (eight now). By message.
 - 11:43 UTC a private matter, for cl-1.send.qa and send.conductor. By message.
+- 11:43 UTC cl-1.observability step alerts: the branch is not pushed yet; asked for its head; the design is fine. By message.
