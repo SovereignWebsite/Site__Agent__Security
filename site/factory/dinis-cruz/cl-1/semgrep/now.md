@@ -1078,3 +1078,4 @@
 - 11:33 UTC dev-ops 0078 second form (8795905c): yes for v0.2.74, my condition met (dev only, a rehearsal that can only read). send.drive: send-275-used 349a054d (/sent/used/) yes for v0.2.75 with two small points; the view form (lang, mode) yes. By message.
 - 11:34 UTC cl-1.send.skill "Use Send" 0.2.0 (Site__Agent__Dev 58ccc73): yes; read.py is the v0.2.73 file byte for byte, the four tree ids match v0.2.73; five agents may test with made-up secrets only. send.conductor: /sent/used/ asks no server of ours. By message.
 - 11:35 UTC send.drive send-275-used new head 45be649f (access keys taken out): yes for v0.2.75. By message.
+- 11:35 UTC rm.site hand-back page, made-up pass on the real lane (tree 42c5e578): noted, all as expected; the lane address is a write capability, keep it out of logs. By message.
