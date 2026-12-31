@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T17:50Z: cl-2.observatory follow-up: C1 met (Maestro 5f9fa83), pass.
 - 2026-12-31T17:48Z: signed, at Licence-to-Operate 7194a2d: cl-2.rm.site pass, cl-2.skills.conductor pass, cl-2.observatory conditions (C1: setup.json credentials_used, lane).
 - 2026-12-31T17:43Z: signed cl-2.infra gen 2 (Licence-to-Operate 6c9057f, sha256 0d6485c0...): pass with C1, C2 in the text.
 - 2026-12-31T17:42Z: cost 27.79 USD (get_session, 17:40 UTC 31 Dec; an estimate, not a bill), 619,968 tokens of context; paid tools: none; pushes today: 6 with this one. setup.json, role.md updated for the licence reviews.

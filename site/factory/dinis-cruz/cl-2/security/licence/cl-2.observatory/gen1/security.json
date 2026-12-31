@@ -29,5 +29,10 @@
   "not_checked": [
     "Session transcript (no scanner yet).",
     "The repositories the licence lets it release to; the other three reviews."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-31T17:50Z",
+    "C1": "met: Site__Agent__Maestro 5f9fa83 (17:50:08, G against the agent's key, only its area): setup.json has credentials_used (used, and present but not used), the lane word for word from 7194a2d, secrets_incidents []. G2 also answered: event 057cbe42 read at source."
+  },
+  "result_after_follow_up": "pass"
 }
