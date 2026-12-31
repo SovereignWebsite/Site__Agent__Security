@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.send.issues@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:57Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "3fbb2f2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/licence.draft.json",
+    "sha256": "6ee523bc1d0f935f4fa962a901b625767ee4dd5dd0cecfc6b6b276f2504a2a83"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 3fbb2f2; its lane is the sentence of the page Dinis said yes to (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; page at 2f7602d6).",
+    "Key site/keys/cl-2.send.issues.json in Site__Agent__Conductor: active, fingerprint as in the draft, this session. All 5 commits that name the session verify G and name the agent; outside its area at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: compact_hook, secrets_incidents."
+  ],
+  "guidance": [
+    "G1 setup.json says it is woken by cl-2.router while a record says no router wakes it: say which. A router schedule needs its cost and Dinis's yes first."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults, sealed files and patches' code.",
+    "The other three reviews."
+  ]
+}

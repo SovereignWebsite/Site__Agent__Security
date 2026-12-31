@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.send.drive@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:57Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "3fbb2f2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.drive/gen1/licence.draft.json",
+    "sha256": "71049749b6a971efafba382c5658ba36b8e3ce69b8e65ac354eca64115ca673f"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 3fbb2f2; its lane is the sentence of the page Dinis said yes to (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; page at 2f7602d6).",
+    "Key site/keys/cl-2.send.drive.json in Site__Agent__Conductor: active, fingerprint as in the draft, this session. All 12 commits that name the session verify G and name the agent; outside its area at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits (the long blocks are sealed envelopes)."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: credentials_used, licence, recycle, compact_hook, secrets_incidents."
+  ],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults, sealed files and patches' code.",
+    "The other three reviews."
+  ]
+}

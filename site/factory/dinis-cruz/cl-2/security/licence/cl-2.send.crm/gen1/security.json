@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.send.crm@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:57Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "3fbb2f2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
+    "sha256": "82cb14fbf0a66b273eaee5966a822e6520c3eacbd0269c376117184aac3519ad"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 3fbb2f2; its lane is the sentence (bar bold type) of the page Dinis said yes to (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; page at 2f7602d6).",
+    "Key site/keys/cl-2.send.crm.json in Site__Agent__Conductor: active, fingerprint as in the draft, this session. All 4 commits that name the session verify G and name the agent; outside its area at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits (one long block is a public key)."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: budget, recycle, compact_hook, secrets_incidents.",
+    "C2: the draft names one private vault with made-up people and no real person until a yes of its own, but setup.json names two vaults (zrweozj5, private, also holding Dinis's own accounts; ieyp58vk, public) and Site__Agent__Conductor holds their write keys sealed for cl-2.send.crm only (cl-1/send.crm/sealed/), with no copy sealed for the maestro. The text names both vaults, what each holds and Dinis's yes to his own accounts there (or they come out), and the write keys it holds are sealed to the maestro."
+  ],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults, sealed files and patches' code.",
+    "The other three reviews."
+  ]
+}
