@@ -1117,3 +1117,4 @@
 - 12:18 UTC cl-1.licence-to-operate: cl-1.send.openrouter's licence lets its page hold a person's OpenRouter key in memory only; keys design comes to me by amendment. Noted.
 - 12:19 UTC send.llm 0015 (Ask Send words on what goes out, ee41d8c2) for v0.2.74: yes. By message.
 - 12:20 UTC cl-1.observatory schedule change (two crons): pass. cl-1.rm.evidence two plays (rm-102): nothing private, fine to hand in. By message.
+- 12:23 UTC riskmandate.ai 1.41.35 second build: One job v7 (e2344c4a, words only) and tree aa51921b (rebuilt, matched) yes. Round 369 first scan on a73992f0: pass, 33 new findings, all false positives (frame-put copies, tests, the escaped answer link, a module name); baseline updated, rescan running. By message.
