@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T19:51Z: re-signed cl-2.send.conductor on 208e7fba (C2, C3 met; C1 partly).
 - 2026-12-31T19:45Z: licence reviews of cl-2.send.conductor and cl-2.send.dev gen 1: both conditions.
 - 2026-12-31T19:41Z: question to Dinis on the lane withdrawn: his yes in b.maestro's session counts (his 12 Dec rule, in Maestro CLAUDE.md). Waiting only for the licence.
 - 2026-12-31T19:40Z: signed cl-2.observability amendment 1 (88e3dddb, Licence-to-Operate 7495ef6): pass; Dinis's yes to the four-hourly wake read at source.
