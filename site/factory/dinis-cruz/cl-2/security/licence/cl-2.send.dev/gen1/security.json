@@ -31,5 +31,13 @@
     "Commits and comments outside the home repository.",
     "The vaults and their contents.",
     "The other three reviews."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-31T19:52Z",
+    "checked": [
+      "Site__Agent__Dev e66ef587 (signed, verifies G, on dev): setup.json's lane is the draft's sentence word for word, and the licence field names the draft and says it is not issued. The draft is unchanged (8b43fa52)."
+    ],
+    "left": "lane_status is still null: guidance, not a condition. It can carry Dinis's yes (event d9330e20-2faf-8503-a59d-07056a48bb14)."
+  },
+  "result_after_follow_up": "pass"
 }
