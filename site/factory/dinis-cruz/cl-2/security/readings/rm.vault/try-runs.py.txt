@@ -9,7 +9,7 @@ def scan(name,content,fn='a.md'):
 zw=chr(0x200b)
 scan('clean','The made-up Ana tried it.\n')
 scan('mail','write to a.b@somewhere.io\n'); scan('mail_entity','a.b&#64;somewhere.io\n'); scan('mail_percent','a.b%40somewhere.io\n'); scan('mail_fullwidth','a.b＠somewhere.io\n')
-scan('vaultkey','abcdefghij0123456789:ab12cd34\n'); scan('token','gh'+'p_'+'a1'*18+'\n'); scan('secret_zw','sec'+zw+'ret = hunter2\n'); scan('name','met Zorblat today\n'); scan('name_lower_file','x\n','zorblat.md')
+scan('vaultkey','abcdefghij0123456789'+':'+'ab12cd34\n'); scan('token','gh'+'p_'+'a1'*18+'\n'); scan('secret_zw','sec'+zw+'ret = hunter2\n'); scan('name','met Zorblat today\n'); scan('name_lower_file','x\n','zorblat.md')
 scan('ip','host 10.1.2.3\n'); scan('card','4111 1111 1111 1111\n'); scan('utf16','a.b@somewhere.io'.encode('utf-16')); scan('binary',b'\x00\x01abc'); scan('pdf_ascii','%PDF-1.4\n(a.b) Tj <612E6240736F6D65776865726512E696F> Tj\n','x.pdf')
 scan('mail_split','a.b@\nsomewhere.io\n'); scan('phone_words','call +351 912 345 678\n'); scan('hidden_dot','x\n','.env')
 # symlink
