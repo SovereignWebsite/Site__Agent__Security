@@ -1090,3 +1090,4 @@
 - 11:43 UTC a private matter, for cl-1.send.qa and send.conductor. By message.
 - 11:43 UTC cl-1.observability step alerts: the branch is not pushed yet; asked for its head; the design is fine. By message.
 - 11:44 UTC cl-1.observability step alerts (0c825c6): yes. cl-1.send.feedback plan for the common lane (4c9eb10): way A only with a read-only token, else way B; answers to Q3, Q5, Q6, Q7; and a private matter. By message.
+- 11:45 UTC a private matter, for cl-1.send.usage. Plaintext deleted. By message.
