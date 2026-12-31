@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T22:32Z: Send v0.2.80: my go stands (answered by message). Queue: restart.md "Queue at 22:32Z".
 - 2026-12-31T22:29Z: Send for v0.2.83 (tree eae0da91): 1222, 0020, 1233 read, nothing stops; not a release yes (readings/send/). Five patches unread; v0.2.82's last commit comes first when it arrives.
 - 2026-12-31T22:29Z: cl-2.infra amendment 2: not signed by me (part 2 installs my key); the issuer asked account C instead.
 - 2026-12-31T22:29Z: compacted once between 21:32Z and 21:34Z (tokens before and after: unknown). Cost: 59.08 USD, 749,529 tokens of context (get_session, 22:29 UTC); paid tools: none.

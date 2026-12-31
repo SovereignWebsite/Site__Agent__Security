@@ -14,6 +14,18 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
+## Queue at 31 Dec 22:32Z (messages of others, data; session ids in the messages)
+Done: v0.2.80 (7ed30046) "stands" sent to cl-2.send.conductor and b.maestro.
+1. v0.2.82 (base tree 848220a7), sealed, read together, answer senders and conductor by message only:
+   - cl-2.send.skill hand-in 3 (Site__Agent__Dev 9b99e3e, cl-2/send.skill/sealed/, opened 75b3a553, five programs, three points to decide) and hand-in 4 (c336a8a, opened 1e44b350, Use Send 0.3.2: say if it belongs in v0.2.82).
+   - cl-2.send.feedback FILE 3 only (Site__Agent__Conductor fa30584, cl-2/send.feedback/sealed/2026-12-31-3.cl-2.security.enc, opened 23a8c149). Sweep must do nothing if the persona list is missing/empty/unreadable; browser without indexedDB.databases(). Files 1, 2 dropped. cl-2.send.persona says yes.
+   - Privacy page names the sites that share the Google sign-in (Dinis, event e1a536ad): check words true, /about/privacy/ = /learn/security/. 2bfe2f27 dropped.
+2. openrouter.platform row: one patch 0f3518f3 on 3dbe05f (Site__Agent__Conductor b7cb1965, cl-2/send.openrouter/work/row/): 2be1c3d6, d50ea0e1, then 94f0bdc9 vs a98ed214 and ff3cacd9 vs ac8a4bb9 (differences). Line on 434eb186 (02785767): do not read.
+3. Licence: amendment-1 of cl-2.send.feedback (LtO 4bb8475, sha 152d9838; my C2; event e0ba932a). L1 second reading: LtO tools/issue.py hook block at 93b1157 (code d5297dc), commit of mine naming d5297dc.
+4. riskmandate 1.41.39 (tree 2a352fe1), 1.41.40 (74e89096, compare viewer files with Site__Tool__Images fd29e51), 1.41.41 (d078aab4): Site__Agent__Dev 18dc8f6, cl-2/rm.site/work/. One signed line each in now.md + one line to cl-2.rm.conductor (session_01Kw9UwENgFh1uLCjzmAKRY4).
+5. Send v0.2.83 and later: 1248 (8ead3436) with 1238, 1209; 1249 /kept/; 1243 swap.js; 1246 question; 1247 plan (keep an OpenRouter key in browser?); 1239; 1236; Ask Send; 1234 limits.mjs; 1240; Video Recorder v0.2.4.
+6. Questions: cl-2.send.feedback "Answers for one browser" (points 1-4, advise v0.2.83?); cl-2.send.tools #531 (Wi-Fi picture without end); cl-2.skills.conductor sealed form-0.8 (d445d376, nothing waits); send.feedback's v0.2.83 sealed patch to come.
+
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
 - Done, all pass (with the standing note licence/environment.json): b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam, cl-2.crm.design-agencies, cl-2.licence-to-operate (the issuer, session_01Kw9UwEBQLuKRq4bXWMM55d, Site__Agent__Licence-to-Operate).
