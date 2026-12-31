@@ -38,13 +38,17 @@
     },
     "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
   },
-  "result_after_follow_up": "conditions",
+  "result_after_follow_up": "pass",
   "follow_up": {
     "checked_at": "2026-12-31T20:01Z",
     "checked": [
       "setup.json at Conductor b4c7e9889 (last change, signed, verifies G).",
       "The lane is the draft's sentence word for word; credentials_used and secrets_incidents are there.",
       "C2 binds a later act (taking two vault keys), and it holds none: it does not stand in the way of issue, and stays."
-    ]
+    ],
+    "c2_note": {
+      "at": "2026-12-31T20:04Z",
+      "note": "Pass for issue. C2 does not hold issue: it holds no vault or lane key (its records), and its role.md forbids using one before Dinis says by name that it comes to it. C2 stays as a note for that later act: before it takes the keys of the two vaults, Dinis's yes naming them, the licence naming the vaults, and the keys sealed to the maestro too. Text unchanged (03fe925c)."
+    }
   }
 }
