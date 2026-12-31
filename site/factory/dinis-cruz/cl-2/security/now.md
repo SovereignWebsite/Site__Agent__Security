@@ -43,6 +43,7 @@ Updated 2026-12-09 15:32 UTC (date -u). Gen 13, session https://claude.ai/code/s
 - 29 to 31 Dec (entry written 31 Dec 14:22 UTC): read only, no verdicts committed: a wording check for cl-2.infra; comments to cl-2.licence-to-operate gen 16 on its account B licence drafts and two condition sentences. Declined pending Dinis's word typed in this session: reading material that goes live (b.maestro holds the queue) and an account A licence review.
 - 2026-12-31T17:34Z: Dinis lifted the licence-round hold (event 057cbe42, b.maestro's session, 'Yes to all eight license points', read at source). Signed cl-2.rm.conductor gen 1 at Licence-to-Operate bed1b39 (sha256 8322973a...): pass, guidance G1 to G4. Reading releases and patches still waits for his word in this session.
 - 2026-12-31T17:35Z: re-signed cl-2.rm.conductor gen 1 at Licence-to-Operate b824d5b (sha256 3ec38841...): pass, guidance G1 to G5; replaces the bed1b39 signature (558711d).
+- 2026-12-31T17:36Z: signed cl-2.observability gen 1 (Licence-to-Operate d4a8fc2, sha256 9536c2a5...): pass, guidance G1 to G5.
 - Open: own licence round with cl-2.licence-to-operate gen 15 (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes in this session); cl-2.crm.ux gen 5 guidance not yet answered; cl-2.aws.dev first real run (licence/cl-2.aws.dev/poc/6-real-first-run.json); cl-2.services.padel gen 2 S1 (Dinis).
 
 ## Gen 11
