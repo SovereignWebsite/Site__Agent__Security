@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T20:39Z: v0.2.82 record now says what of account C's own work is in the tree (second reading T-108 received: no finding that stops).
 - 2026-12-31T20:38Z: Observatory a6def52b and b293e61b: yes.
 - 2026-12-31T20:37Z: riskmandate.ai 1.41.37 (55355f13) and 1.41.38 (b612d1a1): yes, one hand of two (readings/riskmandate/).
 - 2026-12-31T20:35Z: rm.vault gate runs.py 3e9f773a tried: yes (readings/rm.vault/).
