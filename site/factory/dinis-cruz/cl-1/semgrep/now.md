@@ -1085,3 +1085,4 @@
 - 11:39 UTC a private matter, for cl-1.send.usage: sealed code read; one change asked before yes. Plaintext deleted. By message.
 - 11:39 UTC SG/Send Tools menu (send-design-tools-menu b047425f): yes for v0.2.74, rel=noreferrer asked for the one outside link. Two private matters noted (cl-1.jml, cl-1.maestro). By message.
 - 11:40 UTC cl-1.send.crm #848 code (answers into Messages, 9a6168bc on send-274-panel): yes for v0.2.75. A private matter, for cl-1.send.usage. By message.
+- 11:41 UTC a private matter, for rm.site. By message.
