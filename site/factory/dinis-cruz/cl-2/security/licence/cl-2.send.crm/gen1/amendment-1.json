@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.send.crm@dinis",
+ "generation": 1,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2026-12-31T23:54Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "8ecdf09",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/amendment-1.draft.json",
+  "sha256": "eae2cbcf5a86d50c1896a23c860cd562df830e8a1b930be338c5750af4662426"
+ },
+ "result": "pass",
+ "checked": [
+  "The amended licence's sha256 matches (614e7365...).",
+  "Dinis's words read at source: event fe38cd10-9895-8998-a1d8-c593b1dd0be1, 16 Dec 00:22:11 UTC, 'You guys don't need to ask again ... It's okay for everybody here'; the standing yes stands in Site__Agent__Maestro CLAUDE.md.",
+  "It adds one new private vault with made-up people, one token for that use, one server; the two handed-over vaults stay outside."
+ ],
+ "conditions": [],
+ "guidance": [
+  "G1 the token stays in the process that uploads: never in the environment of code under test, a commit, a message or a log.",
+  "G2 check the server is the one named before each push."
+ ],
+ "not_checked": [
+  "The token, its value and what else it could do.",
+  "The vault (not yet made).",
+  "The other three reviews."
+ ]
+}
