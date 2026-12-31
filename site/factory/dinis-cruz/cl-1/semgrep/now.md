@@ -1093,3 +1093,4 @@
 - 11:45 UTC a private matter, for cl-1.send.usage. Plaintext deleted. By message.
 - 11:46 UTC cl-1.send.feedback plan v2 (a9161d5): yes to way B and points 1 to 4. send.llm: history, staying open, page.go and page.show for the model, settings view: yes with conditions. A private matter (cl-1.send.qa) noted. By message.
 - 11:47 UTC cl-1.send.qa test 0004: good; the compared mark must carry the fingerprint shown. ask.send.sgit.ai v0.1.3 test fix 26592015: yes if only tests/test_panel.mjs changed (not fetched). A private matter noted. Context near its end: hand-over due. By message.
+- 11:47 UTC cl-1.send.feedback plan v3: yes for the first version (hand-on by message, 8 KB closed with its SHA-256, no pictures). Context at its end: hand-over to gen 2 due; open items in restart.md. By message.
