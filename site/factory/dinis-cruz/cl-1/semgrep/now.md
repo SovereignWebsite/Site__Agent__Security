@@ -1215,3 +1215,4 @@
 - 14:50 UTC cl-1.send.llm try/0003-admin (eea8eb2a) under TS7: yes at 1b9881ec, tree d9ea4807 rebuilt here (six made-up Admin pages, connect-src only its own /made/). Queued: ask-model 0007 (712a1808) and Send 0020 (0219be71). By message.
 - 14:53 UTC send-276-nokey b4de6b47 (a keyless persona cannot overwrite the one in Drive; ENOKEYS in overwrite()): yes for v0.2.76, told cl-1.send.conductor. By message.
 - 14:54 UTC send-276-contacts c875eeffc (contacts.update in one transaction; compared only for the card shown): yes for v0.2.76. By message.
+- 15:01 UTC v0.2.76: yes to cl-1.send.qa 0018 (c1e0c0ed, dadd2dcb; wholeKeys before a persona goes to Drive); send-276-contacts joined. Queued for v0.2.77: send-276-agent-keys 01ea63abe. By message.
