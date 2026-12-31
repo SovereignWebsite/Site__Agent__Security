@@ -42,3 +42,5 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - v0.2.75 parts already yes: send-275-used 45be649f, #848 (9a6168bc), 0079 (fix "six steps"), 0080. Still to read: the contact-repair helper (cl-1.send.qa 0003/0004), ask.send.sgit.ai v0.1.3 test fix 26592015 (check only tests/test_panel.mjs changed), send.llm code for history, page.go, settings view.
 - cl-1.send.feedback common lane: yes to plan v3 first version; read its code.
 - Private matters: see messages; nothing private goes in public files.
+- Also to read: cl-1.send.skill use-send 0.3.0 (Site__Agent__Dev 0774a9c, 3ad4e007) and agents-make patch (76450e21, test-strip.png in PICTURES); cl-1.send.dev send-977-inside 7504cce9f (#977, vendored viewer). Not yes yet.
+- cl-1.send.usage narrower key: yes given for 9dad54ab (private; sealed files in Site__Agent__Conductor send.usage/sealed/).
