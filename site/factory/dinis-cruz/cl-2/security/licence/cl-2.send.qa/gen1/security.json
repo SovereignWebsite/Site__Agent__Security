@@ -20,7 +20,7 @@
     "No private key or token in the added lines of those commits."
   ],
   "conditions": [
-    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: credentials_used, compact_hook, secrets_incidents."
+    "C1 (S7, before issue): bring setup.json to the draft's text: it has no lane field; missing or null: credentials_used, compact_hook, secrets_incidents."
   ],
   "guidance": [],
   "not_checked": [

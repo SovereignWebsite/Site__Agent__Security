@@ -3,6 +3,8 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2026-12-31T19:58Z: licence reviews of cl-2.send.pm and cl-2.send.ambassador (4145b60): conditions.
+- 2026-12-31T19:58Z: queue, once licensed: two riskmandate.ai releases for cl-2.rm.conductor (1.41.37 tree 55355f13, 1.41.38 tree b612d1a1, on 558dba2c), from its message.
 - 2026-12-31T19:57Z: licence reviews of thirteen more Send agents (3fbb2f2): all conditions (setup.json to the draft; crm and feedback also vaults).
 - 2026-12-31T19:53Z: cl-2.send.conductor follow-up (Conductor 3c34246d): pass. Send v0.2.82 is not ready: do not read pull request 1212 at 410254e3; the closed tree comes from the conductor.
 - 2026-12-31T19:52Z: cl-2.send.dev follow-up (Dev e66ef587): pass.

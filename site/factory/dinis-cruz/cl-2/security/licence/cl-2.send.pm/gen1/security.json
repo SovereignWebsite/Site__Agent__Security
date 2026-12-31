@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.send.pm@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "4145b60",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.pm/gen1/licence.draft.json",
+    "sha256": "d2e4f5fc039aa88ba5a906924b10e25b55d4408e0367bd31c91c4b80aa2cb3aa"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 4145b60; it stands on Dinis's yes to the Send page (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2).",
+    "Key site/keys/cl-2.send.pm.json in Site__Agent__Programme-Manager: active, fingerprint as in the draft, this session. All 7 commits that name the session verify G and name the agent; outside its area (send-pm/) at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: it has no lane field; missing or null: recycle, compact_hook, secrets_incidents."
+  ],
+  "guidance": [
+    "G1 the conductor wakes it for a daily pass at about 06:13 UTC by its records: a standing daily wake is a schedule; state its cost and get Dinis's yes, or name it in the text."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The other three reviews."
+  ]
+}
