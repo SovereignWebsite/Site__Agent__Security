@@ -44,7 +44,7 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - Private matters: see messages; nothing private goes in public files.
 - Also to read: cl-1.send.skill use-send 0.3.0 (Site__Agent__Dev 0774a9c, 3ad4e007) and agents-make-2 patch (227699db, replaces 76450e21; test-strip.png 9ee8d0c6 in PICTURES); cl-1.send.dev send-977-inside 7504cce9f (#977, vendored viewer). Not yes yet.
 - cl-1.send.usage narrower key: yes given for 9dad54ab (private; sealed files in Site__Agent__Conductor send.usage/sealed/).
-- Also: cl-1.send.tools 0003 to 0007 at Site__Agent__Conductor 80aa679 (tree 3c0791a0), to read on the moved hashes after v0.2.74; size rule: 25M open, 25M to 50M after a warning and a press. Then #538 login form.
+- Also: cl-1.send.tools 0003 to 0008 (0008 815f8f40, Site__Agent__Conductor 39ae04e; tree after six 7e0f23bb), to read on the moved hashes after v0.2.74; size rule: 25M open, 25M to 50M after a warning and a press. Then #538 login form.
 - cl-1.send.qa tests for the contact repair: 0003, 0004 second form (28f8f996), 0005 (50b25070, Site__Agent__Conductor 2102c54). The repair must re-read AND refuse when the card changed; all three must pass.
 - cl-1.send.drive send-275-lang b66a99039 (#74, look.lang): read the code; my design word: ?lang= must not write the stored persona language, only a press.
 - Yes given, with hashes (sha256 prefixes of patches, or commit/tree ids):
