@@ -1120,3 +1120,4 @@
 - 12:23 UTC riskmandate.ai 1.41.35 second build: One job v7 (e2344c4a, words only) and tree aa51921b (rebuilt, matched) yes. Round 369 first scan on a73992f0: pass, 33 new findings, all false positives (frame-put copies, tests, the escaped answer link, a module name); baseline updated, rescan running. By message.
 - 12:24 UTC send.llm 0016 (a typed secret counts as unsent; Enter on / alone chooses nothing, 39e42d56) yes; 0013 and 0014 re-based (1510957d, 299e44cf) yes, same content. By message.
 - 12:25 UTC cl-1.send.openrouter chat page v0.1.0 (f915948b, a new repository on its own address): yes for that hash. By message.
+- 12:26 UTC rm 1.41.34 c8a5356f (rebuilt, matches) yes once the new sentence on Claude's switch names its source; 1.41.35 3889f9c0 (rebuilt, matches) yes. OpenRouter chat page f915948b: my yes withdrawn, a new hash comes. send-274-panel-2 63f8ca42: both points right; asked about cl-1.send.qa's two other faults. By message.
