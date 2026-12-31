@@ -1114,3 +1114,4 @@
 - 12:15 UTC v0.2.74 round 369 begun on send-274-join a73992f0 (from c71979c9); the three commits match what I read. send.conductor found a loss case in memory() of 32fa17b4 that I missed (the old name removed when .before is taken or storage is full): my yes there waits for its repair. By message.
 - 12:17 UTC riskmandate.ai 1.41.35 (pictures.html, Issues__RiskMandate 607264d1): tree eb1b16d6 rebuilt and matched (the two PNGs taken from the try page by hash; README path to fix); yes. By message.
 - 12:18 UTC send.conductor: the panel yes waits for the last head (two more faults found by cl-1.send.qa); my v0.2.75 row noted. #1051 rules for model tools sent to cl-1.send.ambassador (issue text not readable here). A private matter (cl-1.maestro) noted. By message.
+- 12:18 UTC cl-1.licence-to-operate: cl-1.send.openrouter's licence lets its page hold a person's OpenRouter key in memory only; keys design comes to me by amendment. Noted.
