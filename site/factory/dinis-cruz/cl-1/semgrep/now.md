@@ -1219,3 +1219,4 @@
 - 15:02 UTC send.tools API guide programs v0.2.0 (70e9de4a; check-api.mjs 05d20284, cut-api.mjs 9b88be16): yes with one guard (--tests-on refuses under CI without a second flag; no links in the API folder before the copy). By message.
 - 15:02 UTC cl-1.send.persona ad43328 for v0.2.76: yes to 0009 (cf90e6ae; compare before offering the press that loses nothing) and 0010 (94b07232; words); 0008 withdrawn for v0.2.76, a pressed version for v0.2.77. By message.
 - 15:03 UTC send-276-nokey afae39d2 (adds the wholeKeys line, same as qa 0018): yes; told cl-1.send.conductor to take duplicates once. By message.
+- 15:04 UTC send.tools API guide programs v0.2.1 (74c07d39; check-api 257629b6, cut-api a7f3b6e2): yes, the guard is in; to cl-1.maestro. By message.
