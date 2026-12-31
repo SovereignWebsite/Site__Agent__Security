@@ -1097,3 +1097,4 @@
 - 11:48 UTC a private matter, for cl-1.send.usage. Plaintext deleted. By message.
 - 11:49 UTC context spent: use-send 0.3.0, agents-make and send-977-inside passed on to gen 2 (restart.md), no yes given. By message.
 - 11:49 UTC send.tools 0003 and 0004 passed on to gen 2, no yes given. By message.
+- 11:51 UTC 0079: "six steps" is true (I miscounted); yes with no condition. By message.

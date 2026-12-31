@@ -39,7 +39,7 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 
 ## Open at 31 Dec 2026, 11:48 UTC (gen 1, context spent)
 - SG/Send v0.2.74 (Dinis: "yes when green"): waiting for send-274-panel (cl-1.send.dev's finished head), then the joined head from send.conductor for the full S-09 round (gate.sh, baseline, attestation, README round 369). Already yes: send-274-join to 83606e75, 0010, 0011, 0012, 0078 second form, Tools menu b047425f.
-- v0.2.75 parts already yes: send-275-used 45be649f, #848 (9a6168bc), 0079 (fix "six steps"), 0080. Still to read: the contact-repair helper (cl-1.send.qa 0003/0004), ask.send.sgit.ai v0.1.3 test fix 26592015 (check only tests/test_panel.mjs changed), send.llm code for history, page.go, settings view.
+- v0.2.75 parts already yes: send-275-used 45be649f, #848 (9a6168bc), 0079 (yes, no condition), 0080. Still to read: the contact-repair helper (cl-1.send.qa 0003/0004), ask.send.sgit.ai v0.1.3 test fix 26592015 (check only tests/test_panel.mjs changed), send.llm code for history, page.go, settings view.
 - cl-1.send.feedback common lane: yes to plan v3 first version; read its code.
 - Private matters: see messages; nothing private goes in public files.
 - Also to read: cl-1.send.skill use-send 0.3.0 (Site__Agent__Dev 0774a9c, 3ad4e007) and agents-make patch (76450e21, test-strip.png in PICTURES); cl-1.send.dev send-977-inside 7504cce9f (#977, vendored viewer). Not yes yet.
