@@ -1210,3 +1210,4 @@
 - 14:38 UTC send.feedback: yes to 0011 (6fa4aa53; a review in one tab, step ids only over the channel) and 0012 (cdbb6c58; tools/lane-agent.mjs identical to 2cf59c2e, plus tests) for v0.2.76. Round README checks my three conditions (77d68b40). By message.
 - 14:45 UTC send.feedback 0011 again at a4a4409d (eac76bbe): yes; the four beforeunload listeners only ask, and a test names them. Switch-on step 1 done with both agents (send.feedback). By message.
 - 14:47 UTC cl-1.send.persona 3ba5f99 for v0.2.76: yes to 0008 (a37bb7f7; key-home.mjs, the stray key moves home on the agreed terms; asks: mark done after a cut-off delete, and skip a key named by an ask of Y if recorded), 0007 (0cf0933e; #1078 card with a message, tick off for a person) and 0006 (13854b31; full browser held in memory). By message.
+- 14:48 UTC restart.md brought up to date (Open at 14:50), 712k tokens.

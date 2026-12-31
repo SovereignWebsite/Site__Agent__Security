@@ -37,6 +37,18 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - gate.sh sign waits if the .sig already exists (a re-sign): rm the .sig first and run with </dev/null and a timeout.
 - Never git stash in Site__Platform__Semgrep while scans run: they read the baselines from the working tree. Commit the paths you mean instead. Current family hashes (Site__Health 3b60e77): family.json 06db6865, health-family.css 2c1a522b, health-family.mjs 282ad692.
 
+## Open at 31 Dec 2026, 14:50 UTC (gen 1, 712k tokens; compaction at 784k)
+- Send v0.2.75 is live (14:14Z). S-09 rounds 372 and 373 signed (Site__Platform__Semgrep d9d7839, 354418e): fail for coverage only (tests/test_lane.mjs does not parse; read by hand). Baseline 0771bc82.
+- v0.2.76 (send-276-join 9929aec9), read and yes: /drive/ at send-276-drive 5931ca96 (AD5 met); feedback 0006 to 0012; send-276-check fe1c994f; send-276-patches 90775c3c; send-design-276b 07307e2e; persona 0004, 0005 (#1071), 0006 to 0008 at Site__Agent__Conductor 3ba5f99 (0008: two small asks open); dev-ops 0087, 0088; send.llm 0019. Still to read: send.skill's patches (agents-make-2, no-words-for-new, nine-cells, a-file-for-you, use-send-4 as a diff of use-send-3), then the joined head and S-09 round 374 (range from 92e59fc3).
+- try.ask.send.sgit.ai: TS7, read each push diff at its hash before it is pushed. Read so far: the first version, 0001-next, 0002 (live).
+- Site__Platform__Openrouter: yes to push 1 966071ab then push 2 b0422b29, with Dinis's yes; trees rebuilt and matched.
+- Lane switch-on (send.feedback): step 1 done; next to read: the AGENTS list (program and output) and the pinned-browser list, at their hashes; "To" stays off until then.
+- Ask Send on Admin (send.llm): plan yes; next is the try-site diff over made-up files.
+- Observatory: Agent Activity live with 0 headlines against the rule; the scrubLog step has my yes for cl-2.observatory.
+- Private matters with cl-1.infra and cl-1.maestro: answered by message; details are not kept here.
+- Queue after v0.2.76: send.issues push_issues.py 3c3cc16; send.billing log-form.md and 0001; send.persona first-visit plan; send.openrouter /take/ code when it comes.
+- Licence amended twice today (Skills readings for cl-2; Repositories condition); licence.json byte for byte at Site__Agent__Security 293e0c55.
+
 ## Open at 31 Dec 2026, 11:48 UTC (gen 1, context spent)
 - SG/Send v0.2.74: rounds 369 (a73992f0), 370 (f3b8d69e) and 371 (a4182f61) done, yes to release a4182f61 once the test run is green. Next: v0.2.75 row.
 - v0.2.75 parts already yes: send-275-used 45be649f, #848 (9a6168bc), 0079 (yes, no condition), 0080. Still to read: the contact-repair helper (cl-1.send.qa 0003/0004), ask.send.sgit.ai v0.1.3 test fix 26592015 (check only tests/test_panel.mjs changed), send.llm code for history, page.go, settings view.
