@@ -173,11 +173,11 @@
   },
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "round for gen 13 open (draft in Licence-to-Operate, 31 Dec); accountant and JML conditions answered 2026-12-31T17:41Z; R1 (Dinis's yes to the lane sentence, in this session) open; not issued"
+    "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
+    "commit": "27bc213",
+    "state": "draft; reviews read as conditions answered; R1 (Dinis's yes to the lane sentence, in this session) open; not issued"
   },
-  "updated_at": "2026-12-31T17:41Z",
+  "updated_at": "2026-12-31T17:42Z",
   "previous_generation": {
     "generation": 12,
     "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -187,5 +187,6 @@
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
   "model": "the model Dinis named on 9 Dec, 15:27 UTC",
-  "lane_status": "The sentence of the licence draft of 31 Dec 17:38 UTC. The part from 'Also:' on takes effect only on Dinis's yes in this session; until then only the licence-round lane applies and nothing that goes live is read."
+  "lane_status": "The sentence of the licence draft of 31 Dec 17:38 UTC. The part from 'Also:' on takes effect only on Dinis's yes in this session; until then only the licence-round lane applies and nothing that goes live is read.",
+  "secrets_incidents": []
 }
