@@ -14,7 +14,7 @@
     "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
     "when": "2026-12-07 ~13:58 UTC"
   },
-  "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate.",
+  "lane": "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate. Also: reads the plans, releases, deploy patches and skills that account B takes over from account A, the releases of Send at their exact commit included, and its key is the reader's key of the gate of Site__Skills.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "start_prompt": "b.maestro gen 14's start prompt in this session (gen 12); gen 1's: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/start-prompts/cl-2.security.md",
   "home_repository": {
@@ -143,14 +143,15 @@
       }
     ]
   },
-  "title": "<health> <activity> 🔐 cl-2.security@dinis (gen 12): <state>",
+  "title": "<health> <activity> 🔐 cl-2.security@dinis (gen 13): <state>",
   "wake": "none; wakes on messages only",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "the model Dinis named on 9 Dec, 15:27 UTC (via b.maestro gen 14); read the served model from get_session",
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
-    "cost_line": "now.md, the Cost line in the current generation's section (## Gen N); the older ## Cost section is gen 2's record"
+    "cost_line": "now.md, the Cost line in the current generation's section (## Gen N); the older ## Cost section is gen 2's record",
+    "paid_run_rule": "any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes in this session first"
   },
   "recycle": {
     "mark": null,
@@ -174,9 +175,9 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "round opened by cl-2.licence-to-operate gen 15 at 15:14 UTC 9 Dec; Security stand-in, Accountant and JML pass at 15:16 UTC; ABP R1 waits on Dinis's yes in this session"
+    "state": "round for gen 13 open (draft in Licence-to-Operate, 31 Dec); accountant and JML conditions answered 2026-12-31T17:41Z; R1 (Dinis's yes to the lane sentence, in this session) open; not issued"
   },
-  "updated_at": "2026-12-09T15:32Z",
+  "updated_at": "2026-12-31T17:41Z",
   "previous_generation": {
     "generation": 12,
     "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -185,5 +186,6 @@
     "swap": "19b599f"
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
-  "model": "the model Dinis named on 9 Dec, 15:27 UTC"
+  "model": "the model Dinis named on 9 Dec, 15:27 UTC",
+  "lane_status": "The sentence of the licence draft of 31 Dec 17:38 UTC. The part from 'Also:' on takes effect only on Dinis's yes in this session; until then only the licence-round lane applies and nothing that goes live is read."
 }

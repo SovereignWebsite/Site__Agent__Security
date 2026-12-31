@@ -24,15 +24,15 @@
   "signing_fingerprint": "sha256:4a8a397438455379",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "d925c0b",
-  "state": "gen 13 up (15:32 UTC 9 Dec); key swap 19b599f signed by gen 12; own licence round next with cl-2.licence-to-operate gen 15/16; open: own ABP R1 (Dinis, in this session), cl-2.crm.llm-dev gen 8 review (issuer to route), cl-2.crm.ux gen 5 guidance, cl-2.aws.dev first real run, cl-2.services.padel gen 2 S1",
+  "state": "gen 13 up: licence-round reviews on the issuer's asks; own licence round open (R1: Dinis's yes to the lane sentence); readings of releases and patches wait for that word",
   "waiting_on": [
     {
-      "what": "ABP R1: Dinis's lane word typed in this session",
+      "what": "R1: Dinis's yes to the lane sentence in setup.json, typed in this session",
       "who": "Dinis Cruz",
-      "since": "2026-12-09T15:11Z (asked again in gen 12's session; does not carry across generations, ABP e13d818)"
+      "since": "2026-12-09T15:11Z, sentence widened in the draft of 31 Dec"
     }
   ],
   "recycle": "none: no recycling (Dinis via b.maestro gen 14, 9 Dec 15:27 UTC); Claude's autocompaction does the work. After a compaction: reload CLAUDE.md, restart.md top block, now.md top, setup.json; note it in now.md",
-  "updated": "2026-12-09T15:32Z",
+  "updated": "2026-12-31T17:41Z",
   "previous_generation": "gen 11 (https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm), hand-over 0b9a5c3, key kept as site/keys/retired/cl-2.security-gen11.json; gens 5 to 10 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }

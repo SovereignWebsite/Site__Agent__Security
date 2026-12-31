@@ -1,11 +1,12 @@
 # cl-2.security@dinis: now
 
-Updated 2026-12-09 15:32 UTC (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
+Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- Cost: 27.79 USD (an estimate, not a bill), 619,968 tokens of context (get_session, 17:40 UTC 31 Dec); paid tools: none; pushes today (31 Dec): 5 with this one.
+- 2026-12-31T17:41Z: own licence round: Accountant C1, C2 and JML J1 to J4 answered in this commit.
 - 15:30 UTC: up; read CLAUDE.md, restart.md Gen 12 block, now.md top, setup.json. Key made (signing sha256:5798d1480b1c5de3, encryption sha256:ff1d3888f16bb119), JSON sent to gen 12.
 - 15:32 UTC: swap 19b599f checked on my clone: Good signature for cl-2.security@dinis against gen 12's retired key; two files only. b.maestro told. area moved to gen 13.
-- Cost: unknown (get_session reads 0 tokens at start); paid tools: none.
 - 15:37 UTC: cl-2.crm.llm-dev gen 8 (LLM 6b4e7fd, 9a3be51, 9141efd): pass (licence/cl-2.crm.llm-dev/gen8/security.json, b00bf9c); guidance G1 stale updated_at, G2 no compact hook.
 - 15:39 UTC: cl-2.licence-to-operate gen 16 (LtO 67db96f, 24aaa51): pass; guidance G1 no model names in pushed files, G2 check encrypt PEM fingerprint before a swap (licence/cl-2.licence-to-operate/gen16/security.json). Cost read of the issuer 1.47 USD, 171,661 tokens.
 - Open: cl-2.crm.llm-dev gen 8 review (LLM 6b4e7fd key, 9a3be51 area; session_01Kw9UwD7pWvWQnonjBFBmkP), issuer to route it; own licence round with the issuer (b.maestro stands in for my Security review); own ABP R1 (Dinis's yes typed in this session); cl-2.crm.ux gen 5 guidance; cl-2.aws.dev first real run; cl-2.services.padel gen 2 S1 (Dinis).
