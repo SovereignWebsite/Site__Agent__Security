@@ -1216,3 +1216,4 @@
 - 14:53 UTC send-276-nokey b4de6b47 (a keyless persona cannot overwrite the one in Drive; ENOKEYS in overwrite()): yes for v0.2.76, told cl-1.send.conductor. By message.
 - 14:54 UTC send-276-contacts c875eeffc (contacts.update in one transaction; compared only for the card shown): yes for v0.2.76. By message.
 - 15:01 UTC v0.2.76: yes to cl-1.send.qa 0018 (c1e0c0ed, dadd2dcb; wholeKeys before a persona goes to Drive); send-276-contacts joined. Queued for v0.2.77: send-276-agent-keys 01ea63abe. By message.
+- 15:02 UTC send.tools API guide programs v0.2.0 (70e9de4a; check-api.mjs 05d20284, cut-api.mjs 9b88be16): yes with one guard (--tests-on refuses under CI without a second flag; no links in the API folder before the copy). By message.
