@@ -9,9 +9,9 @@
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
+    "commit": "edf17ca",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
-    "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
+    "sha256": "17e9c0daf5306f50fc0f1c256edcb0c70e1f5b9d82cb55e16a2cf352ab434148"
   },
   "result": "conditions",
   "checked": [
@@ -29,20 +29,29 @@
     "The vaults, sealed files and patches' code.",
     "The other three reviews."
   ],
-  "re_signed": {
-    "at": "2026-12-31T20:00Z",
-    "from": {
-      "commit": "3fbb2f2",
-      "sha256": "1dc54b2872bb808d06e52f67c75de67efd503f57948cf4ed881c1432c28ef6d5"
+  "re_signed": [
+    {
+      "at": "2026-12-31T20:00Z",
+      "from": {
+        "commit": "3fbb2f2",
+        "sha256": "1dc54b2872bb808d06e52f67c75de67efd503f57948cf4ed881c1432c28ef6d5"
+      },
+      "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
     },
-    "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
-  },
-  "result_after_follow_up": "conditions",
+    {
+      "at": "2026-12-31T20:08Z",
+      "from": {
+        "commit": "bdbec42",
+        "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
+      },
+      "note": "One condition changed: a model a page offers or a trial compares may be named in files. I agree."
+    }
+  ],
+  "result_after_follow_up": "pass",
   "follow_up": {
-    "checked_at": "2026-12-31T20:01Z",
+    "checked_at": "2026-12-31T20:08Z",
     "checked": [
-      "setup.json at Conductor f9ec87f72 (last change, signed, verifies G).",
-      "Its lane is still not the draft's sentence, and secrets_incidents is still missing."
+      "setup.json at Site__Agent__Conductor 331ab01b (signed, verifies G): the lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
     ]
   }
 }

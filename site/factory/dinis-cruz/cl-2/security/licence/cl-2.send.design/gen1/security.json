@@ -37,12 +37,12 @@
     },
     "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
   },
-  "result_after_follow_up": "conditions",
+  "result_after_follow_up": "pass",
   "follow_up": {
-    "checked_at": "2026-12-31T20:01Z",
+    "checked_at": "2026-12-31T20:08Z",
     "checked": [
-      "setup.json at Conductor 8bc2140ec (last change, signed, verifies G).",
-      "Its lane is still not the draft's sentence, and credentials_used and secrets_incidents are still missing."
-    ]
+      "setup.json at Site__Agent__Conductor 048acfe2 (signed, verifies G): the lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
+    ],
+    "left": "licence and recycle are still null: bookkeeping, guidance only."
   }
 }
