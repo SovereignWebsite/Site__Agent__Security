@@ -46,3 +46,4 @@ Hand over just before 600k tokens (the account A rule since 11 Dec, as in my lic
 - cl-1.send.usage narrower key: yes given for 9dad54ab (private; sealed files in Site__Agent__Conductor send.usage/sealed/).
 - Also: cl-1.send.tools 0003 picture tools (#821, now adfde69f at ba1505f; asks to raise opened size to 50M dots, my lean 25M) and 0004 UUID stars (#531, now 08d9d788), Site__Agent__Conductor ba1505f. Not yes yet.
 - cl-1.send.qa tests for the contact repair: 0003, 0004 second form (28f8f996), 0005 (50b25070, Site__Agent__Conductor 2102c54). The repair must re-read AND refuse when the card changed; all three must pass.
+- cl-1.send.drive send-275-lang b66a99039 (#74, look.lang): read the code; my design word: ?lang= must not write the stored persona language, only a press.
