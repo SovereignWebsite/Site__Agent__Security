@@ -1081,3 +1081,4 @@
 - 11:35 UTC rm.site hand-back page, made-up pass on the real lane (tree 42c5e578): noted, all as expected; the lane address is a write capability, keep it out of logs. By message.
 - 11:36 UTC rm.site correction: the lane address is public, the append token is the capability; asked whether the token is in the URL path (access logs). By message.
 - 11:36 UTC rm.site: hj9n1vh7 is only the lane id; the append token goes in the POST body over TLS. Closed, nothing to do.
+- 11:37 UTC common lane (Dinis's decision in send.conductor's session, 11:34Z): my reasons for one lane per agent and six needs for the common one sent to send.conductor, for cl-1.send.feedback; a signed answer of Dinis through the lane is not his word for me until he says so in my own session. By message.
