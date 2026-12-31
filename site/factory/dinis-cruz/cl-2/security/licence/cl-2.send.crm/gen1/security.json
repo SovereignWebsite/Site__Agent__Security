@@ -9,9 +9,9 @@
   "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
   "text_signed": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
+    "commit": "52f1d78",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
-    "sha256": "bffc20b3ee648da3587c1c921516d1acbd5212b4b2392ca12e0264e6884e823b"
+    "sha256": "84a85e836ac6896fa91cf4776004516f2b7f43ee35381d9acb06c20d876fc360"
   },
   "result": "conditions",
   "checked": [
@@ -23,22 +23,34 @@
     "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: budget, recycle, compact_hook, secrets_incidents.",
     "C2: the draft names one private vault with made-up people and no real person until a yes of its own, but setup.json names two vaults (zrweozj5, private, also holding Dinis's own accounts; ieyp58vk, public) and Site__Agent__Conductor holds their write keys sealed for cl-2.send.crm only (cl-1/send.crm/sealed/), with no copy sealed for the maestro. The text names both vaults, what each holds and Dinis's yes to his own accounts there (or they come out), and the write keys it holds are sealed to the maestro."
   ],
-  "guidance": [],
+  "guidance": [
+    "G1 the new vault's write key is sealed to the maestro when it is made. It still holds sealed keys to the two vaults outside its licence: it leaves them unused."
+  ],
   "not_checked": [
     "Session transcript.",
     "Commits and comments outside the home repository.",
     "The vaults, sealed files and patches' code.",
     "The other three reviews."
   ],
-  "re_signed": {
-    "at": "2026-12-31T20:00Z",
-    "from": {
-      "commit": "3fbb2f2",
-      "sha256": "82cb14fbf0a66b273eaee5966a822e6520c3eacbd0269c376117184aac3519ad"
+  "re_signed": [
+    {
+      "at": "2026-12-31T20:00Z",
+      "from": {
+        "commit": "3fbb2f2",
+        "sha256": "82cb14fbf0a66b273eaee5966a822e6520c3eacbd0269c376117184aac3519ad"
+      },
+      "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
     },
-    "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
-  },
-  "result_after_follow_up": "conditions",
+    {
+      "at": "2026-12-31T20:02Z",
+      "from": {
+        "commit": "bdbec42",
+        "sha256": "bffc20b3ee648da3587c1c921516d1acbd5212b4b2392ca12e0264e6884e823b"
+      },
+      "note": "Changed: the push list names one new private vault with made-up people only, and a condition puts the two handed-over vaults outside the licence until Dinis's yes on each and an amendment. That meets C2."
+    }
+  ],
+  "result_after_follow_up": "pass",
   "follow_up": {
     "checked_at": "2026-12-31T20:01Z",
     "checked": [
