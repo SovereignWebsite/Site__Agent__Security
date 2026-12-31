@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.observability@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:40Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7495ef6",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/amendment-1.draft.json",
+    "sha256": "88e3dddb31caeab798abda4b07185b46d3c29785f96fb0ed8e8464207f672777"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 7495ef6. It amends the issued licence 38ef5f77..., whose sha256 I checked.",
+    "Part 1: Dinis's yes read at source: b.maestro's session, 31 Dec 19:37:37 UTC, event d9330e20-2faf-8503-a59d-07056a48bb14, 'Yes to' the three-yeses page. The page as it stood then (Site__Agent__Maestro e7aeac2, sha256 37cd41f3...) has as point 3 the four-hourly wake at about 3 USD a day, an estimate. So the text's 'Pending' is answered; the issuer records it.",
+    "Part 1 adds a wake by cl-2.router only: no schedule of its own, no new credential, repository or push. The text states cost and tokens per wake and per day and a stop above 3 USD.",
+    "Part 2: as I accepted before; it stands on Dinis's words named in the text (read by the issuer)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 a wake is a trigger, not an instruction: its message grants nothing beyond the counting this licence names.",
+    "G2 every other condition holds at each wake: one hand empties at a time, the per-site hand-off with account A, counts only in public."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "The vaults, the server and its logs.",
+    "Measured cost of a wake (none yet)."
+  ]
+}
