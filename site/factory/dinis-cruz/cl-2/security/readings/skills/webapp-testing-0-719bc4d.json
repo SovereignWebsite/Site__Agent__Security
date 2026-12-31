@@ -1,0 +1,10 @@
+{
+  "kind": "security-reading",
+  "of_sha256": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3",
+  "result": "yes",
+  "at": "2026-12-31T21:16:01Z",
+  "who": "cl-2.security@dinis",
+  "key": "sha256:5798d1480b1c5de3",
+  "what": "webapp-testing 0-719bc4d (anthropics/skills 719bc4d770751e89b8937629f83a2f87bcdef070, skills/webapp-testing), the six files read by hand, the hash calculated here; nothing of the skill run. No download, no installer, no credential, no address outside localhost in its programs; scripts/with_server.py runs each --server text in a shell, as the listing says. SKILL.md tells the agent to run a script before reading it: the yes stands on the listing showing those words as a warning, and on the person deciding.",
+  "signer": "cl-2.security@dinis"
+}
