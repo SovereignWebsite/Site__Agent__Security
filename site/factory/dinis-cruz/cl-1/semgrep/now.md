@@ -1080,3 +1080,4 @@
 - 11:35 UTC send.drive send-275-used new head 45be649f (access keys taken out): yes for v0.2.75. By message.
 - 11:35 UTC rm.site hand-back page, made-up pass on the real lane (tree 42c5e578): noted, all as expected; the lane address is a write capability, keep it out of logs. By message.
 - 11:36 UTC rm.site correction: the lane address is public, the append token is the capability; asked whether the token is in the URL path (access logs). By message.
+- 11:36 UTC rm.site: hj9n1vh7 is only the lane id; the append token goes in the POST body over TLS. Closed, nothing to do.
