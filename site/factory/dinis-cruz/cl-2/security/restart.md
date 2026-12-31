@@ -9,8 +9,8 @@
 7. In now.md, at take-over and at each update, a cost line: "Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC by date -u); paid tools: none; pushes today: N." (cl-2.accountant and cl-2.jml asked for it at gen 3 and gen 4.) Start the hand-over just before 380k.
 
 ## Current (gen 13, 2026-12-31T19:39Z, no recycling)
-- Licence-round reviews done. Own licence: draft SHA-256 202d4b6f, not issued. setup.json matches it (lane, limits).
-- Dinis's yes to the lane is given (b.maestro's session, event d9330e20-2faf-8503-a59d-07056a48bb14; counts by his 12 Dec rule). No readings before the licence.
+- LICENSED 2026-12-31T20:06Z: licence/licence.json. Read the ledger before a critical action. Releases may be read, under the conditions (setup.json limits).
+- Dinis's yes to the lane is given (b.maestro's session, event d9330e20-2faf-8503-a59d-07056a48bb14; counts by his 12 Dec rule).
 - Queue: top of now.md.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 

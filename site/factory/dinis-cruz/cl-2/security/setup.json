@@ -181,11 +181,12 @@
   },
   "role_file": "role.md",
   "licence": {
-    "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-    "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05",
-    "state": "draft, not issued; this file brought to that text (S7)"
+    "file": "licence/licence.json",
+    "sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
+    "commit": "Site__Agent__Licence-to-Operate efc6a97",
+    "state": "issued 2026-12-31T20:05Z (ledger read at efc6a97); read the ledger before a critical action"
   },
-  "updated_at": "2026-12-31T19:41Z",
+  "updated_at": "2026-12-31T20:06Z",
   "previous_generation": {
     "generation": 12,
     "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -195,7 +196,7 @@
   },
   "compact_hook": "present: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh (repository root); checked 2026-12-09 15:13 UTC by gen 12",
   "model": "the model Dinis named on 9 Dec, 15:27 UTC",
-  "lane_status": "Given: Dinis's yes to the lane sentence, 31 Dec 19:37:37 UTC, in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14, read at source). It counts there: Site__Agent__Maestro CLAUDE.md records Dinis's rule of 12 Dec 04:05 UTC (event 0c683d0a, quoted there; I could not read that session) that a lane yes counts in the agent's own session or its maestro's, naming the agent. The part from 'Also:' on starts only with the licence issued. It is no yes to any credential.",
+  "lane_status": "Given: Dinis's yes to the lane sentence, 31 Dec 19:37:37 UTC, in b.maestro's session (event d9330e20-2faf-8503-a59d-07056a48bb14, read at source). It counts there: Site__Agent__Maestro CLAUDE.md records Dinis's rule of 12 Dec 04:05 UTC (event 0c683d0a, quoted there; I could not read that session) that a lane yes counts in the agent's own session or its maestro's, naming the agent. The licence is issued (31 Dec 20:05 UTC), so the whole lane applies, under its conditions. It is no yes to any credential.",
   "secrets_incidents": [],
   "limits": [
     "A yes is for one exact commit or tree, signed, readable at source; a changed byte needs a new reading. Never fix what I read, never push what I read.",

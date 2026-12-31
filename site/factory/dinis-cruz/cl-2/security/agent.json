@@ -24,15 +24,9 @@
   "signing_fingerprint": "sha256:5798d1480b1c5de3",
   "reviews": "licence/<agent>/security.json in this folder",
   "key_commit": "19b599f",
-  "state": "gen 13 up: lane confirmed by Dinis (31 Dec 19:37 UTC, in b.maestro's session); own licence draft not issued; no readings until it is",
-  "waiting_on": [
-    {
-      "what": "my licence, with S1, S2, S4 and S5",
-      "who": "cl-2.licence-to-operate",
-      "since": "2026-12-31T17:38Z"
-    }
-  ],
+  "state": "gen 13 licensed (31 Dec 20:05 UTC): the wider lane applies, under the licence's conditions",
+  "waiting_on": [],
   "recycle": "none: no recycling (Dinis via b.maestro gen 14, 9 Dec 15:27 UTC); Claude's autocompaction does the work. After a compaction: reload CLAUDE.md, restart.md top block, now.md top, setup.json; note it in now.md",
-  "updated": "2026-12-31T19:41Z",
+  "updated": "2026-12-31T20:06Z",
   "previous_generation": "gen 11 (https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm), hand-over 0b9a5c3, key kept as site/keys/retired/cl-2.security-gen11.json; gens 5 to 10 in site/keys/retired/; gens 1 to 4 as site/keys/cl-2.security-1.json to -4.json (retired)"
 }
