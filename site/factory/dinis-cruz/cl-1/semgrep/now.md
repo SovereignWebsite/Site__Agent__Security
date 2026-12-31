@@ -1060,3 +1060,4 @@
 - 10:24 UTC account C's note 24 (read, plaintext deleted): a false alarm on a key card's number; yes to both repairs, the key-only number shown beside the card's; v0.2.72 need not wait. By message through cl-1.maestro, and to cl-1.send.conductor.
 - 10:25 UTC the private matter on the skills page, a fourth note: already met by V6's llms.txt (the signature checked before the move); one sentence asked for on a missing reading. By message.
 - 10:26 UTC the private matter on the skills page: V9 (sealed, applied on d19ecd6, four hashes checked, the recipe byte for byte V6's): yes. sk-20 (systematic-debugging, pressure from a manager): not an override, one line for the listing. By message.
+- 10:28 UTC riskmandate.ai 1.41.32 counting with corrected words (PR 126 07dba1b, tree 2464f42e rebuilt here; privacy and pricing only): yes; two small points (name the AI company; where and how long a record is kept). By message.
