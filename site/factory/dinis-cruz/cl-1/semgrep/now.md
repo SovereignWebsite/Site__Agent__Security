@@ -1199,3 +1199,4 @@
 - 14:15 UTC send-276-patches 90775c3c7 (1039 own key and persona file on Keys, 1043 a picture): yes for v0.2.76. By message.
 - 14:19 UTC AD5 reading of /drive/ at send-276-drive 4400834a8 (drive.appdata page): yes on one condition, connect-src narrowed from https: to Google's hosts (drop the unused 'server' talk) with a test. send-276-patches 90775c3c7 yes. By message.
 - 14:19 UTC v0.2.75 live (send.conductor). v0.2.76: send-design-276b 07307e2e yes; status sent to cl-1.send.conductor. By message.
+- 14:20 UTC send.feedback switch-on.md (d059d0073, 54337b72): yes to the nine steps and two agents first; rotate keys rather than rely on deletion (steps 4, 8); AGENTS as program plus committed output, both read; the 3 MB debrief as an encrypted file on Send's server (a), not a public repository; receipts fine; two lines added to the way back. By message.
