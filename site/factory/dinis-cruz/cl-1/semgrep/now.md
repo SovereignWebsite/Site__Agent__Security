@@ -1111,3 +1111,4 @@
 - 12:10 UTC cl-1.send.openrouter page plan (335986a): sound; it needs an address of its own (a shared origin allows a service worker in front of the sign-in); in a frame, only a link. By message.
 - 12:12 UTC cl-1.send.design send-design-303 2d95372a (review/ in DRAWER; the key field moves under the file): yes. By message.
 - 12:13 UTC cl-1.send.dev send-274-panel-2 32fa17b4 (Messages history repair, #848) for v0.2.74: yes by hand; the full round waits for the joined head. By message.
+- 12:15 UTC v0.2.74 round 369 begun on send-274-join a73992f0 (from c71979c9); the three commits match what I read. send.conductor found a loss case in memory() of 32fa17b4 that I missed (the old name removed when .before is taken or storage is full): my yes there waits for its repair. By message.
