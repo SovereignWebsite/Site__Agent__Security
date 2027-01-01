@@ -16,7 +16,7 @@ ALWAYS = [('workflows', r'^\.github/'), ('tools and gate', r'^tools/'), ('sealin
           ('run by agents', r'^(website/static/|skills/)'), ('page policy', r'^website/data/page-kinds\.json$'),
           ('money', r'^website/data/usage-units')]
 # Every changed code file is read. A search for words was tried and excused nothing, and a word list can miss (it missed the sealing module once).
-NOT_CODE = [('test', r'^tests/'), ('words', r'^website/lang/'), ('prose', r'\.(md|txt)$'),
+NOT_CODE = [('words', r'^website/lang/'), ('prose', r'\.(md|txt)$'),
             ('picture or media', r'\.(webp|png|jpe?g|gif|ico|mp4|webm|woff2?)$'), ('release notes', r'^website/data/versions\.json$')]
 CODE = re.compile(r'\.(js|mjs|cjs|py|sh|ya?ml|html?|inc|json|svg|css)$', re.I)
 CSP = re.compile(r'Content-Security-Policy"[^>]*content="([^"]*)"', re.I)
@@ -41,6 +41,10 @@ for row in rows:
     elif mode in ('120000', '160000'): why = 'link or submodule'
     else: why = next((n for n, p in ALWAYS if re.search(p, path)), None)
     if why: read.append((path, why, blob)); continue
+    if re.match(r'tests/', path, re.I):          # a change to a test that is there is read; a wholly new test file is not
+        if status == 'A': skip.append((path, 'new test file', blob))
+        else: read.append((path, 'changed test: read every change', blob))
+        continue
     n = next((n for n, p in NOT_CODE if re.search(p, path, re.I)), None)
     if n: skip.append((path, n, blob)); continue
     if blob in base_blobs: skip.append((path, 'byte for byte a file of the base: ' + base_blobs[blob], blob)); continue
