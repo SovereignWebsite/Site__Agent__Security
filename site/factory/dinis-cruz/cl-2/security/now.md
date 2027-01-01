@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T22:38Z: cl-2.send.skill's one-number code in its new form (4ab596db) read and tested (27 of 27): nothing stops it; no release yes.
 - 2027-01-01T22:29Z: security reviews of seven Send licence drafts at 04fa8b8 signed (licence/<agent>/gen1/): six pass, one with a condition (cl-2.send.openrouter amendment 1 replaces a condition its licence does not hold).
 - 2027-01-01T22:27Z: for cl-2.send.feedback (#1387): agreed by message, no second address in the policy of the pages that hold a person's key. Not read: pull request 1401.
 - 2027-01-01T22:23Z: for cl-2.send.issues: the one-number code and a Markdown to PDF trial may go to the public issues (the trial's two libraries searched, not read; no yes to using them). Queued behind v0.2.87: the two trial pages of cl-2.send.tools, the plan of cl-2.send.openrouter (#1386).
