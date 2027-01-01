@@ -19,6 +19,7 @@ Open question to Dinis (do nothing of it without his yes): auto mode refused a c
 1. Send release commits v0.2.82, 83, 84 (cl-2.send.dev; bundle with base): compare with the drafts read (635ef6e8, 91107876, 8dc3f714), scan each (15-20 min), one signed line each; my yes is one hand, the other is a reader from another account. v0.2.81's line is in now.md (b064770d).
 2. Then: Video Recorder (waits on Dinis); openrouter limits plan (#1107, Site__Agent__Conductor 204f5cff); kit Send-as-Picture 48e9e8ef (cl-2.send.skill); v0.2.85: Messages patches (cl-2.send.feedback file 7), plans of cl-2.send.persona (a1872d0e) and cl-2.send.design (PR 1310), "See what is inside" (PR 1301); #833 one line asked by the conductor.
 3. Licence: confirm any changed amendment text the issuer sends.
+4. Asked by b.maestro, after the release commits: first release of admin.send.sgit.ai (Issues__Send PR 1309 at 285c4f12): yes or no on the workflow file and on site/, each by hash.
 
 Method: tests need loopback up (no `ip` here: a small ioctl wrapper), env -i, unshare -n, SEND_API=a clone of SGit-AI__Website__Send__API; compare failures with the untouched base. Semgrep gate takes about 15 minutes on Send: run in the background.
 
