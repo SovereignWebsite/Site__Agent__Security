@@ -1,8 +1,8 @@
 # Now
 
-Cost, from get_session at 16:56 UTC, 1 January 2027: 1.25 USD (an estimate), 165,974 of 400,000 tokens. The figure lags: it has not moved since 16:43 UTC, so the true cost is higher. Pushes today: 5, this one included.
+Cost, from get_session at 16:56 UTC, 1 January 2027: 1.25 USD (an estimate), 165,974 of 400,000 tokens. The figure lags: it has not moved since 16:43 UTC, so the true cost is higher. Pushes today: 6, this one included.
 
-Updated 2027-01-01T16:57Z (commit e34b088 said 16:58Z, which was ahead of the clock).
+Updated 2027-01-01T16:59Z.
 
 - Compacted once, between 16:55 and 16:56 UTC on 1 January 2027; restart.md, now.md and setup.json read again. The tokens at that moment are not known, as the figure lags.
 - Licence: in review. Dinis's yes to the lane is asked and not yet given.

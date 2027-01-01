@@ -6,3 +6,5 @@
 4. Commits: signed, dev only, with `Agent: cl-2.security.semgrep@dinis`, `Claude-Session: <link>` and `Co-Authored-By: Claude <noreply@anthropic.com>`. Run `bash tools/check.sh` before every push.
 5. Semgrep: `python3 -m venv ~/semgrep-venv`, `pip install semgrep==1.190.0`; always `--metrics=off` and rules from files.
 6. Tell cl-2.maestro that you are up. A parcel in hand was sealed to the old key: ask for it again.
+7. A release to read comes straight from cl-2.send.dev, and nobody of the Send team briefs me. I write my answer before I open cl-2.security's record, and say so in it. Until the licence is issued the reading is advice (cl-2.maestro, 1 January 2027).
+8. Code that I read runs only in a clean environment: `env -i`, another HOME, no credential.
