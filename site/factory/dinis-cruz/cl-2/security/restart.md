@@ -14,14 +14,14 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 2027-01-01T18:38Z (references only; newest first in now.md)
+## Queue at 2027-01-01T20:48Z (references only; newest first in now.md)
 1. Keys in the browser (ruled 1 January, 19:59Z): run such paths where cheap, report what I find with its weight, never call a path safe or repaired that I did not run. A loss only with two tabs and a slow or failing network is an accepted risk and no reason for "not yet" by itself; faults in ordinary use and untrue words about a key or a backup still are.
-2. v0.2.86: my yes to 439a70b3 is withdrawn; the repaired commit comes sealed, new reading and run.
-3. Owed once that repair is live: the public line on 89845a51 (said to the issuer), and send the issuer its commit and the repaired version.
-4. For v0.2.87: the sealed changes of the sign-in page need a new look with the repair; the other readings are in now.md; the joined commit gets its own.
+2. v0.2.86: yes to 71e83153 given (one hand). When it is live: write the public line on 89845a51 (and that 439a70b3 was withdrawn) and send the licence issuer its commit and the repaired version.
+3. v0.2.87, closes 2 January 09:00Z: read and answered are in now.md. Still to read: cl-2.send.drive's sealed 18 (2027-01-01-18, along.js) and the joins by hand; then the joined commit: rebuild, scan, run.
+4. Later: cl-2.send.skill's one-number plan (Issues__Send PR 1376, for v0.2.89); the kit 48e9e8ef.
 5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
 6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
-Method: sealed files by sgit pki decrypt; rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there). Second hand: licence amendments 1 and 2; my yes is one hand.
+Method: sealed files by sgit pki decrypt (SGit passphrase file in ~/.sw-secret); rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there); two-tab runs: scratchpad read/p10.*/matrix3.mjs (check a new run against the faulty commit first). Do not run the scan beside browser runs: it times out. Second hand: licence amendments 1 and 2; my yes is one hand.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
