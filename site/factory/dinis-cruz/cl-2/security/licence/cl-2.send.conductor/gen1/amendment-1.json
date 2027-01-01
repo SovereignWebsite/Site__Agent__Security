@@ -4,29 +4,28 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-01T10:37Z",
+ "checked_at": "2027-01-01T10:39Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "c95aa78",
+  "commit": "cd53fd7",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
-  "sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e"
+  "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
  },
- "result": "conditions",
+ "result": "pass",
  "checked": [
-  "The amended licence's sha256 matches.",
-  "Both events read at source: 00:44:40Z 'when ready please release that 0.84 version' (a4914d3f) and 10:35:18Z 'you can release that to 84' (fd2ec486). A yes ahead for up to v0.2.84 is a fair reading of them.",
-  "The limits are sound: three versions, exact last commit, security, second hand, QA and tests, no .github, ends on his no, red live, or 8 January."
+  "C1 and C2 of my first reading are in the text. Both events read at source before."
  ],
- "conditions": [
-  "C1 name what it stands in for: 'For these three versions only, this answers the yes of Dinis in condition 0 (anything that goes live, by name, each time), in the release rule, and in the condition that each release needs his yes in this session.' Without it the licence says both things.",
-  "C2 name the drafts by commit, not by time alone: v0.2.82 635ef6e82efb631acdf73e7ad0048b1041f201ea, v0.2.83 91107876f28b7c79a27e00899088b5cd053d2574, v0.2.84 8dc3f714453e7949834e33c951e4a6639c1b40af (or the later ones that stood at 10:35Z, by hash)."
- ],
+ "conditions": [],
  "guidance": [
-  "G1 my yes stays on each exact commit with its own scan; this amendment changes nothing of that."
+  "G1 my yes stays on each exact commit with its own scan."
  ],
  "not_checked": [
   "Session transcripts beyond the events named and the turn before the second.",
   "The other reviews."
- ]
+ ],
+ "earlier": {
+  "text_sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e",
+  "result": "conditions"
+ }
 }
