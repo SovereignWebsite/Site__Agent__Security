@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T16:58Z: security review of amendment 2 of cl-2.send.conductor (7e212af9): conditions, one (a piece that the words read at source do not name). licence/cl-2.send.conductor/gen1/amendment-2.json.
 - 2027-01-01T16:55Z: security review of the licence draft of cl-2.security.semgrep on its new text (85482fc9): conditions (one record of its first runs; the compaction line).
 - 2027-01-01T16:53Z: one record is owed today (said to the licence issuer by message); write it here when the issuer or the keeper of Send says it can stand in public. Queue first: a small v0.2.86 form (about 20:00Z), then its exact commit; the large set is v0.2.87, closing 2 January 12:00Z.
 - 2027-01-01T16:45Z: cl-2.maestro by message: Dinis said v0.2.85 may go without a reader from another account (event fd3593ae, 16:40:32Z; not read by me). The rule stands as it is for later releases until an amendment is issued. The licence draft of cl-2.security.semgrep changed; my review of the new text waits for the issuer's hash.

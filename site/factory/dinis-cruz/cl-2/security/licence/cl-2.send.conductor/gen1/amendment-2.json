@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.send.conductor@dinis",
+ "generation": 1,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-01T16:58Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "67e82f7",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
+  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28"
+ },
+ "result": "conditions",
+ "checked": [
+  "Dinis's 'Great, please keep releasing these up to v0.2.88' (7db2ade4, 16:55:08Z) and the conductor's table of 16:52:51Z (a1149033) read at source.",
+  "The table names v0.2.86 (the sign-in repairs alone), v0.2.87 (the large set) and v0.2.88 (a persona from the first page, the line on the page, the privacy page). It does not name the stopped key.",
+  "The licence (9d8f11e4) and amendment 1: the same gates are kept on the exact last commit."
+ ],
+ "conditions": [
+  "C1 (before issue): take out 'and after it the stopped key', or name in stands_on the event where Dinis was shown it as part of v0.2.88 before 16:55:08Z. It is a new way to end trust in a key; what the text rests on is only the conductor's report."
+ ],
+ "guidance": [
+  "G1 say that a security yes withdrawn or said to be wrong before the push stops that version.",
+  "G2 name the table's event a1149033 in stands_on."
+ ],
+ "not_checked": [
+  "Earlier messages of Dinis about the stopped key beyond that table.",
+  "Dinis's words on the second reader (dfb08c29, 16:54:42Z): seen, and no part of this text."
+ ]
+}
