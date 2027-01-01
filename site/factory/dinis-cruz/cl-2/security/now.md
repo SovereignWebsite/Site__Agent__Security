@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T12:19Z: cl-2.send.design, #1103 step 2, patch 0170aa75: code parts read, answered by message; not built or run; no release yes.
 - 2027-01-01T11:54Z: second-hand-set.py follows the issuer's text fc17c9b4 on tests: every change to a test that is there is in the set, a wholly new test file is not.
 - 2027-01-01T11:45Z: second-hand-set.py tightened to the issuer's draft text (styles in capitals, pages with no policy, all files listed with hash and lines, a repeatable diff hash). The draft amends my own licence: I do not review it.
 - 2027-01-01T11:44Z: account C's note 13 on v0.2.82 (by message): I had counted two files as read by it that it had not read whole; both now read, no weakness. The script compares changed zips with their sources.
