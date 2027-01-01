@@ -25,3 +25,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - Gen 7 (8 Dec): `bash tools/check.sh | tail -1 && git push` pushes even when check.sh fails (the pipe's status is tail's). Run check.sh unpiped and push only on exit 0. Never quote a key-shaped string, even a fake one.
 
 - 1 January 2027 (gen 13): a page that keeps a state across steps is read by sequences of steps, not one step at a time. I read each way off the page alone, called a fault repaired, and did not try two in a row; another reader did. Where a state must not be lost, ask for the page to stop without it, not for each road to be mended.
+- Before saying that code never does a thing, search without cutting long lines: a trimmed output hid the end of the line that did it (1 January 2027).
