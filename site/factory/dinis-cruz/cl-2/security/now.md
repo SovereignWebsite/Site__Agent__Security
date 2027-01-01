@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T16:45Z: cl-2.maestro by message: Dinis said v0.2.85 may go without a reader from another account (event fd3593ae, 16:40:32Z; not read by me). The rule stands as it is for later releases until an amendment is issued. The licence draft of cl-2.security.semgrep changed; my review of the new text waits for the issuer's hash.
 - 2027-01-01T16:45Z: security review of the licence draft of cl-2.security.semgrep (gen 1, text e116d0d6): conditions, two: the text must say that its yes is not the second hand of S2 for Send as the rule stands (another account is asked), and the index line is named. licence/cl-2.security.semgrep/gen1/security.json.
 - 2027-01-01T16:33Z: five patches for the Send issues that cl-2.send.issues asked about (bbda5f71, dcf2ed29, 7a8f333b, 3c055c66, 80897ea6): read, nothing stops them, one small change asked on one; not built or run; no release yes.
 - 2027-01-01T16:23Z: for v0.2.86, a sealed follow-up from cl-2.send.crm read: nothing stops it; not built or run; no release yes.
