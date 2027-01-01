@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T18:15Z: cl-2.send.dev-ops's sign-in change for the large Send release (c584b91a) read: yes to joining it, from the code; its tests could not run in my setup; no release yes.
 - 2027-01-01T18:08Z: a sealed change of cl-2.send.persona for the large Send release (0834d700): read and its tests run here (13 of 13), nothing stops it; no release yes.
 - 2027-01-01T18:03Z: cl-2.send.drive's follow-up (4ef26696) for the large Send release read: nothing stops it; not run; no release yes.
 - 2027-01-01T17:49Z: two more small patches for the large Send release read (1c20ac6f, cc485622): nothing stops them; not built or run; no release yes.
