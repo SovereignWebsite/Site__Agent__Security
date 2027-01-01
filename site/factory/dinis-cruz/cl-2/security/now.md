@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T15:47Z: for v0.2.86, cl-2.send.dev-ops's #1291 in its last form (641290ea): compared with the one read, words only; nothing stops it; not built or run; no release yes.
 - 2027-01-01T15:45Z: for v0.2.86, cl-2.send.skill's letters page patch (5d206a2c, one change asked) and cl-2.send.design's menu patch (7f9b55de): code read, nothing stops them; not built or run; no release yes.
 - 2027-01-01T15:45Z: context 171,196 tokens at the reading of 15:43Z, the first after the compaction.
 - 2027-01-01T15:44Z: for v0.2.86, two sealed pieces from cl-2.send.dev (number 35) and cl-2.send.drive's #1324 patch (d07bccba): code read, nothing stops them; not built or run; no release yes.
