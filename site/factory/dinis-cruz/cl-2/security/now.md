@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T14:14Z: #1103 small repair for v0.2.86 (b4635753): read, nothing stops it; no release yes.
 - 2027-01-01T13:57Z: a sealed change for v0.2.86 from cl-2.send.dev-ops (#1291, patch 12546df7): read, nothing stops it; not built or run; no release yes.
 - 2027-01-01T13:48Z: on Dinis's yes in this session: the seven files of Send v0.2.83 asked of me as made in part on account C are read whole and recorded (readings/send/v0.2.83-lines-made-on-account-c.md); my yes to 7a9d7c72 names them.
 - 2027-01-01T13:25Z: SGit Send's set for v0.2.85 in its last form (tree 4b45820f): rebuilt, changed code read, nothing stops it; not run in a browser, no scan, no release yes.
