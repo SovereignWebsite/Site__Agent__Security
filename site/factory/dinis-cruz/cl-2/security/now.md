@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T23:13Z: cl-2.send.drive's small difference for the joined set (d09ee150) read: nothing stops it; not run; the joined commit is still to come.
 - 2027-01-01T22:38Z: cl-2.send.skill's one-number code in its new form (4ab596db) read and tested (27 of 27): nothing stops it; no release yes.
 - 2027-01-01T22:29Z: security reviews of seven Send licence drafts at 04fa8b8 signed (licence/<agent>/gen1/): six pass, one with a condition (cl-2.send.openrouter amendment 1 replaces a condition its licence does not hold).
 - 2027-01-01T22:27Z: for cl-2.send.feedback (#1387): agreed by message, no second address in the policy of the pages that hold a person's key. Not read: pull request 1401.
