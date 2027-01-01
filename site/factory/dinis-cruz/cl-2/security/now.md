@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T11:22Z: cl-2.send.design, #1103: patch 86370391 and plan 0075d402 read and answered by message; not built or tested; no release yes.
 - 2027-01-01T11:19Z: compacted once between 11:17Z and 11:18Z (tokens before and after: unknown; get_session read 773,420 at 11:19Z, which side of the compaction it is from I cannot tell). Cost: 93.65 USD (get_session); paid tools: none.
 - 2027-01-01T11:19Z: cl-2.send.issues amendment 2, new text 97f8a268 at 3b31107: pass (licence/cl-2.send.issues/gen1/amendment-2.json), replaces my pass on 44faf6f9.
 - 2027-01-01T10:59Z: SGit Send v0.2.82, commit d2b45212f748cf02be0d8e265205a0559c93e455, tree 855d637122e84319df6daa523eccd45cc96a8eed, on b064770d: yes, one of two hands. Scan of these bytes pass (sha256 9c5b893af794086a), no ERROR, no scan error.
