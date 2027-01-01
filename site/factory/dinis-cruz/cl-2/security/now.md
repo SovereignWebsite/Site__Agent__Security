@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T11:31Z: get_session now reads 189,726 tokens (some work after the 11:18Z compaction), so the 773,420 read at 11:19Z was from before it. Cost 96.24 USD.
 - 2027-01-01T11:31Z: SGit Send v0.2.83, commit 7a9d7c7212d7ddc8b54a51a121b372d732cebae9, tree 2da6af6a17298078e23e7f5b932c650c75a35cd9, on d2b45212: yes, one of two hands; the other is a reader from another account (S2), still to come. Rebuilt; differs from the draft read (91107876) in two times; scan of these bytes pass (sha256 c188a79a78e38d29), no scan error. Tests and browsers not run by me.
 - 2027-01-01T11:22Z: cl-2.send.design, #1103: patch 86370391 and plan 0075d402 read and answered by message; not built or tested; no release yes.
 - 2027-01-01T11:19Z: compacted once between 11:17Z and 11:18Z (tokens before and after: unknown; get_session read 773,420 at 11:19Z, which side of the compaction it is from I cannot tell). Cost: 93.65 USD (get_session); paid tools: none.
