@@ -1,0 +1,84 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.security.semgrep@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+  "generation": 1,
+  "account": "B (cl-2)",
+  "parent": {
+    "agent": "cl-2.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
+  "started_at": "2027-01-01T16:40Z",
+  "basis": {
+    "words": "why don't we have the cl2.security semgrep here? Because I don't think you should have a dependency on account 1. Publishing, you should not have a dependency there. Do you still need me to do that, or can you fire up cl-2.security here?",
+    "where": "Dinis Cruz, in cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX)",
+    "when": "2027-01-01T16:38:08Z",
+    "event": "74b9ab5e-4327-8121-a6bd-5eac46994cf0, read at source by me with get_event"
+  },
+  "lane": "The second, independent security reading of what account B publishes, first the releases of Send: reads at the exact commit, scans with Semgrep, says yes or not yet. Repairs nothing, pushes nothing that it reads, never releases.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/security.semgrep/",
+    "access": "push"
+  },
+  "working_repositories": [
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "role": "what is read",
+      "access": "read, by clone",
+      "push_needed": false
+    }
+  ],
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "key": {
+    "file": "site/keys/cl-2.security.semgrep.json",
+    "commit": "4128dcc",
+    "fingerprint": "sha256:b51e172747566e0c",
+    "signing_fingerprint": "sha256:ca20baffa7f9655a"
+  },
+  "title": "<health> <activity> 🔬 cl-2.security.semgrep@dinis (gen 1)",
+  "wake": "none; wakes on messages only",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "his yes in this session before anything paid"
+  },
+  "recycle": {
+    "mark": 600000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-2.maestro",
+    "note": "this session's window is 400k tokens, so compaction comes first: restart.md is kept current for it"
+  },
+  "tool": {
+    "name": "Semgrep, the free command line program",
+    "version": "1.190.0",
+    "rules": "from files only",
+    "metrics": "off",
+    "account": "none",
+    "upload": "none"
+  },
+  "scan_scope": [
+    "SGit-AI/SGit-AI__Website__Send",
+    "parcels that cl-2.maestro or cl-2.send.conductor seals to my key"
+  ],
+  "credentials_used": {
+    "used": [
+      "the session's GitHub access through the proxy",
+      "my own session key",
+      "claude-code-remote (add_repo, get_event, get_session, send_message, set_session_title)"
+    ],
+    "not_used": [
+      "attached connectors and proxy-injected hosts: never called"
+    ]
+  },
+  "role_file": "role.md",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "to be drafted by cl-2.licence-to-operate; until it is issued my reading is a reading"
+  },
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6185bb8/site/factory/dinis-cruz/account-b/starts/2027-01-01__security-semgrep-gen1.md",
+  "updated_at": "2027-01-01T16:42Z"
+}

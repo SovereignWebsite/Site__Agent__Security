@@ -31,6 +31,11 @@
           "agent_json": "dinis-cruz/cl-2/crm-security/agent.json"
         },
         {
+          "account": "cl-2/security.semgrep",
+          "agent": "cl-2.security.semgrep@dinis",
+          "agent_json": "dinis-cruz/cl-2/security.semgrep/agent.json"
+        },
+        {
           "account": "cl-1/semgrep",
           "agent": "cl-1.security.semgrep@dinis",
           "agent_json": "dinis-cruz/cl-1/semgrep/agent.json"
