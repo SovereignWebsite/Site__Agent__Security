@@ -15,7 +15,7 @@
     "when": "2027-01-01T16:38:08Z",
     "event": "74b9ab5e-4327-8121-a6bd-5eac46994cf0, read at source by me with get_event"
   },
-  "lane": "The second, independent security reading of what account B publishes, first the releases of Send: reads at the exact commit, scans with Semgrep, says yes or not yet. Repairs nothing, pushes nothing that it reads, never releases.",
+  "lane": "Second, independent security reading of what account B publishes, first the releases of Send; reads and scans, says yes or not yet; repairs nothing, pushes nothing it read, never releases",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",
@@ -43,13 +43,16 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "his yes in this session before anything paid"
+    "paid_services": "Any paid or metered service that is present counts as a paid run. None is used.",
+    "quote_rule": "Before anything paid or metered: what, how much and who pays, then Dinis's yes in this session.",
+    "model": "read from get_session, not named here",
+    "cost_line": "now.md, at the top, from get_session"
   },
   "recycle": {
-    "mark": 600000,
+    "mark": 367000,
     "handover_file": "restart.md",
     "successor_started_by": "cl-2.maestro",
-    "note": "this session's window is 400k tokens, so compaction comes first: restart.md is kept current for it"
+    "note": "The window of this session is 400,000 tokens and it compacts by itself at 367,000 (get_session). It compacts and goes on; each compaction is noted in now.md."
   },
   "tool": {
     "name": "Semgrep, the free command line program",
@@ -65,12 +68,12 @@
   ],
   "credentials_used": {
     "used": [
-      "the session's GitHub access through the proxy",
-      "my own session key",
-      "claude-code-remote (add_repo, get_event, get_session, send_message, set_session_title)"
+      "the session's GitHub access through the proxy, for clone and push",
+      "my own session key"
     ],
     "not_used": [
-      "attached connectors and proxy-injected hosts: never called"
+      "every other credential in the environment",
+      "attached connectors and proxy-injected hosts"
     ]
   },
   "role_file": "role.md",
@@ -80,5 +83,22 @@
     "state": "to be drafted by cl-2.licence-to-operate; until it is issued my reading is a reading"
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6185bb8/site/factory/dinis-cruz/account-b/starts/2027-01-01__security-semgrep-gen1.md",
-  "updated_at": "2027-01-01T16:42Z"
+  "updated_at": "2027-01-01T16:53Z",
+  "lane_status": "Draft licence, Site__Agent__Licence-to-Operate f712f8c. Dinis's yes to this sentence is asked and not yet given.",
+  "compact_hook": {
+    "file": ".claude/settings.json (repository root)",
+    "runs": "tools/after-compact.sh on SessionStart matcher compact",
+    "state": "present; the script has no line for this area yet. cl-2.maestro said that cl-2.infra adds it"
+  },
+  "secrets_incidents": [],
+  "runs_of_read_code": "Code is read before it is run, and runs in a clean environment (env -i, another HOME) with no credential in it. This began on 1 January 2027, 16:53 UTC: before that the tests, the build and the scan of Send v0.2.85 ran with the session's environment as it is, credentials included. None was printed or used on purpose.",
+  "session_tools": [
+    "add_repo (reading only)",
+    "get_event",
+    "get_session",
+    "list_sessions",
+    "send_message",
+    "set_session_title",
+    "read notifications"
+  ]
 }
