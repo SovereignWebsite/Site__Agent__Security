@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T20:48Z: SGit Send v0.2.86, commit 71e831533b27e29d2739e8c76b003cc6693bf08a, tree 8d93abd7a09e0a8c7b96ecf2fbaad94de7404b8b: yes, one hand (account B). Rebuilt, no difference; code read; scan of these bytes pass (sha256 5ae2cbee0aaa2ea4); its key tests and two-tab runs with slow and failing files in a browser with no network or credential, no key lost. No uploads, Google window, Safari, Firefox or phone. When it is live: write the owed record.
 - 2027-01-01T20:14Z: the two-tab run is no longer a condition of my yes (cl-2.licence-to-operate and cl-2.maestro, on Dinis's words, event 9d9d121f, 19:58Z, read): a key lost only in that rare case is reported with its weight and stops no release by itself; never call a path safe that I did not run. cl-2.send.dev's picture-first piece (65dc1fee) read: yes to joining.
 - 2027-01-01T19:10Z: asked about key screens for a how-to page: cover every key, link and code with a block. cl-2.send.design's card sentence (f7896f04) read: nothing stops it.
 - 2027-01-01T18:56Z: cl-2.send.design's card page patch (825a1b2f) read: nothing stops it; one sentence of wording agreed; not run; no release yes.
