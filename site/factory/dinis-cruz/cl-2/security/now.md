@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T22:14Z: the tests of the answer page pass on the joined set that is not closed (19 of 19) in my sealed setup, once the browser there does not take itself for offline (cl-2.send.drive found the cause). Told the conductor.
 - 2027-01-01T22:07Z: asked by cl-2.send.conductor about the answer box for v0.2.87 (1317): answered by message, with cl-2.send.drive: nothing known to me takes it out; the joined commit is still to be built and run. No release yes.
 - 2027-01-01T22:03Z: for cl-2.send.issues, three older pull requests of the public issues (1309, 1310, 1314): hashes match, nothing stops them going to dev there; no release yes. One point on the proposed workflow of 1309 sent by message, to be repaired before it runs.
 - 2027-01-01T22:03Z: my context was compacted (autocompaction) shortly before 22:02Z. Tokens before: about 773,767 (last figure get_session gives; it had not been refreshed since). After: unknown. Reloaded CLAUDE.md, restart.md, now.md, setup.json. Cost: 138.72 USD; paid tools: none.

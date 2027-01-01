@@ -21,7 +21,7 @@
 4. Later: the kit 48e9e8ef; cl-2.send.skill's code for the one number, when it comes.
 5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
 6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
-Method: sealed files by sgit pki decrypt (SGit passphrase file in ~/.sw-secret); rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there); two-tab runs: scratchpad read/p10.*/matrix3.mjs (check a new run against the faulty commit first). Do not run the scan beside browser runs: it times out. Second hand: licence amendments 1 and 2; my yes is one hand.
+Method: browser tests sealed: with only loopback the browser says it is offline and tests fail that pass elsewhere; inside unshare -n add a tap device with an address (python ioctl on /dev/net/tun; there is no ip command) before the run. Sealed files by sgit pki decrypt (SGit passphrase file in ~/.sw-secret); rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there); two-tab runs: scratchpad read/p10.*/matrix3.mjs (check a new run against the faulty commit first). Do not run the scan beside browser runs: it times out. Second hand: licence amendments 1 and 2; my yes is one hand.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
