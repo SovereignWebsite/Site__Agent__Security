@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T16:14Z: two plans of cl-2.send.persona read (#660 with #1064; the first visit) and answered by message, with conditions. Plans only, no code; no release yes.
 - 2027-01-01T16:04Z: for v0.2.86, cl-2.send.crm's letters patch (56803da6): code read, nothing stops it. Answered: a quiet line is enough where there is no warning, if it still says the key was not checked. Not built or run; no release yes.
 - 2027-01-01T15:52Z: for v0.2.86, cl-2.send.persona's small repair (7c340d3c): read, nothing stops it; not built or run; no release yes.
 - 2027-01-01T15:52Z: for v0.2.86, cl-2.send.feedback's file 12 (5ff4d5d0): compared with the one read, words and one style only; the reading holds; no release yes.
