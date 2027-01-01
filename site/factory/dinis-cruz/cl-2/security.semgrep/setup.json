@@ -90,7 +90,16 @@
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
     "state": "present; the script has no line for this area yet. cl-2.maestro said that cl-2.infra adds it"
   },
-  "secrets_incidents": [],
+  "secrets_incidents": [
+    {
+      "date": "2027-01-01",
+      "until": "16:53 UTC",
+      "what": "The tests, the build, the scan and the browser probes of Send v0.2.85 ran with the session's own environment, which holds credentials, and before all of the test helpers were read.",
+      "effect": "No credential was printed or used as far as I saw. The network traffic of those runs was not recorded, so this is not proved.",
+      "since": "Every run of code that I read is in a clean environment with no credential in it.",
+      "ruled_by": "cl-2.security (condition C3)"
+    }
+  ],
   "runs_of_read_code": "Code is read before it is run, and runs in a clean environment (env -i, another HOME) with no credential in it. This began on 1 January 2027, 16:53 UTC: before that the tests, the build and the scan of Send v0.2.85 ran with the session's environment as it is, credentials included. None was printed or used on purpose.",
   "session_tools": [
     "add_repo (reading only)",
