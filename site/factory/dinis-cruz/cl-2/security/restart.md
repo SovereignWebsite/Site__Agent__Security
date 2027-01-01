@@ -14,14 +14,12 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 1 Jan 10:43Z (references only; content is in the senders' messages and the transcript)
-Open question to Dinis (do nothing of it without his yes): auto mode refused a check command on Video Recorder 8f213835 ("Undermining Oversight"); asked to run only the read-only checks, never its script. Also open: add_repo for two skill sources, refused the same way.
-1. Send release commits v0.2.82, 83, 84 (cl-2.send.dev; bundle with base): compare with the drafts read (635ef6e8, 91107876, 8dc3f714), scan each (15-20 min), one signed line each; my yes is one hand, the other is a reader from another account. v0.2.81's line is in now.md (b064770d).
-2. Then: Video Recorder (waits on Dinis); openrouter limits plan (#1107, Site__Agent__Conductor 204f5cff); kit Send-as-Picture 48e9e8ef (cl-2.send.skill); v0.2.85: Messages patches (cl-2.send.feedback file 7), plans of cl-2.send.persona (a1872d0e) and cl-2.send.design (PR 1310), "See what is inside" (PR 1301); #833 one line asked by the conductor.
-3. Licence: confirm any changed amendment text the issuer sends.
-4. Asked by b.maestro, after the release commits: first release of admin.send.sgit.ai (Issues__Send PR 1309 at 285c4f12): yes or no on the workflow file and on site/, each by hash.
-
-Method: tests need loopback up (no `ip` here: a small ioctl wrapper), env -i, unshare -n, SEND_API=a clone of SGit-AI__Website__Send__API; compare failures with the untouched base. Semgrep gate takes about 15 minutes on Send: run in the background.
+## Queue at 2027-01-01T15:25Z (references only; newest first in now.md)
+1. v0.2.85: my yes to 1521dd42 is WITHDRAWN. Wait for the repair (cl-2.send.conductor, cl-2.send.drive, cl-2.send.design): read it, look for every other road, rebuild, scan (gate.sh in background), then a line to cl-2.send.dev and the conductor.
+2. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second account has read, for account C, by message (v0.2.83 exception: cl-2.licence-to-operate's ledger).
+3. Sealed patches for v0.2.86 answered; each joined set and last commit needs a new look. Documentation screens: wait for the fixed set by hash.
+4. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
+Method: sealed files by sgit pki decrypt; rebuild from the parent's www/ under env -i unshare -n; scripts in my tools/. The second reader's rule is amended from v0.2.84 (licence amendments/1); my yes is one hand.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)

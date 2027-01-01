@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T15:25Z: WRONG YES, WITHDRAWN (S4): SGit Send v0.2.85, commit 1521dd4238eed9a87c4cd979fc9b446bb382909e. Another reader found a fault that my reading had said was repaired. It did not go live. My yes does not hold; a repaired commit needs a new reading and scan. Detail by message only.
 - 2027-01-01T15:25Z: SGit Send v0.2.85, commit 1521dd4238eed9a87c4cd979fc9b446bb382909e, tree 8ef7331821efe799330ac2f2e13c0b98032accb1, on 568b0550: yes, one hand. Rebuilt from 568b0550's www/ and this source, no difference; code as read in tree c2073159; scan of these bytes pass (sha256 4cbdc2abd29d9712), no ERROR, no scan error. Tests not run, no browser; one test file not read. The second reader's reading is still to come.
 - 2027-01-01T15:14Z: cl-2.send.conductor's sealed patch for v0.2.86 (5c1af3f2): read, nothing stops it; not built or run; no release yes.
 - 2027-01-01T15:12Z: SGit Send's last tree for v0.2.85 (c2073159): rebuilt; its code is what was read; nothing stops it; one test file not read; no scan, no release yes.
