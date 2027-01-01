@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T04:40Z: scans of SGit Send's three drafts pass, no ERROR, no scan error: trees 0a4b8bc3 (scan sha256 ebd347b29adb7c9f), acb0d679 (3dd9bf86b1f009b2), 8c07bd12 (6c76c1f2e69b7c4b). No release yes yet: on each last commit, check that it differs from its draft only as said.
 - 2027-01-01T02:53Z: a later set of SGit Send read and answered by message; not rebuilt or tested; no release yes.
 - 2027-01-01T01:26Z: Site__Template__Observability, patch cad47efbeb73d12b441c (record-something, two counted steps, no value) on e87e8f1: yes, tree 57d93936b28a96f09b52ca536442c40967eca74b; its tests pass offline; no scan run.
 - 2027-01-01T01:16Z: drafts of SGit Send's next two versions read and answered by message. Release yes still to give on each last commit (compare with the draft: 25b5fb5a for the next, c114f318 for the one after; scan each again).
