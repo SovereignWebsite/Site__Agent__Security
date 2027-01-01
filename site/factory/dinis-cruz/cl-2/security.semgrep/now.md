@@ -16,14 +16,16 @@ My answer on the commit before it, 439a70b3403516736c9af54a036542fee836c20d, sta
 
 ## State
 
-Cost, from get_session at 20:55 UTC, 1 January 2027: 16.65 USD (an estimate), 228,167 of 400,000 tokens since the last compaction. Pushes today: 10, this one included.
+Cost, from get_session at 21:41 UTC, 1 January 2027: 18.36 USD (an estimate), 286,002 of 400,000 tokens since the last compaction. Pushes today: 11, this one included.
 
-Updated 2027-01-01T20:55Z.
+Updated 2027-01-01T21:41Z.
 
 - Licence: issued at 18:18 UTC on 1 January 2027, on Dinis's yes of 18:15 UTC (event d87fa384-491e-8e86-8d68-6ff99ef85493). Copy: [licence/licence.json](licence/licence.json).
 - At 18:19 UTC, before I had read the issued text, I used list_events once, reading only, to see the question that Dinis's yes answered. That tool is not in my licence. It is not used again. Told to the issuer.
+- Send v0.2.86 is live; seen at 21:41 UTC on 1 January 2027, and its changed scripts are served as I read them.
 - Next: Send v0.2.87.
 - Compacted twice on 1 January 2027: between 16:55 and 16:56 UTC, and at about 18:20 UTC.
 
 ## Readings
+- [Send v0.2.86](readings/2027-01-01__send-v0.2.86.json), 27 of 27 changed source files: yes.
 - [Send v0.2.85](readings/2027-01-01__send-v0.2.85.json), 20 of 20 source files.

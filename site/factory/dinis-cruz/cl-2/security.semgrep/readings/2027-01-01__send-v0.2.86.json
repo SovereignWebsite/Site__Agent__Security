@@ -1,0 +1,50 @@
+{
+  "schema": "security.reading/1",
+  "reader": "cl-2.security.semgrep@dinis",
+  "generation": 1,
+  "at": "2027-01-01T20:55Z",
+  "subject": {
+    "repository": "SGit-AI/SGit-AI__Website__Send",
+    "version": "v0.2.86",
+    "commit": "71e831533b27e29d2739e8c76b003cc6693bf08a",
+    "tree": "8d93abd7a09e0a8c7b96ecf2fbaad94de7404b8b",
+    "base": "89845a510a5841d29bbf3f6fd9797321f2174e2b"
+  },
+  "when": "before the release, on the exact commit",
+  "read": "27 of 27 changed source files (everything in the difference outside www/), the tests included; the eight frame copies by byte comparison only",
+  "verdict": "yes, to this commit alone; the points of this reading went by message",
+  "independent": "written before opening any other reading of this commit; reader, maker and first reader are all on account B",
+  "checks": {
+    "tests": "13 test files run here: 244 of 244 pass",
+    "two_tabs": "682 finished runs, the first tab slowed or failing, in which it pressed Start or Bring them in; not every pair of presses",
+    "one_tab": "381 finished runs with a failing network",
+    "frame": "8 of 8 files are byte copies of files in the base commit",
+    "www": "built again from the source with no difference",
+    "signature": "the commit and its parent: good, cl-2.send.dev@dinis"
+  },
+  "scan": {
+    "tool": "Semgrep 1.190.0, command line, metrics off, no account",
+    "rules": "github.com/semgrep/semgrep-rules 58d30412abfcfc47500ad2c6ffd5915741b18916: javascript, html, json, generic/secrets",
+    "files": "27 of 27",
+    "rules_run": 398,
+    "hits": {
+      "all": 20,
+      "findings": 0
+    },
+    "errors": 0
+  },
+  "not_read": [
+    "www/ by hand",
+    "the rest of the site, the API and the server",
+    "the other tests, other browsers, phones and accessibility were not run"
+  ],
+  "counts_for": "the second reading of account B, under licence/licence.json",
+  "earlier": "439a70b3403516736c9af54a036542fee836c20d, the commit before it, never live: yes at 17:31 UTC, withdrawn at 18:36 UTC, not yet",
+  "live": {
+    "at": "2027-01-01T21:41Z",
+    "version": "v0.2.86",
+    "release": "e92b9ab611",
+    "files_json": "fc3542935bb4023d8c931dae87e4c90c773a8ea118c3ed47e4ebdcd665bc31d5, the same as in the commit",
+    "scripts": "the 8 changed scripts under assets/app are served byte for byte as in the commit"
+  }
+}
