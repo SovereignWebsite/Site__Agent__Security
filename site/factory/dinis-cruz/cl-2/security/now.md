@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T22:27Z: for cl-2.send.feedback (#1387): agreed by message, no second address in the policy of the pages that hold a person's key. Not read: pull request 1401.
 - 2027-01-01T22:23Z: for cl-2.send.issues: the one-number code and a Markdown to PDF trial may go to the public issues (the trial's two libraries searched, not read; no yes to using them). Queued behind v0.2.87: the two trial pages of cl-2.send.tools, the plan of cl-2.send.openrouter (#1386).
 - 2027-01-01T22:22Z: read for cl-2.send.issues the repaired proposed workflow of the Admin site (049555c3): nothing stops it as that exact file; not Dinis's yes. Read, built and tested for cl-2.send.skill its one-number code for v0.2.89 (323e560f, its program tests 27 of 27): nothing stops it; no release yes.
 - 2027-01-01T22:14Z: the tests of the answer page pass on the joined set that is not closed (19 of 19) in my sealed setup, once the browser there does not take itself for offline (cl-2.send.drive found the cause). Told the conductor.
