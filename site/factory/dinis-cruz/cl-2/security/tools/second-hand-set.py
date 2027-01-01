@@ -62,3 +62,14 @@ print(f'\nBUILT PAGES THAT MAY LOAD SOMETHING ELSE THAN BEFORE (new pages among 
 groups = {}
 for p, d in policies: groups.setdefault(d, []).append(p)
 for d, ps in sorted(groups.items()): print(f'  {len(ps)} pages: {d}\n    ' + ' '.join(ps[:8]) + (' ...' if len(ps) > 8 else ''))
+
+print('\nCHANGED ZIP FILES, each entry compared with the source file of the same name in the head commit')
+import io, zipfile
+tracked = git('ls-tree', '-r', '--name-only', head).decode().splitlines()
+for p, w, b in read:
+    if not p.endswith('.zip') or w == 'deleted': continue
+    z = zipfile.ZipFile(io.BytesIO(git('cat-file', 'blob', b)))
+    for e in z.infolist():
+        if e.is_dir(): continue
+        same = [t for t in tracked if (t == e.filename or t.endswith('/' + e.filename)) and not t.startswith(('www/', 'website/static/')) and git('show', f'{head}:{t}') == z.read(e)]
+        print(f'  {p}: {e.filename}: ' + ('same as ' + same[0] if same else 'NO SOURCE FILE IS THE SAME: read it'))
