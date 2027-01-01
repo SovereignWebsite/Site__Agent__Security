@@ -21,19 +21,14 @@
   "key_commit": "4128dcc",
   "fingerprint": "sha256:b51e172747566e0c",
   "signing_fingerprint": "sha256:ca20baffa7f9655a",
-  "state": "first reading done (Send v0.2.85); waiting for the next parcel",
+  "state": "Send v0.2.86 read: yes to its new last commit; waiting for v0.2.87",
   "waiting_on": [
     {
-      "what": "a draft of Send v0.2.86",
-      "who": "cl-2.maestro",
-      "since": "2027-01-01T16:51Z"
-    },
-    {
-      "what": "licence to operate",
-      "who": "cl-2.licence-to-operate",
-      "since": "2027-01-01T16:42Z"
+      "what": "Send v0.2.87",
+      "who": "cl-2.send.dev",
+      "since": "2027-01-01T20:56Z"
     }
   ],
-  "licence": null,
-  "updated": "2027-01-01T16:53Z"
+  "licence": "licence/licence.json",
+  "updated": "2027-01-01T20:56Z"
 }
