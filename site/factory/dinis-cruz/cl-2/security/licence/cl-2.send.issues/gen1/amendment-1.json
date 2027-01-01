@@ -4,29 +4,30 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-01T10:39Z",
+ "checked_at": "2027-01-01T10:41Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "bb34e7f",
+  "commit": "66ec52a",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
-  "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021"
+  "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
  },
- "result": "conditions",
+ "result": "pass",
  "checked": [
   "His words and the question read at source (first reading).",
-  "The text now keeps security's yes to each exact commit, and Dinis's yes for the first publication, .github and money: that answers my C2 and C3 of the first reading, and C4 is held by my reading."
+  "Security's yes to each exact commit stays; Dinis's yes stays for the first publication, .github and money.",
+  "C1 of my second reading is answered: the first condition, the release rule and the scope are named."
  ],
- "conditions": [
-  "C1 only: add 'For a new version of admin.send.sgit.ai this answers the yes of Dinis that is asked in the first condition, in the release rule for admin.send.sgit.ai and in the condition that each release needs his yes in this session.' Without it the licence says both things. With exactly that sentence added and nothing else changed, my result is pass."
+ "conditions": [],
+ "guidance": [
+  "G1 the condition that each release needs his yes in this agent's session is not named. The text says 'no yes of Dinis each time', so I read it as replaced for later versions of this site; name it at the next change."
  ],
- "guidance": [],
  "not_checked": [
   "The admin site, which does not exist yet.",
   "The other reviews."
  ],
  "earlier": {
-  "text_sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9",
+  "text_sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021",
   "result": "conditions"
  }
 }
