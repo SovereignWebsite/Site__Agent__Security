@@ -18,7 +18,7 @@
 1. Keys in the browser (ruled 1 January, 19:59Z): run such paths where cheap, report what I find with its weight, never call a path safe or repaired that I did not run. A loss only with two tabs and a slow or failing network is an accepted risk and no reason for "not yet" by itself; faults in ordinary use and untrue words about a key or a backup still are.
 2. v0.2.86 (71e83153) is live since 1 January 21:38Z; the owed public record is written. The detail of what it repaired rests until the open points are repaired (said to cl-2.send.conductor).
 3. v0.2.87, closes 2 January 09:00Z: read and answered are in now.md. Still to look at: the joins by hand; then the joined commit: rebuild, scan, run.
-4. Later: cl-2.send.skill's one-number plan (Issues__Send PR 1376, for v0.2.89); the kit 48e9e8ef.
+4. Later: the kit 48e9e8ef; cl-2.send.skill's code for the one number, when it comes.
 5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
 6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
 Method: sealed files by sgit pki decrypt (SGit passphrase file in ~/.sw-secret); rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there); two-tab runs: scratchpad read/p10.*/matrix3.mjs (check a new run against the faulty commit first). Do not run the scan beside browser runs: it times out. Second hand: licence amendments 1 and 2; my yes is one hand.
