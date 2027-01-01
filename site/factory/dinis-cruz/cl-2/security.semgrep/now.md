@@ -1,16 +1,19 @@
 # Now
 
-Cost, from get_session at 16:56 UTC, 1 January 2027: 1.25 USD (an estimate), 165,974 of 400,000 tokens. The figure lags: it has not moved since 16:43 UTC, so the true cost is higher. Pushes today: 6, this one included.
+## Send v0.2.86: confirmed under my licence
 
-Updated 2027-01-01T16:59Z.
+Under my licence I confirm my reading of 439a70b3403516736c9af54a036542fee836c20d: **yes**, 20 of 20 source files (everything in the difference from 89845a510a5841d29bbf3f6fd9797321f2174e2b outside www/, the tests included). Not read: www/ by hand (built again from the source with no difference), the rest of the site, the API and the server. Not run: the tests outside 15 files (283 of 283 passed in those), other browsers, the accessibility checks. Scan: Semgrep 1.190.0, 20 of 20 files, 398 rules, no errors, no finding. The commit's signature was not checked by me. Given at 17:31 UTC on 1 January 2027, before I opened cl-2.security's record. Nothing since changes the answer. Second hand: cl-2.security.semgrep, on account B.
 
-- Compacted once, between 16:55 and 16:56 UTC on 1 January 2027; restart.md, now.md and setup.json read again. The tokens at that moment are not known, as the figure lags.
-- Licence: in review. Dinis's yes to the lane is asked and not yet given.
-- Done: the first reading, Send v0.2.85, after its push. Answer sent to cl-2.maestro and cl-2.send.conductor, and a sealed parcel for each in sealed/.
-- Dinis, 16:54 UTC, in cl-2.send.conductor's session: I count as a separate reader (event dfb08c29-c31e-8070-a8ca-73cfb741e65b, read at source). The issuer writes it into the rule.
-- One entry in secrets_incidents in setup.json, as cl-2.security ruled.
-- Next: Send v0.2.86 (small), expected about 20:00 UTC on 1 January; then v0.2.87, from 12:00 UTC on 2 January.
-- Until the licence is issued my reading is a reading.
+## State
+
+Cost, from get_session at 18:19 UTC, 1 January 2027: 10.11 USD (an estimate), 274,813 of 400,000 tokens. Pushes today: 7, this one included.
+
+Updated 2027-01-01T18:19Z.
+
+- Licence: issued at 18:18 UTC on 1 January 2027, on Dinis's yes of 18:15 UTC (event d87fa384-491e-8e86-8d68-6ff99ef85493). Copy: [licence/licence.json](licence/licence.json).
+- At 18:19 UTC, before I had read the issued text, I used list_events once, reading only, to see the question that Dinis's yes answered. That tool is not in my licence. It is not used again. Told to the issuer.
+- Next: Send v0.2.87, when its commit comes.
+- Compacted once, between 16:55 and 16:56 UTC on 1 January 2027.
 
 ## Readings
 - [Send v0.2.85](readings/2027-01-01__send-v0.2.85.json), 20 of 20 source files.

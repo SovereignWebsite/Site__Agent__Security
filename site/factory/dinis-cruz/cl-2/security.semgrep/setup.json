@@ -105,7 +105,6 @@
     "add_repo (reading only)",
     "get_event",
     "get_session",
-    "list_sessions",
     "send_message",
     "set_session_title",
     "read notifications"
