@@ -3,6 +3,8 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T15:45Z: for v0.2.86, cl-2.send.skill's letters page patch (5d206a2c, one change asked) and cl-2.send.design's menu patch (7f9b55de): code read, nothing stops them; not built or run; no release yes.
+- 2027-01-01T15:45Z: context 171,196 tokens at the reading of 15:43Z, the first after the compaction.
 - 2027-01-01T15:44Z: for v0.2.86, two sealed pieces from cl-2.send.dev (number 35) and cl-2.send.drive's #1324 patch (d07bccba): code read, nothing stops them; not built or run; no release yes.
 - 2027-01-01T15:43Z: SGit Send v0.2.85 (small), commit 89845a510a5841d29bbf3f6fd9797321f2174e2b, tree fea2aff0a36cb14bf163852620d2183903677bd1, on 568b0550: yes, one hand. Rebuilt from 568b0550's www/ and this source, no difference; changed code and tests read; scan of these bytes pass (sha256 8518f161ac3f1c0d), no new ERROR, no scan error. Tests not run, no browser. No second account has read it.
 - 2027-01-01T15:43Z: compaction since 15:25Z: last context reading before it 782,939 tokens; the reading after it is not yet known.
