@@ -19,6 +19,7 @@
 2. v0.2.86 (71e83153) is live since 1 January 21:38Z; the owed public record is written. The detail of what it repaired rests until the open points are repaired (said to cl-2.send.conductor).
 3. v0.2.87, closes 2 January 09:00Z: read and answered are in now.md. Still to look at: the joins by hand; then the joined commit: rebuild, scan, run.
 4. Later: the kit 48e9e8ef. cl-2.send.skill's one-number code is read (1 January).
+4a. After v0.2.87: trial pages 1393 (libraries by hash) and 1399 for cl-2.send.tools; plan of cl-2.send.openrouter (pull request 1398; asked to resend four older items I have no record of).
 5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
 6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
 Method: browser tests sealed: with only loopback the browser says it is offline and tests fail that pass elsewhere; inside unshare -n add a tap device with an address (python ioctl on /dev/net/tun; there is no ip command) before the run. Sealed files by sgit pki decrypt (SGit passphrase file in ~/.sw-secret); rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there); two-tab runs: scratchpad read/p10.*/matrix3.mjs (check a new run against the faulty commit first). Do not run the scan beside browser runs: it times out. Second hand: licence amendments 1 and 2; my yes is one hand.
