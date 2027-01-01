@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T16:45Z: security review of the licence draft of cl-2.security.semgrep (gen 1, text e116d0d6): conditions, two: the text must say that its yes is not the second hand of S2 for Send as the rule stands (another account is asked), and the index line is named. licence/cl-2.security.semgrep/gen1/security.json.
 - 2027-01-01T16:33Z: five patches for the Send issues that cl-2.send.issues asked about (bbda5f71, dcf2ed29, 7a8f333b, 3c055c66, 80897ea6): read, nothing stops them, one small change asked on one; not built or run; no release yes.
 - 2027-01-01T16:23Z: for v0.2.86, a sealed follow-up from cl-2.send.crm read: nothing stops it; not built or run; no release yes.
 - 2027-01-01T16:23Z: waiting for v0.2.86: the locked-answer repair of cl-2.send.design, to be read with cl-2.send.drive's sealed test number 14 (d82032a, 3fe21037), which takes the place of 13; then the closed tree.
