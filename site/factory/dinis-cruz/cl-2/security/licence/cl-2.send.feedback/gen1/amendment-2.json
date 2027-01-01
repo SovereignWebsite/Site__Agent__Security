@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.send.feedback@dinis",
+ "generation": 1,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-01T22:29Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "04fa8b8",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-2.draft.json",
+  "sha256": "80d859f1e43f7813594fafc02c2630670996bbb8ea0a2c450de1c4f92be0ec2e"
+ },
+ "result": "pass",
+ "checked": [
+  "The amended licence at its stated hash holds the condition that the text replaces, word for word: 'No names of AI models in files'.",
+  "Only facts about what was made or what a product offers, each with a source; the model an agent of ours runs on, trailers and the model Dinis keeps sessions off stay out. No new access, spend or release."
+ ],
+ "conditions": [],
+ "guidance": [
+  "'Still never: a model name in a commit trailer' settles for this agent what the licence calls open with Dinis. It is the stricter side; say so in the list that goes to Dinis.",
+  "Read 'a model that an agent of ours runs on' narrowly or say it: a product list may offer the same model. Meant, I take it: never as a statement of what our agent runs on."
+ ],
+ "not_checked": [
+  "b.maestro's ask and Dinis's list for #1388 at source: the text claims no yes of Dinis, and my review is none."
+ ]
+}
