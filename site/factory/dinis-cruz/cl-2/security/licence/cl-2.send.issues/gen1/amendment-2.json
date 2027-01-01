@@ -4,28 +4,34 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-01T11:17Z",
+ "checked_at": "2027-01-01T11:19Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "0198add",
+  "commit": "3b31107",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-2.draft.json",
-  "sha256": "44faf6f985bc2819cbd5fbb66e274b67b9c08663182f19b86273aacff6265fdf"
+  "sha256": "97f8a2688d5c9ac880c7047f94b1a5f2e0f51f981b6320b48a3b339967103509"
  },
  "result": "pass",
  "checked": [
   "The question (11:11:22Z) and Dinis's 'Yes agreed' (eab56e2a, 11:15:56Z) read at source; the text says what was asked, with the conductor's reading.",
-  "Issues__Send dev: the publishing workflow runs programs from GitHub-Issues-FS at a fixed commit, not from this repository's own files."
+  "Issues__Send dev: the publishing workflow runs programs from GitHub-Issues-FS at a fixed commit, not from this repository's own files.",
+  "Against 44faf6f9: only the drafting time and the sentence naming the replaced yeses changed. The three named (anything that goes live; each release or publication; the scope release rule) are in the licence read (sha256 1befa440), and are replaced for this repository only, for what a push to its dev publishes."
  ],
  "conditions": [],
  "guidance": [
   "G1 what reaches dev is published for good: before taking in a pull request, look for a weakness, a private person, a key or a token in it.",
   "G2 run nothing that a pull request brings.",
-  "G3 a change that makes publishing run anything from this repository, or that moves the fixed commit of the tools, is read by security first."
+  "G3 a change that makes publishing run anything from this repository, or that moves the fixed commit of the tools, is read by security first.",
+  "G4 the yes replaced is Dinis's only: a security agent's yes, and the admin.send.sgit.ai release rule, stand."
  ],
  "not_checked": [
   "GitHub-Issues-FS itself.",
   "Who can push to the repository.",
   "The other reviews."
- ]
+ ],
+ "supersedes": {
+  "commit": "7617578",
+  "text_sha256": "44faf6f985bc2819cbd5fbb66e274b67b9c08663182f19b86273aacff6265fdf"
+ }
 }
