@@ -8,15 +8,16 @@
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "67e82f7",
+  "commit": "c602cae",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28"
+  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
  },
  "result": "conditions",
  "checked": [
   "Dinis's 'Great, please keep releasing these up to v0.2.88' (7db2ade4, 16:55:08Z) and the conductor's table of 16:52:51Z (a1149033) read at source.",
   "The table names v0.2.86 (the sign-in repairs alone), v0.2.87 (the large set) and v0.2.88 (a persona from the first page, the line on the page, the privacy page). It does not name the stopped key.",
-  "The licence (9d8f11e4) and amendment 1: the same gates are kept on the exact last commit."
+  "The licence (9d8f11e4) and amendment 1: the same gates are kept on the exact last commit.",
+  "Against 7e212af9: one change, the release rule stands again from v0.2.89 (was written v0.2.85). C1 stands: the words are still there."
  ],
  "conditions": [
   "C1 (before issue): take out 'and after it the stopped key', or name in stands_on the event where Dinis was shown it as part of v0.2.88 before 16:55:08Z. It is a new way to end trust in a key; what the text rests on is only the conductor's report."
@@ -28,5 +29,10 @@
  "not_checked": [
   "Earlier messages of Dinis about the stopped key beyond that table.",
   "Dinis's words on the second reader (dfb08c29, 16:54:42Z): seen, and no part of this text."
- ]
+ ],
+ "supersedes": {
+  "text_sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28",
+  "commit": "c402fe0",
+  "result": "conditions"
+ }
 }
