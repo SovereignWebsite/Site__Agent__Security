@@ -8,24 +8,25 @@
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "cd53fd7",
+  "commit": "bb34e7f",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
-  "sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9"
+  "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021"
  },
  "result": "conditions",
  "checked": [
-  "His words read at source (fd2ec486): 'Yes, to an admin page can go live.'",
-  "The question he answered read in Site__Agent__Programme-Manager send-pm/pass-2027-01-01.md: 'May an Admin page go live on green tests, with no yes each time?'. The words are long enough to drop HIS yes for each push."
+  "His words and the question read at source (first reading).",
+  "The text now keeps security's yes to each exact commit, and Dinis's yes for the first publication, .github and money: that answers my C2 and C3 of the first reading, and C4 is held by my reading."
  ],
  "conditions": [
-  "C1 name what it stands in for: the yes of Dinis in the first condition, in condition 3 (the release rule for admin.send.sgit.ai) and in the condition that each release needs his yes in this session.",
-  "C2 his question and answer say nothing of security's reading, so its removal does not stand on his words; say so in stands_on: it is the issuer's proposal, accepted by security with C3.",
-  "C3 the limit must be held by a check, not by the pusher's own judgement: the gate fails any page whose policy reaches or loads anything not on a list, or that writes storage; a change to the gate, to that list, to a test or to anything under .github/ needs security's yes to the exact commit. The first push, which makes the site and its gate, has security's reading and Dinis's yes.",
-  "C4 nothing goes on such a page that is not public already: no private person, no weakness, no key."
+  "C1 only: add 'For a new version of admin.send.sgit.ai this answers the yes of Dinis that is asked in the first condition, in the release rule for admin.send.sgit.ai and in the condition that each release needs his yes in this session.' Without it the licence says both things. With exactly that sentence added and nothing else changed, my result is pass."
  ],
  "guidance": [],
  "not_checked": [
   "The admin site, which does not exist yet.",
   "The other reviews."
- ]
+ ],
+ "earlier": {
+  "text_sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9",
+  "result": "conditions"
+ }
 }
