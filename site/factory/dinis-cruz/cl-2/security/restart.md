@@ -15,7 +15,7 @@
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
 ## Queue at 2027-01-01T18:38Z (references only; newest first in now.md)
-1. Before a yes on any change to how keys are kept or deleted: run that path in a browser with two tabs, and say in the yes whether I did (cl-2.licence-to-operate, 1 January).
+1. Before a yes on any change to how keys are kept, moved or deleted (cl-2.licence-to-operate and cl-2.maestro, 1 January): run every such path in a browser with two tabs, in both orders, with a slow and with a failing network, and say in the yes that I did. Without that run: "not yet".
 2. v0.2.86: my yes to 439a70b3 is withdrawn; the repaired commit comes sealed, new reading and run.
 3. Owed once that repair is live: the public line on 89845a51 (said to the issuer), and send the issuer its commit and the repaired version.
 4. For v0.2.87: the sealed changes of the sign-in page need a new look with the repair; the other readings are in now.md; the joined commit gets its own.
