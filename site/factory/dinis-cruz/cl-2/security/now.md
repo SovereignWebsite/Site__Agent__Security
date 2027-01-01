@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T13:48Z: on Dinis's yes in this session: the seven files of Send v0.2.83 asked of me as made in part on account C are read whole and recorded (readings/send/v0.2.83-lines-made-on-account-c.md); my yes to 7a9d7c72 names them.
 - 2027-01-01T13:25Z: SGit Send's set for v0.2.85 in its last form (tree 4b45820f): rebuilt, changed code read, nothing stops it; not run in a browser, no scan, no release yes.
 - 2027-01-01T13:06Z: SGit Send v0.2.84, commit 568b0550e07e4d8ef66f251e74f49ab7a5625e60, tree 3bbe80c2520624b17cb3d14a25eda2f04ef6f6bb, on 7a9d7c72: yes, one hand. Rebuilt from 7a9d7c72's www/ and this source, no difference; differs from the draft read in one time; scan of these bytes pass (sha256 20e745f8ea7cae62), no ERROR, no scan error. Tests and browsers not run by me. The second reader's reading is still to come.
 - 2027-01-01T13:06Z: read and answered by message: #1103 step 2 repaired (d0865255), may join v0.2.85; a full-browser patch ce65bf02 for v0.2.86, nothing stops it. Neither built or run; no release yes.
