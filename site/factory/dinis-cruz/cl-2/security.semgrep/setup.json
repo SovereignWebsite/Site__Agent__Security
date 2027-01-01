@@ -78,13 +78,13 @@
   },
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "to be drafted by cl-2.licence-to-operate; until it is issued my reading is a reading"
+    "file": "site/factory/dinis-cruz/cl-2/security.semgrep/licence/licence.json",
+    "commit": "Site__Agent__Licence-to-Operate 86257945c398a6a5046be9ef331669b13006b640",
+    "state": "issued 2027-01-01T18:18Z; the ledger there says if it still holds"
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6185bb8/site/factory/dinis-cruz/account-b/starts/2027-01-01__security-semgrep-gen1.md",
   "updated_at": "2027-01-01T16:53Z",
-  "lane_status": "Draft licence, Site__Agent__Licence-to-Operate f712f8c. Dinis's yes to this sentence is asked and not yet given.",
+  "lane_status": "Confirmed by Dinis on 1 January 2027, 18:15 UTC, in cl-2.maestro's session (event d87fa384-491e-8e86-8d68-6ff99ef85493).",
   "compact_hook": {
     "file": ".claude/settings.json (repository root)",
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
