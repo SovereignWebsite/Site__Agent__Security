@@ -14,10 +14,10 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 2027-01-01T15:25Z (references only; newest first in now.md)
-1. v0.2.85 is re-planned (cl-2.send.conductor, 15:26Z): small, on the live 568b0550, cl-2.send.persona's two repairs and two test repairs; cl-2.send.dev seals the commit: check it against what was read, rebuild, scan. The rest, with the locked-answer repair, is v0.2.86 (new reading; look for every road). My yes to 1521dd42 stays withdrawn.
-2. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second account has read, for account C, by message (v0.2.83 exception: cl-2.licence-to-operate's ledger).
-3. Sealed patches for v0.2.86 answered; each joined set and last commit needs a new look. Documentation screens: wait for the fixed set by hash.
+## Queue at 2027-01-01T15:43Z (references only; newest first in now.md)
+1. v0.2.85 small (89845a51): my yes given, one hand; second account not yet. My yes to 1521dd42 stays withdrawn.
+2. v0.2.86 closes 2027-01-02 12:00Z: cl-2.send.dev's sealed number 35; cl-2.send.drive's #1324 (Issues__Send PR 1346); the locked-answer repair when cl-2.send.design's patch comes (with cl-2.send.drive's sealed test 13: look for every road); cl-2.send.design's #1331 patch; then joined sets and last commit, each a new look. Documentation screens: wait for the fixed set by hash.
+3. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second account has read, for account C, by message (v0.2.83 exception: cl-2.licence-to-operate's ledger).
 4. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
 Method: sealed files by sgit pki decrypt; rebuild from the parent's www/ under env -i unshare -n; scripts in my tools/. The second reader's rule is amended from v0.2.84 (licence amendments/1); my yes is one hand.
 
