@@ -15,7 +15,7 @@
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
 ## Queue at 2027-01-01T15:25Z (references only; newest first in now.md)
-1. v0.2.85: my yes to 1521dd42 is WITHDRAWN. Wait for the repair (cl-2.send.conductor, cl-2.send.drive, cl-2.send.design): read it, look for every other road, rebuild, scan (gate.sh in background), then a line to cl-2.send.dev and the conductor.
+1. v0.2.85 is re-planned (cl-2.send.conductor, 15:26Z): small, on the live 568b0550, cl-2.send.persona's two repairs and two test repairs; cl-2.send.dev seals the commit: check it against what was read, rebuild, scan. The rest, with the locked-answer repair, is v0.2.86 (new reading; look for every road). My yes to 1521dd42 stays withdrawn.
 2. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second account has read, for account C, by message (v0.2.83 exception: cl-2.licence-to-operate's ledger).
 3. Sealed patches for v0.2.86 answered; each joined set and last commit needs a new look. Documentation screens: wait for the fixed set by hash.
 4. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
