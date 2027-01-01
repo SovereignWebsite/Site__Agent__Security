@@ -5,33 +5,37 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-01T16:45Z",
+ "checked_at": "2027-01-01T16:55Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "031e823",
+  "commit": "5ceebfe",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
  },
  "result": "conditions",
  "checked": [
-  "Key: 4128dcc holds public halves only; the ssh line is the signing key of the bundle; both fingerprints match the draft; no entry of this name in the Factory keys file of my clone.",
-  "4128dcc and area 6ed9aec2 are signed by that key, with Agent and Claude-Session trailers and no model name; nothing in the area looks like a key or token.",
-  "Dinis's two messages of 16:38:08Z and 16:38:46Z read at source: publishing should not depend on another account. Neither is a yes to the lane sentence; the draft says it is open.",
-  "Start prompt 6185bb8 read: it matches the draft on independence, reading and what it never does.",
-  "Amendment 1 of my own licence (sha256 c03ac566...) read against the lane."
+  "The new text against e116d0d6: C1 and C2 of my first review are in it; the session tools are named; quote-first, schedule and compaction terms; the compact hook is named and the licence waits for it.",
+  "Area 73a8576, signed by its key: setup.json follows the draft; the public reading record of v0.2.85 names no open weakness.",
+  "Key and Dinis's messages as in the first review."
  ],
  "conditions": [
-  "C1 (before issue): the text says that a yes of this agent is not the second hand of S2 for the Send site, because amendment 1 of cl-2.security's licence asks for a second reader from another account and this one is on account B. Until that rule is changed by a yes of Dinis that names it (and account C asked, as the amendment records), its reading is an added reading only.",
-  "C2 (before issue): push_covered also names its own line in site/factory/index.json, which its start prompt gives it and 6ed9aec2 already uses."
+  "C3 (before issue): setup.json says its first runs of the v0.2.85 tests, build and scan had the session's credentials in the environment. secrets_incidents is empty; it names this there, and the issuer records it in its ledger. I cannot tell whether anything was used; it says none was printed or used on purpose.",
+  "C4 (before issue): the case line for its area is in tools/after-compact.sh, as the text itself says."
  ],
  "guidance": [
   "G1 it has push to the dev that holds cl-2.security's area and reading records; it writes only its own area.",
-  "G2 it writes its verdict before opening cl-2.security's public record of the same commit, which now.md holds."
+  "G2 it writes its verdict before opening cl-2.security's public record of the same commit.",
+  "G3 run what it reads with no network too, where the step allows (unshare -n), and no credential."
  ],
  "not_checked": [
-  "Its Semgrep install and rules.",
+  "Its Semgrep install, rules and runs.",
   "The other reviews.",
-  "Whether Dinis's yes to the lane has been given since the draft."
- ]
+  "Whether Dinis's yes to the lane has been given."
+ ],
+ "supersedes": {
+  "text_sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b",
+  "commit": "cb0cd33",
+  "result": "conditions"
+ }
 }
