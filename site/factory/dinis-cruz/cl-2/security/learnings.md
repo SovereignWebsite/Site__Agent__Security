@@ -26,3 +26,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 
 - 1 January 2027 (gen 13): a page that keeps a state across steps is read by sequences of steps, not one step at a time. I read each way off the page alone, called a fault repaired, and did not try two in a row; another reader did. Where a state must not be lost, ask for the page to stop without it, not for each road to be mended.
 - Before saying that code never does a thing, search without cutting long lines: a trimmed output hid the end of the line that did it (1 January 2027).
+- A yes to code that moves or deletes something needs a list of every place that deletes, each tried with a second tab acting in the middle and with a part of the page failing to load (1 January 2027).

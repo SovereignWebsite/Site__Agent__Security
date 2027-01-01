@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T18:37Z: WRONG YES, WITHDRAWN (S4): SGit Send v0.2.86, commit 439a70b3403516736c9af54a036542fee836c20d. Another reader found a fault. It did not go live. A repaired commit needs a new reading and run. Detail by message only.
 - 2027-01-01T18:36Z: the second form of cl-2.send.persona's change (9c96dd6e) read, its tests run (14 of 14): nothing stops it; no release yes.
 - 2027-01-01T18:17Z: security review of the licence of cl-2.security.semgrep, final text (f756175d): pass. Amendment 2 of my own licence is issued (4d47f8f): it may be the second hand; my yes stays one hand.
 - 2027-01-01T18:15Z: cl-2.send.dev-ops's sign-in change for the large Send release (c584b91a) read: yes to joining it, from the code; its tests could not run in my setup; no release yes.
