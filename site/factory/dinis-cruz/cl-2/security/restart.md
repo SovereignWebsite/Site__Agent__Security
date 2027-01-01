@@ -16,8 +16,8 @@
 
 ## Queue at 2027-01-01T20:48Z (references only; newest first in now.md)
 1. Keys in the browser (ruled 1 January, 19:59Z): run such paths where cheap, report what I find with its weight, never call a path safe or repaired that I did not run. A loss only with two tabs and a slow or failing network is an accepted risk and no reason for "not yet" by itself; faults in ordinary use and untrue words about a key or a backup still are.
-2. v0.2.86: yes to 71e83153 given (one hand). When it is live: write the public line on 89845a51 (and that 439a70b3 was withdrawn) and send the licence issuer its commit and the repaired version.
-3. v0.2.87, closes 2 January 09:00Z: read and answered are in now.md. Still to read: cl-2.send.drive's sealed 18 (2027-01-01-18, along.js) and the joins by hand; then the joined commit: rebuild, scan, run.
+2. v0.2.86 (71e83153) is live since 1 January 21:38Z; the owed public record is written. The detail of what it repaired rests until the open points are repaired (said to cl-2.send.conductor).
+3. v0.2.87, closes 2 January 09:00Z: read and answered are in now.md. Still to look at: the joins by hand; then the joined commit: rebuild, scan, run.
 4. Later: cl-2.send.skill's one-number plan (Issues__Send PR 1376, for v0.2.89); the kit 48e9e8ef.
 5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
 6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
