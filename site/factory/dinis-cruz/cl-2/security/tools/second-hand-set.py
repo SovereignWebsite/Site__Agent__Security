@@ -6,9 +6,10 @@ www/ is left out ONLY because the machine check rebuilds it byte for byte; where
 import re, subprocess, sys
 
 repo, base, head = sys.argv[1:4]
-def git(*a): return subprocess.check_output(['git', '-C', repo, *a])
+GIT = ['git', '-C', repo, '-c', 'core.quotepath=false']
+def git(*a): return subprocess.check_output(GIT + list(a))
 def show(c, p):
-    r = subprocess.run(['git', '-C', repo, 'show', f'{c}:{p}'], capture_output=True)
+    r = subprocess.run(GIT + ['show', f'{c}:{p}'], capture_output=True)
     return r.stdout.decode('utf-8', 'replace') if r.returncode == 0 else ''
 
 ALWAYS = [('workflows', r'^\.github/'), ('tools and gate', r'^tools/'), ('sealing', r'^website/assets/secret/'),
@@ -32,7 +33,8 @@ for row in rows:
     if path.startswith('www/'):
         if path.endswith('.html') and status != 'D':
             a, b = directives(show(base, path)), directives(show(head, path))
-            if a != b: policies.append((path, ' '.join(['+' + x for x in sorted(b - a)] + ['-' + x for x in sorted(a - b)])))
+            if not CSP.search(show(head, path)) and (status == 'A' or CSP.search(show(base, path))): policies.append((path, 'NO POLICY FOUND: ' + ('new page' if status == 'A' else 'it had one before')))
+            elif a != b: policies.append((path, ' '.join(['+' + x for x in sorted(b - a)] + ['-' + x for x in sorted(a - b)])))
         continue
     why = None
     if status == 'D': why = 'deleted'
@@ -40,24 +42,24 @@ for row in rows:
     else: why = next((n for n, p in ALWAYS if re.search(p, path)), None)
     if why: read.append((path, why, blob)); continue
     n = next((n for n, p in NOT_CODE if re.search(p, path, re.I)), None)
-    if n: skip.append((path, n)); continue
-    if blob in base_blobs: skip.append((path, 'byte for byte a file of the base: ' + base_blobs[blob])); continue
+    if n: skip.append((path, n, blob)); continue
+    if blob in base_blobs: skip.append((path, 'byte for byte a file of the base: ' + base_blobs[blob], blob)); continue
     if not CODE.search(path): read.append((path, 'kind not known', blob)); continue
     new = show(head, path)
     if path.endswith('.css'):
-        if re.search(r'@import|url\(\s*["\']?(https?:)?//', new): read.append((path, 'style that loads from elsewhere', blob))
-        else: skip.append((path, 'style, loads nothing from elsewhere'))
+        if re.search(r'@import|url\(\s*["\']?\s*(https?:)?//', new, re.I): read.append((path, 'style that loads from elsewhere', blob))
+        else: skip.append((path, 'style, loads nothing from elsewhere', blob))
         continue
     read.append((path, 'new code file' if status == 'A' else 'changed code', blob))
 
 lines = {l.split('\t', 2)[2]: '+{} -{}'.format(*l.split('\t')[:2]) for l in git('diff', '--no-renames', '--numstat', base, head).decode().splitlines()}
-diff = git('diff', '--no-renames', '--binary', base, head, '--', '.', ':!www')
+diff = git('diff', '--no-renames', '--binary', '--full-index', '--no-color', '--no-ext-diff', '--no-textconv', '--diff-algorithm=myers', '-U3', base, head, '--', '.', ':!www')
 import hashlib
 print(f'base {base}\nhead {head}\nsource diff sha256 {hashlib.sha256(diff).hexdigest()}')
 print(f'\nREAD WHOLE: {len(read)} of {len(read) + len(skip)} source files')
 for p, w, b in read: print(f'  {b}  {lines.get(p, "")}  {p}  [{w}]')
 print(f'\nNOT IN THE SET: {len(skip)}')
-for p, w in skip: print(f'  {p}  [{w}]')
+for p, w, b in skip: print(f'  {b}  {lines.get(p, "")}  {p}  [{w}]')
 print(f'\nBUILT PAGES THAT MAY LOAD SOMETHING ELSE THAN BEFORE (new pages among them): {len(policies)}')
 groups = {}
 for p, d in policies: groups.setdefault(d, []).append(p)
