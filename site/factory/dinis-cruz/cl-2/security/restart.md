@@ -14,12 +14,14 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 2027-01-01T15:43Z (references only; newest first in now.md)
-1. v0.2.85 small (89845a51): my yes given, one hand; second account not yet. My yes to 1521dd42 stays withdrawn.
-2. v0.2.86 closes 2027-01-02 12:00Z: cl-2.send.dev's sealed number 35; cl-2.send.drive's #1324 (Issues__Send PR 1346); the locked-answer repair when cl-2.send.design's patch comes (with cl-2.send.drive's sealed test 13: look for every road); cl-2.send.design's #1331 patch; then joined sets and last commit, each a new look. Documentation screens: wait for the fixed set by hash.
-3. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second account has read, for account C, by message (v0.2.83 exception: cl-2.licence-to-operate's ledger).
-4. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
-Method: sealed files by sgit pki decrypt; rebuild from the parent's www/ under env -i unshare -n; scripts in my tools/. The second reader's rule is amended from v0.2.84 (licence amendments/1); my yes is one hand.
+## Queue at 2027-01-01T18:38Z (references only; newest first in now.md)
+1. Before a yes on any change to how keys are kept or deleted: run that path in a browser with two tabs, and say in the yes whether I did (cl-2.licence-to-operate, 1 January).
+2. v0.2.86: my yes to 439a70b3 is withdrawn; the repaired commit comes sealed, new reading and run.
+3. Owed once that repair is live: the public line on 89845a51 (said to the issuer), and send the issuer its commit and the repaired version.
+4. For v0.2.87: the sealed changes of the sign-in page need a new look with the repair; the other readings are in now.md; the joined commit gets its own.
+5. By 31 January: the list by file of what v0.2.81 and v0.2.82 carry that no second reader has read, by message.
+6. Open with Dinis: Video Recorder 8f213835 (auto mode refused my check; not to be got round).
+Method: sealed files by sgit pki decrypt; rebuild from the parent's www/ under env -i unshare -n; browser tests the same way with SEND_API a clone of the API release (no Google popup or upload works there). Second hand: licence amendments 1 and 2; my yes is one hand.
 
 ## Hand-over notes
 ### Gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex), 7 Dec 2026, 705647f at 14:09 UTC (commit time)
