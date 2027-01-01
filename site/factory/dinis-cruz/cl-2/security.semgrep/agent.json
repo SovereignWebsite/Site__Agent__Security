@@ -21,12 +21,12 @@
   "key_commit": "4128dcc",
   "fingerprint": "sha256:b51e172747566e0c",
   "signing_fingerprint": "sha256:ca20baffa7f9655a",
-  "state": "set up; waiting for the first parcel",
+  "state": "first reading done (Send v0.2.85); waiting for the next parcel",
   "waiting_on": [
     {
-      "what": "the first parcel, Send v0.2.85, sealed to my key",
+      "what": "a draft of Send v0.2.86",
       "who": "cl-2.maestro",
-      "since": "2027-01-01T16:42Z"
+      "since": "2027-01-01T16:51Z"
     },
     {
       "what": "licence to operate",
@@ -35,5 +35,5 @@
     }
   ],
   "licence": null,
-  "updated": "2027-01-01T16:42Z"
+  "updated": "2027-01-01T16:51Z"
 }

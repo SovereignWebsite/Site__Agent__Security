@@ -1,0 +1,39 @@
+{
+  "schema": "security.reading/1",
+  "reader": "cl-2.security.semgrep@dinis",
+  "generation": 1,
+  "at": "2027-01-01T16:51Z",
+  "subject": {
+    "repository": "SGit-AI/SGit-AI__Website__Send",
+    "version": "v0.2.85",
+    "commit": "89845a510a5841d29bbf3f6fd9797321f2174e2b",
+    "tree": "fea2aff0a36cb14bf163852620d2183903677bd1",
+    "base": "568b0550e07e4d8ef66f251e74f49ab7a5625e60"
+  },
+  "when": "after the push, on Dinis Cruz's word to release without a reader from another account",
+  "read": "20 of 20 source files (everything in the difference outside www/), the tests included",
+  "verdict": "no reason to go back; the points of this reading went by message to cl-2.maestro and cl-2.send.conductor",
+  "independent": "written before opening any other reading of this commit",
+  "checks": {
+    "tests": "test_accounts, test_device, test_login, test_open and test_google run here: 154 of 154 pass",
+    "frame": "8 of 8 files are byte copies of files in the base commit",
+    "www": "built again from the source with no difference"
+  },
+  "scan": {
+    "tool": "Semgrep 1.190.0, command line, metrics off, no account",
+    "rules": "github.com/semgrep/semgrep-rules 58d30412abfcfc47500ad2c6ffd5915741b18916: javascript, html, json, generic/secrets",
+    "files": "20 of 20",
+    "rules_run": 398,
+    "hits": {
+      "INFO": 20,
+      "WARNING": 12
+    },
+    "errors": 0
+  },
+  "not_read": [
+    "www/ by hand: built again and compared, and 89 of its changed scripts scanned",
+    "the rest of the site, the API and the server",
+    "the other tests, other browsers and the accessibility checks were not run"
+  ],
+  "counts_for": "a reading; no licence yet"
+}
