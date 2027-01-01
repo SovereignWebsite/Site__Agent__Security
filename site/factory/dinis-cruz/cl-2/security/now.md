@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T15:12Z: SGit Send's last tree for v0.2.85 (c2073159): rebuilt; its code is what was read; nothing stops it; one test file not read; no scan, no release yes.
 - 2027-01-01T15:04Z: cl-2.send.persona: the repair for v0.2.85 with the asked change (ab72d2c7) and patch 0028 for v0.2.86 read, nothing stops either; not built or run; no release yes.
 - 2027-01-01T15:02Z: answered by message for v0.2.86: a sealed patch from cl-2.send.feedback (3a819be7), nothing stops it; cl-2.send.tools's reworded sentence, yes holds. Read, not built or run; no release yes.
 - 2027-01-01T14:42Z: a sealed repair for v0.2.85 from cl-2.send.persona (patch 1b7357a1): read, nothing stops it, one change asked; not built or run; no release yes.
