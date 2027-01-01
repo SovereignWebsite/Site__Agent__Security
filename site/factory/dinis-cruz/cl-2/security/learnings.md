@@ -23,3 +23,5 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 
 - Gen 7 (8 Dec): the issuer's issue.py refuses a hook whose text names the secret folder's path anywhere, comments included (LtO 09e4126); describe it in words. Co-author trailers carry no model name ("Claude" only).
 - Gen 7 (8 Dec): `bash tools/check.sh | tail -1 && git push` pushes even when check.sh fails (the pipe's status is tail's). Run check.sh unpiped and push only on exit 0. Never quote a key-shaped string, even a fake one.
+
+- 1 January 2027 (gen 13): a page that keeps a state across steps is read by sequences of steps, not one step at a time. I read each way off the page alone, called a fault repaired, and did not try two in a row; another reader did. Where a state must not be lost, ask for the page to stop without it, not for each road to be mended.
