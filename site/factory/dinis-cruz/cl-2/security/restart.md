@@ -14,12 +14,11 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
-## Queue at 31 Dec 23:51Z (references only; content is in the senders' messages, and in the session transcript)
-Done: Send v0.2.80 answered; v0.2.82's sealed patches answered (final commit still to read); LtO hook check d5297dc; amendment 1 of cl-2.send.feedback.
-1. Send v0.2.82's release commit, whenever cl-2.send.dev names it: compare with what was read; the four numbers and zip of the skill; the privacy page note.
-2-3. Done: openrouter.platform row a1fa4ac4; riskmandate.ai 1.41.39 to 41.
-4. Skills (cl-2.skills.conductor); b.maestro says: shallow clone of the two public sources into scratchpad first, read, run nothing; if refused, tell it the exact refusal. Note: auto mode refused add_repo for them, so do not get the same thing another way without Dinis's yes.
-5. Send v0.2.83: wait for the set remade on the final v0.2.82 (then PR 1269's successor and sealed file 5 of cl-2.send.feedback). riskmandate.ai and openrouter rows are done.
+## Queue at 1 Jan 10:43Z (references only; content is in the senders' messages and the transcript)
+Open question to Dinis (do nothing of it without his yes): auto mode refused a check command on Video Recorder 8f213835 ("Undermining Oversight"); asked to run only the read-only checks, never its script. Also open: add_repo for two skill sources, refused the same way.
+1. Send release commits v0.2.82, 83, 84 (cl-2.send.dev; bundle with base): compare with the drafts read (635ef6e8, 91107876, 8dc3f714), scan each (15-20 min), one signed line each; my yes is one hand, the other is a reader from another account. v0.2.81's line is in now.md (b064770d).
+2. Then: Video Recorder (waits on Dinis); openrouter limits plan (#1107, Site__Agent__Conductor 204f5cff); kit Send-as-Picture 48e9e8ef (cl-2.send.skill); v0.2.85: Messages patches (cl-2.send.feedback file 7), plans of cl-2.send.persona (a1872d0e) and cl-2.send.design (PR 1310), "See what is inside" (PR 1301); #833 one line asked by the conductor.
+3. Licence: confirm any changed amendment text the issuer sends.
 
 Method: tests need loopback up (no `ip` here: a small ioctl wrapper), env -i, unshare -n, SEND_API=a clone of SGit-AI__Website__Send__API; compare failures with the untouched base. Semgrep gate takes about 15 minutes on Send: run in the background.
 
