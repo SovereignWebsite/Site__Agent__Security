@@ -1,68 +1,78 @@
 {
-  "agent": "cl-2.send.conductor@dinis",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
-  "reviewer": "cl-2.security@dinis (gen 13)",
-  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
-  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
-  "checked_at": "2026-12-31T19:52Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
-  "text_signed": {
-    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
-    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-    "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
+ "agent": "cl-2.send.conductor@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2026-12-31T19:52Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "b250274",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
+  "sha256": "3f14c5f928e81cd984cf21225aee912845a82a4aea50c4618191bd667c387a7f"
+ },
+ "result": "conditions",
+ "checked": [
+  "The draft's sha256 matches at 009d91a. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
+  "Key site/keys/cl-2.send.conductor.json (signing sha256:4cfaf44bab5554fe, this session, active). All 186 commits of Site__Agent__Conductor that name the session verify G and name the agent; outside its area only its key file (first) and site/factory/index.json (second).",
+  "No private key or token pattern in their added lines; the only long encoded blocks are four sealed envelopes of vault write keys, three of them sealed to the maestro.",
+  "Starting the Send agents stands on Dinis's words of 31 Dec 17:32 UTC (event 057cbe42, read at source), which say the listed sessions need to start here.",
+  "Re-signed on the new text: the only changes are the three vaults (scope and a condition) and the wake condition. C2 and C3 are met in the text.",
+  "Read at source: events dfc49e3a (run every two hours; drafts in vaults with a public read key), d3117947 (hourly wake when idle) and fe38cd10 (no need to ask again for the tokens; the question before it not read).",
+  "Re-signed on 009d91a: the only change is the wake condition, which now allows the two-hourly wake only. That is narrower, and I agree."
+ ],
+ "conditions": [
+  "C1 (S7, before issue), partly met: setup.json has the lane, credentials_used, budget, vaults and secrets_incidents; key, licence, recycle and compact_hook are still null, and its wake entry still shows the faster pace, which the text now stops."
+ ],
+ "guidance": [
+  "G1 the text states the agent's own cost figures, about 128 USD a day at twelve wakes, put to Dinis after his word with no answer recorded: the accountant's matter, but get his answer soon. The hourly wake the text stops had a yes of 30 December (event d3117947, read at source); if Dinis wants it, a new yes naming it.",
+  "G2 credentials_used names an ElevenLabs connector use on Dinis's words; the draft names no connector. Any further use needs his grant (R3, R16)."
+ ],
+ "not_checked": [
+  "Session transcript.",
+  "Commits and comments outside the home repository.",
+  "The vaults and their contents.",
+  "The other three reviews."
+ ],
+ "earlier": [
+  {
+   "commit_signed": "a252fbe",
+   "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
+   "result": "conditions",
+   "see": "Site__Agent__Security 7b2537e"
   },
-  "result": "conditions",
-  "checked": [
-    "The draft's sha256 matches at 009d91a. Dinis's yes to the Send page: event d9330e20-2faf-8503-a59d-07056a48bb14 (read at source), point 2, page at Site__Agent__Conductor 2f7602d6, sha256 49341da2 (checked). So the draft's 'Pending' is answered; the issuer records it.",
-    "Key site/keys/cl-2.send.conductor.json (signing sha256:4cfaf44bab5554fe, this session, active). All 186 commits of Site__Agent__Conductor that name the session verify G and name the agent; outside its area only its key file (first) and site/factory/index.json (second).",
-    "No private key or token pattern in their added lines; the only long encoded blocks are four sealed envelopes of vault write keys, three of them sealed to the maestro.",
-    "Starting the Send agents stands on Dinis's words of 31 Dec 17:32 UTC (event 057cbe42, read at source), which say the listed sessions need to start here.",
-    "Re-signed on the new text: the only changes are the three vaults (scope and a condition) and the wake condition. C2 and C3 are met in the text.",
-    "Read at source: events dfc49e3a (run every two hours; drafts in vaults with a public read key), d3117947 (hourly wake when idle) and fe38cd10 (no need to ask again for the tokens; the question before it not read).",
-    "Re-signed on 009d91a: the only change is the wake condition, which now allows the two-hourly wake only. That is narrower, and I agree."
-  ],
-  "conditions": [
-    "C1 (S7, before issue), partly met: setup.json has the lane, credentials_used, budget, vaults and secrets_incidents; key, licence, recycle and compact_hook are still null, and its wake entry still shows the faster pace, which the text now stops."
-  ],
-  "guidance": [
-    "G1 the text states the agent's own cost figures, about 128 USD a day at twelve wakes, put to Dinis after his word with no answer recorded: the accountant's matter, but get his answer soon. The hourly wake the text stops had a yes of 30 December (event d3117947, read at source); if Dinis wants it, a new yes naming it.",
-    "G2 credentials_used names an ElevenLabs connector use on Dinis's words; the draft names no connector. Any further use needs his grant (R3, R16)."
-  ],
-  "not_checked": [
-    "Session transcript.",
-    "Commits and comments outside the home repository.",
-    "The vaults and their contents.",
-    "The other three reviews."
-  ],
-  "earlier": [
-    {
-      "commit_signed": "a252fbe",
-      "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
-      "result": "conditions",
-      "see": "Site__Agent__Security 7b2537e"
-    },
-    {
-      "commit_signed": "d748ea4",
-      "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563",
-      "result": "conditions",
-      "see": "Site__Agent__Security 5126355"
-    }
-  ],
-  "follow_up": {
-    "checked_at": "2026-12-31T19:53Z",
-    "checked": [
-      "Site__Agent__Conductor 3c34246d (signed, verifies G, on dev): setup.json has the draft's lane word for word, key, licence (draft 009d91a), recycle and compact_hook, and a wake entry of two hours only. The draft is unchanged (e6419580)."
-    ]
-  },
-  "result_after_follow_up": "pass",
-  "re_signed": {
-    "at": "2026-12-31T20:00Z",
-    "from": {
-      "commit": "009d91a",
-      "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
-    },
-    "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  {
+   "commit_signed": "d748ea4",
+   "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563",
+   "result": "conditions",
+   "see": "Site__Agent__Security 5126355"
   }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:53Z",
+  "checked": [
+   "Site__Agent__Conductor 3c34246d (signed, verifies G, on dev): setup.json has the draft's lane word for word, key, licence (draft 009d91a), recycle and compact_hook, and a wake entry of two hours only. The draft is unchanged (e6419580)."
+  ]
+ },
+ "result_after_follow_up": "pass",
+ "re_signed": {
+  "at": "2027-01-01T00:02Z",
+  "from": {
+   "commit": "bdbec42",
+   "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
+  },
+  "note": "Only the release rule changed (conditions[4], and revised_at), compared field by field: cl-2.send.conductor says whose turn it is, and the releases are account B's since v0.2.80. This matches Site__Agent__Maestro CLAUDE.md (event dabfbc66, which I did not read at source: it is in another account's session). The result stands on the new text; setup.json was not read again."
+ },
+ "earlier_re_signed": [
+  {
+   "at": "2026-12-31T20:00Z",
+   "from": {
+    "commit": "009d91a",
+    "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
+   },
+   "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+  }
+ ]
 }
