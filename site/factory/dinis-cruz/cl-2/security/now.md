@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-01T17:45Z: for the large Send release, read and answered by message: cl-2.send.design's 6c670755, cl-2.send.drive's sealed 15 (0c7cb661), cl-2.send.feedback's d51ac9b1, cl-2.send.billing's two patches (71123445, c8bbe426): nothing stops them; not built or run. cl-2.send.persona's plan for the release after answered. No release yes.
 - 2027-01-01T17:43Z: SGit Send v0.2.86 (small), commit 439a70b3403516736c9af54a036542fee836c20d, tree 7c5dc1cbfe204e5de1d883730e59824364a8fc1d, on 89845a51: yes, one hand. Rebuilt, no difference; code read; its new tests and my own probes pass in a browser with no network or credential; scan of these bytes pass (sha256 57b47713cf5824e1). The wider older tests are not checked by me. When it is live: write the owed record.
 - 2027-01-01T17:05Z: for the next large Send release, cl-2.send.tools's second patch of 1324 (aaed3cc2): code read, nothing stops it; not built or run; no release yes.
 - 2027-01-01T16:59Z: amendment 2 of cl-2.send.conductor (4e9129e6): pass. The line in tools/after-compact.sh is not mine to push (issuer's ruling, 16:59Z).
