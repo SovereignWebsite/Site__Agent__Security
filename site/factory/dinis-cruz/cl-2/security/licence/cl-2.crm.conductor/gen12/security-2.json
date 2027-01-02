@@ -5,28 +5,23 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-02T00:21Z",
+ "checked_at": "2027-01-02T00:22Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "6af0c76",
+  "commit": "ea07416",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
+  "sha256": "dddbcc47555b6e31eb530de66eb90248556ded000919f597992e1f22a2eba5c9"
  },
- "result": "conditions",
+ "result": "pass",
  "earlier_review": "security.json in this folder (9 December, an earlier round of this generation, pass after its follow-up). This is a new text.",
  "checked": [
-  "Against the text at a31fe1e: C2 is met (only the vault key iyrukqrv is held for use; any other is sealed to b.maestro and not used). Added also: the line on Dinis's yes by name, no connector, the session tools by name, unread code runs with no credential, the wake rule, the compaction hook.",
-  "The hook named read: it prints paths and public fingerprints only.",
+  "Against the text at 6af0c76: agent_key.commit is 43cb1e9 (C1 met); pushes count from the issue of the licence; no package script runs where a credential is present; it uses no vault, and opens each of its two vault keys only once, to seal it to b.maestro (C2 met, and stricter); 'neither it nor any agent under it' writes to anybody. Nothing else is other.",
   "The checks of the first reading of this text stand."
  ],
- "conditions": [
-  "C1 still open: agent_key.commit says 185e108, a commit of cl-2.send.issues that does not touch the key. The key file is from 43cb1e9."
- ],
+ "conditions": [],
  "guidance": [
-  "Its setup.json calls iyrukqrv the design studios' vault; the text calls it the CRM's. See that both mean the same vault, and bring setup.json to the text (lw6wfak9 sealed to b.maestro, not used).",
-  "It ran 'npm ci' without --ignore-scripts; the new line on code it has not read covers this from now.",
-  "Say from when the Issues__CRM push counts (attached before the licence)."
+  "Bring setup.json to the text: the two vault entries are for sealing to b.maestro only."
  ],
  "not_checked": [
   "What stands in Issues__CRM, its history and its pushes: outside what this session may read.",
@@ -36,8 +31,8 @@
   "The other reviews, and Dinis's yes to the lane."
  ],
  "supersedes": {
-  "text_sha256": "fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad",
-  "commit": "a31fe1e",
+  "text_sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13",
+  "commit": "6af0c76",
   "result": "conditions"
  }
 }
