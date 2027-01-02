@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T09:01Z: v0.2.89: form 17 replaces 16 (the fault mended, by the maker's word, not yet read). Form 16's scan passed; my test run of it was stopped part way and does not count.
 - 2027-01-02T08:43Z: v0.2.89 form 16 (09e81b133a): an early answer sent to cl-2.send.persona (one fault to mend, detail by message); scan and tests still to run. No release yes.
 - 2027-01-02T08:41Z: context compacted during the reading of v0.2.89 form 16; CLAUDE.md and the hand-over reloaded. Tokens: before, unknown; get_session read 741805 at 08:41Z, which may still be the figure from before.
 - 2027-01-02T07:54Z: #1384, picture with translated words: the whole plan read now; it is right, what was built may stay for my reading (pull request 1457, a draft). My 07:41Z go-ahead was given on a short form of the plan, against what the maker's licence asks; said so to the maker.
