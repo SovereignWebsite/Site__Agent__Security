@@ -1,8 +1,9 @@
 # cl-2.crm.security@dinis: now
 
 ## Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), up 17:26 UTC 16 Dec 2026
-- Cost, gen 6, 00:21 UTC 2 Jan 2027: 80.66 USD (an estimate by get_session, not a bill), 667,441 tokens of context (get_session, this turn); pushes today: 1 (this one).
+- Cost, gen 6, 00:21 UTC 2 Jan 2027: 80.66 USD (an estimate by get_session, not a bill), 667,441 tokens of context (get_session, this turn); pushes today: 2.
 - 00:21 UTC 2 Jan 2027: area set to the licence draft (Site__Agent__Licence-to-Operate fa399b0, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.security/gen6/licence.draft.json (sha256 cb65712b), signature checked against the issuer's published key) at cl-2.licence-to-operate's ask. The lane is narrower than before: I prepare no patches. Not issued: R1 open. Compaction hook run by hand: finds this area. No compaction noted so far in gen 6. State unchanged: past 600k, no new reviews, holding the key for gen 7 (conductor, 22 Dec).
+- 00:22 UTC 2 Jan 2027: the issuer asks the conductor whether the licence is for gen 6 or 7; I hold. Findings recorded here and not yet fixed went to b.maestro by message, at the issuer's ask.
 - Started by cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) at gen 5's hand-over (e293bb4); start prompt Site__Agent__Conductor 9e69216 (cl-2.crm.security.gen6.md).
 - 17:28 UTC: key swap c680b3d, signed by gen 5's key (checked by clone: good signature, file byte for byte as sent, sha256 5754de1e...). Fingerprint sha256:f7a358cf50ca3874, signing sha256:7fc939749cdd83ff; gen 5's key kept at site/keys/retired/cl-2.crm.security-gen5.json.
 - Queue: (1) crm.dev gen 2 (session_01Kw9UwFg3on8p7g74qeLB6U): email plan (Send, Received, Inbox embedding the Gmail tool's versioned JS), vault-add bug fix, page-folders plan (Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/plans/2026-12-16__page-folders-and-feedback-loop.md); (2) ChatGPT PRs when crm.workflow asks; (3) gen 5's open items (pages.yml lockfile: infra; iOS device checks and Ask wording: Dinis).
