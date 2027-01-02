@@ -4,31 +4,32 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-02T00:13Z",
+ "checked_at": "2027-01-02T00:15Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "4f69a9e",
+  "commit": "4fbb925",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.tools/gen1/amendment-1.draft.json",
-  "sha256": "073c080ad4d1fefd8217601ad2195e62394d99fde4f79fca8d125fc48f38c8a9"
+  "sha256": "905d8366590ed558d81398f77ae9a646eb09026a03515dc1515d3f2e9ffbcd0b"
  },
- "result": "conditions",
+ "result": "pass",
  "checked": [
-  "Dinis's words of 2 January 00:08:40Z (event 8deb710e) read at source: they are there as quoted.",
-  "The amended licence matches its stated hash; its rules on testing, credentials not needed, money and release were read against the change.",
-  "No model-written code where a key can be read, no key in any file or log, made-up data, a report with price for each run, nothing goes live: kept."
+  "Against the text at 4f69a9e: the change and the list of what it takes the place of; nothing else is other.",
+  "C1 met: each value goes to its own service only, and what the agent did not write or read runs with neither. C2 met: shares of 4, 3 and 3 USD, each adding up its own runs and reporting them.",
+  "Narrower than before: Send's development server, uploads deleted or short-lived, an end at the share, on Dinis's no, or on 31 January 2027. It names the rules that it sets aside, and for these calls only."
  ],
- "conditions": [
-  "C1: the OpenRouter key goes only to OpenRouter and the Send token only to Send's own API, never into a page that is published or to any other host; and code that the agent did not write or read (packages, tests of others, a model's output) runs with neither in its environment. 'Passed on' and 'where a key can be read' do not say this clearly enough, because the values stand in the environment of the whole session.",
-  "C2: make the 10 USD countable. Each agent sees only its own runs, so 'together' cannot be kept by any of them: give each a share that adds up to 10 USD or less, or name one record that each reads before a run and writes after it. A limit set on the key at OpenRouter, if Dinis can set one, is the surest."
- ],
+ "conditions": [],
  "guidance": [
-  "Test uploads: give them the shortest life Send offers or delete them after, and keep made-up content that is harmless if read by anybody.",
-  "The yes to ask Dinis for should name the three agents, both keys and the limit, as the draft's status says. His words read at source name none of the three.",
-  "'Replaces the limits of the trial amendment' has nothing to replace here: this licence has no trial amendment. Leave the words out for this agent."
+  "The yes to ask Dinis for names the three agents, both keys and the shares; his words of 00:08:40Z name none of the agents and no limit.",
+  "An authenticated call or a token mint other than the uploads is not in what this sets aside: it still takes the testing condition's yes."
  ],
  "not_checked": [
   "What the token in the environment can do at Send, and whether the OpenRouter key has a limit of its own: I did not read or use either value.",
   "Who else in account B has the two values in their environment."
- ]
+ ],
+ "supersedes": {
+  "text_sha256": "073c080ad4d1fefd8217601ad2195e62394d99fde4f79fca8d125fc48f38c8a9",
+  "commit": "4f69a9e",
+  "result": "conditions"
+ }
 }
