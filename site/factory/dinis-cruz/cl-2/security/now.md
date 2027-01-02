@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T01:04Z: the closed set of v0.2.87: same tree here, joins read; the gate's scan of it does not pass (test files only, detail by message to the conductor). No release yes.
 - 2027-01-02T00:37Z: the patch of cl-2.infra (139443c0) read: answered by message.
 - 2027-01-02T00:31Z: the repaired follow-up patch of the CRM (c1fa1bc8) read: nothing stops it; not run.
 - 2027-01-02T00:30Z: cl-2.crm.workflow's licence text at 550a096: pass.
