@@ -5,7 +5,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwFLbGbx5PCVFhSAKaU",
   "account": "B (cl-2)",
   "cell": "CRM cell (cl-2.crm.conductor)",
-  "role": "Reviewer in the CRM cell: reviews and patches the CRM team's work (crm.dev, llm-dev, crm.ios, crm.workflow's PRs) before it lands; findings with a severity and a fix. Not a licence reviewer (that is cl-2.security).",
+  "role": "Reads the CRM's patches, the window hand-over included, and gives signed reviews; repairs nothing, pushes nothing it read, never releases.",
   "parent": "cl-2.crm.conductor@dinis gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
   "started_by": "cl-2.crm.conductor@dinis gen 12 (https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo)",
   "started_at": "2026-12-16T17:26Z",
@@ -14,7 +14,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Security (push, dev, this folder and site/keys/cl-2.crm.security.json only)",
     "work": [
-      "SovereignWebsite/Site__Tool__CRM (read, incl. PR refs; patches prepared locally)",
+      "SovereignWebsite/Site__Tool__CRM (read, incl. PR refs)",
       "SovereignWebsite/Site__Agent__CRM (read; crm.dev's patches)",
       "SovereignWebsite/Site__Agent__LLM (read; llm-dev's patches)"
     ],
@@ -41,7 +41,7 @@
   "findings": "reviews/ in this folder",
   "recycle": "600k mark (Dinis 14 Dec): hand-over near 580k; no recycle while Dinis works with me",
   "licence": null,
-  "updated": "2026-12-22T20:05Z",
+  "updated": "2027-01-02T00:21Z",
   "previous": [
     {
       "generation": 1,

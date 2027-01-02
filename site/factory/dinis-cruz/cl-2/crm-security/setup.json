@@ -15,7 +15,7 @@
     "where": "Dinis Cruz, relayed by cl-2.crm.conductor gen 5's start prompt (from cl-2.crm.blackhat-eu's session ~20:52 UTC 8 Dec, and his relayed words 03:36 and 03:38)",
     "when": "2026-12-08"
   },
-  "lane": "Security contributor in the Black Hat cell: review designs and patches for tokens, keys, sealing and trust lists; write findings with severity and fix; prepare signed patches only when asked, push them only when the conductor says. Read only on real vaults and tokens: no tests against them.",
+  "lane": "Reads the CRM's patches, the window hand-over included, and gives signed reviews; repairs nothing, pushes nothing it read, never releases.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Security",
@@ -34,7 +34,7 @@
     {
       "repo": "SovereignWebsite/Site__Tool__CRM",
       "branch": "dev",
-      "role": "code under review; patches prepared locally",
+      "role": "code under review",
       "access": "read",
       "push_needed": false
     },
@@ -72,6 +72,20 @@
       "role": "base of the iOS patches under review",
       "access": "read",
       "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM",
+      "branch": "dev",
+      "role": "crm.dev's and crm.workflow's patches under review",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+      "branch": "dev",
+      "role": "mail tool code under review",
+      "access": "read",
+      "push_needed": false
     }
   ],
   "key": {
@@ -88,7 +102,7 @@
     "paid_tools": "none",
     "quote_rule": "quote to Dinis in this session (what, how much, who pays) before anything paid; his yes first",
     "cost_line": "now.md",
-    "quote": "spend reference: cl-2.crm.conductor's cell spend line (Site__Agent__Conductor 58f4178). Gen 5: cost line in now.md from get_session"
+    "quote": "cost line in now.md from get_session; no paid or metered tool used by gen 6"
   },
   "recycle": {
     "mark": 600000,
@@ -113,7 +127,7 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-16T17:29Z",
+  "updated_at": "2027-01-02T00:21Z",
   "previous_generation": {
     "generation": 5,
     "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
@@ -126,7 +140,12 @@
   "compact_hook": {
     "file": ".claude/settings.json (repository root)",
     "runs": "tools/after-compact.sh on SessionStart matcher compact",
-    "state": "present"
+    "state": "present; run by hand at 00:21 UTC 2 Jan 2027: it finds this session's key file and this area"
   },
-  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9e69216/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen6.md (9e69216)"
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9e69216/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen6.md (9e69216)",
+  "lane_source": "Site__Agent__Licence-to-Operate fa399b0, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.security/gen6/licence.draft.json (sha256 cb65712b); a draft, not issued: R1 (Dinis's yes to the lane sentence) is open",
+  "secrets_incidents": {
+    "gen_6": "none known to me: no private key, token or vault key printed, committed or passed on; no connector called",
+    "earlier": "gen 5's first signing key was lost in a container rebuild on 15 Dec 2026 and retired by infra (b3f2122, site/keys/retired/cl-2.crm.security-lost-2026-12-15.json); lost, not known to be exposed"
+  }
 }
