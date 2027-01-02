@@ -1,0 +1,24 @@
+{
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T01:47Z",
+ "what": "CRM landing (Site__Tool__CRM dev): rows 44 and 45 and the mail link",
+ "repository": "SovereignWebsite/Site__Tool__CRM",
+ "base": "53801d67231233b25f59ae4d836972bdba534f79",
+ "commit": "691303803ff671a1832c596bed70a293d4991cc4",
+ "tree": "82ffdfd8104cd34089c887e1b7261c6f04e7f9d2",
+ "result": "yes",
+ "checked": [
+  "Bundle sha256 187fc215b0cdba3c19217c205ebd974e44e7f24f469537c1a9b389d5eb00f9a0; three commits on the base, each signed with cl-2.infra's key.",
+  "The third commit is the mail link patch 33d10a75 as read. Row 44 read (code and page); row 45 read: tests only.",
+  "The copies under site/ equal those under crm/. Nothing under .github/, no package or lock file.",
+  "Dinis's 'Yes' (event 9a31bad2, 01:30:00Z) is there in cl-2.infra's session; the question it answers not read by me."
+ ],
+ "not_checked": [
+  "No test run and no Semgrep run by me. cl-2.infra reports 672 unit tests and the other checks green on this head; the browser tests and signers.mjs were still running."
+ ],
+ "holds_only_if": [
+  "Tests are green on this exact head, amendment 3 is issued, and dev is still 53801d6. A changed byte needs a new reading."
+ ]
+}

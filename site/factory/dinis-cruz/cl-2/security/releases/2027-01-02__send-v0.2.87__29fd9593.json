@@ -1,0 +1,23 @@
+{
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T01:47Z",
+ "what": "SGit Send v0.2.87",
+ "commit": "29fd95932e5bb0d5793bf57951b3fd761c55ecb4",
+ "tree": "c16087d0790e198388bc0134420d652e937dfb3f",
+ "parent": "71e831533b27e29d2739e8c76b003cc6693bf08a",
+ "result": "yes, one hand",
+ "checked": [
+  "Signed by cl-2.send.dev; www/ rebuilt from the parent's www/: no difference.",
+  "Code: the pieces read one by one as they came, the hand joins, and the differences of the last forms; the added lines of code that stood in none of the patches that I had opened, read on 2 January; the viewer against the version that is live.",
+  "Semgrep gate on these bytes: pass (scan.json sha256 2356f2354c3874a337b5f2411701d60bbc199ab115e31b9a1dece460386840b1).",
+  "In Chromium, no network and no credential: the tests of the answer page, the keys and Google, 93 of 93."
+ ],
+ "not_checked": [
+  "Runs with two tabs over slow or failing files on this commit: no path that keeps or moves a key is called safe by them.",
+  "The other tests (the maker's whole run is what shows them), Safari, Firefox, a phone, a real Google account, a screen reader.",
+  "The removed lines and the whole as one piece were not read again."
+ ],
+ "not": "Not Dinis's yes, which is also asked by name for 'Only I can open the answer'. The second hand is another reader's."
+}
