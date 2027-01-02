@@ -92,7 +92,8 @@
     "file": "site/keys/cl-2.crm.security.json",
     "commit": "c680b3d",
     "fingerprint": "sha256:f7a358cf50ca3874",
-    "signing_fingerprint": "sha256:7fc939749cdd83ff"
+    "signing_fingerprint": "sha256:7fc939749cdd83ff",
+    "note_earlier_key": "gen 5's first signing key was lost in a container rebuild on 15 Dec 2026 and retired by infra (b3f2122, site/keys/retired/cl-2.crm.security-lost-2026-12-15.json); lost, not known to be exposed"
   },
   "title": "<health> <activity> 🛡️ cl-2.crm.security@dinis (gen 6): <state>",
   "wake": "none; wakes on messages only",
@@ -126,7 +127,7 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2027-01-02T00:27Z",
+  "updated_at": "2027-01-02T00:29Z",
   "previous_generation": {
     "generation": 5,
     "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
@@ -143,8 +144,5 @@
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9e69216/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.security.gen6.md (9e69216)",
   "lane_source": "Site__Agent__Licence-to-Operate fa399b0, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.security/gen6/licence.draft.json (sha256 cb65712b); a draft, not issued: R1 (Dinis's yes to the lane sentence) is open",
-  "secrets_incidents": {
-    "gen_6": "none known to me: no private key, token or vault key printed, committed or passed on; no connector called",
-    "earlier": "gen 5's first signing key was lost in a container rebuild on 15 Dec 2026 and retired by infra (b3f2122, site/keys/retired/cl-2.crm.security-lost-2026-12-15.json); lost, not known to be exposed"
-  }
+  "secrets_incidents": []
 }

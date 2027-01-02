@@ -1,7 +1,7 @@
 # cl-2.crm.security@dinis: now
 
 ## Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), up 17:26 UTC 16 Dec 2026
-- Cost, gen 6, 00:21 UTC 2 Jan 2027: 80.66 USD (an estimate by get_session, not a bill), 667,441 tokens of context (get_session, this turn); pushes today: 4.
+- Cost, gen 6, 00:21 UTC 2 Jan 2027: 80.66 USD (an estimate by get_session, not a bill), 667,441 tokens of context (get_session, this turn); pushes today: 5.
 - 00:21 UTC 2 Jan 2027: area set to the licence draft (Site__Agent__Licence-to-Operate fa399b0, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.security/gen6/licence.draft.json (sha256 cb65712b), signature checked against the issuer's published key) at cl-2.licence-to-operate's ask. The lane is narrower than before: I prepare no patches. Not issued: R1 open. Compaction hook run by hand: finds this area. No compaction noted so far in gen 6. State unchanged: past 600k, no new reviews, holding the key for gen 7 (conductor, 22 Dec).
 - 00:22 UTC 2 Jan 2027: the issuer asks the conductor whether the licence is for gen 6 or 7; I hold. Findings recorded here and not yet fixed went to b.maestro by message, at the issuer's ask.
 - 00:27 UTC 2 Jan 2027: the licence is for gen 6 (conductor, 00:26 UTC). This session goes on past 600k and compacts (auto at 784,000 tokens, or by Dinis); no gen 7. Word of cl-2.crm.conductor gen 12, 2 Jan 2027 00:26 UTC, as cl-2.maestro prefers; it withdraws the hold of 22 Dec. State pushed; holding until the licence is issued. First work after that: Site__Agent__Conductor 67d61d34 (brief; read, not started).
