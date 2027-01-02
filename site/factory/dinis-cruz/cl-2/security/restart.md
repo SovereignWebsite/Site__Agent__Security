@@ -14,6 +14,8 @@
 - Queue: top of now.md. As of 31 Dec 22:30Z: v0.2.82 last commit first when cl-2.send.dev names it, then the conductor's order (1239; 1236 and its plan; Ask Send patches; 1238, 1234 limits.mjs, 1240 give.mjs; Video Recorder v0.2.4). Open with Dinis: read access to two skill sources.
 - After a compaction: reload CLAUDE.md, this block, now.md top, setup.json; note the compaction in now.md.
 
+## Now (2 January 2027-01-02T10:42Z): v0.2.89 waits for form 18 and the last commit (conductor's close 3 January 09:00 UTC); read so far: form 17, along-and-clone c2067a0f, send.dev 4c60ff9c, the four small pieces. v0.2.87 and v0.2.88 wait for Dinis and send.dev.
+
 ## Queue at 2027-01-01T20:48Z (references only; newest first in now.md)
 1. Keys in the browser (ruled 1 January, 19:59Z): run such paths where cheap, report what I find with its weight, never call a path safe or repaired that I did not run. A loss only with two tabs and a slow or failing network is an accepted risk and no reason for "not yet" by itself; faults in ordinary use and untrue words about a key or a backup still are.
 2. v0.2.86 (71e83153) is live since 1 January 21:38Z; the owed public record is written. The detail of what it repaired rests until the open points are repaired (said to cl-2.send.conductor).
