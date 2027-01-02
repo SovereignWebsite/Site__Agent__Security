@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T11:24Z: v0.2.90, agents.patch of cl-2.send.skill (ab5043be, Issues__Send c7b0fc01): read, 6 of 6 in its test file; one untrue sentence to mend, by message.
 - 2027-01-02T11:13Z: v0.2.90, the plan of cl-2.send.skill for the text for an agent (Issues__Send 1481, 43e66841): yes with three changes, by message; code to read when built.
 - 2027-01-02T10:42Z: v0.2.89 form 17 (e4e4911f53, tree b675707c): in order; scan pass (b2d57379), 335 of 336 tests, the red one red on its parent too. cl-2.send.drive's four smaller pieces (short-words 8c563856; three read inside joined-17 c14c0e6e) and clone-box-own-file f344f1f9: in order, read only. No release yes. Next: form 18 and the last commit.
 - 2027-01-02T10:06Z: v0.2.89, send.dev's changed piece (sealed 2027-01-02-53, patch 4c60ff9c): in order, tree f359bf51, 47 of 47 in test_person; in place of 52.
