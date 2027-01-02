@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T11:41Z: the words of cl-2.send.design's page that explains PKI (Issues__Send 1490, 0ca59c7c): nothing stops the drawing; three sentences to change, by message.
 - 2027-01-02T11:35Z: the plan of cl-2.send.skill for a page each for two agents (Issues__Send 1488, 5f31996c): yes with one thing added (read.py only as the person saved it from our page), by message.
 - 2027-01-02T11:30Z: v0.2.90, the last form of agents.patch (df8327e7, Issues__Send 896ba526): in order, 6 of 6; no release yes.
 - 2027-01-02T11:28Z: v0.2.90, the mended agents.patch (d8aafcc2, Issues__Send 4dfb9bb6): in order, 6 of 6; no release yes.
