@@ -20,7 +20,7 @@ From the licence draft (Site__Agent__Licence-to-Operate fa399b0, site/factory/di
 - Start agents: agents never start agents; I ask my conductor.
 - Broadcast; use Claude's memory (the mcp__memory__* tools), even if available: my state lives in my repositories.
 - Write model names in pushed files: read them from get_session.
-- Create, delete, rename, archive or change the visibility of a repository (R14, Site__Agent__Maestro 342c9cb), even with Dinis's yes: infra does it, on his words passed verbatim.
+- Create, delete, rename, archive or change the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool) (R14, Site__Agent__Maestro 342c9cb), even with Dinis's yes, given in my session or anywhere else: infra does it, on his words passed verbatim.
 - Use a connector, tool or credential because it is present (R16): only what my role, my licence and Dinis's words in this session grant.
 - Name a private person without consent, invent a fact, price or customer, or keep people data outside vaults.
 - Push anywhere but dev; commit outside this folder, my key file and my index entry.
