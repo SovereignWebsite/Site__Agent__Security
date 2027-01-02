@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T09:12Z: v0.2.89, the plan of cl-2.send.drive for the key of a vault on /open/ and /send/: yes to building it, by message; the code is still to read. Context after the compaction: get_session read 175021 at about 09:02Z.
 - 2027-01-02T09:03Z: the four trial pages of cl-2.send.tools (628ecd95, pull request 1468) read, not run: may stand as trials; the two libraries match their npm packages byte for byte; answered by message.
 - 2027-01-02T09:01Z: v0.2.89: form 17 replaces 16 (the fault mended, by the maker's word, not yet read). Form 16's scan passed; my test run of it was stopped part way and does not count.
 - 2027-01-02T08:43Z: v0.2.89 form 16 (09e81b133a): an early answer sent to cl-2.send.persona (one fault to mend, detail by message); scan and tests still to run. No release yes.
