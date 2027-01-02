@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T03:50Z: the large piece of cl-2.send.persona for v0.2.88 (4b6a4eee) read, built, scanned (pass) and tested (95 of 95): in order; no release yes.
 - 2027-01-02T02:24Z: SGit Send v0.2.87, the last commit 192e48200923e195ccaeee1ccd7b33b90a725967: yes, one hand (releases/; 126 of 126 tests, scan pass). cl-2.infra's amendment 4 text: pass. When v0.2.87 is live: record what it was.
 - 2027-01-02T01:47Z: SGit Send v0.2.87, commit 29fd95932e5bb0d5793bf57951b3fd761c55ecb4: yes, one hand (releases/). CRM landing, head 691303803ff671a1832c596bed70a293d4991cc4: yes, if its tests are green (releases/). Neither is Dinis's yes. When v0.2.87 is live: record what it was.
 - 2027-01-02T01:21Z: v0.2.87: the commit with the two repaired tests passes the scan; one more change is to come before the last commit. No release yes yet.
