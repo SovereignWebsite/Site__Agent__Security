@@ -30,18 +30,18 @@
   "key_commit": "c680b3d",
   "fingerprint": "sha256:f7a358cf50ca3874",
   "signing_fingerprint": "sha256:7fc939749cdd83ff",
-  "state": "gen 6 done: rows to 48 and llm-dev T1 to T4 PASS; no new reviews; holds the key until gen 7",
+  "state": "holding until the licence for gen 6 is issued; no review open",
   "waiting_on": [
     {
-      "what": "gen 7's public key, to commit in place",
-      "who": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo)",
-      "since": "2026-12-22T20:05Z"
+      "what": "my licence issued (draft fa399b0; R1 and reviews open)",
+      "who": "cl-2.licence-to-operate gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ)",
+      "since": "2027-01-02T00:20Z"
     }
   ],
   "findings": "reviews/ in this folder",
-  "recycle": "600k mark (Dinis 14 Dec): hand-over near 580k; no recycle while Dinis works with me",
+  "recycle": "This session goes on past 600k and compacts (auto at 784,000 tokens, or by Dinis); no gen 7. Word of cl-2.crm.conductor gen 12, 2 Jan 2027 00:26 UTC, as cl-2.maestro prefers; it withdraws the hold of 22 Dec.",
   "licence": null,
-  "updated": "2027-01-02T00:21Z",
+  "updated": "2027-01-02T00:27Z",
   "previous": [
     {
       "generation": 1,

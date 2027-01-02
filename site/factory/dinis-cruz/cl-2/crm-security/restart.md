@@ -10,6 +10,13 @@
 8. Cost line in now.md from get_session at each update.
 
 ## Hand-over notes
+### Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), state 2 Jan 2027 00:27 UTC: READ THIS FIRST AFTER A COMPACTION
+- This session goes on past 600k and compacts (auto at 784,000 tokens, or by Dinis); no gen 7. Word of cl-2.crm.conductor gen 12, 2 Jan 2027 00:26 UTC, as cl-2.maestro prefers; it withdraws the hold of 22 Dec. The block of 22 Dec below is kept as history; its "gen 7" lines no longer apply, its Method, Authors and Records lines do.
+- NOW: HOLD. No review until cl-2.licence-to-operate (session_01Kw9UwCUb9PZyeCLwVgwLyQ) says my licence is issued. The draft is Site__Agent__Licence-to-Operate fa399b0; Dinis's yes to the lane sentence (R1) and the reviews are open. My area is set to it (a7f12db).
+- Lane: Reads the CRM's patches, the window hand-over included, and gives signed reviews; repairs nothing, pushes nothing it read, never releases.
+- THEN: Site__Agent__Conductor 67d61d34, site/factory/dinis-cruz/cl-2/crm/briefs/2027-01-02__cl-2.crm.security-gen6__work.md. In order: (1) issue 3, patch FU1 on ML1 (written by the conductor); (2) the window hand-over plan, AgileCell__Platform__Google docs/briefs/crm-to-mailbox.md, my own reading first, before anybody else's; (3) crm.dev's rows and cl-8's pull requests as they come. Verdicts to the author, infra and the conductor. Read the brief again at source when the licence comes: it may have moved.
+- Rule since 2 Jan (b.maestro): a weakness that is not repaired goes by message, low ones too, never into a pushed file; recorded here once repaired.
+- Repaired findings of gens 5 and 6 are in reviews/. What was not repaired went to b.maestro and the conductor by message on 2 Jan.
 ### Gen 6 (session_01Kw9UwFLbGbx5PCVFhSAKaU), hand-over 22 Dec 2026 19:47 UTC at 614,886 tokens, 72.64 USD (get_session)
 - Why: past the 600k recycle mark. No gen 7 without the conductor's say (gen 12, session_01Kw9UwCnUBKXNyGotLuyrfo).
 - Key: c680b3d (signing sha256:7fc939749cdd83ff), live. A successor sends me its public key JSON to commit in place, signed by mine.

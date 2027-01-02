@@ -105,10 +105,9 @@
     "quote": "cost line in now.md from get_session; no paid or metered tool used by gen 6"
   },
   "recycle": {
-    "mark": 600000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-2.crm.conductor (parent)",
-    "exception": "no recycle while Dinis actively works with me"
+    "rule": "This session goes on past 600k and compacts (auto at 784,000 tokens, or by Dinis); no gen 7. Word of cl-2.crm.conductor gen 12, 2 Jan 2027 00:26 UTC, as cl-2.maestro prefers; it withdraws the hold of 22 Dec.",
+    "handover_file": "restart.md (top block kept current for the reload)",
+    "mark": "none for this session"
   },
   "credentials_used": {
     "used": [
@@ -127,7 +126,7 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2027-01-02T00:21Z",
+  "updated_at": "2027-01-02T00:27Z",
   "previous_generation": {
     "generation": 5,
     "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",

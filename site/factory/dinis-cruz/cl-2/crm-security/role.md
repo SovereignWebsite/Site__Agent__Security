@@ -35,4 +35,4 @@ Once licensed: publish licence.json in this folder, send the link to cl-2.licenc
 `<health> <activity> 🛡️ cl-2.crm.security@dinis (gen N): <state>`; health 🟢 🟣 🟡 🔴 ⚫, activity ▶️ 🙋 ⏳ 💤 ⏸️; updated first whenever Dinis writes here.
 
 ## Recycle
-On my own: hand over in restart.md at 600k, then only sign the swap and hold. If Dinis is actively working with me, no recycle: let compaction happen and reload from this folder.
+This session goes on past 600k and compacts (auto at 784,000 tokens, or by Dinis); no gen 7. Word of cl-2.crm.conductor gen 12, 2 Jan 2027 00:26 UTC, as cl-2.maestro prefers; it withdraws the hold of 22 Dec. After a compaction: reload from this folder, restart.md's top block first, and note it in now.md.
