@@ -28,7 +28,7 @@ My answer on the commit before it, 439a70b3403516736c9af54a036542fee836c20d, sta
 
 ## State
 
-Cost, from get_session at 05:16 UTC, 2 January 2027: 34.73 USD (an estimate), 164,019 of 400,000 tokens since the last compaction. Pushes today: 1, this one included; 11 on 1 January.
+Cost, from get_session at 05:16 UTC, 2 January 2027: 34.73 USD (an estimate), 164,019 of 400,000 tokens since the last compaction. Pushes today: 2, this one included; 11 on 1 January.
 
 Updated 2027-01-02T05:23Z.
 
