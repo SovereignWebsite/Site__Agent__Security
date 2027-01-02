@@ -1,0 +1,40 @@
+{
+  "schema": "security.reading/1",
+  "reader": "cl-2.security.semgrep@dinis",
+  "generation": 1,
+  "at": "2027-01-02T05:23Z",
+  "subject": {
+    "repository": "SGit-AI/SGit-AI__Website__Send",
+    "version": "v0.2.87",
+    "commit": "192e48200923e195ccaeee1ccd7b33b90a725967",
+    "tree": "574c910af698ff8c8d7c1e23dde9a19ee363fc2a",
+    "base": "71e831533b27e29d2739e8c76b003cc6693bf08a"
+  },
+  "when": "before the release, on the exact commit",
+  "read": "276 of 276 changed source files (everything in the difference outside www/): each change in the 269 added or changed files, the tests, the styles and the Portuguese included, and the 7 deletions; the eight v0.2.86 frame copies by byte comparison only",
+  "verdict": "yes, to this commit alone",
+  "independent": "written before opening any other reading of this commit; reader, maker and first reader are all on account B",
+  "checks": {
+    "tests": "160 of 161 test files run here in Chromium: 2738 tests, 2736 pass, 2 skipped by the files themselves, 0 fail. Two files were red in the first run because of this container (memory ran out; a Python package was missing) and green when run again, test_secret in its own four parts",
+    "two_tabs": "1969 finished runs, every pair of the six presses, the first tab slowed or failing",
+    "one_tab": "523 finished runs with a failing network or a failing step",
+    "frame": "8 of 8 files are byte copies of files in the base commit",
+    "www": "built again from the source with no difference; /r/b0429605a7/files.json has SHA-256 416e2629b58cfd05c5e633330521857604040668c5a08557f5c32f1e7d55f666",
+    "signature": "the commit and its parent: good, cl-2.send.dev@dinis"
+  },
+  "scan": {
+    "tool": "Semgrep 1.190.0, command line, metrics off, no account",
+    "rules": "github.com/semgrep/semgrep-rules 58d30412abfcfc47500ad2c6ffd5915741b18916: javascript, html, json, generic/secrets",
+    "files": "269 of 269 added or changed files: 260 scanned on an earlier form of this release in which they are identical, the 9 that differ scanned on this commit",
+    "findings": 0,
+    "errors": 0,
+    "not_covered": "page sources with front matter are parsed only in part; one line of website/assets/tools/cards.mjs and one of tests/test_send_program.mjs that the parser does not know; some rules ran out of time on tests/test_secret.mjs and tests/test_home.mjs"
+  },
+  "not_read": [
+    "www/ by hand",
+    "the unchanged rest of the site, the API and the server",
+    "not run: tests/test_storyboards.mjs, which needs a kit that is not here",
+    "not run: other browsers and phones"
+  ],
+  "counts_for": "the second reading of account B, under licence/licence.json"
+}
