@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.crm.dev@dinis",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T00:29Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "267742b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.dev/gen4/licence.draft.json",
+  "sha256": "ebef1830f551912b404568c54b04f60debf03dc5bb0ec9ff470a158513a68ae3"
+ },
+ "result": "pass",
+ "checked": [
+  "Key: both fingerprints match the file, no later change; the key swap verifies under the previous key; every commit under its name since verifies.",
+  "The pattern hits in its area are the words of a checker's own rules in its patches, no key.",
+  "It pushes only in its own area; cl-2.infra lands on Dinis's yes; unread code and packages run with no credential."
+ ],
+ "conditions": [],
+ "guidance": [
+  "It records one use of the SG/Send token on 21 December under a standing yes. Under this licence that takes Dinis's yes in its session."
+ ],
+ "not_checked": [
+  "Its session's tool calls.",
+  "The other reviews, and Dinis's yes to the lane.",
+  "Vault keys it may hold: it names none in its setup."
+ ]
+}
