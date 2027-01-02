@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T10:06Z: v0.2.89, send.dev's changed piece (sealed 2027-01-02-53, patch 4c60ff9c): in order, tree f359bf51, 47 of 47 in test_person; in place of 52.
 - 2027-01-02T09:59Z: v0.2.89, the small piece of cl-2.send.dev (sealed 2027-01-02-52): in order, tree 0d72ba97 built here, 78 of 78 in its two test files; not scanned yet.
 - 2027-01-02T09:41Z: v0.2.89, along-and-clone c2067a0f (sealed 44): in order, 100 of 100 in three test files on the set 53ba5de6; short-words (8c563856) and kept-vault (8cc60dcc) still to read.
 - 2027-01-02T09:35Z: v0.2.89, the patch of cl-2.send.drive (along-and-clone f80dc90a) read and run: one fault to mend (a heading, one test red), answered by message; the rest of their set not read.
