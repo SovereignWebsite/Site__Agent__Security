@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.infra@dinis",
+ "generation": 2,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T00:28Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "267742b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-3.draft.json",
+  "sha256": "87d80df7c9d1bb2edb76c8d34efc2c3952ba9d5b5016db30a72b3dd09e0a0fc7"
+ },
+ "result": "pass",
+ "checked": [
+  "The amended licence matches its stated hash (734e5ea8); its rules on releases, .github/, main and one hand to one site were read against the change.",
+  "One repository, one branch, one push of three named changes on a named base, never main or force, nothing under .github/, Dinis's yes by name with its event id before the push, tests and my signed yes on the exact head, the power ends with the push.",
+  "The mail link patch has the stated hash; it is the one read in 4b97978."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Before the push, see that the live site serves what dev 53801d6 holds. If it does not, the push takes more live than the three changes, and Dinis is told first.",
+  "List the whole range 53801d6..head with the request for my yes; it holds the three commits and nothing else.",
+  "Run the tests, and any package they need, with an empty environment (env -i): this session holds credentials."
+ ],
+ "not_checked": [
+  "Rows 44 and 45: not read; their readings and commits are as cl-2.infra reports. My yes to the head reads them.",
+  "Site__Tool__CRM and its pipeline.",
+  "This review is of the licence text only; it is no yes to a push.",
+  "The other reviews."
+ ]
+}
