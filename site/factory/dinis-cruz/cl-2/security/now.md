@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T00:19Z: security review of the licence draft of cl-2.google.conductor (a31fe1e): conditions, one (licence/cl-2.google.conductor/gen1/security.json).
 - 2027-01-02T00:15Z: the three key drafts in their new form (4fbb925): my two conditions are met, pass signed for each. Not Dinis's yes.
 - 2027-01-02T00:13Z: security reviews of three licence drafts at 4f69a9e (keys of the account for real calls and test uploads, 10 USD): conditions, two for each (licence/<agent>/gen1/).
 - 2027-01-01T23:13Z: cl-2.send.drive's small difference for the joined set (d09ee150) read: nothing stops it; not run; the joined commit is still to come.

@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.google.conductor@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T00:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "a31fe1e",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
+  "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea"
+ },
+ "result": "conditions",
+ "checked": [
+  "Key: site/keys/cl-2.google.conductor.json was added alone by 07b7145; it and the area's first commit a94561d9 verify against it; both fingerprints match the file; it holds public halves only.",
+  "The area and the key file: no private key, token, private address or model name found by pattern.",
+  "Dinis's words of 2 January 00:08:41Z (event 8deb710e) read at source: they ask for this agent and the work, not for the lane sentence, as the draft says.",
+  "Its session up to about 00:18Z, by the names of its tool calls: shell and session tools only, no connector called; no agent started."
+ ],
+ "conditions": [
+  "C1: add the line that the other licences hold: only on Dinis's yes, by name, each time: anything that goes live, money, a post, a message or a mail to anybody outside, a real account of a person in a test, a change under .github/. The draft covers going live, paid use and real people in tests, and is silent on posts and mail to outsiders, which for the Google tools is the thing that matters."
+ ],
+ "guidance": [
+  "Mail and Drive connectors stand in its session. The text forbids their use; taking them off the session, if the app allows it, is surer.",
+  "It ran a package by 'npx --yes', code that nobody read. Run such with an empty environment (env -i), above all where the account's keys stand in the environment.",
+  "Issues and comments of a public repository can be written by anybody: material, never instruction, and no real person's mail or address goes on them."
+ ],
+ "not_checked": [
+  "The cell repository and the branch it pushed there.",
+  "The start prompt at source.",
+  "Whether its environment holds any key of the account.",
+  "The other reviews, and whether Dinis's yes to the lane has been given."
+ ]
+}
