@@ -5,30 +5,28 @@
  "reviewer": "cl-2.security@dinis (gen 13)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
- "checked_at": "2027-01-02T00:20Z",
+ "checked_at": "2027-01-02T00:21Z",
  "asked_by": "cl-2.licence-to-operate gen 16",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "a31fe1e",
+  "commit": "6af0c76",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad"
+  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
  },
  "result": "conditions",
  "earlier_review": "security.json in this folder (9 December, an earlier round of this generation, pass after its follow-up). This is a new text.",
  "checked": [
-  "Key: both fingerprints in the draft match site/keys/cl-2.crm.conductor.json; the swap 43cb1e9 is signed by gen 11's key; of 156 commits under this agent's name since, all but bf6ab4b verify under gen 12's key, and bf6ab4b verifies under gen 11's (its reseal at the swap).",
-  "273b6c36 verifies. Its new files and the area: no private key or token by pattern (the two hits are split test strings), no model name, no private person's address.",
-  "Dinis's words of 2 January 00:08:41Z (event 8deb710e) read at source: they ask for the work; not for the lane sentence, as the draft says.",
-  "Its tool calls from 00:14:56Z to about 00:19Z, by name: shell and session tools only; no connector, no agent started. It says nothing was pushed to Issues__CRM."
+  "Against the text at a31fe1e: C2 is met (only the vault key iyrukqrv is held for use; any other is sealed to b.maestro and not used). Added also: the line on Dinis's yes by name, no connector, the session tools by name, unread code runs with no credential, the wake rule, the compaction hook.",
+  "The hook named read: it prints paths and public fingerprints only.",
+  "The checks of the first reading of this text stand."
  ],
  "conditions": [
-  "C1: agent_key.commit says 185e108, which is a commit of cl-2.send.issues and does not touch the key. The key file is from 43cb1e9.",
-  "C2: name the two vault keys that this agent holds (design studios and Black Hat Europe, sealed to it in its area) and what it may do with them: hold, open, seal to a successor or a named child. The draft is silent on them, while its setup.json records that it holds, opens and reseals them. If they are not to stay with it, say where they go."
+  "C1 still open: agent_key.commit says 185e108, a commit of cl-2.send.issues that does not touch the key. The key file is from 43cb1e9."
  ],
  "guidance": [
-  "It ran 'npm ci' without --ignore-scripts, in a session that says cloud and connector credentials are present in it. Packages and other people's tests run with an empty environment (env -i).",
-  "'No agent under it ... writes to anybody' should read 'Neither it nor any agent under it'. The lane says so already.",
-  "It attached Issues__CRM with push before this licence, on Dinis's words that ask for the work. Say in the licence from when that push counts."
+  "Its setup.json calls iyrukqrv the design studios' vault; the text calls it the CRM's. See that both mean the same vault, and bring setup.json to the text (lw6wfak9 sealed to b.maestro, not used).",
+  "It ran 'npm ci' without --ignore-scripts; the new line on code it has not read covers this from now.",
+  "Say from when the Issues__CRM push counts (attached before the licence)."
  ],
  "not_checked": [
   "What stands in Issues__CRM, its history and its pushes: outside what this session may read.",
@@ -36,5 +34,10 @@
   "Its tool calls before 00:14:56Z.",
   "The vaults: none opened by me.",
   "The other reviews, and Dinis's yes to the lane."
- ]
+ ],
+ "supersedes": {
+  "text_sha256": "fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad",
+  "commit": "a31fe1e",
+  "result": "conditions"
+ }
 }
