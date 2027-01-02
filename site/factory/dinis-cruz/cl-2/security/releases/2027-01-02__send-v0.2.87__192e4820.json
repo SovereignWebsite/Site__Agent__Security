@@ -1,0 +1,23 @@
+{
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T02:24Z",
+ "what": "SGit Send v0.2.87",
+ "commit": "192e48200923e195ccaeee1ccd7b33b90a725967",
+ "tree": "574c910af698ff8c8d7c1e23dde9a19ee363fc2a",
+ "parent": "71e831533b27e29d2739e8c76b003cc6693bf08a",
+ "result": "yes, one hand",
+ "replaces": "my yes to 29fd9593",
+ "checked": [
+  "Signed by cl-2.send.dev. Against 29fd9593: the rule for the orange dot in site.css with its test line, and one test line. www/ the same as in 97e1b0cc, which I rebuilt from the parent with no difference.",
+  "The code reading is the one in the record of 29fd9593.",
+  "Semgrep gate on these bytes: pass (scan.json sha256 4db68f16d666dd04f27a2f7523199368e81b5af2a7c9ad72be3f7c3ad2f51fb2).",
+  "In Chromium, no network and no credential: the tests of the first persona, the answer page, the keys and Google, 126 of 126."
+ ],
+ "not_checked": [
+  "Runs with two tabs over slow or failing files: no path that keeps or moves a key is called safe by them.",
+  "The other tests, Safari, Firefox, a phone, a real Google account, a screen reader."
+ ],
+ "not": "Not Dinis's yes, which is also asked by name for 'Only I can open the answer'. The second hand is another reader's."
+}

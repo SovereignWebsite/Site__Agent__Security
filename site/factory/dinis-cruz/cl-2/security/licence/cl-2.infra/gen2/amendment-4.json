@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.infra@dinis",
+ "generation": 2,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T02:24Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "da21870",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-4.draft.json",
+  "sha256": "3555f58568a321295b5d52c23694b1d8e404d92f3a5e1c02ee8d65587cf06443"
+ },
+ "result": "pass",
+ "checked": [
+  "One repository, one branch, one push of five named patches by hash on a named base and tree; never main or force; the power ends with the push or on 31 January.",
+  "Under .github/ one test name only, named in the question to Dinis with his event id, and my signed yes to the head must say that I read that line.",
+  "The hash of part 5 is the patch that I read (c1fa1bc8)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Parts 1 to 4 come from another team's pull requests, and the added test name makes the pipeline run code that one of them brings: my yes to the head reads all five and the tests before it.",
+  "Before the push, see that the live site serves what dev 69130380 holds; run everything with env -i."
+ ],
+ "not_checked": [
+  "The patches of parts 1 to 4, and that the five apply to the named tree (the issuer reports it).",
+  "This review is of the licence text; it is no yes to a push.",
+  "The other reviews."
+ ]
+}
