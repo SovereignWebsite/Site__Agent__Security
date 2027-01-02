@@ -3,6 +3,7 @@
 Updated 2026-12-31 17:41Z (date -u). Gen 13, session https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY; parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7) handed over at 3b3d9ed. No recycling: autocompaction; after one, reload CLAUDE.md, restart.md top, now.md top, setup.json and log it here.
 
 ## Gen 13
+- 2027-01-02T07:54Z: #1384, picture with translated words: the whole plan read now; it is right, what was built may stay for my reading (pull request 1457, a draft). My 07:41Z go-ahead was given on a short form of the plan, against what the maker's licence asks; said so to the maker.
 - 2027-01-02T07:41Z: #1384, the picture with translated words: the three questions answered by message; a trial with made-up answers may be built.
 - 2027-01-02T07:41Z: #1386 part A (the openrouter role's plan): yes to building it with made-up answers, with conditions by message. The public trial page of #1384 may stand. The three questions of #1384 asked for by message.
 - 2027-01-02T03:50Z: the large piece of cl-2.send.persona for v0.2.88 (4b6a4eee) read, built, scanned (pass) and tested (95 of 95): in order; no release yes.

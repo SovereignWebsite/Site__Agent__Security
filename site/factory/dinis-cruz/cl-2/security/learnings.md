@@ -28,3 +28,4 @@ Read first: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/learn
 - Before saying that code never does a thing, search without cutting long lines: a trimmed output hid the end of the line that did it (1 January 2027).
 - A yes to code that moves or deletes something needs a list of every place that deletes, each tried with a second tab acting in the middle and with a part of the page failing to load (1 January 2027).
 - A test that fails only in my setup is not yet explained by also failing on the live version: find what differs in the setup (here: no network made the browser report itself offline).
+- A go-ahead on a plan is given on the plan itself, not on another session's short form of it, above all where a licence says that I have read it.
